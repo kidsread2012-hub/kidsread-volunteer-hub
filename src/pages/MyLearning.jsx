@@ -22,6 +22,14 @@ export default function MyLearning() {
         <section key={component.id} id={component.id} className="mt-12 scroll-mt-20">
           <ComponentHeading component={component} />
           {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
+          {component.note && (
+            <p className="mb-6 rounded-2xl bg-accent text-accent-foreground px-5 py-4">
+              {component.note}{' '}
+              <Link to="/pilot" className="font-medium underline underline-offset-4">
+                See 2027 Pilot Clubs
+              </Link>
+            </p>
+          )}
           {component.id === 'power-up' && <CourseOutcomes />}
           <Tracks component={component} />
           {component.id === 'play' && <PlayCollection />}

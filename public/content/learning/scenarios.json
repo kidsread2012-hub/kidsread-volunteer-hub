@@ -7,10 +7,21 @@
       "component": "read"
     },
     {
+      "id": "play",
+      "title": "Play",
+      "description": "Guiding children through hands-on activities.",
+      "component": "play"
+    },
+    {
       "id": "power_up",
       "title": "Power Up",
       "description": "Helping children with letter sounds, blending and spelling patterns.",
       "component": "power-up"
+    },
+    {
+      "id": "every_session",
+      "title": "In every session",
+      "description": "Feelings, boundaries, assessment and working with other volunteers."
     }
   ],
   "scenarios": [
@@ -931,6 +942,662 @@
           }
         ]
       },
+      "status": "draft"
+    },
+    {
+      "id": "when-a-story-does-not-go-to-plan",
+      "segment": "storytelling",
+      "title": "When a Story Does Not Go to Plan",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You open the book and three children shout, “We know this one!”",
+          "question": "What would you do?",
+          "explanation": "Children who know a story can recall it, join in with repeated phrases and make fresh discoveries.",
+          "options": [
+            {
+              "text": "Ask them to help you to tell it, and look for something new in the pictures together.",
+              "correct": true
+            },
+            {
+              "text": "Close the book and find a new story, so that nobody is bored.",
+              "correct": false
+            },
+            {
+              "text": "Ask them to stay silent, so that they do not spoil the ending.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You ask why the bear is sad. A child says, “Because he wants to be an astronaut.”",
+          "question": "What would you do?",
+          "explanation": "Asking about the child's thinking keeps them talking, and often shows a link that you had not noticed.",
+          "options": [
+            {
+              "text": "Say: “That's interesting. What made you think that?”",
+              "correct": true
+            },
+            {
+              "text": "Say: “No, that's wrong. Who has the right answer?”",
+              "correct": false
+            },
+            {
+              "text": "Carry on reading, because the answer has nothing to do with the story.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "There are several difficult words on the page, and you can feel the story slowing down.",
+          "question": "What would you do?",
+          "explanation": "Short explanations of important words help children to follow the story without losing its flow.",
+          "options": [
+            {
+              "text": "Explain only the words that children need, with a gesture or picture, and keep going.",
+              "correct": true
+            },
+            {
+              "text": "Stop to explain each word fully before you turn the page.",
+              "correct": false
+            },
+            {
+              "text": "Skip the whole page, so that nobody is confused.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "During independent reading, a child turns the pages and looks only at the pictures.",
+          "question": "What would you do?",
+          "explanation": "Exploring the pictures builds interest, ideas and language, and lets the child enjoy the book.",
+          "options": [
+            {
+              "text": "Sit with the child and talk about what they see and what may come next.",
+              "correct": true
+            },
+            {
+              "text": "Take the book away and choose one with more words.",
+              "correct": false
+            },
+            {
+              "text": "Ask the child to read each page aloud before turning it.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "helping-children-during-play",
+      "segment": "play",
+      "title": "Helping Children During Play",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child folds their arms and says, “I don't want to do this.”",
+          "question": "What would you do?",
+          "explanation": "A choice or a smaller first step makes it easier to join in, without turning it into a battle.",
+          "options": [
+            {
+              "text": "Offer two choices, or let the child watch first and join in later.",
+              "correct": true
+            },
+            {
+              "text": "Say that everyone must finish the activity before going home.",
+              "correct": false
+            },
+            {
+              "text": "Leave the child alone until the session ends.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child struggles with the scissors and asks you to do the whole craft.",
+          "question": "What would you do?",
+          "explanation": "Guiding the child keeps the work theirs. Adapt the materials when a step is too difficult.",
+          "options": [
+            {
+              "text": "Help with the hardest part, such as holding the paper, and let the child do the rest.",
+              "correct": true
+            },
+            {
+              "text": "Finish the craft yourself, so that it looks neat.",
+              "correct": false
+            },
+            {
+              "text": "Tell the child to try harder, because the others can do it.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "Two children are pulling at the same box of crayons.",
+          "question": "What would you do?",
+          "explanation": "Clear, fair turns solve the problem and teach a skill that children can use again.",
+          "options": [
+            {
+              "text": "Agree who goes first and when the next turn comes, and offer something to do while waiting.",
+              "correct": true
+            },
+            {
+              "text": "Take the crayons away from both children for the rest of the session.",
+              "correct": false
+            },
+            {
+              "text": "Let them settle it on their own, however long it takes.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "One child finishes in two minutes while the others are still working.",
+          "question": "What would you do?",
+          "explanation": "A related extension keeps the child involved and deepens their understanding.",
+          "options": [
+            {
+              "text": "Ask the child to add to the work, or tell you how it links to the story.",
+              "correct": true
+            },
+            {
+              "text": "Ask the child to sit quietly until everyone has finished.",
+              "correct": false
+            },
+            {
+              "text": "Give the child a different activity that has nothing to do with the story.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "There are five minutes left, and the activity has three steps to go.",
+          "question": "What would you do?",
+          "explanation": "Taking part and understanding matter more than completing every step.",
+          "options": [
+            {
+              "text": "Leave out the less important steps and finish with the part that links to the story.",
+              "correct": true
+            },
+            {
+              "text": "Rush the children through all three steps.",
+              "correct": false
+            },
+            {
+              "text": "Finish the steps yourself while the children watch.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fixing-reading-mistakes",
+      "segment": "power_up",
+      "title": "Fixing Reading Mistakes",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child reads boat as “bot”.",
+          "question": "What would you do?",
+          "explanation": "The other sounds were right. The child needs to see that o and a work together here.",
+          "options": [
+            {
+              "text": "Point to oa and say its sound together, then blend the whole word again.",
+              "correct": true
+            },
+            {
+              "text": "Say: “It's boat,” and move on to the next word.",
+              "correct": false
+            },
+            {
+              "text": "Go back to single-letter sounds for the rest of the session.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads pin as “pen”.",
+          "question": "What would you do?",
+          "explanation": "Short vowels are easily confused. Comparing two at a time helps the child to hear the difference.",
+          "options": [
+            {
+              "text": "Compare the short sounds /i/ and /e/, then blend the word again.",
+              "correct": true
+            },
+            {
+              "text": "Ask the child to memorise the word pin.",
+              "correct": false
+            },
+            {
+              "text": "Accept the answer, because the two words sound alike.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads every word on the practice page at once, but cannot read a new word with the same pattern.",
+          "question": "What would you do?",
+          "explanation": "The child may have memorised the page. New words show whether they are using the sounds.",
+          "options": [
+            {
+              "text": "Practise with new words that use sounds the child has learnt.",
+              "correct": true
+            },
+            {
+              "text": "Repeat the same page until the child is faster.",
+              "correct": false
+            },
+            {
+              "text": "Move on to a harder pattern, because the page is finished.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child says, “duck: d, u, k,” and writes duk.",
+          "question": "What would you do?",
+          "explanation": "This recognises the correct sounds, then teaches the spelling convention.",
+          "options": [
+            {
+              "text": "Say: “You heard each sound. After a short vowel, we often write ck at the end.”",
+              "correct": true
+            },
+            {
+              "text": "Say: “That's wrong. Look at the board and copy it.”",
+              "correct": false
+            },
+            {
+              "text": "Leave it, because the word can still be understood.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads have to rhyme with cave.",
+          "question": "What would you do?",
+          "explanation": "The child used a pattern they had learnt. Some words are exceptions, and that is worth saying.",
+          "options": [
+            {
+              "text": "Praise the child for trying Magic e, explain that have is an exception and model the word.",
+              "correct": true
+            },
+            {
+              "text": "Say that Magic e is not a useful rule.",
+              "correct": false
+            },
+            {
+              "text": "Tell the child to stop guessing.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "feelings-and-behaviour",
+      "segment": "every_session",
+      "title": "Feelings and Behaviour",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child spills too much glue on their craft and bangs the table again and again.",
+          "question": "What would you do?",
+          "explanation": "Pause, connect with the feeling, redirect with a simple choice, then follow through calmly.",
+          "options": [
+            {
+              "text": "Say: “I can see you're upset. Gentle hands, please. Do you want my help, or do you want to try again?”",
+              "correct": true
+            },
+            {
+              "text": "Finish the craft for the child, so that the noise stops.",
+              "correct": false
+            },
+            {
+              "text": "Ignore the child until they calm down.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child pushes the word card away and says, “I can't read. I'm stupid.”",
+          "question": "What would you do?",
+          "explanation": "Feeling understood and having a small success make it easier to try again.",
+          "options": [
+            {
+              "text": "Acknowledge the feeling, then offer a word you know the child can manage.",
+              "correct": true
+            },
+            {
+              "text": "Say: “Don't be silly. This one is easy.”",
+              "correct": false
+            },
+            {
+              "text": "Put the cards away and do not ask the child to read again.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "Children groan when you say that it is time to stop Play and start Power Up.",
+          "question": "What would you do?",
+          "explanation": "Children find change easier when they know that it is coming.",
+          "options": [
+            {
+              "text": "Next time, give a two-minute warning and use the same signal each week.",
+              "correct": true
+            },
+            {
+              "text": "Say that there will be no game next week if they do not hurry.",
+              "correct": false
+            },
+            {
+              "text": "Let Play go on for as long as they like.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child who usually joins in refuses everything today.",
+          "question": "What would you do?",
+          "explanation": "Behaviour can be a sign of a stressor, an unmet need or a skill gap. Avoid labels and guesses.",
+          "options": [
+            {
+              "text": "Think about what may be behind it, such as tiredness or worry, and offer quiet support.",
+              "correct": true
+            },
+            {
+              "text": "Tell the group that this child is being difficult today.",
+              "correct": false
+            },
+            {
+              "text": "Decide that the child must have a behaviour problem.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child asks you, “Am I the worst reader here?”",
+          "question": "What would you do?",
+          "explanation": "Focus on the child's own progress. Do not rank children, even to reassure one of them.",
+          "options": [
+            {
+              "text": "Say: “Look at what you can do now. Last week this word was tricky, and today you read it.”",
+              "correct": true
+            },
+            {
+              "text": "Say: “No, there are two children behind you.”",
+              "correct": false
+            },
+            {
+              "text": "Say: “You will be if you don't practise.”",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "boundaries-and-privacy",
+      "segment": "every_session",
+      "title": "Boundaries and Privacy",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "Another volunteer suggests that you read alone with a child in an empty room, because it is quieter.",
+          "question": "What would you do?",
+          "explanation": "Avoid being alone with a child in an enclosed or secluded space.",
+          "options": [
+            {
+              "text": "Suggest a quieter corner of the shared space, where others can see you.",
+              "correct": true
+            },
+            {
+              "text": "Agree, because the child will concentrate better.",
+              "correct": false
+            },
+            {
+              "text": "Ask the child to decide.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads a whole page for the first time. You take a photo and want to share it.",
+          "question": "What would you do?",
+          "explanation": "Photos taken while volunteering must not be shared without NLB's approval, even without a name.",
+          "options": [
+            {
+              "text": "Do not share it without NLB's approval. Celebrate with the child instead.",
+              "correct": true
+            },
+            {
+              "text": "Post it without the child's name.",
+              "correct": false
+            },
+            {
+              "text": "Send it only to a few close friends.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child runs up and wants to sit on your lap for the story.",
+          "question": "What would you do?",
+          "explanation": "You can be warm and still avoid unnecessary physical contact.",
+          "options": [
+            {
+              "text": "Smile and offer the space beside you.",
+              "correct": true
+            },
+            {
+              "text": "Let the child sit there, because refusing would be unkind.",
+              "correct": false
+            },
+            {
+              "text": "Say, “Go away,” so that it does not happen again.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You would like help in planning for a child. You are about to paste the child's name and results into an AI tool.",
+          "question": "What would you do?",
+          "explanation": "Information about children is confidential. Do not enter it into tools that are not approved.",
+          "options": [
+            {
+              "text": "Leave out anything that identifies the child, and ask your club coordinator for advice.",
+              "correct": true
+            },
+            {
+              "text": "Go ahead, because it is for a good purpose.",
+              "correct": false
+            },
+            {
+              "text": "Use only the child's first name and school.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "The session has ended and nobody has come for one of the children.",
+          "question": "What would you do?",
+          "explanation": "Your club coordinator can reach the family. Never transport a child on your own.",
+          "options": [
+            {
+              "text": "Tell your club coordinator straight away and follow the club's collection procedure.",
+              "correct": true
+            },
+            {
+              "text": "Drive the child home, because you know the address.",
+              "correct": false
+            },
+            {
+              "text": "Ask an older child to walk home with them.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "reading-assessment-situations",
+      "segment": "every_session",
+      "title": "During a Reading Assessment",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "In the pre-test, a child looks at you for help with a letter.",
+          "question": "What would you do?",
+          "explanation": "Extra hints change the result. Encourage the child without helping them with the answer.",
+          "options": [
+            {
+              "text": "Say, “Give it a try,” wait a moment, then record the answer and move on.",
+              "correct": true
+            },
+            {
+              "text": "Say the first sound to get the child started.",
+              "correct": false
+            },
+            {
+              "text": "Show the child the answer, so that they do not feel bad.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A parent asks you how their child scored.",
+          "question": "What would you do?",
+          "explanation": "Your club coordinator can explain how results are shared. Children should not be compared.",
+          "options": [
+            {
+              "text": "Refer them to the club coordinator, and share something positive that you noticed.",
+              "correct": true
+            },
+            {
+              "text": "Show them the recording form.",
+              "correct": false
+            },
+            {
+              "text": "Tell them how the child did compared with the others.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child's total score is the same as last time.",
+          "question": "What would you do?",
+          "explanation": "One score does not tell the whole story. A child may have gained some skills that the total does not show.",
+          "options": [
+            {
+              "text": "Look at each skill to see what has changed, and share what you noticed in the sessions.",
+              "correct": true
+            },
+            {
+              "text": "Decide that the sessions are not working for this child.",
+              "correct": false
+            },
+            {
+              "text": "Repeat the test until the score goes up.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "working-with-other-volunteers",
+      "segment": "every_session",
+      "title": "Working with Other Volunteers",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "Another volunteer keeps telling children the answer before they have time to think.",
+          "question": "What would you do?",
+          "explanation": "A private, friendly suggestion protects everyone's dignity and gives children time to think.",
+          "options": [
+            {
+              "text": "After the session, suggest giving children a few more seconds before you help.",
+              "correct": true
+            },
+            {
+              "text": "Correct the volunteer in front of the children.",
+              "correct": false
+            },
+            {
+              "text": "Say nothing, and move your group away.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You and another volunteer pronounce a letter sound differently.",
+          "question": "What would you do?",
+          "explanation": "Children learn best when they hear the same sound each time.",
+          "options": [
+            {
+              "text": "Listen to the recording in the Sound Library together and use that.",
+              "correct": true
+            },
+            {
+              "text": "Each use your own way, because it does not matter.",
+              "correct": false
+            },
+            {
+              "text": "Ask the children which one sounds better.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You are asked to lead Power Up, but you do not feel ready.",
+          "question": "What would you do?",
+          "explanation": "Asking early gives your team time to plan, and gives you a chance to practise.",
+          "options": [
+            {
+              "text": "Say so before the session, and ask to support someone or lead one small part first.",
+              "correct": true
+            },
+            {
+              "text": "Agree, and hope that nobody notices.",
+              "correct": false
+            },
+            {
+              "text": "Stay at home on the day.",
+              "correct": false
+            }
+          ]
+        }
+      ],
       "status": "draft"
     }
   ]

@@ -22,7 +22,7 @@ export default function Scenarios() {
   return (
     <div className={PAGE}>
       <PageHeader title="Scenario Practice">
-        Meet situations from real sessions. Decide what you would do, then rehearse the session step by step. This practice
+        Meet situations from real sessions. Decide what you would do, then rehearse a session step by step where there is one. This practice
         is extra, so it does not count towards your course progress.
       </PageHeader>
       <div className="mb-8 -mt-3">
@@ -32,7 +32,14 @@ export default function Scenarios() {
       </div>
       {practice.segments.map((segment) => (
         <section key={segment.id} className="mb-10">
-          <ComponentHeading component={{ ...components.find((c) => c.id === segment.component), description: segment.description }} />
+          {segment.component ? (
+            <ComponentHeading component={{ ...components.find((c) => c.id === segment.component), description: segment.description }} />
+          ) : (
+            <div className="mb-5">
+              <h2 className="text-2xl font-bold">{segment.title}</h2>
+              <p className="text-muted-foreground">{segment.description}</p>
+            </div>
+          )}
           <ul className="space-y-3">
             {practice.scenarios.filter((s) => s.segment === segment.id).map((s) => (
               <li key={s.id} id={s.id} className={`${CARD} scroll-mt-20`}>
@@ -68,9 +75,11 @@ function Scenario({ scenario: { questions, rehearsal } }) {
           <Question key={q.situation} question={q} />
         ))}
       </div>
-      <div className="mt-8 pt-6 border-t border-border">
-        <Rehearsal rehearsal={rehearsal} />
-      </div>
+      {rehearsal && (
+        <div className="mt-8 pt-6 border-t border-border">
+          <Rehearsal rehearsal={rehearsal} />
+        </div>
+      )}
     </div>
   );
 }

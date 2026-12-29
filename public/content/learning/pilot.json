@@ -1,0 +1,623 @@
+{
+  "title": "2027 Pilot Clubs",
+  "introduction": "The book schedule, session plans and Power Up games for clubs in the 2027 pilot.",
+  "groups": [
+    {
+      "title": "Regular kidsREAD clubs",
+      "text": "These clubs follow the current kidsREAD sessions, with storytelling, activities and independent reading."
+    },
+    {
+      "title": "Pilot clubs",
+      "text": "These clubs also do Power Up, the new component that builds reading skills. Their sessions bring together Read, Play and Power Up."
+    }
+  ],
+  "everyone": "Every module on this hub, including Power Up, is open to all volunteers.",
+  "before": {
+    "title": "January to March 2027",
+    "text": "Pilot clubs follow the current kidsREAD model, with one storybook for each session.",
+    "months": [
+      {
+        "month": "January",
+        "sessions": [
+          {
+            "label": "Session 1",
+            "junior": {
+              "title": "Good Night, Gorilla",
+              "tuningIn": "this-is-the-way-we-get-ready-for-bed"
+            },
+            "senior": {
+              "title": "Invent-a-Pet",
+              "tuningIn": "the-pet-you-have-or-wish-for"
+            }
+          },
+          {
+            "label": "Session 2",
+            "junior": {
+              "title": "Be Quiet!",
+              "tuningIn": "a-book-with-no-words"
+            },
+            "senior": {
+              "title": "Samson: The Piranha Who Went to Dinner",
+              "tuningIn": "predators-and-prey"
+            }
+          },
+          {
+            "label": "Session 3",
+            "junior": {
+              "title": "Stumpkin",
+              "tuningIn": "faces-of-the-jack-o-lantern"
+            },
+            "senior": {
+              "title": "Medio Pollito",
+              "tuningIn": "find-the-country-on-the-map"
+            }
+          },
+          {
+            "label": "Session 4",
+            "junior": {
+              "title": "Go to Sleep, Gecko!: A Balinese Folktale",
+              "tuningIn": "so-sleepy"
+            },
+            "senior": {
+              "title": "Little Mole’s Awesome Star",
+              "tuningIn": "sing-with-naran-the-mole"
+            }
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "sessions": [
+          {
+            "label": "Session 1",
+            "junior": {
+              "title": "The Boy Who Wanted to Grow a Moustache",
+              "tuningIn": "which-moustache"
+            },
+            "senior": {
+              "title": "Stone Soup",
+              "tuningIn": "soups-we-have-tasted"
+            }
+          },
+          {
+            "label": "Session 2",
+            "junior": {
+              "title": "A Fish Out of Water",
+              "tuningIn": "guess-the-pet"
+            },
+            "senior": {
+              "title": "Grady Loses a Tooth",
+              "tuningIn": "grady-was-his-name-o"
+            }
+          },
+          {
+            "label": "Session 3",
+            "junior": {
+              "title": "Tikki Tikki Tembo",
+              "tuningIn": "learn-the-long-phrase"
+            },
+            "senior": {
+              "title": "Blackout",
+              "tuningIn": "lights-out"
+            }
+          },
+          {
+            "label": "Session 4",
+            "junior": {
+              "title": "That Is NOT a Good Idea!",
+              "tuningIn": "staying-safe-around-strangers"
+            },
+            "senior": {
+              "title": "Elephant in the Dark",
+              "tuningIn": "one-elephant-went-out-to-play"
+            }
+          }
+        ]
+      },
+      {
+        "month": "March",
+        "sessions": [
+          {
+            "label": "Session 1",
+            "junior": {
+              "title": "Tilly’s Under the Weather",
+              "tuningIn": "under-the-weather"
+            },
+            "senior": {
+              "title": "The Story of Tantrum O’Furrily",
+              "tuningIn": "three-little-kittens"
+            }
+          },
+          {
+            "label": "Session 2",
+            "junior": {
+              "title": "Caps for Sale",
+              "tuningIn": "five-little-monkeys-sitting-on-a-tree"
+            },
+            "senior": {
+              "title": "Cloudette",
+              "tuningIn": "look-at-the-clouds"
+            }
+          },
+          {
+            "label": "Session 3",
+            "junior": {
+              "title": "The Little Red Elf",
+              "tuningIn": "what-does-it-mean-to-be-diligent"
+            },
+            "senior": {
+              "title": "Nightsong",
+              "tuningIn": "a-song-about-the-five-senses"
+            }
+          },
+          {
+            "label": "Session 4",
+            "junior": {
+              "title": "Hello Hello",
+              "tuningIn": "the-animal-song"
+            },
+            "senior": {
+              "title": "Grandma Pat’s Magical Wardrobe",
+              "tuningIn": "festivals-and-costumes"
+            }
+          },
+          {
+            "label": "Session 5",
+            "junior": {
+              "title": "Seven Blind Mice",
+              "tuningIn": "find-it-with-your-eyes-closed"
+            },
+            "senior": {
+              "title": "Jack and Jill at Bukit Timah Hill",
+              "tuningIn": "sing-jack-and-jill"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pilot": {
+    "title": "From April 2027: the pilot",
+    "text": "From Week 2, each pair of storybooks lasts two weeks. The first week is Session 1 and the second week is Session 2.",
+    "start": {
+      "weeks": "Week 0",
+      "title": "Introduction",
+      "text": "Reading Buddies meet their Reading Buddy Lead, who goes through the resources with them."
+    },
+    "themes": [
+      {
+        "title": "Art, Music & Movement",
+        "books": [
+          {
+            "weeks": "Week 1",
+            "junior": {
+              "title": "Hooray for Fish!",
+              "tuningIn": "fish-are-swimming"
+            },
+            "senior": {
+              "title": "Art & Max",
+              "tuningIn": "what-do-you-like-to-draw"
+            },
+            "note": "Pre-test week. Play icebreaker games and get to know the children. Children do Read and Play activities while the pre-test is going on."
+          },
+          {
+            "weeks": "Weeks 2 and 3",
+            "junior": {
+              "title": "Joseph Had a Little Overcoat",
+              "tuningIn": "what-happens-to-old-clothes"
+            },
+            "senior": {
+              "title": "Great Day for Up",
+              "tuningIn": "what-goes-up-riddles"
+            }
+          },
+          {
+            "weeks": "Weeks 4 and 5",
+            "junior": {
+              "title": "Chicka Chicka Boom Boom",
+              "tuningIn": "if-your-name-begins-with"
+            },
+            "senior": {
+              "title": "Elmer",
+              "tuningIn": "i-am-special-you-are-special"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Animals & Nature",
+        "books": [
+          {
+            "weeks": "Weeks 6 and 7",
+            "junior": {
+              "title": "Little Monkey",
+              "tuningIn": "whos-the-monkey"
+            },
+            "senior": {
+              "title": "A House for Hermit Crab",
+              "tuningIn": "creatures-of-the-sea"
+            }
+          },
+          {
+            "weeks": "Weeks 8 and 9",
+            "junior": {
+              "title": "Anemone is Not the Enemy",
+              "tuningIn": "favourite-sea-creatures"
+            },
+            "senior": {
+              "title": "Too Much Stuff!",
+              "tuningIn": "reduce-reuse-recycle-song"
+            }
+          },
+          {
+            "weeks": "Weeks 10 and 11",
+            "junior": {
+              "title": "Ubin Elephant",
+              "tuningIn": "the-elephant-dance"
+            },
+            "senior": {
+              "title": "Old Rock (Is Not Boring)",
+              "tuningIn": "rock-paper-scissors"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Fantasy, Folklore & Fairytales",
+        "books": [
+          {
+            "weeks": "Weeks 12 and 13",
+            "junior": {
+              "title": "Cinderella",
+              "tuningIn": "fairy-tale-treasure-hunt"
+            },
+            "senior": {
+              "title": "The Gruffalo",
+              "tuningIn": "what-could-it-be"
+            }
+          },
+          {
+            "weeks": "Weeks 14 and 15",
+            "junior": {
+              "title": "Rapunzel",
+              "tuningIn": "sing-the-rapunzel-song"
+            },
+            "senior": {
+              "title": "Hansel and Gretel",
+              "tuningIn": "fairy-tales-with-a-twist"
+            }
+          },
+          {
+            "weeks": "Weeks 16 and 17",
+            "junior": {
+              "title": "Savitri: The Task for the Mighty Demon",
+              "tuningIn": "what-does-it-mean-to-be-greedy"
+            },
+            "senior": {
+              "title": "Rumpelstiltskin",
+              "tuningIn": "a-promise-you-regret"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Emotions & Relationships",
+        "books": [
+          {
+            "weeks": "Weeks 18 and 19",
+            "junior": {
+              "title": "Giraffe Problems",
+              "tuningIn": "the-giraffe-song"
+            },
+            "senior": {
+              "title": "The Empty Pot",
+              "tuningIn": "lets-all-plant-a-seed"
+            }
+          },
+          {
+            "weeks": "Weeks 20 and 21",
+            "junior": {
+              "title": "Wordy Birdy",
+              "tuningIn": "guess-the-sound"
+            },
+            "senior": {
+              "title": "The Couch Potato",
+              "tuningIn": "the-computer-song"
+            }
+          },
+          {
+            "weeks": "Weeks 22 and 23",
+            "junior": {
+              "title": "It’s Mine!",
+              "tuningIn": "five-little-speckled-frogs"
+            },
+            "senior": {
+              "title": "Isaac and His Amazing Asperger Superpowers!",
+              "tuningIn": "superhero-charades"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Around the World & Exploration",
+        "books": [
+          {
+            "weeks": "Weeks 24 and 25",
+            "junior": {
+              "title": "The 12 Days of Lunar New Year",
+              "tuningIn": "a-chinese-new-year-poem"
+            },
+            "senior": {
+              "title": "Winnie and Wilbur at Chinese New Year",
+              "tuningIn": "chinese-new-year-letter-quiz"
+            }
+          },
+          {
+            "weeks": "Weeks 26 and 27",
+            "junior": {
+              "title": "Rashad’s Ramadan and Eid al-Fitr",
+              "tuningIn": "festivals-we-know"
+            },
+            "senior": {
+              "title": "Hassan and Aneesa Love Ramadan",
+              "tuningIn": "what-is-fasting"
+            }
+          },
+          {
+            "weeks": "Weeks 28 and 29",
+            "junior": {
+              "title": "The Best Diwali Ever",
+              "tuningIn": "happy-diwali-song"
+            },
+            "senior": {
+              "title": "Vinod and the Deepavali Dishes",
+              "tuningIn": "a-deepavali-poem"
+            }
+          }
+        ]
+      }
+    ],
+    "end": {
+      "weeks": "Week 30",
+      "title": "End of Year Party"
+    }
+  },
+  "audience": "For 2027 pilot clubs only. Regular kidsREAD clubs follow their own session structure.",
+  "independentReading": "Independent reading books are provided. Children may also enjoy independent or guided reading when time permits.",
+  "sessions": [
+    {
+      "id": "session-1",
+      "title": "Session 1",
+      "name": "Explore Stories",
+      "parts": "Read + Play + Power Up",
+      "summary": "Children warm up through play and enjoy a story. They then build on it to learn and practise letter sounds.",
+      "blocks": [
+        {
+          "part": "Read + Play",
+          "minutes": 40,
+          "text": "Playful warm-up, storytelling, connecting the story to letter sounds, and the wrap-up at the end"
+        },
+        {
+          "part": "Power Up",
+          "minutes": 20,
+          "text": "Structured practice, then games"
+        }
+      ],
+      "before": [
+        {
+          "title": "Get to know the storybook",
+          "text": "Read it beforehand. Think about how to bring the story to life with expressive storytelling, gestures and simple questions."
+        },
+        {
+          "title": "Look for letter sounds in the storybook",
+          "text": "Focus on the beginning sounds of familiar words, such as the title, characters or objects. Practise saying these sounds clearly, and think about how to help children listen, recognise and repeat them.\n\n**Optional, for more confident Reading Buddies:** look for vowel-consonant (VC) words, such as at and in, or consonant-vowel-consonant (CVC) words, such as cat and sun. Where it suits the children, guide them to sound out and blend these words."
+        },
+        {
+          "title": "Review the Power Up activities",
+          "text": "Go through the relevant pages in the Power Up Activity Book, and use the [Power Up modules](/learning#power-up) and [Sound Library](/sounds) on this hub for guidance. Know how to demonstrate each activity and guide children through it."
+        },
+        {
+          "title": "Choose a phonics game",
+          "text": "Choose a game from the [Power Up Games Bank](/pilot/games) that practises the letter sounds in this session. Learn the instructions, so that you can explain and demonstrate the game."
+        },
+        {
+          "title": "Prepare your materials",
+          "text": "Gather the storybook, Activity Books, decodable books and teaching materials, such as whiteboards, markers, flashcards or game materials. Have everything ready before the children arrive."
+        },
+        {
+          "title": "Check in with your Reading Buddy Lead",
+          "text": "Clear up any questions about the activities, materials or group arrangements before the session begins."
+        }
+      ],
+      "remember": "You do not need to be an experienced teacher to be a Reading Buddy. Follow the activities and guidance provided, and focus on making learning enjoyable and encouraging. If you are unsure about any activity, ask your Reading Buddy Lead.",
+      "timing": "The timings are a guide. Keep activities focused and adjust the pace to the children. If something takes longer than expected, cover the key learning points rather than rushing.",
+      "segments": [
+        {
+          "minutes": 10,
+          "part": "Welcome",
+          "title": "Playful warm-up",
+          "text": "Help children to settle in, spark their interest and bring out what they already know through play.\n\n- Greet the children warmly and help them to get comfortable.\n- Lead a simple warm-up, such as a game, song or rhyme. You can also recap the last session.\n- Introduce the storybook and get children excited about reading.\n- Ask simple questions about the story's topic, and link it to what children know.\n\n> “Have you ever been to a zoo?”\n>\n> “What do you like to do with your friends?”",
+          "objective": "Create a welcoming and positive learning environment where children feel comfortable, engaged and ready to take part.",
+          "link": {
+            "to": "/play",
+            "label": "Choose a Tuning In activity"
+          }
+        },
+        {
+          "minutes": 15,
+          "part": "Read",
+          "title": "Expressive storytelling",
+          "text": "- Show the cover and invite children to guess what the story might be about.\n- Read aloud, varying your voice, pace and expressions.\n- Use gestures, facial expressions and pictures to help children follow the story.\n- Invite children to join in at suitable moments with simple questions, predictions or actions.",
+          "objective": "Foster a love of reading through enjoyable storytelling, while developing listening skills, vocabulary and understanding of the story.",
+          "link": {
+            "to": "/learning#read",
+            "label": "Practise storytelling in the Read modules"
+          }
+        },
+        {
+          "minutes": 10,
+          "part": "Read",
+          "title": "Connecting stories to letter sounds",
+          "text": "1. **Revisit the story.** Show a picture of a familiar character, object or event and ask simple questions.\n2. **Choose a word** from the story that begins with the target sound. Say it aloud and draw attention to its beginning sound. If no word fits, introduce one related to the characters, events or themes, as in Example 2.\n3. **Explore words** at the right level for each child:\n   - **Just starting to read:** say familiar words, emphasise the beginning sounds and show the letters.\n   - **Knows some letter sounds:** find sounds within words, blend sounds to read simple words, or break words into sounds.\n   - **Can read simple words:** explore digraphs, such as sh and ch, or consonant blends, such as st and gr, and read suitable words.\n4. **Return to the story** and let children use the sounds or words they have practised.\n\n**Example 1: a word from The Gruffalo**\n\n- **Just starting to read:** hear /g/ at the beginning of “Gruffalo” and match it to the letter g.\n- **Knows some letter sounds:** hear /g/ and /r/ at the beginning of “Gruffalo”, then blend them in simpler words, such as grin or grab.\n- **Can read simple words:** explore the gr blend and read green, grin or grab.\n\n**Example 2: a word related to the story**\n\nThe target sound is /sh/, but no word in the story fits. Go back to the scene where the mouse meets the Gruffalo and ask:\n\n> “How do you think the mouse felt when he saw the Gruffalo?”\n\nChildren may say “scared” or “shocked”. Use “shocked” to introduce /sh/. Show the letters sh and explain that they work together to make one sound.\n\n**Remember:** Go by each child's reading ability, not only their age, and use sounds they already know. Children who can blend may also try VC or CVC words from the story.",
+          "objective": "Bridge storytelling and phonics by helping children to recognise letter sounds and connect them to familiar words from the story."
+        },
+        {
+          "minutes": 10,
+          "part": "Power Up",
+          "title": "Learn and practise",
+          "text": "Use the Power Up Activity Book.\n\n- Introduce the target letter sound with the activity provided.\n- Demonstrate the sound clearly and invite children to repeat it.\n- Where it applies, show how sounds blend to form words.\n- Explain and demonstrate each exercise before children begin.\n- Watch how children are doing. If a child finds it difficult, demonstrate again, go step by step and encourage them to try. Praise their efforts.\n- When children are ready, let them use the sounds in a decodable book: a book with words chosen to practise the letter sounds they are learning.\n\nYou can use the whiteboards, markers and sticky notes that NLB provides. If there are enough volunteers, support children one to one or in pairs.\n\nThe Reading Buddy Lead moves between groups to guide and mentor Reading Buddies.",
+          "objective": "Build children's phonics knowledge and early decoding skills through structured, hands-on activities, with guidance that suits their learning needs.",
+          "link": {
+            "to": "/sounds",
+            "label": "Check the sound in the Sound Library"
+          }
+        },
+        {
+          "minutes": 10,
+          "part": "Power Up",
+          "title": "Play and reinforce",
+          "text": "- Choose a game from the Power Up Games Bank that suits the children's age and the target sounds.\n- Explain the rules simply and show how to play.\n- Encourage children to recognise, say or use the sounds they have learnt.\n- Offer hints, and celebrate children's efforts.",
+          "objective": "Reinforce phonics skills through play, so that learning is fun, engaging and memorable.",
+          "link": {
+            "to": "/pilot/games",
+            "label": "Open the Power Up Games Bank"
+          }
+        },
+        {
+          "minutes": 5,
+          "part": "Wrap up",
+          "title": "Recap and celebrate",
+          "text": "- Briefly revisit the storybook and the target letter sound.\n- Invite children to share a sound they have learnt, alone or as a group.\n- Celebrate their efforts and end with encouragement.",
+          "objective": "Consolidate the key learning points, encourage children to show what they have learnt, and end on a positive note."
+        }
+      ]
+    },
+    {
+      "id": "session-2",
+      "title": "Session 2",
+      "name": "Deepen Enjoyment",
+      "parts": "Read + Play + Power Up",
+      "summary": "Children retell the story from Session 1, explore its theme through a hands-on activity, then practise reading.",
+      "blocks": [
+        {
+          "part": "Read + Play",
+          "minutes": 40,
+          "text": "Welcome, story recap, a hands-on activity and the wrap-up at the end"
+        },
+        {
+          "part": "Power Up",
+          "minutes": 20,
+          "text": "Practice, then reading a decodable book"
+        }
+      ],
+      "before": [
+        {
+          "title": "Prepare the story recap",
+          "text": "Go back to the storybook from Session 1. Prepare simple questions for Look, Recall and Retell, and note the key characters and events."
+        },
+        {
+          "title": "Review the Play Activity Book",
+          "text": "Learn the instructions, how the activity relates to the storybook's theme and how to guide children through it."
+        },
+        {
+          "title": "Review the Power Up activities",
+          "text": "Go through the relevant pages in the Power Up Activity Book, and use the [Power Up modules](/learning#power-up) and [Sound Library](/sounds) on this hub for guidance. Know how to demonstrate each activity and guide children through it."
+        },
+        {
+          "title": "Prepare the decodable readers",
+          "text": "Choose a reader that suits the letter sounds and blending skills the children have learnt. Know its words, and pick out simple ones to sound out and blend. Ask your Reading Buddy Lead if you are unsure which reader to use."
+        },
+        {
+          "title": "Prepare your materials",
+          "text": "Gather the storybook, Play Activity Book, Power Up Activity Book, decodable readers and anything else you need. Have everything ready before the children arrive."
+        },
+        {
+          "title": "Check in with your Reading Buddy Lead",
+          "text": "Clear up any questions about the activities, materials or group arrangements before the session begins."
+        }
+      ],
+      "remember": "You do not need to be an experienced teacher to be a Reading Buddy. Follow the activities and guidance provided, and focus on making learning enjoyable and encouraging. If you are unsure about any activity, ask your Reading Buddy Lead.",
+      "timing": "The timings are a guide. Adjust the pace to the children, and use short movement breaks or simpler activities to keep them engaged. Taking part and learning matter more than completing every activity.",
+      "segments": [
+        {
+          "minutes": 5,
+          "part": "Welcome",
+          "title": "Get ready to read",
+          "text": "- Greet the children warmly and help them to get comfortable.\n- Lead a simple warm-up, such as a greeting song or movement game.",
+          "objective": "Create a welcoming and positive learning environment where children feel comfortable, engaged and ready to take part."
+        },
+        {
+          "minutes": 10,
+          "part": "Read",
+          "title": "Story recap: Look, Recall and Retell",
+          "text": "**Look: reconnect with the story**\n\nShow the cover or some pictures and ask what children remember about the characters or events. Use pictures as clues. Avoid retelling the whole story for them.\n\n**Recall: check understanding**\n\nChoose two or three of the questions below to suit the children. There is no need to ask all six.\n\n**Retell: put the story together**\n\nGuide children to put the key events in order: First, Next, Last. They can speak, point to pictures or act out a scene.\n\n- **Needs more support:** use two or three pictures and help the child to say what happened First, Next and Last.\n- **Recalls the story well:** invite the child to retell it in their own words, with the beginning, the problem, the important events and the ending.\n\n> “What happened next?”\n>\n> “Why did that happen?”\n>\n> “How did the character solve the problem?”",
+          "objective": "Strengthen story recall, understanding and spoken language through guided questions and retelling.",
+          "questions": [
+            [
+              "Who?",
+              "Who is in the story?",
+              "Who is the main character? What do we know about them?"
+            ],
+            [
+              "What?",
+              "What happened in the story?",
+              "What problem did the character face?"
+            ],
+            [
+              "Where?",
+              "Where did the story happen?",
+              "Where did the important events happen?"
+            ],
+            [
+              "When?",
+              "When did this happen? (If it matters to the story)",
+              "What happened before or after this event?"
+            ],
+            [
+              "Why?",
+              "Why was the character sad or happy?",
+              "Why did the character make that decision?"
+            ],
+            [
+              "How?",
+              "How did the story end?",
+              "How was the problem solved?"
+            ]
+          ]
+        },
+        {
+          "minutes": 20,
+          "part": "Play",
+          "title": "Explore the story's theme",
+          "text": "Use the hands-on activity from the Play Activity Book.\n\n- Introduce the activity and explain how it relates to the storybook's theme.\n- Explain the instructions clearly and show the steps where needed.\n- Encourage children to explore, express their ideas and have fun.\n- Support children where needed and let them work at their own pace. Enjoyment matters more than finishing every part.",
+          "objective": "Deepen children's engagement with the storybook's themes through creative, hands-on play and exploration.",
+          "link": {
+            "to": "/scenarios#helping-children-during-play",
+            "label": "Practise: Helping Children During Play"
+          }
+        },
+        {
+          "minutes": 10,
+          "part": "Power Up",
+          "title": "Reinforce and practise",
+          "text": "Use the Power Up Activity Book.\n\n- Revisit the letter sounds from Session 1 and say them together.\n- Where it suits the children, show how sounds blend to form simple words.\n- Explain and demonstrate each exercise before children begin.\n- If a child finds it difficult, demonstrate again and encourage them to try.\n- Praise their efforts, and ask your Reading Buddy Lead for guidance if needed.",
+          "objective": "Build children's phonics knowledge and early decoding skills through structured, hands-on activities, with guidance that suits their learning needs."
+        },
+        {
+          "minutes": 10,
+          "part": "Power Up",
+          "title": "Read and apply",
+          "text": "Use a decodable reader.\n\n- Show the cover and say briefly what the book is about.\n- Choose a simple word and show how to sound it out and blend it.\n- Use “I say it, we say it, you say it”: model a word, read it together, then invite the child to try. Move on to phrases or short sentences when the child is ready.\n- If a child struggles, go back to a simpler word or model blending again.\n- If a child is not ready to read alone, focus on familiar letter sounds and simple words.\n\n> “Let's say each sound. /s/ /a/ /t/. Now let's blend them together: sat!”\n\n**Remember:** Children do not need to finish the whole reader. Help them to practise at a comfortable pace.",
+          "objective": "Strengthen confidence and early decoding skills by using phonics knowledge in supported reading."
+        },
+        {
+          "minutes": 5,
+          "part": "Wrap up",
+          "title": "Reflect and celebrate",
+          "text": "- Briefly revisit the activities, letter sounds or words from the session.\n- Invite children to share something they enjoyed or learnt: a word they can read, a sound they remember or their favourite part of Play.\n- Praise their efforts, and encourage them to keep exploring books and practising.",
+          "objective": "Reinforce key learning, build confidence and encourage a positive attitude towards reading."
+        }
+      ]
+    }
+  ]
+}
