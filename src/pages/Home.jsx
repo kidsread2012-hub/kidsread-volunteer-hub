@@ -8,7 +8,7 @@ import { ComponentIcon } from '@/components/hub/ComponentHeading';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
-  { to: '/learning', icon: BookOpen, title: 'My Learning', text: 'Work through the Read and Power Up modules at your own pace.', tone: 'bg-teal-100 text-teal-900' },
+  { to: '/learning', icon: BookOpen, title: 'My Learning', text: 'Start with the welcome module, then explore Read and Power Up.', tone: 'bg-teal-100 text-teal-900' },
   { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-blue-100 text-blue-900' },
   { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-emerald-100 text-emerald-900' },
   { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
@@ -66,7 +66,7 @@ export default function Home() {
 
       <h2 className="text-xl mt-10 mb-4">Learn by curriculum area</h2>
       <ul className="grid md:grid-cols-3 gap-4">
-        {components.map((c) => (
+        {components.filter((c) => c.id !== 'start').map((c) => (
           <li key={c.id}>
             <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col items-start hover:border-primary`}>
               <ComponentIcon component={c} />

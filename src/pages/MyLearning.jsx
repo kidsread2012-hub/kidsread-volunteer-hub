@@ -10,7 +10,7 @@ export default function MyLearning() {
   return (
     <div className={PAGE}>
       <PageHeader title="My Learning">
-        Your training follows the kidsREAD curriculum: Read, Play, Power Up. Every module is open to every volunteer, in any
+        Start with the welcome module, then follow the kidsREAD curriculum: Read, Play, Power Up. Every module is open to every volunteer, in any
         order.
       </PageHeader>
       <CourseProgress />
@@ -49,15 +49,17 @@ function Tracks({ component }) {
       const list = modules.filter((m) => m.track === track.id);
       return (
         <div key={track.id} className="mt-8 first:mt-0">
-          <div className="flex items-baseline justify-between gap-4 mb-4">
-            <div>
-              <h3 className="text-xl font-semibold">{track.title}</h3>
-              <p className="text-muted-foreground">{track.description}</p>
+          {track.title && (
+            <div className="flex items-baseline justify-between gap-4 mb-4">
+              <div>
+                <h3 className="text-xl font-semibold">{track.title}</h3>
+                <p className="text-muted-foreground">{track.description}</p>
+              </div>
+              <span className="shrink-0 text-sm text-muted-foreground">
+                {list.length} {list.length === 1 ? 'module' : 'modules'}
+              </span>
             </div>
-            <span className="shrink-0 text-sm text-muted-foreground">
-              {list.length} {list.length === 1 ? 'module' : 'modules'}
-            </span>
-          </div>
+          )}
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {list.map((m) => (
               <ModuleTile key={m.id} module={m} />

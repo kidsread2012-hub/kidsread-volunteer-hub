@@ -42,14 +42,17 @@ const linkScreen = (screen, words) =>
     ? { ...screen, visual: { ...screen.visual, words: screen.visual.wordIds.map((wordId) => linkWord(words)({ wordId })) } }
     : screen;
 
-// Every module belongs to Read, Play or Power Up through its track. The label
-// always names it, because Read and Power Up both have a module 1.
+// Every module belongs to a part of the training through its track. The label
+// always names it, because Read and Power Up both have a module 1. The welcome
+// module comes before them and has no number.
 const linkModule = (module, words, tracks, components) => {
   const component = components.find((c) => c.id === tracks.find((t) => t.id === module.track).component);
+  const label = module.number ? `${component.title} Module ${module.number}` : component.title;
   return {
     ...module,
     component,
-    label: `${component.title} Module ${module.number}`,
+    label,
+    heading: module.number ? `${label}: ${module.title}` : module.title,
     screens: module.screens.map((s) => linkScreen(s, words)),
   };
 };

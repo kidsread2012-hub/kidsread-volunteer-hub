@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Clock } from 'lucide-react';
+import { ArrowRight, Clock, Star } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { useHub } from './HubProvider';
 import { componentStyle } from './ComponentHeading';
@@ -14,7 +14,7 @@ export default function ModuleTile({ module }) {
     <li className={`${CARD} p-5 flex flex-col`}>
       <div className="flex items-center justify-between gap-3">
         <span className={`w-11 h-11 rounded-xl flex items-center justify-center text-lg font-bold ${componentStyle(module.component.id)}`} aria-hidden="true">
-          {module.number}
+          {module.number ?? <Star className="w-5 h-5" />}
         </span>
         <StatusLabel status={state.status} />
       </div>
@@ -32,7 +32,7 @@ export default function ModuleTile({ module }) {
       )}
       <Link
         to={`/learning/${module.id}`}
-        aria-label={`${action} ${module.label}: ${module.title}`}
+        aria-label={`${action} ${module.heading}`}
         className="mt-4 min-h-11 inline-flex items-center justify-center gap-2 rounded-lg border border-primary text-primary font-medium hover:bg-secondary"
       >
         {action} <ArrowRight className="w-4 h-4" aria-hidden="true" />

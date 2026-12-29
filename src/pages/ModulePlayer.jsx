@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
-import ReactMarkdown from 'react-markdown';
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Target } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { getLastScreen, getModuleState, isCourseComplete, markModule } from '@/services';
@@ -9,22 +8,12 @@ import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
+import Markdown from '@/components/hub/Markdown';
 import Rehearsal from '@/components/hub/Rehearsal';
 import SlideDeck from '@/components/hub/SlideDeck';
 import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
-
-const markdown = {
-  h2: ({ children }) => <h3 className="text-xl mt-6 mb-2">{children}</h3>,
-  h3: ({ children }) => <h4 className="text-lg mt-5 mb-2">{children}</h4>,
-  p: ({ children }) => <p className="mb-4">{children}</p>,
-  ul: ({ children }) => <ul className="list-disc pl-6 mb-4 space-y-1.5">{children}</ul>,
-  ol: ({ children }) => <ol className="list-decimal pl-6 mb-4 space-y-1.5">{children}</ol>,
-  blockquote: ({ children }) => <blockquote className="rounded-xl bg-accent text-accent-foreground px-4 pt-4 pb-0.5 mb-4">{children}</blockquote>,
-};
-
-const Body = ({ children }) => <ReactMarkdown components={markdown}>{children || ''}</ReactMarkdown>;
 
 function KnowledgeCheck({ module, screen }) {
   const { audio, questions, progress, passCheck, finish, solve, retry } = useHub();
@@ -104,7 +93,7 @@ function Summary({ module, screen }) {
 
   return (
     <div>
-      <Body>{screen.body}</Body>
+      <Markdown>{screen.body}</Markdown>
       {status === 'completed' ? (
         <div className="space-y-4">
           <div role="status">
@@ -159,7 +148,7 @@ function Screen({ module, screen }) {
   );
   return (
     <>
-      {screen.type !== 'summary' && screen.body && <Body>{screen.body}</Body>}
+      {screen.type !== 'summary' && screen.body && <Markdown>{screen.body}</Markdown>}
       {screen.type === 'objectives' && (
         <>
           <p className="mb-4">By the end of this module, you will be able to:</p>
@@ -278,7 +267,7 @@ function Player({ module, screen }) {
       <div className="mt-2 mb-6">
         <ComponentBadge component={module.component} />
         <h1 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
-          {module.label}: {module.title}
+          {module.heading}
         </h1>
         <ProgressBar value={done.length} max={module.screens.length} label="Screens completed" />
       </div>

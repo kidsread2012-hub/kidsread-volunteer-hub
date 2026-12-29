@@ -1,60 +1,72 @@
-import React, { useState } from 'react';
-import { BookHeart, HandHeart, Sparkles, Users } from 'lucide-react';
-import { useHub } from './HubProvider';
-import { ComponentIcon, componentStyle } from './ComponentHeading';
+import React, { useEffect, useState } from 'react';
+import { ExternalLink } from 'lucide-react';
 import { Stepper } from './common';
+import Markdown from './Markdown';
 
-const ICONS = { book: BookHeart, children: Users, volunteer: HandHeart, together: Sparkles };
-
-function SlideIcon({ slide }) {
-  const { components } = useHub();
-  const component = components.find((c) => c.id === slide.component);
-  if (component) return <ComponentIcon component={component} />;
-  const Icon = ICONS[slide.icon];
-  return Icon ? (
-    <span className="w-12 h-12 rounded-xl flex items-center justify-center bg-primary text-primary-foreground">
-      <Icon className="w-6 h-6" aria-hidden="true" />
-    </span>
-  ) : null;
-}
-
-/** Slides to click through. A slide has text, a picture beside its text, or a picture alone. */
+/** Pictures of slides to click through, each with its links and a text version. */
 export default function SlideDeck({ slides }) {
   const [index, setIndex] = useState(0);
   const slide = slides[index];
+  const following = slides[index + 1]?.image;
+  const sections = slides.flatMap(({ section }, i) => (section ? [{ section, start: i }] : []));
+  const current = sections.filter((s) => s.start <= index).at(-1);
+
+  // Fetch the next picture early, so that it is ready when it is needed.
+  useEffect(() => {
+    if (following) new Image().src = following;
+  }, [following]);
+
   return (
     <section aria-label="Slides" className="my-6">
+      {sections.length > 1 && (
+        <label className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-4 font-medium">
+          Go to section
+          <select
+            value={current?.start}
+            onChange={(e) => setIndex(Number(e.target.value))}
+            className="min-h-11 max-w-full rounded-lg border border-input bg-card px-3"
+          >
+            {sections.map(({ section, start }) => (
+              <option key={start} value={start}>
+                {section}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       <div aria-live="polite">
-        {slide.text ? (
-          <TextSlide slide={slide} />
-        ) : (
-          <img src={slide.image} alt={slide.alt} className="w-full rounded-2xl border border-border" />
-        )}
+        <img
+          src={slide.image}
+          alt={`Slide ${index + 1}: ${slide.title}`}
+          width={1600}
+          height={900}
+          className="w-full h-auto rounded-xl border border-border bg-white"
+        />
       </div>
       <Stepper index={index} count={slides.length} onChange={setIndex} noun="slide" />
+      {slide.links && (
+        <ul className="mt-4">
+          {slide.links.map(({ label, url }) => (
+            <li key={url}>
+              <a
+                href={url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 min-h-11 text-primary font-medium underline underline-offset-4"
+              >
+                {label} <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      {/* Stays open from slide to slide, which helps on small screens. */}
+      <details className="mt-4 rounded-xl border border-border p-4">
+        <summary className="cursor-pointer font-medium">Read this slide as text</summary>
+        <h3 className="text-lg font-semibold mt-4 mb-2">{slide.title}</h3>
+        <Markdown>{slide.text}</Markdown>
+      </details>
     </section>
-  );
-}
-
-function TextSlide({ slide }) {
-  const tone = slide.component ? componentStyle(slide.component) : 'bg-accent text-accent-foreground';
-  return (
-    <div
-      className={`rounded-2xl p-6 sm:p-10 min-h-[24rem] sm:min-h-[22rem] grid gap-6 items-center ${tone} ${slide.image ? 'md:grid-cols-2' : ''}`}
-    >
-      <div>
-        <SlideIcon slide={slide} />
-        <h3 className="text-2xl sm:text-3xl font-bold mt-5 text-balance">{slide.title}</h3>
-        <p className="text-lg mt-3 max-w-prose">{slide.text}</p>
-        {slide.items && (
-          <ul className="list-disc pl-6 mt-4 space-y-1.5 text-lg">
-            {slide.items.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-        )}
-      </div>
-      {slide.image && <img src={slide.image} alt={slide.alt} className="w-full rounded-xl" />}
-    </div>
   );
 }

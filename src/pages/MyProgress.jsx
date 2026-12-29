@@ -36,7 +36,7 @@ function ComponentModules({ component, modules, progress }) {
             <li key={m.id} className="p-5 grid sm:grid-cols-[minmax(0,1fr)_auto] gap-x-6 gap-y-2">
               <div>
                 <Link to={`/learning/${m.id}`} className="font-semibold text-primary underline-offset-4 hover:underline">
-                  {m.label}: {m.title}
+                  {m.heading}
                 </Link>
                 <p className="text-sm text-muted-foreground">
                   {s.done} of {s.total} screens · {s.checksDone} of {s.checksTotal} knowledge checks

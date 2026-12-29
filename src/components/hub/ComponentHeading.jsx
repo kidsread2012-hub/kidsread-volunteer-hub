@@ -1,8 +1,9 @@
 import React from 'react';
-import { BookOpen, Shapes, Zap } from 'lucide-react';
+import { BookOpen, Shapes, Star, Zap } from 'lucide-react';
 
-// One colour and icon for each part of the curriculum, always with its name.
+// One colour and icon for each part of the training, always with its name.
 const STYLE = {
+  start: { icon: Star, cls: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-900 dark:text-emerald-50' },
   read: { icon: BookOpen, cls: 'bg-blue-100 text-blue-900 dark:bg-blue-900 dark:text-blue-50' },
   play: { icon: Shapes, cls: 'bg-amber-100 text-amber-900 dark:bg-amber-900 dark:text-amber-50' },
   'power-up': { icon: Zap, cls: 'bg-teal-100 text-teal-900 dark:bg-teal-900 dark:text-teal-50' },
@@ -37,7 +38,7 @@ export default function ComponentHeading({ component }) {
       <ComponentIcon component={component} />
       <div>
         <h2 className="text-2xl font-bold">
-          {component.title}: {component.focus.toLowerCase()}
+          {component.title}: {component.focus}
         </h2>
         <p className="text-muted-foreground">{component.description}</p>
       </div>
