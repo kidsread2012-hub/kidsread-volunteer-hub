@@ -3481,7 +3481,12 @@
         "use games for power up"
       ],
       "answer": "Yes, as long as the game practises the session's objective. Try a word hunt, matching cards or a sound bag, and keep the rules simple.\n\nSet out what you expect before a lively game, and agree a signal for “pause”.",
-      "links": [],
+      "links": [
+        {
+          "to": "/pilot/games",
+          "label": "Open the Power Up Games Bank"
+        }
+      ],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
         "PU007",
@@ -3932,6 +3937,10 @@
         {
           "to": "/play",
           "label": "Choose a Tuning In activity for the warm-up"
+        },
+        {
+          "to": "/pilot/games",
+          "label": "Open the Power Up Games Bank"
         }
       ],
       "source": "Enhanced kidsREAD Session Overview (2027 pilot clubs)",
@@ -3954,6 +3963,32 @@
         }
       ],
       "source": "Enhanced kidsREAD Session Overview (2027 pilot clubs)",
+      "status": "draft"
+    },
+    {
+      "id": "power-up-games",
+      "topic": "club",
+      "question": "What is in the Power Up Games Bank?",
+      "alsoAsked": [
+        "phonics games bank",
+        "how do I play duck duck goose",
+        "how do I play hot potato",
+        "how do I play what time is it mr wolf",
+        "how do I play simon says",
+        "how do I play broken telephone",
+        "freeze dance charades action challenge blow wind blow",
+        "which game practises blending",
+        "which game practises segmenting",
+        "which game practises rhyming"
+      ],
+      "answer": "The Power Up Games Bank is for 2027 pilot clubs. It has nine games:\n\n- Duck, Duck, Goose\n- What Time Is It, Mr Wolf?\n- Broken Telephone\n- Freeze Dance\n- Simon Says\n- Charades\n- Action Challenge\n- Hot Potato\n- Blow, Wind, Blow\n\nEach one has the original instructions, two Power Up variations and tips for Reading Buddies. You can choose a game by the skill you want to practise, such as blending, segmenting or rhyming.",
+      "links": [
+        {
+          "to": "/pilot/games",
+          "label": "Open the Power Up Games Bank"
+        }
+      ],
+      "source": "Project kidsREAD Power Up Games",
       "status": "draft"
     },
     {

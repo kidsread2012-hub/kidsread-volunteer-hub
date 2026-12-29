@@ -16,6 +16,7 @@ import VideoLibrary from '@/pages/VideoLibrary';
 import PlayActivities from '@/pages/PlayActivities';
 import PilotClubs from '@/pages/PilotClubs';
 import PilotSession from '@/pages/PilotSession';
+import PowerUpGames from '@/pages/PowerUpGames';
 import MyProgress from '@/pages/MyProgress';
 import Scenarios from '@/pages/Scenarios';
 import SoundDetail from '@/pages/SoundDetail';
@@ -50,6 +51,7 @@ const AuthenticatedApp = () => {
           <Route path="/scenarios" element={<Scenarios />} />
           <Route path="/play" element={<PlayActivities />} />
           <Route path="/pilot" element={<PilotClubs />} />
+          <Route path="/pilot/games" element={<PowerUpGames />} />
           <Route path="/pilot/:sessionId" element={<PilotSession />} />
           <Route path="/coach" element={<Coach />} />
           <Route path="/videos" element={<VideoLibrary />} />

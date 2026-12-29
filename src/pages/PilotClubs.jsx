@@ -7,7 +7,7 @@ import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 const link = 'text-primary underline underline-offset-4';
 
 export default function PilotClubs() {
-  const { pilot } = useHub();
+  const { pilot, games } = useHub();
   const { groups, before, pilot: from, sessions } = pilot;
   return (
     <div className={PAGE}>
@@ -50,6 +50,16 @@ export default function PilotClubs() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section aria-labelledby="games" className="mt-10">
+        <h2 id="games" className="text-2xl mb-4">{games.title}</h2>
+        <Link to="/pilot/games" className={`${CARD} p-5 flex flex-col hover:border-primary`}>
+          <span className="text-lg">{games.introduction}</span>
+          <span className="pt-3 inline-flex items-center gap-2 text-primary font-medium">
+            Choose a game <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </span>
+        </Link>
       </section>
 
       <section aria-labelledby="schedule" className="mt-10">

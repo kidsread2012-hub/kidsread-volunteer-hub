@@ -1,6 +1,6 @@
 {
   "title": "2027 Pilot Clubs",
-  "introduction": "The book schedule and session plans for clubs in the 2027 pilot.",
+  "introduction": "The book schedule, session plans and Power Up games for clubs in the 2027 pilot.",
   "groups": [
     {
       "title": "Regular kidsREAD clubs",
@@ -93,8 +93,8 @@
           {
             "label": "Session 3",
             "junior": {
-              "title": "Stumpkin",
-              "tuningIn": "faces-of-the-jack-o-lantern"
+              "title": "Tikki Tikki Tembo",
+              "tuningIn": "learn-the-long-phrase"
             },
             "senior": {
               "title": "Blackout",
@@ -164,8 +164,8 @@
           {
             "label": "Session 5",
             "junior": {
-              "title": "Tikki Tikki Tembo",
-              "tuningIn": "learn-the-long-phrase"
+              "title": "Seven Blind Mice",
+              "tuningIn": "find-it-with-your-eyes-closed"
             },
             "senior": {
               "title": "Jack and Jill at Bukit Timah Hill",
@@ -418,7 +418,7 @@
         },
         {
           "title": "Choose a phonics game",
-          "text": "Choose a game from the kidsREAD Phonics Games Bank that practises the letter sounds in this session. Learn the instructions, so that you can explain and demonstrate the game."
+          "text": "Choose a game from the [Power Up Games Bank](/pilot/games) that practises the letter sounds in this session. Learn the instructions, so that you can explain and demonstrate the game."
         },
         {
           "title": "Prepare your materials",
@@ -476,9 +476,12 @@
           "minutes": 10,
           "part": "Power Up",
           "title": "Play and reinforce",
-          "text": "- Choose a game from the kidsREAD Phonics Games Bank that suits the children's age and the target sounds.\n- Explain the rules simply and show how to play.\n- Encourage children to recognise, say or use the sounds they have learnt.\n- Offer hints, and celebrate children's efforts.",
+          "text": "- Choose a game from the Power Up Games Bank that suits the children's age and the target sounds.\n- Explain the rules simply and show how to play.\n- Encourage children to recognise, say or use the sounds they have learnt.\n- Offer hints, and celebrate children's efforts.",
           "objective": "Reinforce phonics skills through play, so that learning is fun, engaging and memorable.",
-          "placeholder": "Placeholder: the kidsREAD Phonics Games Bank will be linked here once it is supplied"
+          "link": {
+            "to": "/pilot/games",
+            "label": "Open the Power Up Games Bank"
+          }
         },
         {
           "minutes": 5,

@@ -16,6 +16,7 @@ const { questions } = read('questions');
 const { segments, scenarios } = read('scenarios');
 const { topics, assessment, safeguarding, answers } = read('coach');
 const pilot = read('pilot');
+const bank = read('games');
 
 const { guides, types, activities: playActivities } = read('play');
 
@@ -191,6 +192,16 @@ for (const s of pilot.sessions) {
   for (const x of s.segments) check(x.minutes && x.part && x.title && x.text && x.objective, `pilot ${s.id}: a segment is incomplete`);
 }
 
+unique(bank.games, 'games');
+for (const g of bank.games) {
+  const at = `game ${g.id}`;
+  check(g.title && g.original.steps.length && g.original.tips.length, `${at}: the title, instructions or tips are missing`);
+  for (const v of g.variations) {
+    check(byId(bank.skills).has(v.skill), `${at}: unknown skill "${v.skill}"`);
+    check(v.title && v.steps.length && v.tips.length, `${at}: the variation "${v.title}" is incomplete`);
+  }
+}
+
 const PAGES = ['/pilot', '/resources', '/play', '/assessment', '/sounds', '/videos', '/scenarios', '/learning'];
 for (const a of answers) {
   const at = `coach answer ${a.id}`;
@@ -199,7 +210,8 @@ for (const a of answers) {
   for (const { to } of a.links) {
     const [path, target] = to.split(/[#?]/);
     const [, page, id, screenId] = path.split('/');
-    if (page === 'pilot' && id) check(byId(pilot.sessions).has(id), `${at}: unknown session plan "${id}"`);
+    if (page === 'pilot' && id === 'games') check(!target || byId(bank.games).has(target), `${at}: unknown game "${target}"`);
+    else if (page === 'pilot' && id) check(byId(pilot.sessions).has(id), `${at}: unknown session plan "${id}"`);
     else if (page === 'pilot') check(!target || target === 'schedule', `${at}: unknown link "${to}"`);
     else if (page === 'learning' && screenId) linkScreen({ moduleId: id, screenId }, at);
     else if (page === 'learning' && id) link('module', id, at);

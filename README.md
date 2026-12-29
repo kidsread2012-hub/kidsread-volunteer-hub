@@ -42,6 +42,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | `scenarios.json`  | Scenario questions and step-by-step rehearsals |
 | `play.json`       | Tuning In activities, and links to the Volunteer Resource Guidebooks |
 | `pilot.json`     | The 2027 pilot clubs page: book schedule and session plans |
+| `games.json`     | The Power Up Games Bank for pilot clubs: nine games, each with two Power Up variations |
 | `coach.json`      | The Coach's topics, answers, synonyms and safeguarding rules |
 
 The files point to each other by `id`, so each word, recording and tip is
