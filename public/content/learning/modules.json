@@ -504,11 +504,65 @@
           ]
         },
         {
-          "id": "video-welcome",
-          "type": "video",
-          "title": "Video: Welcome to kidsREAD",
-          "videoIds": [
-            "welcome"
+          "id": "slides-welcome",
+          "type": "slides",
+          "title": "Slides: Welcome to kidsREAD",
+          "body": "Click through the slides for an overview of kidsREAD.",
+          "slides": [
+            {
+              "icon": "book",
+              "title": "Welcome to kidsREAD",
+              "text": "As a kidsREAD volunteer, you play an important role in nurturing children's love for reading and helping them become independent readers."
+            },
+            {
+              "icon": "children",
+              "title": "Who kidsREAD is for",
+              "text": "kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families.",
+              "items": [
+                "Junior: ages 4–6",
+                "Senior: ages 7–8"
+              ]
+            },
+            {
+              "component": "read",
+              "title": "Read",
+              "text": "Discover the joy of stories through storytelling and story play.",
+              "items": [
+                "Bring characters to life with your voice, face and gestures",
+                "Ask questions before, during and after the story"
+              ]
+            },
+            {
+              "component": "play",
+              "title": "Play",
+              "text": "Explore story themes through engaging, hands-on activities."
+            },
+            {
+              "component": "power-up",
+              "title": "Power Up",
+              "text": "Build reading confidence through bite-sized reading activities.",
+              "items": [
+                "I Do: you model the skill",
+                "We Do: you practise it together",
+                "You Do: the child tries it independently"
+              ]
+            },
+            {
+              "icon": "volunteer",
+              "title": "Your role",
+              "text": "Every child learns to read at a different pace. You can help each one by:",
+              "items": [
+                "modelling the skill",
+                "providing guided practice",
+                "encouraging them",
+                "recognising their individual progress"
+              ]
+            },
+            {
+              "icon": "together",
+              "title": "Together, we can support children's reading journeys",
+              "text": "Next, find out how children build their reading skills step by step."
+            }
           ]
         },
         {

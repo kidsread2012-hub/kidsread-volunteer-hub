@@ -10,6 +10,7 @@ import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import Rehearsal from '@/components/hub/Rehearsal';
+import SlideDeck from '@/components/hub/SlideDeck';
 import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
@@ -173,6 +174,7 @@ function Screen({ module, screen }) {
         </>
       )}
       {screen.visual && <Visual visual={screen.visual} />}
+      {screen.slides && <SlideDeck slides={screen.slides} />}
       {screen.videoIds?.map((id) => {
         const video = videos.find((v) => v.id === id);
         return video && (

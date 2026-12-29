@@ -55,7 +55,10 @@ written once.
   and each module belongs to a track. Play has a `placeholder` message until its
   content is added: give it a track and modules, then remove the message.
 - **Screens** can be `intro`, `objectives`, `lesson`, `visual`, `video`,
-  `practice`, `check` or `summary`. `body` is Markdown.
+  `slides`, `practice`, `check` or `summary`. `body` is Markdown.
+- **Slides:** each slide has a `title` and `text`, with optional `items`, or is a
+  picture alone. Put pictures in `public/slides/`, set `image` to `/slides/name.png`
+  and describe the picture, including any words in it, in `alt`.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
 - **Drafts:** scenarios and Coach answers have `"status": "draft"`. Remove it once
   the kidsREAD team has approved the item. The draft notice disappears when none

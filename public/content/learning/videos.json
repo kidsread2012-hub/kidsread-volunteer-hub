@@ -106,18 +106,6 @@
       "keyPoints": []
     },
     {
-      "id": "welcome",
-      "moduleId": "module-1",
-      "title": "Welcome to kidsREAD",
-      "description": "An overview of kidsREAD sessions, showing volunteers engaging children through Read, Play and Power Up.",
-      "source": null,
-      "duration": null,
-      "thumbnail": null,
-      "captions": null,
-      "transcript": null,
-      "keyPoints": []
-    },
-    {
       "id": "pronounce-accurately",
       "moduleId": "module-2",
       "title": "How to Pronounce Letter Sounds Accurately",
