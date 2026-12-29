@@ -1,17 +1,23 @@
 {
+  "bookList": {
+    "title": "2027 book list",
+    "show": true
+  },
   "guides": [
     {
       "id": "junior-1",
       "label": "Junior 1",
       "title": "Junior 1 Volunteer Resource Guidebook",
-      "url": "https://drive.google.com/file/d/1q5YFUxJcwO3pCbCqZrHNaSUCoc9QDvFY/view?usp=sharing"
+      "url": "https://drive.google.com/file/d/1q5YFUxJcwO3pCbCqZrHNaSUCoc9QDvFY/view?usp=sharing",
+      "level": "Junior (ages 4–6)"
     },
     {
       "id": "senior-1",
       "label": "Senior 1",
       "title": "Senior 1 Volunteer Resource Guidebook",
       "description": "The folder also has the Activity Book and the book list.",
-      "url": "https://www.go.gov.sg/krvrg-s1"
+      "url": "https://www.go.gov.sg/krvrg-s1",
+      "level": "Senior (ages 7–8)"
     }
   ],
   "types": [
@@ -34,120 +40,122 @@
   ],
   "activities": [
     {
-      "id": "a-fish-out-of-water",
-      "guide": "junior-1",
-      "page": 6,
-      "book": "A Fish Out of Water",
+      "id": "guess-the-pet",
       "type": "game",
       "title": "Guess the pet",
-      "text": "Act out these animals and ask the children to guess each one: dog, cat, fish, hamster.\n\nIf they are stuck, guide them towards the answer and affirm them for trying.\n\nThen share that all of these animals can be kept as pets in Singapore, and ask:\n\n- Do you have pets at home?\n- Do you know what must be done to take care of a pet?"
+      "text": "Act out these animals and ask the children to guess each one: dog, cat, fish, hamster.\n\nIf they are stuck, guide them towards the answer and affirm them for trying.\n\nThen share that all of these animals can be kept as pets in Singapore, and ask:\n\n- Do you have pets at home?\n- Do you know what must be done to take care of a pet?",
+      "guide": "junior-1",
+      "page": 6,
+      "book": "A Fish Out of Water"
     },
     {
-      "id": "caps-for-sale",
-      "guide": "junior-1",
-      "page": 12,
-      "book": "Caps for Sale",
+      "id": "five-little-monkeys-sitting-on-a-tree",
       "type": "song",
       "title": "Five little monkeys sitting on a tree",
       "text": "Sing the song together, and add gestures as you go.\n\n> Five little monkeys sitting on a tree.  \n> Teasing Mr Alligator, ‘You can’t catch me.’  \n> Along came Mr Alligator, as quiet as can be.  \n> SNAP!\n\nRepeat the verse with one monkey fewer each time. When there is one monkey left, end with:\n\n> One little monkey sitting on a tree.  \n> Teasing Mr Alligator, ‘You can’t catch me.’  \n> Along came Mr Alligator, as quiet as can be.  \n> SNAP! MISSED ME!",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=TWDkW-7J6FE"
-      }
+      },
+      "guide": "junior-1",
+      "page": 12,
+      "book": "Caps for Sale"
     },
     {
-      "id": "chicka-chicka-boom-boom",
-      "guide": "junior-1",
-      "page": 19,
-      "book": "Chicka Chicka Boom Boom",
+      "id": "if-your-name-begins-with",
       "type": "game",
       "title": "If your name begins with…",
-      "text": "Gather the children and sing the alphabet song to the tune of ‘Twinkle, Twinkle, Little Star’.\n\nExplain that a first name is the name most people call them by. If a child cannot identify theirs, let them use a name they are comfortable with.\n\nStart the game with: ‘If your name begins with the letter J, please stand up and touch your ear.’\n\nRepeat with different letters and actions until every child has had a turn."
+      "text": "Gather the children and sing the alphabet song to the tune of ‘Twinkle, Twinkle, Little Star’.\n\nExplain that a first name is the name most people call them by. If a child cannot identify theirs, let them use a name they are comfortable with.\n\nStart the game with: ‘If your name begins with the letter J, please stand up and touch your ear.’\n\nRepeat with different letters and actions until every child has had a turn.",
+      "guide": "junior-1",
+      "page": 19,
+      "book": "Chicka Chicka Boom Boom"
     },
     {
-      "id": "good-night-gorilla",
-      "guide": "junior-1",
-      "page": 25,
-      "book": "Good Night, Gorilla",
+      "id": "this-is-the-way-we-get-ready-for-bed",
       "type": "song",
       "title": "This is the way we get ready for bed",
       "text": "Ask the children how they prepare for bedtime. Then sing together:\n\n> This is the way we take a bath,  \n> take a bath, take a bath.  \n> This is the way we take a bath.  \n> We do it every evening.\n\nRepeat the verse with:\n\n- put on our pyjamas\n- brush our teeth\n- read a book\n- say ‘Good night’\n\nEnd with ‘This is the way we go to sleep.’",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=v1YjJmMvnOw"
-      }
+      },
+      "guide": "junior-1",
+      "page": 25,
+      "book": "Good Night, Gorilla"
     },
     {
-      "id": "there-was-an-old-lady-who-swallowed-a-fly",
+      "id": "would-you-eat-this",
+      "type": "talk",
+      "title": "Would you eat this?",
+      "text": "Ask the children what they eat every day and why they eat it.\n\nThen ask if they would eat food that some people find unusual, such as century egg, petai beans, fish maw and chicken feet. End by asking if they would eat insects or flies.\n\nRespond to their reactions, and remind them not to make fun of what others eat, even if they disagree.",
       "guide": "junior-1",
       "page": 31,
       "book": "There was an Old Lady Who Swallowed a Fly",
-      "type": "talk",
-      "title": "Would you eat this?",
-      "text": "Ask the children what they eat every day and why they eat it.\n\nThen ask if they would eat food that some people find unusual, such as century egg, petai beans, fish maw and chicken feet. End by asking if they would eat insects or flies.\n\nRespond to their reactions, and remind them not to make fun of what others eat, even if they disagree.\n\nShare that today’s story is about an old lady who swallowed a fly and other unusual things."
+      "status": "draft",
+      "original": {
+        "title": "Would you eat this?",
+        "text": "Ask the children what they eat every day and why they eat it.\n\nThen ask if they would eat food that some people find unusual, such as century egg, petai beans, fish maw and chicken feet. End by asking if they would eat insects or flies.\n\nRespond to their reactions, and remind them not to make fun of what others eat, even if they disagree.\n\nShare that today’s story is about an old lady who swallowed a fly and other unusual things."
+      }
     },
     {
-      "id": "anemone-is-not-the-enemy",
-      "guide": "junior-1",
-      "page": 36,
-      "book": "Anemone is Not the Enemy",
+      "id": "favourite-sea-creatures",
       "type": "talk",
       "title": "Favourite sea creatures",
-      "text": "Ask the children which sea creatures they know. Get them to list some and share their favourites.\n\nYou may wish to share some facts about the more familiar ones."
+      "text": "Ask the children which sea creatures they know. Get them to list some and share their favourites.\n\nYou may wish to share some facts about the more familiar ones.",
+      "guide": "junior-1",
+      "page": 36,
+      "book": "Anemone is Not the Enemy"
     },
     {
-      "id": "be-quiet",
-      "guide": "junior-1",
-      "page": 42,
-      "book": "Be Quiet!",
+      "id": "a-book-with-no-words",
       "type": "song",
       "title": "A book with no words",
       "text": "Ask the children:\n\n- Do you know what a wordless book is?\n- If there are no words, then how is the story told?\n- Do you know of any wordless books?\n\nThen sing the song ‘Quiet Please’ together.",
       "video": {
         "label": "Watch ‘Quiet Please’",
         "url": "https://www.youtube.com/watch?v=lWADkaGytCs"
-      }
+      },
+      "guide": "junior-1",
+      "page": 42,
+      "book": "Be Quiet!"
     },
     {
-      "id": "giraffe-problems",
-      "guide": "junior-1",
-      "page": 48,
-      "book": "Giraffe Problems",
+      "id": "the-giraffe-song",
       "type": "song",
       "title": "The ‘Giraffe’ song",
       "text": "Get the children to share what they know about giraffes: their features, where they live and what they eat.\n\nThen play the video until 0:46 and sing the ‘Giraffe’ song together.",
       "video": {
         "label": "Watch the ‘Giraffe’ song",
         "url": "https://youtu.be/0EdZZWkcm5Q?t=7"
-      }
+      },
+      "guide": "junior-1",
+      "page": 48,
+      "book": "Giraffe Problems"
     },
     {
-      "id": "hello-hello",
-      "guide": "junior-1",
-      "page": 55,
-      "book": "Hello Hello",
+      "id": "the-animal-song",
       "type": "song",
       "title": "The Animal Song",
       "text": "Sing ‘The Animal Song’ together. Get the children to act out each animal with you:\n\n- jump like a kangaroo\n- swing like an elephant\n- shake like a rattlesnake\n\nThe words are in the guide.",
       "video": {
         "label": "Watch ‘The Animal Song’",
         "url": "https://www.youtube.com/watch?v=wCfWmlnJl-A"
-      }
+      },
+      "guide": "junior-1",
+      "page": 55,
+      "book": "Hello Hello"
     },
     {
-      "id": "hooray-for-fish",
-      "guide": "junior-1",
-      "page": 61,
-      "book": "Hooray for Fish!",
+      "id": "fish-are-swimming",
       "type": "song",
       "title": "Fish are swimming",
-      "text": "Teach the children this song to the tune of ‘Are You Sleeping?’. Use your hands to show a fish swimming, and get the children to follow.\n\n> Fish are swimming, fish are swimming,  \n> In the sea, in the sea.  \n> A-splishing over here,  \n> A-splashing over there.  \n> Splish, splash, splosh,  \n> Splish, splash, splosh."
+      "text": "Teach the children this song to the tune of ‘Are You Sleeping?’. Use your hands to show a fish swimming, and get the children to follow.\n\n> Fish are swimming, fish are swimming,  \n> In the sea, in the sea.  \n> A-splishing over here,  \n> A-splashing over there.  \n> Splish, splash, splosh,  \n> Splish, splash, splosh.",
+      "guide": "junior-1",
+      "page": 61,
+      "book": "Hooray for Fish!"
     },
     {
-      "id": "its-mine",
-      "guide": "junior-1",
-      "page": 66,
-      "book": "It’s Mine!",
+      "id": "five-little-speckled-frogs",
       "type": "song",
       "title": "Five Little Speckled Frogs",
       "text": "Teach the children the song ‘Five Little Speckled Frogs’ with actions.\n\nRepeat the verse until there are no frogs left on the log, counting down by one each time.\n\nThe words are in the guide.",
@@ -155,490 +163,531 @@
       "video": {
         "label": "Watch the song",
         "url": "https://youtu.be/rn-Bm2Jy004"
-      }
+      },
+      "guide": "junior-1",
+      "page": 66,
+      "book": "It’s Mine!"
     },
     {
-      "id": "little-monkey",
-      "guide": "junior-1",
-      "page": 71,
-      "book": "Little Monkey",
+      "id": "whos-the-monkey",
       "type": "game",
       "title": "Who’s the Monkey?",
-      "text": "1. Gather the children in a circle and choose one to be the ‘Guesser’, who leaves the room.\n2. The others choose a ‘Monkey’.\n3. The ‘Monkey’ makes a movement, such as moving around like a monkey, and everyone copies it. The ‘Monkey’ keeps changing the action, and the others keep up without giving away who the ‘Monkey’ is.\n4. The ‘Guesser’ comes back, watches and guesses. If the guess is right, the ‘Guesser’ chooses the next ‘Guesser’.\n\nPlay a few rounds to ease the children into the story."
+      "text": "1. Gather the children in a circle and choose one to be the ‘Guesser’, who leaves the room.\n2. The others choose a ‘Monkey’.\n3. The ‘Monkey’ makes a movement, such as moving around like a monkey, and everyone copies it. The ‘Monkey’ keeps changing the action, and the others keep up without giving away who the ‘Monkey’ is.\n4. The ‘Guesser’ comes back, watches and guesses. If the guess is right, the ‘Guesser’ chooses the next ‘Guesser’.\n\nPlay a few rounds to ease the children into the story.",
+      "guide": "junior-1",
+      "page": 71,
+      "book": "Little Monkey"
     },
     {
-      "id": "stumpkin",
-      "guide": "junior-1",
-      "page": 77,
-      "book": "Stumpkin",
+      "id": "faces-of-the-jack-o-lantern",
       "type": "explore",
       "title": "Faces of the jack-o’-lantern",
       "text": "Ask the children if they know about Halloween. Share that it is a festival usually celebrated in the West, and that one tradition is carving pumpkins to make jack-o’-lanterns.\n\nShow them pictures of different lantern faces.\n\nExplain how a lantern is made: the top of the pumpkin is cut off to form a lid, the inside is scooped out, and a scary or funny face is carved into the rind. A light, traditionally a candle or tealight, is placed inside.",
-      "prepare": "Pictures of jack-o’-lantern faces."
+      "prepare": "Pictures of jack-o’-lantern faces.",
+      "guide": "junior-1",
+      "page": 77,
+      "book": "Stumpkin"
     },
     {
-      "id": "that-is-not-a-good-idea",
-      "guide": "junior-1",
-      "page": 84,
-      "book": "That Is NOT a Good Idea!",
+      "id": "staying-safe-around-strangers",
       "type": "talk",
       "title": "Staying safe around strangers",
-      "text": "Explain that a stranger is someone whom you do not know and trust.\n\nDiscuss ways to keep safe:\n\n- Don’t follow strangers.\n- Don’t take things from strangers, such as toys or candy.\n- Don’t tell a stranger your name or address.\n- If a stranger is following you, go to a crowded place and ask for help."
+      "text": "Explain that a stranger is someone whom you do not know and trust.\n\nDiscuss ways to keep safe:\n\n- Don’t follow strangers.\n- Don’t take things from strangers, such as toys or candy.\n- Don’t tell a stranger your name or address.\n- If a stranger is following you, go to a crowded place and ask for help.",
+      "guide": "junior-1",
+      "page": 84,
+      "book": "That Is NOT a Good Idea!"
     },
     {
-      "id": "wordy-birdy",
-      "guide": "junior-1",
-      "page": 90,
-      "book": "Wordy Birdy",
+      "id": "guess-the-sound",
       "type": "game",
       "title": "Guess the sound",
-      "text": "Use the video to play a short listening game. When each new sound plays, let the children listen first. Then pause the video and get them to guess before you reveal the answer.\n\nShare how important it is to listen when others are talking, and that today’s story is about a bird who is very bad at listening.",
+      "text": "Use the video to play a short listening game. When each new sound plays, let the children listen first. Then pause the video and get them to guess before you reveal the answer.\n\nShare how important it is to listen when others are talking.",
       "video": {
         "label": "Play the listening game",
         "url": "https://www.youtube.com/watch?v=pbxFOxz9c1g"
+      },
+      "guide": "junior-1",
+      "page": 90,
+      "book": "Wordy Birdy",
+      "status": "draft",
+      "original": {
+        "title": "Guess the sound",
+        "text": "Use the video to play a short listening game. When each new sound plays, let the children listen first. Then pause the video and get them to guess before you reveal the answer.\n\nShare how important it is to listen when others are talking, and that today’s story is about a bird who is very bad at listening."
       }
     },
     {
-      "id": "cinderella",
-      "guide": "junior-1",
-      "page": 96,
-      "book": "Cinderella",
+      "id": "fairy-tale-treasure-hunt",
       "type": "game",
       "title": "Fairy tale treasure hunt",
       "text": "Tell the children that they will be learning about fairy tales, and that they first have to find the hidden pictures.\n\nOnce all the pictures are found, explain that a fairy tale is a story that usually has magic, princes, princesses and witches. It tends to begin with ‘once upon a time’ and end with ‘happily ever after’.\n\nYou may wish to ask the children which fairy tales they know.",
-      "prepare": "Print pictures of a magic wand, castle, witches, prince and princess, and the phrases ‘once upon a time’ and ‘happily ever after’. Hide them around the room."
+      "prepare": "Print pictures of a magic wand, castle, witches, prince and princess, and the phrases ‘once upon a time’ and ‘happily ever after’. Hide them around the room.",
+      "guide": "junior-1",
+      "page": 96,
+      "book": "Cinderella"
     },
     {
-      "id": "rapunzel",
-      "guide": "junior-1",
-      "page": 102,
-      "book": "Rapunzel",
+      "id": "sing-the-rapunzel-song",
       "type": "song",
       "title": "Sing the Rapunzel song",
       "text": "Ask the children if they have ever heard the story of Rapunzel.\n\nShow them the video from 0:16 to 0:45, and sing the song together as a class.\n\nThe words are in the guide.",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=YS2SoHYU36w"
-      }
+      },
+      "guide": "junior-1",
+      "page": 102,
+      "book": "Rapunzel"
     },
     {
-      "id": "rashads-ramadan-and-eid-al-fitr",
-      "guide": "junior-1",
-      "page": 108,
-      "book": "Rashad’s Ramadan and Eid al-Fitr",
+      "id": "festivals-we-know",
       "type": "talk",
       "title": "Festivals we know",
-      "text": "Discuss with the children what they know about the festivals celebrated by Muslims, in particular Ramadan."
+      "text": "Discuss with the children what they know about the festivals celebrated by Muslims, in particular Ramadan.",
+      "guide": "junior-1",
+      "page": 108,
+      "book": "Rashad’s Ramadan and Eid al-Fitr"
     },
     {
-      "id": "slothy-claus",
-      "guide": "junior-1",
-      "page": 114,
-      "book": "Slothy Claus",
+      "id": "move-like-a-sloth",
       "type": "game",
       "title": "Move like a sloth",
       "text": "Ask the children what they know about sloths. Share some facts, such as that sloths move slowly and have long arms.\n\nShow them the clip of a sloth from the film *Zootopia*. Then get them to imitate how the sloth laughs and speaks.\n\nYou may also ask them to show how a sloth would brush its teeth or comb its hair.",
       "video": {
         "label": "Watch the sloth clip",
         "url": "https://www.youtube.com/watch?v=Aeij-oc-18s"
-      }
+      },
+      "guide": "junior-1",
+      "page": 114,
+      "book": "Slothy Claus"
     },
     {
-      "id": "the-best-diwali-ever",
-      "guide": "junior-1",
-      "page": 121,
-      "book": "The Best Diwali Ever",
+      "id": "happy-diwali-song",
       "type": "song",
       "title": "Happy Diwali Song",
       "text": "Ask the children to share the best celebration they ever had, and why.\n\nAsk if they know which festival is the celebration of lights. Share that it is known as Deepavali in Singapore, and as Diwali in other parts of the world.\n\nThen teach the children the ‘Happy Diwali Song’ and sing it together.\n\nThe words are in the guide.",
       "video": {
         "label": "Watch the song",
         "url": "https://youtu.be/663nOt6v9AE"
-      }
+      },
+      "guide": "junior-1",
+      "page": 121,
+      "book": "The Best Diwali Ever"
     },
     {
-      "id": "the-12-days-of-lunar-new-year",
-      "guide": "junior-1",
-      "page": 127,
-      "book": "The 12 Days of Lunar New Year",
+      "id": "a-chinese-new-year-poem",
       "type": "song",
       "title": "A Chinese New Year poem",
-      "text": "Read the Chinese New Year poem in the guide to the children.\n\nAsk if their own celebration is similar to the poem, and get them to share how they celebrate. Share that Chinese New Year is also known as Lunar New Year in other parts of the world."
+      "text": "Read the Chinese New Year poem in the guide to the children.\n\nAsk if their own celebration is similar to the poem, and get them to share how they celebrate. Share that Chinese New Year is also known as Lunar New Year in other parts of the world.",
+      "guide": "junior-1",
+      "page": 127,
+      "book": "The 12 Days of Lunar New Year"
     },
     {
-      "id": "go-to-sleep-gecko",
-      "guide": "junior-1",
-      "page": 133,
-      "book": "Go to Sleep, Gecko!",
+      "id": "so-sleepy",
       "type": "game",
       "title": "So sleepy!",
-      "text": "Act sleepy at the start to pique the children’s interest. Then ask them:\n\n- What helps you fall asleep at night?\n- Is there anything that makes it hard for you to sleep at night?"
+      "text": "Act sleepy at the start to pique the children’s interest. Then ask them:\n\n- What helps you fall asleep at night?\n- Is there anything that makes it hard for you to sleep at night?",
+      "guide": "junior-1",
+      "page": 133,
+      "book": "Go to Sleep, Gecko!"
     },
     {
-      "id": "joseph-had-a-little-overcoat",
-      "guide": "junior-1",
-      "page": 138,
-      "book": "Joseph Had a Little Overcoat",
+      "id": "what-happens-to-old-clothes",
       "type": "talk",
       "title": "What happens to old clothes?",
-      "text": "Ask the children what happens to their clothes when they no longer fit. For example, they might be passed down to younger siblings, donated, used as rags or thrown away."
+      "text": "Ask the children what happens to their clothes when they no longer fit. For example, they might be passed down to younger siblings, donated, used as rags or thrown away.",
+      "guide": "junior-1",
+      "page": 138,
+      "book": "Joseph Had a Little Overcoat"
     },
     {
-      "id": "seven-blind-mice",
-      "guide": "junior-1",
-      "page": 143,
-      "book": "Seven Blind Mice",
+      "id": "find-it-with-your-eyes-closed",
       "type": "game",
       "title": "Find it with your eyes closed",
       "text": "Have the children sit on the floor with their pencil cases and close their eyes. Ask them to take out items by touch, such as a pencil, an eraser and a ruler. After each one, they open their eyes to check.\n\nThen discuss what blindness means, and that it can be partial or total. Ask if they have seen how a visually impaired person gets around, and link this to how they relied on their other senses.\n\nYou may also mention that some people use specially trained guide dogs.",
-      "prepare": "Each child needs a pencil case."
+      "prepare": "Each child needs a pencil case.",
+      "guide": "junior-1",
+      "page": 143,
+      "book": "Seven Blind Mice"
     },
     {
-      "id": "the-little-red-elf",
-      "guide": "junior-1",
-      "page": 149,
-      "book": "The Little Red Elf",
+      "id": "what-does-it-mean-to-be-diligent",
       "type": "talk",
       "title": "What does it mean to be diligent?",
-      "text": "Ask the children what it means to be diligent, and share some examples.\n\nThen get them to share ways to be diligent at school, at home and in public places."
+      "text": "Ask the children what it means to be diligent, and share some examples.\n\nThen get them to share ways to be diligent at school, at home and in public places.",
+      "guide": "junior-1",
+      "page": 149,
+      "book": "The Little Red Elf"
     },
     {
-      "id": "tikki-tikki-tembo",
+      "id": "learn-the-long-phrase",
+      "type": "song",
+      "title": "Learn the long phrase",
+      "text": "Teach the children to say this phrase, so that they can join in whenever it comes up in the story:\n\n> Tikki tikki tembo-no sa rembo-chari bari ruchi-pip peri pembo\n\nIf they ask what it means, let them guess before you reveal that it is the name of a character.",
       "guide": "junior-1",
       "page": 156,
       "book": "Tikki Tikki Tembo",
-      "type": "song",
-      "title": "Learn the long phrase",
-      "text": "Teach the children to say this phrase, so that they can join in whenever it comes up in the story:\n\n> Tikki tikki tembo-no sa rembo-chari bari ruchi-pip peri pembo\n\nIf they ask what it means, let them guess before you reveal that it is the name of a character."
+      "oneBook": true
     },
     {
-      "id": "savitri-the-task-for-the-mighty-demon",
-      "guide": "junior-1",
-      "page": 161,
-      "book": "Savitri: The Task for the Mighty Demon",
+      "id": "what-does-it-mean-to-be-greedy",
       "type": "talk",
       "title": "What does it mean to be greedy?",
-      "text": "Ask the children what it means to be greedy. If they are unsure, share some scenarios:\n\n- A child refuses to share their pencils, even though they have more than enough.\n- A child takes more sweets than they need and hides the rest so that others cannot have them.\n- A child refuses to let others have a turn during a game."
+      "text": "Ask the children what it means to be greedy. If they are unsure, share some scenarios:\n\n- A child refuses to share their pencils, even though they have more than enough.\n- A child takes more sweets than they need and hides the rest so that others cannot have them.\n- A child refuses to let others have a turn during a game.",
+      "guide": "junior-1",
+      "page": 161,
+      "book": "Savitri: The Task for the Mighty Demon"
     },
     {
-      "id": "the-boy-who-wanted-to-grow-a-moustache",
-      "guide": "junior-1",
-      "page": 167,
-      "book": "The Boy Who Wanted to Grow a Moustache",
+      "id": "which-moustache",
       "type": "explore",
       "title": "Which moustache?",
       "text": "Show the children the different moustaches and ask:\n\n- Which moustache have you seen before?\n- Do you know anyone who has this moustache?\n- Does it make them look friendly, scary, happy or sad?",
-      "prepare": "Pictures or cut-outs of a few common types of moustache."
+      "prepare": "Pictures or cut-outs of a few common types of moustache.",
+      "guide": "junior-1",
+      "page": 167,
+      "book": "The Boy Who Wanted to Grow a Moustache"
     },
     {
-      "id": "tillys-under-the-weather",
-      "guide": "junior-1",
-      "page": 174,
-      "book": "Tilly’s Under the Weather",
+      "id": "under-the-weather",
       "type": "talk",
       "title": "Under the weather",
-      "text": "Share the sentence: ‘I don’t feel like going to school today because I am feeling under the weather.’\n\nExplain that ‘under the weather’ is an idiom, a phrase whose meaning is different from its individual words. Here it means feeling slightly unwell.\n\nThen ask:\n\n- What do you like to do when you are feeling unwell?\n- How do you cheer yourself up when you are down?"
+      "text": "Share the sentence: ‘I don’t feel like going to school today because I am feeling under the weather.’\n\nExplain that ‘under the weather’ is an idiom, a phrase whose meaning is different from its individual words. Here it means feeling slightly unwell.\n\nThen ask:\n\n- What do you like to do when you are feeling unwell?\n- How do you cheer yourself up when you are down?",
+      "guide": "junior-1",
+      "page": 174,
+      "book": "Tilly’s Under the Weather"
     },
     {
-      "id": "ubin-elephant",
-      "guide": "junior-1",
-      "page": 180,
-      "book": "Ubin Elephant",
+      "id": "the-elephant-dance",
       "type": "song",
       "title": "The elephant dance",
       "text": "Watch the video and get the children to learn the elephant dance.\n\nYou may wish to stop the video at 0:53, so that they have time to learn the actions.\n\nThe words are in the guide.",
       "video": {
         "label": "Watch the elephant dance",
         "url": "https://www.youtube.com/watch?v=nY3N_j6KmNE"
-      }
+      },
+      "guide": "junior-1",
+      "page": 180,
+      "book": "Ubin Elephant"
     },
     {
-      "id": "a-house-for-hermit-crab",
-      "guide": "senior-1",
-      "page": 4,
-      "book": "A House for Hermit Crab",
+      "id": "creatures-of-the-sea",
       "type": "talk",
       "title": "Creatures of the sea",
-      "text": "Ask the children to name creatures that live in the sea.\n\nThen ask if they have heard of hermit crabs, and what they know about them."
+      "text": "Ask the children to name creatures that live in the sea.\n\nThen ask if they have heard of hermit crabs, and what they know about them.",
+      "guide": "senior-1",
+      "page": 4,
+      "book": "A House for Hermit Crab"
     },
     {
-      "id": "elmer",
-      "guide": "senior-1",
-      "page": 9,
-      "book": "Elmer",
+      "id": "i-am-special-you-are-special",
       "type": "song",
       "title": "I am special, you are special",
-      "text": "Teach the children this song to the tune of ‘Are You Sleeping?’\n\n> I am special, you are special.  \n> Yes we are, yes we are.  \n> Even if we’re different,  \n> We can still be good friends,  \n> Be my friend, I’ll be your friend.\n\nThen ask the children to look at the person next to them and find one special thing that is different from themselves, such as an item of clothing or accessory, their hair, a mole or a dimple."
+      "text": "Teach the children this song to the tune of ‘Are You Sleeping?’\n\n> I am special, you are special.  \n> Yes we are, yes we are.  \n> Even if we’re different,  \n> We can still be good friends,  \n> Be my friend, I’ll be your friend.\n\nThen ask the children to look at the person next to them and find one special thing that is different from themselves, such as an item of clothing or accessory, their hair, a mole or a dimple.",
+      "guide": "senior-1",
+      "page": 9,
+      "book": "Elmer"
     },
     {
-      "id": "great-day-for-up",
-      "guide": "senior-1",
-      "page": 14,
-      "book": "Great Day for Up",
+      "id": "what-goes-up-riddles",
       "type": "game",
       "title": "What goes up? Riddles",
-      "text": "Ask the children to guess the answers:\n\n1. What goes up when the rain comes down? **Umbrellas**\n2. What goes up while you are standing in it? **Lifts**\n3. What goes up and never comes down? **Your age**\n\nEncourage other possible answers. For example, water levels in reservoirs or drains go up when the rain comes down."
+      "text": "Ask the children to guess the answers:\n\n1. What goes up when the rain comes down? **Umbrellas**\n2. What goes up while you are standing in it? **Lifts**\n3. What goes up and never comes down? **Your age**\n\nEncourage other possible answers. For example, water levels in reservoirs or drains go up when the rain comes down.",
+      "guide": "senior-1",
+      "page": 14,
+      "book": "Great Day for Up"
     },
     {
-      "id": "rumpelstiltskin",
+      "id": "a-promise-you-regret",
+      "type": "talk",
+      "title": "A promise you regret",
+      "text": "Ask the children if they have ever made a promise that they later regretted.\n\nLet those who wish to share tell the group what happened.",
       "guide": "senior-1",
       "page": 19,
       "book": "Rumpelstiltskin",
-      "type": "talk",
-      "title": "A promise you regret",
-      "text": "Ask the children if they have ever made a promise that they later regretted.\n\nTell them that the book is about a miller’s daughter who is forced to do the impossible, and explain what a miller is."
+      "status": "draft",
+      "original": {
+        "title": "A promise you regret",
+        "text": "Ask the children if they have ever made a promise that they later regretted.\n\nTell them that the book is about a miller’s daughter who is forced to do the impossible, and explain what a miller is."
+      }
     },
     {
-      "id": "the-gruffalo",
+      "id": "what-could-it-be",
+      "type": "talk",
+      "title": "What could it be?",
+      "text": "Choose an unusual name or word from your story. Say it to the children, and ask if they have heard it before.\n\nGet them to share what they think it could be. Accept and affirm every response.",
       "guide": "senior-1",
       "page": 24,
       "book": "The Gruffalo",
-      "type": "talk",
-      "title": "What could a gruffalo be?",
-      "text": "Tell the children that today’s story is about a gruffalo, and ask if they have heard the name before.\n\nGet them to share what they think a gruffalo could be. Accept and affirm every response."
+      "status": "draft",
+      "original": {
+        "title": "What could a gruffalo be?",
+        "text": "Tell the children that today’s story is about a gruffalo, and ask if they have heard the name before.\n\nGet them to share what they think a gruffalo could be. Accept and affirm every response."
+      }
     },
     {
-      "id": "blackout",
-      "guide": "senior-1",
-      "page": 30,
-      "book": "Blackout",
+      "id": "lights-out",
       "type": "explore",
       "title": "Lights out!",
-      "text": "Switch off all the lights in the room and ask the children what has happened.\n\nExplain that this is what a blackout is like: there is no electric power in the area, so lights and electrical appliances stop working."
+      "text": "Switch off all the lights in the room and ask the children what has happened.\n\nExplain that this is what a blackout is like: there is no electric power in the area, so lights and electrical appliances stop working.",
+      "guide": "senior-1",
+      "page": 30,
+      "book": "Blackout"
     },
     {
-      "id": "cloudette",
-      "guide": "senior-1",
-      "page": 35,
-      "book": "Cloudette",
+      "id": "look-at-the-clouds",
       "type": "explore",
       "title": "Look at the clouds",
-      "text": "Bring the children outside to see the sky. On a bright, sunny day, remind them not to look directly at the sun. Steer their comments towards the clouds.\n\nAsk the children how clouds are formed and what they do.\n\nExplain that clouds are needed for rain to fall. They form when warm, moist air rises and mixes with dust particles to make tiny droplets of water."
+      "text": "Bring the children outside to see the sky. On a bright, sunny day, remind them not to look directly at the sun. Steer their comments towards the clouds.\n\nAsk the children how clouds are formed and what they do.\n\nExplain that clouds are needed for rain to fall. They form when warm, moist air rises and mixes with dust particles to make tiny droplets of water.",
+      "guide": "senior-1",
+      "page": 35,
+      "book": "Cloudette"
     },
     {
-      "id": "invent-a-pet",
-      "guide": "senior-1",
-      "page": 41,
-      "book": "Invent-a-Pet",
+      "id": "the-pet-you-have-or-wish-for",
       "type": "talk",
       "title": "The pet you have, or wish for",
-      "text": "Ask the children if they have pets at home. Get those who do to share what kind of pet it is and its name.\n\nChildren who do not have pets can share the kind of pet they wish they could have."
+      "text": "Ask the children if they have pets at home. Get those who do to share what kind of pet it is and its name.\n\nChildren who do not have pets can share the kind of pet they wish they could have.",
+      "guide": "senior-1",
+      "page": 41,
+      "book": "Invent-a-Pet"
     },
     {
-      "id": "isaac-and-his-amazing-asperger-superpowers",
-      "guide": "senior-1",
-      "page": 47,
-      "book": "Isaac and His Amazing Asperger Superpowers!",
+      "id": "superhero-charades",
       "type": "game",
       "title": "Superhero charades",
-      "text": "Play a short game of charades. Act out a few superheroes and get the children to guess who they are.\n\nYou could try Spider-Man, Superman, Batman and Iron Man."
+      "text": "Play a short game of charades. Act out a few superheroes and get the children to guess who they are.\n\nYou could try Spider-Man, Superman, Batman and Iron Man.",
+      "guide": "senior-1",
+      "page": 47,
+      "book": "Isaac and His Amazing Asperger Superpowers!"
     },
     {
-      "id": "nightsong",
-      "guide": "senior-1",
-      "page": 52,
-      "book": "Nightsong",
+      "id": "a-song-about-the-five-senses",
       "type": "song",
       "title": "A song about the five senses",
       "text": "Tell the children that they are going to learn a song about their five senses. Sing one line at a time and get them to sing it after you.\n\nThe words are in the guide.",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=vXXiyIGqliE"
-      }
+      },
+      "guide": "senior-1",
+      "page": 52,
+      "book": "Nightsong"
     },
     {
-      "id": "old-rock-is-not-boring",
-      "guide": "senior-1",
-      "page": 58,
-      "book": "Old Rock (Is Not Boring)",
+      "id": "rock-paper-scissors",
       "type": "game",
       "title": "Rock, paper, scissors",
-      "text": "Split the children into two groups. One child from each group comes to the front to play rock, paper, scissors.\n\nThe group with the most wins after everyone has had a turn is the winner!"
+      "text": "Split the children into two groups. One child from each group comes to the front to play rock, paper, scissors.\n\nThe group with the most wins after everyone has had a turn is the winner!",
+      "guide": "senior-1",
+      "page": 58,
+      "book": "Old Rock (Is Not Boring)"
     },
     {
-      "id": "samson-the-piranha-who-went-to-dinner",
-      "guide": "senior-1",
-      "page": 63,
-      "book": "Samson: The Piranha Who Went to Dinner",
+      "id": "predators-and-prey",
       "type": "talk",
       "title": "Predators and prey",
-      "text": "Discuss different types of predator and prey fish, and how they are related. Ask the children:\n\n- What kinds of fish are found in the sea?\n- What do fish normally eat?"
+      "text": "Discuss different types of predator and prey fish, and how they are related. Ask the children:\n\n- What kinds of fish are found in the sea?\n- What do fish normally eat?",
+      "guide": "senior-1",
+      "page": 63,
+      "book": "Samson: The Piranha Who Went to Dinner"
     },
     {
-      "id": "the-couch-potato",
-      "guide": "senior-1",
-      "page": 68,
-      "book": "The Couch Potato",
+      "id": "the-computer-song",
       "type": "song",
       "title": "The Computer Song",
       "text": "Get the children to share the computer devices we use every day. As they do so, write the correct names on the board. Ask if computers are useful to us, and why.\n\nThen show them the video of ‘The Computer Song’ and have them sing along.",
       "video": {
         "label": "Watch ‘The Computer Song’",
         "url": "https://www.youtube.com/watch?v=mMQN10SImsA"
-      }
+      },
+      "guide": "senior-1",
+      "page": 68,
+      "book": "The Couch Potato"
     },
     {
-      "id": "the-story-of-tantrum-ofurrily",
-      "guide": "senior-1",
-      "page": 73,
-      "book": "The Story of Tantrum O’Furrily",
+      "id": "three-little-kittens",
       "type": "song",
       "title": "Three Little Kittens",
-      "text": "Lead the children in singing ‘Three Little Kittens’.\n\n> The three little kittens, they lost their mittens, and they began to cry.  \n> ‘Oh Mother dear, we sadly fear, our mittens we have lost.’  \n> ‘What? Lost your mittens? You naughty kittens, then you shall have no pie.’  \n> ‘Meow, meow, meow, meow, then we shall have no pie.’\n>\n> The three little kittens, they found their mittens, and they began to cry.  \n> ‘Oh Mother dear, see here, see here, our mittens we have found!’  \n> ‘Put on your mittens, you silly kittens, and you shall have some pie.’  \n> ‘Meow, meow, meow, meow, then we shall have some pie.’\n>\n> The three little kittens put on their mittens and soon ate up the pie.  \n> ‘Oh Mother dear, we greatly fear, our mittens we have soiled.’  \n> ‘What? Soiled your mittens? You naughty kittens!’ Then they began to sigh.  \n> ‘Meow, meow, meow, meow,’ then they began to sigh.\n>\n> The three little kittens, they washed their mittens and hung them out to dry.  \n> ‘Oh Mother dear, see here, see here, our mittens we have washed.’  \n> ‘What? Washed your mittens? Such good little kittens, I smell a wolf close by.’  \n> ‘Meow, meow, meow, meow, we smell a wolf close by.’"
+      "text": "Lead the children in singing ‘Three Little Kittens’.\n\n> The three little kittens, they lost their mittens, and they began to cry.  \n> ‘Oh Mother dear, we sadly fear, our mittens we have lost.’  \n> ‘What? Lost your mittens? You naughty kittens, then you shall have no pie.’  \n> ‘Meow, meow, meow, meow, then we shall have no pie.’\n>\n> The three little kittens, they found their mittens, and they began to cry.  \n> ‘Oh Mother dear, see here, see here, our mittens we have found!’  \n> ‘Put on your mittens, you silly kittens, and you shall have some pie.’  \n> ‘Meow, meow, meow, meow, then we shall have some pie.’\n>\n> The three little kittens put on their mittens and soon ate up the pie.  \n> ‘Oh Mother dear, we greatly fear, our mittens we have soiled.’  \n> ‘What? Soiled your mittens? You naughty kittens!’ Then they began to sigh.  \n> ‘Meow, meow, meow, meow,’ then they began to sigh.\n>\n> The three little kittens, they washed their mittens and hung them out to dry.  \n> ‘Oh Mother dear, see here, see here, our mittens we have washed.’  \n> ‘What? Washed your mittens? Such good little kittens, I smell a wolf close by.’  \n> ‘Meow, meow, meow, meow, we smell a wolf close by.’",
+      "guide": "senior-1",
+      "page": 73,
+      "book": "The Story of Tantrum O’Furrily"
     },
     {
-      "id": "too-much-stuff",
-      "guide": "senior-1",
-      "page": 78,
-      "book": "Too Much Stuff!",
+      "id": "reduce-reuse-recycle-song",
       "type": "song",
       "title": "Reduce, reuse, recycle song",
-      "text": "Briefly discuss what reduce, reuse and recycle mean. You will talk about them again after the story.\n\nTeach the children the recycling song, which is sung to the tune of ‘Itsy Bitsy Spider’. Go through the sentences first and get the children to sing after you. Then sing along to the video together.\n\nThe words are in the guide.",
+      "text": "Briefly discuss what reduce, reuse and recycle mean.\n\nTeach the children the recycling song, which is sung to the tune of ‘Itsy Bitsy Spider’. Go through the sentences first and get the children to sing after you. Then sing along to the video together.\n\nThe words are in the guide.",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=P46vcU5My9Q"
+      },
+      "guide": "senior-1",
+      "page": 78,
+      "book": "Too Much Stuff!",
+      "status": "draft",
+      "original": {
+        "title": "Reduce, reuse, recycle song",
+        "text": "Briefly discuss what reduce, reuse and recycle mean. You will talk about them again after the story.\n\nTeach the children the recycling song, which is sung to the tune of ‘Itsy Bitsy Spider’. Go through the sentences first and get the children to sing after you. Then sing along to the video together.\n\nThe words are in the guide."
       }
     },
     {
-      "id": "hassan-and-aneesa-love-ramadan",
-      "guide": "senior-1",
-      "page": 84,
-      "book": "Hassan and Aneesa Love Ramadan",
+      "id": "what-is-fasting",
       "type": "talk",
       "title": "What is fasting?",
-      "text": "Ask the children if they know what ‘fasting’ means. Invite children who are fasting or have fasted to share their experience. If there are none, describe how long the fast lasts and its purpose.\n\nAsk the children to imagine not eating or drinking from sunrise to sunset. Discuss how they would feel and whether they could do it."
+      "text": "Ask the children if they know what ‘fasting’ means. Invite children who are fasting or have fasted to share their experience. If there are none, describe how long the fast lasts and its purpose.\n\nAsk the children to imagine not eating or drinking from sunrise to sunset. Discuss how they would feel and whether they could do it.",
+      "guide": "senior-1",
+      "page": 84,
+      "book": "Hassan and Aneesa Love Ramadan"
     },
     {
-      "id": "the-jolly-christmas-postman",
+      "id": "fairy-tales-and-rhymes-we-know",
+      "type": "talk",
+      "title": "Fairy tales and rhymes we know",
+      "text": "Ask the children if they have heard of these fairy tales and nursery rhymes:\n\n- Goldilocks and the Three Bears\n- Red Riding Hood\n- Humpty Dumpty\n- The Gingerbread Man\n\nGet one or two children to share what they know. If they have not heard of any, you may wish to tell them more.",
       "guide": "senior-1",
       "page": 89,
       "book": "The Jolly Christmas Postman",
-      "type": "talk",
-      "title": "Fairy tales and rhymes we know",
-      "text": "Ask the children if they have heard of these fairy tales and nursery rhymes:\n\n- Goldilocks and the Three Bears\n- Red Riding Hood\n- Humpty Dumpty\n- The Gingerbread Man\n\nGet one or two children to share what they know. If they have not heard of any, you may wish to tell them more, so that they can better understand the story."
+      "status": "draft",
+      "original": {
+        "title": "Fairy tales and rhymes we know",
+        "text": "Ask the children if they have heard of these fairy tales and nursery rhymes:\n\n- Goldilocks and the Three Bears\n- Red Riding Hood\n- Humpty Dumpty\n- The Gingerbread Man\n\nGet one or two children to share what they know. If they have not heard of any, you may wish to tell them more, so that they can better understand the story."
+      }
     },
     {
-      "id": "vinod-and-the-deepavali-dishes",
-      "guide": "senior-1",
-      "page": 95,
-      "book": "Vinod and the Deepavali Dishes",
+      "id": "a-deepavali-poem",
       "type": "song",
       "title": "A Deepavali poem",
-      "text": "Ask the children:\n\n- Who celebrates Deepavali? Do any of you celebrate it?\n- What do you and your families do to celebrate?\n\nThen read them the Deepavali poem in the guide."
+      "text": "Ask the children:\n\n- Who celebrates Deepavali? Do any of you celebrate it?\n- What do you and your families do to celebrate?\n\nThen read them the Deepavali poem in the guide.",
+      "guide": "senior-1",
+      "page": 95,
+      "book": "Vinod and the Deepavali Dishes"
     },
     {
-      "id": "winnie-and-wilbur-at-chinese-new-year",
-      "guide": "senior-1",
-      "page": 100,
-      "book": "Winnie and Wilbur at Chinese New Year",
+      "id": "chinese-new-year-letter-quiz",
       "type": "game",
       "title": "Chinese New Year letter quiz",
       "text": "Call out a letter and ask the children to say anything related to Chinese New Year that begins with it. For example, ‘lantern’, ‘lion dance’ and ‘luck’ for the letter L.\n\nPrompt them to share with their friends what each item means to the festival.",
-      "prepare": "Choose your letters in advance, as some have no words related to Chinese New Year."
+      "prepare": "Choose your letters in advance, as some have no words related to Chinese New Year.",
+      "guide": "senior-1",
+      "page": 100,
+      "book": "Winnie and Wilbur at Chinese New Year"
     },
     {
-      "id": "elephant-in-the-dark",
-      "guide": "senior-1",
-      "page": 105,
-      "book": "Elephant in the Dark",
+      "id": "one-elephant-went-out-to-play",
       "type": "song",
       "title": "One elephant went out to play",
-      "text": "Share an elephant rhyme to settle the children down for the session.\n\n> One elephant went out to play.  \n> Upon a spider’s web one day.  \n> He had such enormous fun,  \n> He called for another elephant to come…  \n> ‘Oh, Elephant!’\n\nRepeat the verse for two, three and four elephants. Then end with:\n\n> Five elephants went out to play.  \n> Upon a spider’s web one day.  \n> The web went creak, the web went crack.  \n> And all the elephants went SPLAT!"
+      "text": "Share an elephant rhyme to settle the children down for the session.\n\n> One elephant went out to play.  \n> Upon a spider’s web one day.  \n> He had such enormous fun,  \n> He called for another elephant to come…  \n> ‘Oh, Elephant!’\n\nRepeat the verse for two, three and four elephants. Then end with:\n\n> Five elephants went out to play.  \n> Upon a spider’s web one day.  \n> The web went creak, the web went crack.  \n> And all the elephants went SPLAT!",
+      "guide": "senior-1",
+      "page": 105,
+      "book": "Elephant in the Dark"
     },
     {
-      "id": "hansel-and-gretel",
-      "guide": "senior-1",
-      "page": 111,
-      "book": "Hansel and Gretel",
+      "id": "fairy-tales-with-a-twist",
       "type": "talk",
       "title": "Fairy tales with a twist",
-      "text": "Ask the children to share their favourite fairy tales, and briefly explain the story of each one they mention.\n\nThen introduce fractured fairy tales: tales with an unexpected plot, or a twist in the ending that is different from the version they know."
+      "text": "Ask the children to share their favourite fairy tales, and briefly explain the story of each one they mention.\n\nThen introduce fractured fairy tales: tales with an unexpected plot, or a twist in the ending that is different from the version they know.",
+      "guide": "senior-1",
+      "page": 111,
+      "book": "Hansel and Gretel"
     },
     {
-      "id": "medio-pollito",
+      "id": "find-the-country-on-the-map",
+      "type": "explore",
+      "title": "Find the country on the map",
+      "text": "Tell the children which country today’s story comes from.\n\nShow them the world map and ask them to point out the country. Share a fact about it, such as the name of its capital city.",
+      "prepare": "Print a world map.",
       "guide": "senior-1",
       "page": 116,
       "book": "Medio Pollito",
-      "type": "explore",
-      "title": "Find Spain on the map",
-      "text": "Tell the children that they will be hearing a folktale from Spain today.\n\nShow them the world map and ask them to point out Spain. Share that Madrid is its capital and largest city.",
-      "prepare": "Print a world map."
+      "status": "draft",
+      "original": {
+        "title": "Find Spain on the map",
+        "text": "Tell the children that they will be hearing a folktale from Spain today.\n\nShow them the world map and ask them to point out Spain. Share that Madrid is its capital and largest city."
+      }
     },
     {
-      "id": "stone-soup",
-      "guide": "senior-1",
-      "page": 122,
-      "book": "Stone Soup",
+      "id": "soups-we-have-tasted",
       "type": "talk",
       "title": "Soups we have tasted",
-      "text": "Ask the children what kinds of soup they have had before.\n\nThen have them describe the ingredients and what they liked about the soup."
+      "text": "Ask the children what kinds of soup they have had before.\n\nThen have them describe the ingredients and what they liked about the soup.",
+      "guide": "senior-1",
+      "page": 122,
+      "book": "Stone Soup"
     },
     {
-      "id": "the-empty-pot",
+      "id": "lets-all-plant-a-seed",
+      "type": "song",
+      "title": "Let’s all plant a seed",
+      "text": "Ask the children if they know what plants need to grow. If they do not, share that plants need air, water and sunlight.\n\nThen teach them this song line by line, to the tune of ‘The Farmer in the Dell’, with the actions:\n\n> Let’s all plant a seed, *(drop an imaginary seed and press it into the palm of your other hand)*  \n> Let’s all plant a seed,  \n> That’s the way we’re going to find, *(spread your arms out in front of you, palms up)*  \n> Who will be king. *(place an imaginary crown on your head)*",
       "guide": "senior-1",
       "page": 127,
       "book": "The Empty Pot",
-      "type": "song",
-      "title": "Let’s all plant a seed",
-      "text": "Ask the children if they know what plants need to grow. If they do not, share that plants need air, water and sunlight.\n\nThen teach them this song line by line, to the tune of ‘The Farmer in the Dell’, with the actions:\n\n> Let’s all plant a seed, *(drop an imaginary seed and press it into the palm of your other hand)*  \n> Let’s all plant a seed,  \n> That’s the way we’re going to find, *(spread your arms out in front of you, palms up)*  \n> Who will be king. *(place an imaginary crown on your head)*"
+      "oneBook": true
     },
     {
-      "id": "grady-loses-a-tooth",
+      "id": "grady-was-his-name-o",
+      "type": "song",
+      "title": "Grady was his name-o",
+      "text": "Ask the children:\n\n- Have you lost a tooth before?\n- How did it happen?\n\nThen sing this song to the tune of ‘Bingo’:\n\n> There was a bear who lost his tooth,  \n> And Grady was his name-o.  \n> G–R–A–D–Y *(clap along with each letter, and sing this line three times)*  \n> And Grady was his name-o.",
       "guide": "senior-1",
       "page": 132,
       "book": "Grady Loses a Tooth",
-      "type": "song",
-      "title": "Grady was his name-o",
-      "text": "Ask the children:\n\n- Have you lost a tooth before?\n- How did it happen?\n\nThen sing this song to the tune of ‘Bingo’:\n\n> There was a bear who lost his tooth,  \n> And Grady was his name-o.  \n> G–R–A–D–Y *(clap along with each letter, and sing this line three times)*  \n> And Grady was his name-o."
+      "oneBook": true
     },
     {
-      "id": "grandma-pats-magical-wardrobe",
-      "guide": "senior-1",
-      "page": 137,
-      "book": "Grandma Pat’s Magical Wardrobe",
+      "id": "festivals-and-costumes",
       "type": "talk",
       "title": "Festivals and costumes",
-      "text": "Get the children to share the festivals that they celebrate and the traditional costumes they wear."
+      "text": "Get the children to share the festivals that they celebrate and the traditional costumes they wear.",
+      "guide": "senior-1",
+      "page": 137,
+      "book": "Grandma Pat’s Magical Wardrobe"
     },
     {
-      "id": "jack-and-jill-at-bukit-timah-hill",
-      "guide": "senior-1",
-      "page": 142,
-      "book": "Jack and Jill at Bukit Timah Hill",
+      "id": "sing-jack-and-jill",
       "type": "song",
       "title": "Sing ‘Jack and Jill’",
-      "text": "Discuss nursery rhymes with the children. You may want to ask if they know what they are and if they remember any.\n\nThen sing ‘Jack and Jill’ together, with actions."
+      "text": "Discuss nursery rhymes with the children. You may want to ask if they know what they are and if they remember any.\n\nThen sing ‘Jack and Jill’ together, with actions.",
+      "guide": "senior-1",
+      "page": 142,
+      "book": "Jack and Jill at Bukit Timah Hill"
     },
     {
-      "id": "little-moles-awesome-star",
-      "guide": "senior-1",
-      "page": 147,
-      "book": "Little Mole’s Awesome Star",
+      "id": "sing-with-naran-the-mole",
       "type": "song",
       "title": "Sing with Naran the Mole",
       "text": "Lead the children in singing ‘Sing with Naran the Mole’ to learn more about moles.\n\nWrite the words on the whiteboard and get the children to recite them after you. Then play the song and sing together.",
       "video": {
         "label": "Watch the song",
         "url": "https://www.youtube.com/watch?v=2MQQc7529cE"
-      }
+      },
+      "guide": "senior-1",
+      "page": 147,
+      "book": "Little Mole’s Awesome Star"
     },
     {
-      "id": "art-max",
-      "guide": "senior-1",
-      "page": 153,
-      "book": "Art & Max",
+      "id": "what-do-you-like-to-draw",
       "type": "talk",
       "title": "What do you like to draw?",
-      "text": "Ask the children if they like to draw, paint or colour, and what materials they use. Ask those who like to draw how they decide what to draw and how to draw it.\n\nThen ask if they have ever drawn or painted on something they were not supposed to and got into trouble."
+      "text": "Ask the children if they like to draw, paint or colour, and what materials they use. Ask those who like to draw how they decide what to draw and how to draw it.\n\nThen ask if they have ever drawn or painted on something they were not supposed to and got into trouble.",
+      "guide": "senior-1",
+      "page": 153,
+      "book": "Art & Max"
     },
     {
-      "id": "the-lion-and-the-mouse",
+      "id": "a-story-with-no-words",
+      "type": "talk",
+      "title": "A story with no words",
+      "text": "Choose this when you are sharing a wordless book. Tell the children that the book has no words, and ask if they know what that means.\n\nDiscuss how a story can be told with no words. End by telling them that the group will make up the story as they look at the illustrations.",
       "guide": "senior-1",
       "page": 159,
       "book": "The Lion and the Mouse",
-      "type": "talk",
-      "title": "A story with no words",
-      "text": "Tell the children that this is a wordless book, and ask if they know what that means.\n\nDiscuss how a story can be told with no words. End by telling them that the group will make up the story as they look at the illustrations."
+      "status": "draft",
+      "original": {
+        "title": "A story with no words",
+        "text": "Tell the children that this is a wordless book, and ask if they know what that means.\n\nDiscuss how a story can be told with no words. End by telling them that the group will make up the story as they look at the illustrations."
+      }
     }
   ]
 }

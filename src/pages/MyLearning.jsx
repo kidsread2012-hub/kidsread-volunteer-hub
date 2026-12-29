@@ -38,13 +38,16 @@ export default function MyLearning() {
 
 function PlayCollection() {
   const { play } = useHub();
+  const bank = play.activities.filter((a) => !a.oneBook);
   return (
     <div className="space-y-4">
       <div className={`${CARD} p-5 md:p-6`}>
-        <h3 className="text-lg font-semibold">Play Activities</h3>
+        <h3 className="text-lg font-semibold">Tuning In Activities</h3>
         <p className="mt-1">
-          Play your way into the story! Sing, act, play games and get the children talking before you start reading. There
-          are {play.activities.length} activities to choose from.
+          Play your way into the story! Sing, act, play games and get the children talking before you start reading.
+        </p>
+        <p className="mt-2">
+          This is a collection of {bank.length} activities that work with any storybook. Pick one to use as your Tuning In.
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {play.types.map((t) => (
@@ -53,14 +56,14 @@ function PlayCollection() {
                 to={`/play?type=${t.id}`}
                 className="inline-flex items-center min-h-11 px-4 rounded-lg border border-input font-medium hover:border-primary"
               >
-                {t.title} ({play.activities.filter((a) => a.type === t.id).length})
+                {t.title} ({bank.filter((a) => a.type === t.id).length})
               </Link>
             </li>
           ))}
         </ul>
         <Button asChild className="h-11 px-5 mt-4">
           <Link to="/play">
-            See all Play Activities <ArrowRight aria-hidden="true" />
+            See all Tuning In Activities <ArrowRight aria-hidden="true" />
           </Link>
         </Button>
       </div>
