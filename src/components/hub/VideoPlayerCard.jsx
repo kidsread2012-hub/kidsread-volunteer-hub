@@ -1,14 +1,18 @@
-import React, { useState } from 'react';
-import { Captions, Clock, ExternalLink, Eye, FileText, Play, Video } from 'lucide-react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { Captions, Clock, ExternalLink, Eye, FileText, Play, RotateCcw, Video } from 'lucide-react';
 import { CARD, PlaceholderNote } from './common';
 import Rich from '@/components/hub/Rich';
 import { plainText } from '@/lib/rich';
 
 function youtubeUrl({ id, start, end }) {
   const params = new URLSearchParams({ rel: '0', cc_load_policy: '1' });
+  if (end) {
+    params.set('enablejsapi', '1');
+    params.set('origin', window.location.origin);
+  }
   if (start) params.set('start', start);
   if (end) params.set('end', end);
-  return `https://www.youtube-nocookie.com/embed/${id}?${params}`;
+  return `${YOUTUBE}/embed/${id}?${params}`;
 }
 
 const watchUrl = ({ type, id, start }) =>
@@ -17,14 +21,69 @@ const watchUrl = ({ type, id, start }) =>
     drive: `https://drive.google.com/file/d/${id}/view`,
   })[type];
 
+const YOUTUBE = 'https://www.youtube-nocookie.com';
+const clock = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+
+/** How long a clip lasts and which part of the full video it is, from its start and end in seconds. */
+function clipLength({ start, end }) {
+  const length = end - (start ?? 0);
+  return `${length < 60 ? `${length} seconds` : clock(length)}, from ${clock(start ?? 0)} to ${clock(end)} of the full video`;
+}
+
+/**
+ * A YouTube video. YouTube's own replay button can go back to the start of the
+ * full video, so when a clip reaches its end we take the player away and offer
+ * our own replay, which loads the clip afresh.
+ */
+function YouTube({ source, title, className, onEnded }) {
+  const frame = useRef(null);
+  const isClip = Boolean(source.end);
+
+  useEffect(() => {
+    if (!isClip) return undefined;
+    const listen = ({ source: from, origin, data }) => {
+      if (origin !== YOUTUBE || from !== frame.current?.contentWindow || typeof data !== 'string') return;
+      try {
+        const { event, info } = JSON.parse(data);
+        const state = event === 'onStateChange' ? info : info?.playerState;
+        if (state === 0) onEnded();
+      } catch {
+        // Not a player message.
+      }
+    };
+    window.addEventListener('message', listen);
+    return () => window.removeEventListener('message', listen);
+  }, [isClip, onEnded]);
+
+  const connect = () =>
+    isClip && frame.current.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: source.id, channel: 'widget' }), YOUTUBE);
+
+  return (
+    <iframe
+      ref={frame}
+      src={youtubeUrl(source)}
+      title={plainText(title)}
+      className={className}
+      onLoad={connect}
+      allow="encrypted-media; picture-in-picture; fullscreen"
+      allowFullScreen
+    />
+  );
+}
+
 // Nothing loads or plays until the learner asks for it.
 function Player({ video }) {
   const [loaded, setLoaded] = useState(false);
+  const [played, setPlayed] = useState(false);
+  const ended = useCallback(() => {
+    setLoaded(false);
+    setPlayed(true);
+  }, []);
   const { source, title, thumbnail, captions } = video;
   const frame = 'absolute inset-0 w-full h-full';
 
   if (loaded && source.type === 'youtube') {
-    return <iframe src={youtubeUrl(source)} title={plainText(title)} className={frame} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen />;
+    return <YouTube source={source} title={title} className={frame} onEnded={ended} />;
   }
   if (loaded && source.type === 'drive') {
     return <iframe src={`https://drive.google.com/file/d/${source.id}/preview`} title={plainText(title)} className={frame} allow="fullscreen" allowFullScreen />;
@@ -44,10 +103,11 @@ function Player({ video }) {
           <button
             type="button"
             onClick={() => setLoaded(true)}
-            aria-label={`Load video: ${plainText(title)}`}
+            aria-label={`${played ? 'Replay clip' : 'Load video'}: ${plainText(title)}`}
             className="inline-flex items-center gap-2 min-h-11 px-5 rounded-full bg-primary text-primary-foreground font-medium hover:bg-primary/90"
           >
-            <Play className="w-4 h-4" aria-hidden="true" /> Load video
+            {played ? <RotateCcw className="w-4 h-4" aria-hidden="true" /> : <Play className="w-4 h-4" aria-hidden="true" />}
+            {played ? 'Replay clip' : 'Load video'}
           </button>
         ) : (
           <>
@@ -73,6 +133,7 @@ function Detail({ icon: Icon, title, children }) {
 
 export default function VideoPlayerCard({ video }) {
   const { source, title, description, duration, captions, transcript, keyPoints } = video;
+  const openLabel = source?.end ? 'Open the full video in a new tab' : 'Open in a new tab';
   const captionText = captions
     ? 'English captions are included.'
     : source && source.type !== 'file'
@@ -88,7 +149,7 @@ export default function VideoPlayerCard({ video }) {
         <h3 className="text-lg"><Rich>{title}</Rich></h3>
         <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-1">
           <Clock className="w-4 h-4" aria-hidden="true" />
-          {duration || 'Duration to be confirmed'}
+          {duration || (source?.end ? clipLength(source) : 'Duration to be confirmed')}
         </p>
         <p className="mt-3"><Rich>{description}</Rich></p>
         {source && watchUrl(source) && (
@@ -96,10 +157,10 @@ export default function VideoPlayerCard({ video }) {
             href={watchUrl(source)}
             target="_blank"
             rel="noreferrer"
-            aria-label={`Open in a new tab: ${plainText(title)}`}
+            aria-label={`${openLabel}: ${plainText(title)}`}
             className="mt-1 inline-flex items-center gap-1.5 min-h-11 text-primary font-medium underline underline-offset-4"
           >
-            Open in a new tab <ExternalLink className="w-4 h-4" aria-hidden="true" />
+            {openLabel} <ExternalLink className="w-4 h-4" aria-hidden="true" />
           </a>
         )}
         <dl className="mt-4 space-y-3 text-sm">
