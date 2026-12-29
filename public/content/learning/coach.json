@@ -1429,7 +1429,12 @@
         "activity book how to use which activity"
       ],
       "answer": "Each storybook has two or three activities, and you can choose one.\n\n- **Prepare:** know the activity and get the materials ready.\n- **Explain:** connect it to the story and show what to do.\n- **Engage:** ask questions and invite ideas.\n- **Check:** help children as they work.\n- **Reinforce:** recap what they learnt.\n\nThe Volunteer Resource Guidebook has instructions and tips for every storybook.",
-      "links": [],
+      "links": [
+        {
+          "to": "/play",
+          "label": "Play Activities to use before the story"
+        }
+      ],
       "source": "kidsREAD Volunteer Training Slides (August 2026)",
       "status": "draft"
     },

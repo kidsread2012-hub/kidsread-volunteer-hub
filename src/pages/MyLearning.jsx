@@ -1,4 +1,8 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import GuideLinks from '@/components/hub/GuideLinks';
 import CourseProgress from '@/components/hub/CourseProgress';
 import ComponentHeading from '@/components/hub/ComponentHeading';
 import ModuleTile from '@/components/hub/ModuleTile';
@@ -20,8 +24,47 @@ export default function MyLearning() {
           {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
           {component.id === 'power-up' && <CourseOutcomes />}
           <Tracks component={component} />
+          {component.id === 'play' && <PlayCollection />}
+          {component.id === 'read' && (
+            <div className="mt-8">
+              <GuideLinks>Each storybook has a synopsis, with steps for before, during and after the story.</GuideLinks>
+            </div>
+          )}
         </section>
       ))}
+    </div>
+  );
+}
+
+function PlayCollection() {
+  const { play } = useHub();
+  return (
+    <div className="space-y-4">
+      <div className={`${CARD} p-5 md:p-6`}>
+        <h3 className="text-lg font-semibold">Play Activities</h3>
+        <p className="mt-1">
+          Choose from {play.activities.length} songs, games and conversation starters to play with the children before the
+          story.
+        </p>
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {play.types.map((t) => (
+            <li key={t.id}>
+              <Link
+                to={`/play?type=${t.id}`}
+                className="inline-flex items-center min-h-11 px-4 rounded-lg border border-input font-medium hover:border-primary"
+              >
+                {t.title} ({play.activities.filter((a) => a.type === t.id).length})
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Button asChild className="h-11 px-5 mt-4">
+          <Link to="/play">
+            See all Play Activities <ArrowRight aria-hidden="true" />
+          </Link>
+        </Button>
+      </div>
+      <GuideLinks>Find the full session plan for each storybook, including its hands-on activities.</GuideLinks>
     </div>
   );
 }

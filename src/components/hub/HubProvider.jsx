@@ -19,7 +19,7 @@ import {
 const HubContext = createContext(null);
 export const useHub = () => useContext(HubContext);
 
-const FILES = ['modules', 'sounds', 'words', 'audio', 'guidance', 'videos', 'activities', 'questions', 'scenarios', 'coach'];
+const FILES = ['modules', 'sounds', 'words', 'audio', 'guidance', 'videos', 'activities', 'questions', 'scenarios', 'coach', 'play'];
 
 const byId = (list) => Object.fromEntries(list.map((item) => [item.id, item]));
 
@@ -107,6 +107,7 @@ async function loadContent() {
     questions,
     practice: { ...files.scenarios, scenarios: files.scenarios.scenarios.map((s) => linkScenario(s, questions)) },
     coach: files.coach,
+    play: files.play,
   };
 }
 

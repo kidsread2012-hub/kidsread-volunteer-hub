@@ -16,6 +16,8 @@ const { questions } = read('questions');
 const { segments, scenarios } = read('scenarios');
 const { topics, assessment, safeguarding, answers } = read('coach');
 
+const { guides, types, activities: playActivities } = read('play');
+
 const problems = [];
 const check = (ok, message) => ok || problems.push(message);
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
@@ -53,6 +55,7 @@ for (const [list, where] of [
   [videos, 'videos.json'],
   [scenarios, 'scenarios.json'],
   [answers, 'coach.json'],
+  [playActivities, 'play.json'],
 ]) unique(list, where);
 
 const SCREENS = ['intro', 'objectives', 'lesson', 'visual', 'video', 'slides', 'practice', 'check', 'summary'];
@@ -172,7 +175,15 @@ for (const s of scenarios) {
   }
 }
 
-const PAGES = ['/resources', '/assessment', '/sounds', '/videos', '/scenarios', '/learning'];
+for (const a of playActivities) {
+  const at = `play activity ${a.id}`;
+  check(byId(guides).has(a.guide), `${at}: unknown guide "${a.guide}"`);
+  check(byId(types).has(a.type), `${at}: unknown type "${a.type}"`);
+  check(a.title && a.book && a.text && a.page, `${at}: the title, book, text or page is missing`);
+  if (a.video) check(a.video.label && a.video.url?.startsWith('https://'), `${at}: the video needs a label and an https address`);
+}
+
+const PAGES = ['/resources', '/play', '/assessment', '/sounds', '/videos', '/scenarios', '/learning'];
 for (const a of answers) {
   const at = `coach answer ${a.id}`;
   link('topic', a.topic, at);

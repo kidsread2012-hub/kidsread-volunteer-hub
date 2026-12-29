@@ -40,6 +40,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | `audio.json`      | Every recording. `url: null` means it is still to come |
 | `videos.json`     | Video details. `source: null` shows a labelled placeholder |
 | `scenarios.json`  | Scenario questions and step-by-step rehearsals |
+| `play.json`       | Play activities, and links to the Volunteer Resource Guidebooks |
 | `coach.json`      | The Coach's topics, answers, synonyms and safeguarding rules |
 
 The files point to each other by `id`, so each word, recording and tip is
@@ -53,8 +54,12 @@ written once.
   Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
 - **Getting Started, Read, Play and Power Up** are listed in `components`.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
-  and each module belongs to a track. Play has a `placeholder` message until its
-  content is added: give it a track and modules, then remove the message.
+  and each module belongs to a track. Play has no modules. It shows the
+  collection in `play.json` instead.
+- **Play Activities:** each one names its `guide`, printed `page`, storybook and
+  `type`. When a new guidebook comes out, change its `url` in `guides` and check
+  the page numbers. Leave out song words that belong to someone else, and link to
+  the guide or video.
 - **Screens** can be `intro`, `objectives`, `lesson`, `visual`, `video`,
   `slides`, `practice`, `check` or `summary`. `body` is Markdown.
 - **Slides:** put pictures in `public/slides/` and set each slide's `image` and
