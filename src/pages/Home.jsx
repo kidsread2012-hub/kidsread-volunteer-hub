@@ -15,25 +15,6 @@ const SECTIONS = [
   { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
 ];
 
-function OpenBook() {
-  return (
-    <svg viewBox="0 0 260 180" className="w-full max-w-xs mx-auto" aria-hidden="true">
-      <ellipse cx="130" cy="164" rx="108" ry="9" fill="#0f5f63" opacity=".12" />
-      <path d="M130 64c-26-17-62-20-98-13v96c36-7 72-4 98 13z" fill="#fff" stroke="#10696e" strokeWidth="4" strokeLinejoin="round" />
-      <path d="M130 64c26-17 62-20 98-13v96c-36-7-72-4-98 13z" fill="#fff" stroke="#10696e" strokeWidth="4" strokeLinejoin="round" />
-      <g stroke="#9cc9c6" strokeWidth="5" strokeLinecap="round">
-        <path d="M50 78c20-2 42 0 62 8M50 98c20-2 42 0 62 8M50 118c20-2 34 0 46 4" fill="none" />
-        <path d="M210 78c-20-2-42 0-62 8M210 98c-20-2-42 0-62 8M210 118c-20-2-34 0-46 4" fill="none" />
-      </g>
-      <g fontFamily="Andika, sans-serif" fontWeight="700" fontSize="24" textAnchor="middle" fill="#173240">
-        <rect x="62" y="8" width="40" height="40" rx="10" fill="#f7d774" /><text x="82" y="36">s</text>
-        <rect x="110" y="0" width="40" height="40" rx="10" fill="#a9d8f0" /><text x="130" y="28">a</text>
-        <rect x="158" y="8" width="40" height="40" rx="10" fill="#b4e0bd" /><text x="178" y="36">t</text>
-      </g>
-    </svg>
-  );
-}
-
 export default function Home() {
   const { course, components } = useHub();
   // Read, Play and Power Up have a focus. The section before them does not.
@@ -52,25 +33,20 @@ export default function Home() {
 
   return (
     <div className={PAGE}>
-      <section className="grid md:grid-cols-[1.5fr_1fr] gap-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-6 md:p-10">
+      <section className="grid lg:grid-cols-[1.5fr_1fr] gap-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-6 md:p-10">
         <div>
           <h1 className="text-3xl md:text-4xl font-bold text-balance">{course.welcome}</h1>
           {course.introduction.map((text) => (
             <p key={text} className="mt-4">{text}</p>
           ))}
         </div>
-        <div className="order-first md:order-none space-y-8">
-          <img
-            src={kidsreadLogo}
-            alt="kidsREAD, an NLB initiative"
-            width={672}
-            height={852}
-            className="w-40 md:w-56 h-auto mx-auto"
-          />
-          <div className="hidden md:block">
-            <OpenBook />
-          </div>
-        </div>
+        <img
+          src={kidsreadLogo}
+          alt="kidsREAD, an NLB initiative"
+          width={672}
+          height={852}
+          className="order-first lg:order-none w-40 lg:w-72 h-auto mx-auto"
+        />
       </section>
 
       <div className="mt-6">
