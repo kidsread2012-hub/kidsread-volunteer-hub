@@ -907,7 +907,7 @@
           "id": "objectives",
           "type": "objectives",
           "title": "What you will learn",
-          "body": "Tuning In is the short, playful time before the story. You might sing, act, play a game or talk together. It looks like fun, and it is. It also has a job to do: it gets children ready for the story they are about to hear.",
+          "body": "Tuning In gets children ready for the story. A quick song, game or question is all it takes to get them curious and joining in.",
           "items": [
             "Explain why Tuning In matters.",
             "Choose a way to play that suits your story and your children.",
@@ -945,7 +945,7 @@
           "id": "lead-it-in-five-steps",
           "type": "lesson",
           "title": "Lead it in five steps",
-          "body": "The five steps from the training slides work well for Tuning In. In most clubs you have about 5 minutes. The warm-up in Session 1 for 2027 pilot clubs is 10 minutes.\n\n### 1. Prepare\n\nRead the storybook first, so that you know what you are leading up to. Try the song or game yourself and have any pictures or objects ready.\n\n### 2. Explain\n\nGreet the children, then give one short instruction at a time and show what to do.\n\n> “I’m going to act like an animal. Watch first, then guess.”\n\n### 3. Engage\n\nJoin in yourself. Your energy tells children that it is safe to be playful. Ask questions and welcome every idea.\n\n> “A cat? Good guess! What made you think of a cat?”\n\n### 4. Check\n\nLook around the group. Is everyone able to join in? Repeat, slow down or offer an easier part if someone needs it.\n\n### 5. Reinforce\n\nBring the play back to the story. This is the step that is easiest to forget, and the next screen shows you how.\n\n**Not leading today?** Sit among the children, join in with the actions and help anyone who is unsure."
+          "body": "The five steps from the training slides work well for Tuning In. In most clubs you have about 5 minutes. The warm-up in Session 1 for 2027 pilot clubs is 10 minutes.\n\n### 1. Prepare\n\nRead the storybook first, so that you know what you are leading up to. Try the song or game yourself and have any pictures or objects ready.\n\n### 2. Explain\n\nGreet the children, then give one short instruction at a time and show what to do.\n\n> “I’m going to act like an animal. Watch first, then guess.”\n\n### 3. Engage\n\nJoin in yourself. Children are more likely to take part when you do. Ask questions and welcome every idea.\n\n> “A cat? Good guess! What made you think of a cat?”\n\n### 4. Check\n\nLook around the group. Is everyone able to join in? Repeat, slow down or offer an easier part if someone needs it.\n\n### 5. Reinforce\n\nBring the play back to the story. This is the step that is easiest to forget, and the next screen shows you how.\n\n**Not leading today?** Sit among the children, join in with the actions and help anyone who is unsure."
         },
         {
           "id": "link-the-play-to-the-story",
@@ -975,7 +975,7 @@
           "id": "when-it-does-not-go-to-plan",
           "type": "practice",
           "title": "When it does not go to plan",
-          "body": "Playful starts can be unpredictable, and that is fine. Decide what you would do in each situation.",
+          "body": "Tuning In will not always go as planned, and that is fine. Decide what you would do in each situation.",
           "activityIds": [
             "play-situations"
           ]
@@ -1010,7 +1010,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "- **Tuning In has a purpose.** It welcomes children, catches their attention and gets them thinking about the story.\n- **Join in.** Children play when you play.\n- **Always link back.** One or two sentences turn a game into the start of a story.\n\nNext, choose from the [Tuning In Activities](/play)."
+          "body": "- **Tuning In has a purpose.** It welcomes children, catches their attention and gets them thinking about the story.\n- **Join in.** Children are more likely to take part when you do.\n- **Always link back.** One or two sentences turn a game into the start of a story.\n\nNext, choose from the [Tuning In Activities](/play)."
         }
       ]
     },
