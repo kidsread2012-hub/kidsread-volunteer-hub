@@ -60,13 +60,12 @@ export default function Home() {
           ))}
         </div>
         <div className="order-first md:order-none space-y-8">
-          {/* The logo keeps a white background in the dark theme, as its small print is dark. */}
           <img
             src={kidsreadLogo}
             alt="kidsREAD, an NLB initiative"
-            width={255}
-            height={320}
-            className="w-32 md:w-44 h-auto mx-auto rounded-2xl dark:bg-white dark:p-3"
+            width={672}
+            height={852}
+            className="w-40 md:w-56 h-auto mx-auto"
           />
           <div className="hidden md:block">
             <OpenBook />
