@@ -12,7 +12,7 @@ const NAV_ITEMS = [
 ];
 
 const TOOL_ITEMS = [
-  { to: '/play', label: 'Play Activities', icon: Shapes },
+  { to: '/play', label: 'Tuning In Activities', icon: Shapes },
   { to: '/scenarios', label: 'Scenario Practice', icon: MessagesSquare },
   { to: '/resources', label: 'Resources', icon: Library },
   { to: '/coach', label: 'Coach', icon: MessageCircle },

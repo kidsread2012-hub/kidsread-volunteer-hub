@@ -40,7 +40,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | `audio.json`      | Every recording. `url: null` means it is still to come |
 | `videos.json`     | Video details. `source: null` shows a labelled placeholder |
 | `scenarios.json`  | Scenario questions and step-by-step rehearsals |
-| `play.json`       | Play activities, and links to the Volunteer Resource Guidebooks |
+| `play.json`       | Tuning In activities, and links to the Volunteer Resource Guidebooks |
 | `coach.json`      | The Coach's topics, answers, synonyms and safeguarding rules |
 
 The files point to each other by `id`, so each word, recording and tip is
@@ -56,9 +56,12 @@ written once.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
   and each module belongs to a track. Play has no modules. It shows the
   collection in `play.json` instead.
-- **Play Activities:** each one names its `guide`, printed `page`, storybook and
-  `type`. When a new guidebook comes out, change its `url` in `guides` and check
-  the page numbers. Leave out song words that belong to someone else, and link to
+- **Tuning In activities (`play.json`):** they are written to suit any storybook.
+  Each one has a `type`, and the `guide` and printed `page` it came from. `book` is
+  its storybook on the 2027 book list. When that list ends, set `bookList.show` to
+  `false`: the titles go, along with the activities marked `oneBook`. A reworded
+  activity has `"status": "draft"`, and `original` keeps the guidebook's version.
+  When a new guidebook comes out, change its `url` and check the page numbers. Leave out song words that belong to someone else, and link to
   the guide or video.
 - **Screens** can be `intro`, `objectives`, `lesson`, `visual`, `video`,
   `slides`, `practice`, `check` or `summary`. `body` is Markdown.

@@ -208,7 +208,7 @@ if (problems.length) {
   process.exit(1);
 }
 const waiting = recordings.filter((r) => !r.url).length;
-const drafts = [...scenarios, ...answers].filter((x) => x.status === 'draft').length;
+const drafts = [...scenarios, ...answers, ...playActivities].filter((x) => x.status === 'draft').length;
 console.log('Learning Hub content: no problems found.');
 console.log(`Still to come: ${waiting} of ${recordings.length} recordings, ${videos.filter((v) => !v.source).length} of ${videos.length} videos.`);
-console.log(`Drafts to review: ${drafts} scenarios and Coach answers.`);
+console.log(`Drafts to review: ${drafts} scenarios, Coach answers and Tuning In activities.`);
