@@ -20,7 +20,7 @@ export default function Home() {
   // Read, Play and Power Up have a focus. The section before them does not.
   const assessments = getAssessments().length;
   const tools = [
-    { to: '/play', icon: Shapes, title: 'Play Activities', text: 'Songs, games and conversation starters to use before the story.' },
+    { to: '/play', icon: Shapes, title: 'Play Activities', text: 'Play your way into the story! Sing, act, play games and get the children talking before you start reading.' },
     { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
     { to: '/resources', icon: Library, title: 'Resources', text: 'Guides, links and activity materials.' },
     { to: '/coach', icon: MessageCircle, title: 'Coach', text: 'Ask questions about reading and kidsREAD sessions.' },

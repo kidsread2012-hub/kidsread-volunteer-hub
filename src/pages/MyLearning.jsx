@@ -43,8 +43,8 @@ function PlayCollection() {
       <div className={`${CARD} p-5 md:p-6`}>
         <h3 className="text-lg font-semibold">Play Activities</h3>
         <p className="mt-1">
-          Choose from {play.activities.length} songs, games and conversation starters to play with the children before the
-          story.
+          Play your way into the story! Sing, act, play games and get the children talking before you start reading. There
+          are {play.activities.length} activities to choose from.
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {play.types.map((t) => (

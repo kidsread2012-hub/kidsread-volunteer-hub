@@ -50,8 +50,8 @@ export default function PlayActivities() {
         <ComponentBadge component={components.find((c) => c.id === 'play')} />
       </div>
       <PageHeader title="Play Activities">
-        Songs, games and conversation starters to play with the children before the story. They are the Tuning In activities
-        from the Volunteer Resource Guidebooks, and each one goes with a storybook.
+        Play your way into the story! Sing, act, play games and get the children talking before you start reading. These are
+        the Tuning In activities from the Volunteer Resource Guidebooks, and each one goes with a storybook.
       </PageHeader>
 
       <div role="search" className="grid sm:grid-cols-3 gap-4">
