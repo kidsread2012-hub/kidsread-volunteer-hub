@@ -9,7 +9,7 @@
     {
       "id": "play",
       "title": "Play",
-      "description": "Guiding children through hands-on activities.",
+      "description": "Playing into the story and guiding children through hands-on activities.",
       "component": "play"
     },
     {
@@ -1030,6 +1030,59 @@
           ]
         }
       ],
+      "status": "draft"
+    },
+    {
+      "id": "playing-into-the-story",
+      "segment": "play",
+      "title": "Playing Into the Story",
+      "questions": [
+        {
+          "questionId": "play-situation-watching"
+        },
+        {
+          "questionId": "play-situation-too-lively"
+        },
+        {
+          "questionId": "play-situation-silence"
+        }
+      ],
+      "rehearsal": {
+        "goal": "Lead a Tuning In and link it to the story.",
+        "setting": "Eight children aged 4 to 6 have just arrived. Today’s story is “A Fish Out of Water”, about a boy and his pet fish. You have chosen the game Guess the pet.",
+        "steps": [
+          {
+            "task": "Greet the children and start the game. What do you say and do?",
+            "example": "“Hello, everyone! I’m so happy to see you. I’m going to act like an animal. Watch first, then guess.” I curl up, stretch and lick my paw.",
+            "children": "Most children shout “Cat!” One child stays near the door and watches.",
+            "lookFor": [
+              "A warm greeting",
+              "One short instruction that you also show",
+              "Joining in with the play yourself"
+            ]
+          },
+          {
+            "task": "A child calls out “Dinosaur!” when you act like a fish, and everyone laughs. How do you respond?",
+            "example": "“Ooh, a dinosaur pet! That would need a very big house. Watch my mouth and my fins. What else could I be?”",
+            "children": "The child grins and guesses again. The group looks more closely, and someone calls out “Fish!”",
+            "lookFor": [
+              "Welcoming the idea, so that children keep trying",
+              "A clue that helps them get closer",
+              "Keeping the game moving"
+            ]
+          },
+          {
+            "task": "The children are enjoying the game, and it is time for the story. Link the play to the book.",
+            "example": "I sit down, slow my voice and hold up the cover. “We found a cat, a dog and a fish. This boy has a pet fish too. Look at the cover. What do you think might happen?”",
+            "children": "Children lean in to see the cover, and a few make guesses. They are ready for the first page.",
+            "lookFor": [
+              "Bringing the energy down with your voice and body",
+              "Saying what the game and the story have in common",
+              "A question that the story will answer"
+            ]
+          }
+        ]
+      },
       "status": "draft"
     },
     {

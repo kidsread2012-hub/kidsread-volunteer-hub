@@ -2514,6 +2514,125 @@
           "correct": false
         }
       ]
+    },
+    "play-situation-watching": {
+      "type": "scenario",
+      "situation": "Everyone is singing with actions except one child, who stands at the side and watches.",
+      "question": "What would you do?",
+      "explanation": "Watching is a way of taking part. A small, easy role lets the child join in when they are ready, without everyone looking at them.",
+      "options": [
+        {
+          "text": "Smile, keep a space open and let the child watch first. Offer a small way to join in, such as holding the picture.",
+          "correct": true
+        },
+        {
+          "text": "Stop the song and ask the child to sing with everyone else.",
+          "correct": false
+        },
+        {
+          "text": "Carry on and leave the child at the side for the rest of the session.",
+          "correct": false
+        }
+      ]
+    },
+    "play-situation-too-lively": {
+      "type": "scenario",
+      "situation": "The children love the animal game. They are now jumping around and shouting over you.",
+      "question": "What would you do?",
+      "explanation": "A calmer version of the same game brings the energy down and keeps the fun. It also leads naturally into listening.",
+      "options": [
+        {
+          "text": "Use the signal you agreed, then move to something quieter, such as acting like a sleeping animal, before you show the book.",
+          "correct": true
+        },
+        {
+          "text": "Raise your voice and tell the children that there will be no more games.",
+          "correct": false
+        },
+        {
+          "text": "Start reading over the noise and wait for them to notice.",
+          "correct": false
+        }
+      ]
+    },
+    "play-situation-silence": {
+      "type": "scenario",
+      "situation": "You ask, “What kinds of soup have you tasted?” Nobody answers.",
+      "question": "What would you do?",
+      "explanation": "Your example shows children what kind of answer you are looking for. A choice is easier to answer than an open question.",
+      "options": [
+        {
+          "text": "Share your own answer first, then offer a choice: “I love fish soup. Do you like soup with noodles or without?”",
+          "correct": true
+        },
+        {
+          "text": "Move on to the book, because the children are not interested.",
+          "correct": false
+        },
+        {
+          "text": "Point to one child and wait until they answer.",
+          "correct": false
+        }
+      ]
+    },
+    "play-1-check-1": {
+      "type": "multiple-choice",
+      "question": "What is the main reason for Tuning In?",
+      "explanation": "Tuning In catches children’s attention and gets them thinking about the topic of the book before the story starts.",
+      "options": [
+        {
+          "text": "To get children’s attention and get them thinking about the topic of the story",
+          "correct": true
+        },
+        {
+          "text": "To fill the time until everyone has arrived",
+          "correct": false
+        },
+        {
+          "text": "To tire children out, so that they sit quietly",
+          "correct": false
+        }
+      ]
+    },
+    "play-1-check-2": {
+      "type": "scenario",
+      "situation": "You have just finished a fun moustache guessing game. The story is The Boy Who Wanted to Grow a Moustache.",
+      "question": "What would you do?",
+      "explanation": "The question links the game to the story and gives children something to find out as they listen.",
+      "options": [
+        {
+          "text": "Show the cover and ask, “We saw so many moustaches! Why do you think this boy wants one?”",
+          "correct": true
+        },
+        {
+          "text": "Say, “Game over. Now sit down and listen.”",
+          "correct": false
+        },
+        {
+          "text": "Play the game twice more, because the children enjoyed it.",
+          "correct": false
+        }
+      ]
+    },
+    "play-1-check-3": {
+      "type": "scenario",
+      "situation": "You have 5 minutes, a small room and a group that is already very excited.",
+      "question": "What would you choose?",
+      "explanation": "Suit the activity to the children, the space and the time. A song that ends softly lets everyone join in, then settles them for the story.",
+      "options": [
+        {
+          "text": "A song with small actions that ends softly, on a topic from the story",
+          "correct": true
+        },
+        {
+          "text": "A running game, because children like to move",
+          "correct": false
+        },
+        {
+          "text": "No Tuning In, because the children are already awake",
+          "correct": false
+        }
+      ]
     }
   }
 }

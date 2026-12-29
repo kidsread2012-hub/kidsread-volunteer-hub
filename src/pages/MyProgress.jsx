@@ -25,7 +25,6 @@ export default function MyProgress() {
 
 function ComponentModules({ component, modules, progress }) {
   const list = modules.filter((m) => m.component.id === component.id);
-  // Play has activities to use, but no modules to complete.
   if (!list.length && !component.placeholder) return null;
   return (
     <section className="mt-10">

@@ -62,6 +62,12 @@
       "description": "How to prepare, tell a story and keep children involved."
     },
     {
+      "id": "play",
+      "component": "play",
+      "title": "Playing into the story",
+      "description": "Why Tuning In matters, and how to lead it well."
+    },
+    {
       "id": "foundational",
       "title": "Foundational learning",
       "description": "For every volunteer. These modules cover the Junior curriculum.",
@@ -884,6 +890,127 @@
           "type": "summary",
           "title": "Module summary",
           "body": "- **Practise multiple times** to get comfortable with the story and characters\n- **Use your recordings** to refine your storytelling techniques\n- Your **enthusiasm and expressiveness** are key to captivating your audience\n\nBy following these steps and mastering the art of storytelling with C.A.P., you will ensure your first storytelling session as a kidsREAD volunteer is a success. Enjoy the journey and the joy of bringing stories to life for children!"
+        }
+      ]
+    },
+    {
+      "id": "play-1",
+      "number": 1,
+      "title": "Playing Into the Story",
+      "description": "Learn why Tuning In matters, how to lead it step by step, and how to turn a game or song into the start of a story.",
+      "minutes": 15,
+      "track": "play",
+      "required": false,
+      "status": "draft",
+      "screens": [
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "What you will learn",
+          "body": "Tuning In is the short, playful time before the story. You might sing, act, play a game or talk together. It looks like fun, and it is. It also has a job to do: it gets children ready for the story they are about to hear.",
+          "items": [
+            "Explain why Tuning In matters.",
+            "Choose a way to play that suits your story and your children.",
+            "Lead a Tuning In activity in five steps.",
+            "Link the play to the story, so that children want to hear it."
+          ]
+        },
+        {
+          "id": "why-tuning-in-matters",
+          "type": "lesson",
+          "title": "Why Tuning In matters",
+          "body": "Children arrive with their minds on other things. One is excited, one is tired and one is still thinking about lunch. If you open the book straight away, you are asking them to stop, sit and listen all at once.\n\n**Tuning In gives them a way into the story.** Open each card to see what it does.",
+          "activityIds": [
+            "play-why"
+          ]
+        },
+        {
+          "id": "two-ways-to-begin",
+          "type": "lesson",
+          "title": "Two ways to begin",
+          "body": "The story is *Caps for Sale*, about a man who sells caps and some cheeky monkeys.\n\n### Straight to the book\n\n> “Sit down, please. Today’s story is *Caps for Sale*. Listen carefully.”\n\nSome children listen. Others are still chatting, and nobody knows yet why this story might be fun.\n\n### Playing into the story\n\nYou sing “Five little monkeys sitting on a tree” together, with the actions. Then you lower your voice and hold up the book.\n\n> “Those monkeys were cheeky! There are monkeys in this story too. What do you think they will do?”\n\nNow the children have moved, laughed and thought about monkeys. They have a question in their heads, and **the story will answer it**.\n\nThat is the difference between a game that fills time and a game that opens the story."
+        },
+        {
+          "id": "four-ways-to-play",
+          "type": "lesson",
+          "title": "Four ways to play into a story",
+          "body": "There are four kinds of Tuning In activity. Choose the one that suits your story, your children and their energy on the day.\n\n- **Songs and rhymes:** good for bringing everyone together. Children can join in with the actions, even if they do not know the words.\n- **Games and acting:** good for children who need to move. Keep the rules simple and agree a signal for “stop”.\n- **Look and explore:** good for building curiosity. Share a picture, an object or a view from the window, and ask what children notice.\n- **Talk together:** good for a calmer start. Ask about something children know from their own lives.\n\nWatch how other volunteers do it:",
+          "videoIds": [
+            "play-leading-a-song",
+            "play-leading-a-game",
+            "play-getting-children-talking"
+          ]
+        },
+        {
+          "id": "lead-it-in-five-steps",
+          "type": "lesson",
+          "title": "Lead it in five steps",
+          "body": "The five steps from the training slides work well for Tuning In. In most clubs you have about 5 minutes. The warm-up in Session 1 for 2027 pilot clubs is 10 minutes.\n\n### 1. Prepare\n\nRead the storybook first, so that you know what you are leading up to. Try the song or game yourself and have any pictures or objects ready.\n\n### 2. Explain\n\nGreet the children, then give one short instruction at a time and show what to do.\n\n> “I’m going to act like an animal. Watch first, then guess.”\n\n### 3. Engage\n\nJoin in yourself. Your energy tells children that it is safe to be playful. Ask questions and welcome every idea.\n\n> “A cat? Good guess! What made you think of a cat?”\n\n### 4. Check\n\nLook around the group. Is everyone able to join in? Repeat, slow down or offer an easier part if someone needs it.\n\n### 5. Reinforce\n\nBring the play back to the story. This is the step that is easiest to forget, and the next screen shows you how.\n\n**Not leading today?** Sit among the children, join in with the actions and help anyone who is unsure."
+        },
+        {
+          "id": "link-the-play-to-the-story",
+          "type": "lesson",
+          "title": "Link the play to the story",
+          "body": "End the activity while children are still enjoying it. Then use one or two sentences to carry that energy into the book.\n\n1. **Bring the energy down.** Slow your voice, sit down and show the cover.\n2. **Name the link.** Say what the game and the story have in common.\n3. **Leave a question open.** Give children something to find out.\n\n> “We guessed so many pets! The boy in this story has a pet too. Look at the cover. What do you think could go wrong?”",
+          "videoIds": [
+            "play-linking-to-the-story"
+          ],
+          "activityIds": [
+            "play-link-match"
+          ]
+        },
+        {
+          "id": "what-good-looks-like",
+          "type": "lesson",
+          "title": "What good looks like",
+          "body": "Watch a whole Tuning In, from the greeting to the first page of the story. As you watch, look for the moment when the play turns into the story.",
+          "videoIds": [
+            "play-tuning-in-start-to-finish"
+          ],
+          "activityIds": [
+            "play-good-tuning-in"
+          ]
+        },
+        {
+          "id": "when-it-does-not-go-to-plan",
+          "type": "practice",
+          "title": "When it does not go to plan",
+          "body": "Playful starts can be unpredictable, and that is fine. Decide what you would do in each situation.",
+          "activityIds": [
+            "play-situations"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse a Tuning In",
+          "body": "Put the steps together with a short rehearsal. Decide what you would say and do, then compare your approach.",
+          "rehearsalId": "playing-into-the-story"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "play-1-check-1",
+            "play-1-check-2",
+            "play-1-check-3"
+          ]
+        },
+        {
+          "id": "choose-your-activity",
+          "type": "practice",
+          "title": "Choose your activity",
+          "body": "Now choose a Tuning In activity for your next session. Open the [Tuning In Activities](/play) and pick one, then use this list to get ready.",
+          "activityIds": [
+            "play-ready-checklist"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "- **Tuning In has a purpose.** It welcomes children, catches their attention and gets them thinking about the story.\n- **Join in.** Children play when you play.\n- **Always link back.** One or two sentences turn a game into the start of a story.\n\nNext, choose from the [Tuning In Activities](/play)."
         }
       ]
     },

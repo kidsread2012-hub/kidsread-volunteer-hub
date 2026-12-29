@@ -106,6 +106,86 @@
       "keyPoints": []
     },
     {
+      "id": "play-leading-a-song",
+      "moduleId": "play-1",
+      "title": "Good example: leading a song or rhyme",
+      "description": "See how a volunteer teaches a short song and gets everyone to join in.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Showing the actions first",
+        "Singing a line at a time",
+        "Making it easy for shy children to join in"
+      ]
+    },
+    {
+      "id": "play-leading-a-game",
+      "moduleId": "play-1",
+      "title": "Good example: leading a game",
+      "description": "See how a volunteer explains a simple game and keeps it playful and safe.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Short instructions, shown as well as said",
+        "A clear signal for “stop”",
+        "Praise for trying, not only for the right answer"
+      ]
+    },
+    {
+      "id": "play-getting-children-talking",
+      "moduleId": "play-1",
+      "title": "Good example: getting children talking",
+      "description": "See how a volunteer uses a picture, an object or a question to start a conversation.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Questions about children’s own lives",
+        "Time to think before answering",
+        "Building on what a child says"
+      ]
+    },
+    {
+      "id": "play-linking-to-the-story",
+      "moduleId": "play-1",
+      "title": "Good example: linking the play to the story",
+      "description": "See the moment when the game ends and the story begins.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "A slower, quieter voice",
+        "What the game and the story have in common",
+        "A question that the story will answer"
+      ]
+    },
+    {
+      "id": "play-tuning-in-start-to-finish",
+      "moduleId": "play-1",
+      "title": "Good example: Tuning In from start to finish",
+      "description": "Watch a whole Tuning In with a group, from the greeting to the first page.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "How the volunteer welcomes the children",
+        "How every child can take part",
+        "How the play leads into the story"
+      ]
+    },
+    {
       "id": "pronounce-accurately",
       "moduleId": "module-2",
       "title": "How to Pronounce Letter Sounds Accurately",

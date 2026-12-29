@@ -48,14 +48,11 @@ function PlayCollection() {
   const { play } = useHub();
   const bank = play.activities.filter((a) => !a.oneBook);
   return (
-    <div className="space-y-4">
+    <div className="mt-8 space-y-4">
       <div className={`${CARD} p-5 md:p-6`}>
-        <h3 className="text-lg font-semibold">Tuning In Activities</h3>
+        <h3 className="text-lg font-semibold">Ready to try it? Choose a Tuning In activity</h3>
         <p className="mt-1">
-          Play your way into the story! Sing, act, play games and get the children talking before you start reading.
-        </p>
-        <p className="mt-2">
-          This is a collection of {bank.length} activities that work with any storybook. Pick one to use as your Tuning In.
+          Put your training into practice. These {bank.length} activities work with any storybook, so pick one to use as your Tuning In.
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {play.types.map((t) => (

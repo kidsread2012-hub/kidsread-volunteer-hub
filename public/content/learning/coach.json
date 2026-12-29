@@ -2214,6 +2214,10 @@
       "answer": "Play lets children explore the theme of a story through hands-on activities.\n\nTo keep it meaningful, connect the activity to the characters, events or ideas in the book, and talk about them while the children work.\n\n**You can say:**“Why do you think the bear needed a new house? What will yours have?”",
       "links": [
         {
+          "to": "/learning/play-1",
+          "label": "Play Module 1: Playing Into the Story"
+        },
+        {
           "to": "/play",
           "label": "Tuning In Activities"
         }
@@ -2224,6 +2228,54 @@
         "PLY010",
         "ACT009"
       ],
+      "status": "draft"
+    },
+    {
+      "id": "why-tuning-in",
+      "topic": "play",
+      "question": "Why does Tuning In matter?",
+      "alsoAsked": [
+        "what is tuning in",
+        "why play before the story",
+        "can I skip tuning in",
+        "purpose of the warm up"
+      ],
+      "answer": "Tuning In gets children’s attention and gets them thinking about the topic of the book before the story starts. It also helps them to settle and feel welcome.\n\nIt can be a poem, song, game or conversation. Always finish by linking it to the story.\n\n**You can say:** “Those monkeys were cheeky! There are monkeys in this story too. What do you think they will do?”",
+      "links": [
+        {
+          "to": "/learning/play-1/why-tuning-in-matters",
+          "label": "Learn why Tuning In matters"
+        },
+        {
+          "to": "/play",
+          "label": "Choose a Tuning In activity"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "lead-tuning-in",
+      "topic": "play",
+      "question": "How do I lead a Tuning In activity?",
+      "alsoAsked": [
+        "how do I link a game to the story",
+        "how do I run the warm up",
+        "steps for tuning in",
+        "how to do tuning in"
+      ],
+      "answer": "1. **Prepare:** read the storybook and try the activity yourself.\n2. **Explain:** give one short instruction at a time and show what to do.\n3. **Engage:** join in, ask questions and welcome ideas.\n4. **Check:** look around and help anyone who needs it.\n5. **Reinforce:** bring the energy down, show the cover and say what the activity and the story have in common.\n\nTuning In takes about 5 minutes.",
+      "links": [
+        {
+          "to": "/learning/play-1/lead-it-in-five-steps",
+          "label": "Lead it in five steps"
+        },
+        {
+          "to": "/scenarios#playing-into-the-story",
+          "label": "Practise: Playing Into the Story"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
       "status": "draft"
     },
     {

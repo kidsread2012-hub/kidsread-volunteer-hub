@@ -2315,6 +2315,81 @@
         "read-5-disruptive-behaviour",
         "read-5-engaging-a-quiet-group"
       ]
+    },
+    "play-why": {
+      "type": "flip-cards",
+      "title": "What Tuning In does",
+      "cards": [
+        {
+          "title": "It welcomes",
+          "text": "A familiar song or a simple game helps children to settle, feel comfortable and be part of the group."
+        },
+        {
+          "title": "It catches attention",
+          "text": "Children stop what they were doing and look at you, because something fun is happening."
+        },
+        {
+          "title": "It wakes up what they know",
+          "text": "When children talk about their own pets, meals or bedtimes, they have something to connect to the story."
+        },
+        {
+          "title": "It makes them curious",
+          "text": "Children start to wonder what the story is about, so they listen to find out."
+        }
+      ]
+    },
+    "play-link-match": {
+      "type": "match",
+      "title": "Find the link",
+      "instruction": "You say these words to lead into the story. Which activity did you just finish?",
+      "pairs": [
+        {
+          "left": "“This boy’s pet fish has a surprise for him. What could it be?”",
+          "right": "Guess the pet"
+        },
+        {
+          "left": "“You named so many ingredients. Can anyone make soup from a stone?”",
+          "right": "Soups we have tasted"
+        },
+        {
+          "left": "“You saw big clouds. This story is about a very little one.”",
+          "right": "Look at the clouds"
+        }
+      ]
+    },
+    "play-good-tuning-in": {
+      "type": "checklist",
+      "title": "Look for these signs",
+      "instruction": "Tick what you notice in the video. You can also use this list when you watch another volunteer. Your ticks are not saved.",
+      "items": [
+        "The volunteer greets the children and joins in with the play.",
+        "Instructions are short, and the volunteer shows what to do.",
+        "Every child has a way to join in, even by watching first.",
+        "Children’s ideas are welcomed, including unexpected ones.",
+        "The play ends with a clear link to the story.",
+        "It is short enough to leave children wanting more."
+      ]
+    },
+    "play-ready-checklist": {
+      "type": "checklist",
+      "title": "Am I ready to tune in?",
+      "instruction": "Use this list before each session. Your ticks are not saved.",
+      "items": [
+        "I have read the storybook and know what I am leading up to.",
+        "I have chosen an activity that suits the story, the children and the space.",
+        "I have tried it myself and have the materials ready.",
+        "I know the sentence I will use to link the play to the story.",
+        "The other volunteers know how they can join in."
+      ]
+    },
+    "play-situations": {
+      "type": "questions",
+      "title": "What would you do?",
+      "questionIds": [
+        "play-situation-watching",
+        "play-situation-too-lively",
+        "play-situation-silence"
+      ]
     }
   }
 }

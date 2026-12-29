@@ -8,6 +8,7 @@ import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
+import DraftNote from '@/components/hub/DraftNote';
 import Markdown from '@/components/hub/Markdown';
 import Rehearsal from '@/components/hub/Rehearsal';
 import SlideDeck from '@/components/hub/SlideDeck';
@@ -270,6 +271,9 @@ function Player({ module, screen }) {
           {module.heading}
         </h1>
         <ProgressBar value={module.screens.filter((s) => done.includes(s.id)).length} max={module.screens.length} label="Screens completed" />
+        <div className="mt-4 empty:hidden">
+          <DraftNote items={[module]}>This module is a draft, waiting for review by the kidsREAD team</DraftNote>
+        </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
         <nav aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>

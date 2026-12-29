@@ -1,7 +1,7 @@
 # kidsREAD Volunteer Learning Hub
 
 A self-paced training site for NLB kidsREAD reading volunteers: learning
-modules for Read (storytelling) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with
+modules for Read (storytelling), Play (Tuning In) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with
 prepared answers, and a child reading assessment tool.
 
 React + Tailwind + Vite. There is no login, no database server and no outside
@@ -56,8 +56,9 @@ written once.
   Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
 - **Getting Started, Read, Play and Power Up** are listed in `components`.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
-  and each module belongs to a track. Play has no modules. It shows the
-  collection in `play.json` instead.
+  and each module belongs to a track. Play also shows the
+  collection in `play.json` after its module. A module with `"status": "draft"`
+  is labelled as one.
 - **Tuning In activities (`play.json`):** they are written to suit any storybook.
   Each one has a `type`, and the `guide` and printed `page` it came from. `book` is
   its storybook on the 2027 book list. When that list ends, set `bookList.show` to
