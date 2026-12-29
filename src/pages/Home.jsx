@@ -5,6 +5,7 @@ import { getAssessments } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
 import { useHub } from '@/components/hub/HubProvider';
 import { ComponentIcon } from '@/components/hub/ComponentHeading';
+import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
@@ -58,7 +59,19 @@ export default function Home() {
             <p key={text} className="mt-4">{text}</p>
           ))}
         </div>
-        <OpenBook />
+        <div className="order-first md:order-none space-y-8">
+          {/* The logo keeps a white background in the dark theme, as its small print is dark. */}
+          <img
+            src={kidsreadLogo}
+            alt="kidsREAD, an NLB initiative"
+            width={255}
+            height={320}
+            className="w-32 md:w-44 h-auto mx-auto rounded-2xl dark:bg-white dark:p-3"
+          />
+          <div className="hidden md:block">
+            <OpenBook />
+          </div>
+        </div>
       </section>
 
       <div className="mt-6">
