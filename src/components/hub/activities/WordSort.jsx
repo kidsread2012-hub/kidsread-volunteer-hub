@@ -4,8 +4,12 @@ import { Check, RotateCcw, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Feedback } from '../common';
 import { shuffle } from './shuffle';
+import Rich from '@/components/hub/Rich';
+import { plainText } from '@/lib/rich';
 
 const BANK = 'bank';
+// Example words go in italics. Longer items, such as something a volunteer says, go in quotation marks.
+const quote = (item) => (/^[a-z]+$/i.test(item) ? `*${item}*` : `“${item}”`);
 
 /**
  * Sort words into categories. Drag with a mouse or finger, or select a word and
@@ -29,7 +33,7 @@ export default function WordSort({ activity, onSolved }) {
     setPlaces(next);
     setSelected(null);
     setChecked(false);
-    setMessage(`${word} moved to ${to === BANK ? 'the word list' : categories.find((c) => c.id === to).label}.`);
+    setMessage(`${plainText(word)} moved to ${to === BANK ? 'the word list' : plainText(categories.find((c) => c.id === to).label)}.`);
   };
 
   const check = () => {
@@ -76,7 +80,7 @@ export default function WordSort({ activity, onSolved }) {
                       selected === word ? 'border-primary ring-2 ring-primary/40' : 'border-border'
                     }`}
                   >
-                    {word}
+                    <Rich>{word}</Rich>
                     {showMark && (right ? <Check className="w-4 h-4" aria-hidden="true" /> : <X className="w-4 h-4" aria-hidden="true" />)}
                     {showMark && <span className="font-body text-xs">{right ? 'Correct' : 'Try again'}</span>}
                   </button>
@@ -98,22 +102,22 @@ export default function WordSort({ activity, onSolved }) {
         destination && move(draggableId, destination.droppableId, destination.index)
       }
     >
-      {instruction && <p>{instruction}</p>}
+      {instruction && <p><Rich>{instruction}</Rich></p>}
       <p className="text-sm text-muted-foreground mt-1 mb-4">Drag each word, or select a word and then choose where to place it.</p>
       <h4 className="font-semibold mb-2">Words to sort</h4>
       {zone(BANK, 'Words to sort')}
       <div className={`grid gap-4 mt-5 ${categories.length % 3 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
         {categories.map((c) => (
           <div key={c.id}>
-            <h4 className={`font-literacy font-bold mb-2 ${c.label.length > 4 ? 'text-lg' : 'text-2xl'}`}>{c.label}</h4>
-            {zone(c.id, `Words with ${c.label}`)}
+            <h4 className={`font-literacy font-bold mb-2 ${plainText(c.label).length > 4 ? 'text-lg' : 'text-2xl'}`}><Rich>{c.label}</Rich></h4>
+            {zone(c.id, `Words with ${plainText(c.label)}`)}
             <button
               type="button"
               disabled={!selected}
               onClick={() => move(selected, c.id)}
               className="mt-2 w-full min-h-11 rounded-lg border border-input text-sm font-medium enabled:hover:bg-accent disabled:text-muted-foreground"
             >
-              {selected ? `Place “${selected}” in ${c.label}` : 'Select a word first'}
+              <Rich>{selected ? `Place ${quote(selected)} in ${c.label}` : 'Select a word first'}</Rich>
             </button>
           </div>
         ))}
@@ -129,7 +133,7 @@ export default function WordSort({ activity, onSolved }) {
         {solved && <Feedback correct title="Every word is in the right place" />}
         {checked && wrong.length > 0 && (
           <Feedback title="Nearly there">
-            <p>Look again at: {wrong.join(', ')}. Move each one, then check again.</p>
+            <p>Look again at: <em>{plainText(wrong.join(', '))}</em>. Move each one, then check again.</p>
           </Feedback>
         )}
       </div>

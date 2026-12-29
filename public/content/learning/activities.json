@@ -346,7 +346,7 @@
         },
         {
           "title": "Confuses visually similar letters",
-          "text": "Place the two letters side by side, such as b and d. Compare their shapes and say each sound."
+          "text": "Place the two letters side by side, such as *b* and *d*. Compare their shapes and say each sound."
         },
         {
           "title": "Forgets previously introduced sounds",
@@ -515,7 +515,7 @@
         },
         {
           "title": "Forgets the first sound before the last",
-          "text": "Blend the first two sounds, then add the last one: “ca… cat”."
+          "text": "Blend the first two sounds, then add the last one: “ca… *cat*”."
         },
         {
           "title": "Adds unnecessary sounds",
@@ -1172,7 +1172,7 @@
         },
         {
           "title": "Confuses similar letter combinations",
-          "text": "Place two words side by side, such as chip and ship. Compare the letters, say each sound and read both words."
+          "text": "Place two words side by side, such as *chip* and *ship*. Compare the letters, say each sound and read both words."
         }
       ]
     },
@@ -1261,27 +1261,27 @@
         {
           "wordId": "word-boat",
           "pattern": "oa",
-          "note": "oa represents one sound."
+          "note": "*oa* represents one sound."
         },
         {
           "wordId": "word-ring",
           "pattern": "ng",
-          "note": "ng represents one sound."
+          "note": "*ng* represents one sound."
         },
         {
           "wordId": "word-seed",
           "pattern": "ee",
-          "note": "ee represents one sound."
+          "note": "*ee* represents one sound."
         },
         {
           "wordId": "word-coin",
           "pattern": "oi",
-          "note": "oi represents one sound."
+          "note": "*oi* represents one sound."
         },
         {
           "wordId": "word-fern",
           "pattern": "er",
-          "note": "er represents one sound."
+          "note": "*er* represents one sound."
         }
       ]
     },
@@ -1417,7 +1417,7 @@
     },
     "build-ck": {
       "type": "build-word",
-      "title": "Build words with ck",
+      "title": "Build words with *ck*",
       "words": [
         {
           "wordId": "word-duck"
@@ -1503,8 +1503,8 @@
     },
     "magic-e": {
       "type": "magic-e",
-      "title": "Add or remove Magic e",
-      "note": "Some common words do not follow this pattern. In have and give, the final e does not make the vowel long.",
+      "title": "Add or remove Magic *e*",
+      "note": "Some common words do not follow this pattern. In *have* and *give*, the final *e* does not make the vowel long.",
       "pairs": [
         {
           "baseId": "word-cap",
@@ -1566,32 +1566,32 @@
         {
           "wordId": "word-meat",
           "pattern": "ea",
-          "note": "ea represents the long e sound."
+          "note": "*ea* represents the long *e* sound."
         },
         {
           "wordId": "word-photo",
           "pattern": "ph",
-          "note": "ph represents the /f/ sound."
+          "note": "*ph* represents the /f/ sound."
         },
         {
           "wordId": "word-light",
           "pattern": "igh",
-          "note": "igh represents the long i sound."
+          "note": "*igh* represents the long *i* sound."
         },
         {
           "wordId": "word-back",
           "pattern": "ck",
-          "note": "ck represents the /k/ sound."
+          "note": "*ck* represents the /k/ sound."
         },
         {
           "wordId": "word-dress",
           "pattern": "ss",
-          "note": "ss represents one consonant sound."
+          "note": "*ss* represents one consonant sound."
         },
         {
           "wordId": "word-kite",
           "pattern": "i_e",
-          "note": "The final e changes the sound of i."
+          "note": "The final *e* changes the sound of *i*."
         }
       ]
     },
@@ -1601,23 +1601,23 @@
       "instruction": "Choose the sound that each pattern represents.",
       "pairs": [
         {
-          "left": "ea, as in leaf",
-          "right": "Long e sound"
+          "left": "*ea*, as in *leaf*",
+          "right": "Long *e* sound"
         },
         {
-          "left": "ph, as in phone",
+          "left": "*ph*, as in *phone*",
           "right": "/f/ sound"
         },
         {
-          "left": "igh, as in night",
-          "right": "Long i sound"
+          "left": "*igh*, as in *night*",
+          "right": "Long *i* sound"
         },
         {
-          "left": "ck, as in duck",
+          "left": "*ck*, as in *duck*",
           "right": "/k/ sound"
         },
         {
-          "left": "zz, as in buzz",
+          "left": "*zz*, as in *buzz*",
           "right": "/z/ sound"
         }
       ]
@@ -1699,7 +1699,7 @@
     },
     "sort-ai-ay": {
       "type": "word-sort",
-      "title": "Sort ai and ay",
+      "title": "Sort *ai* and *ay*",
       "instruction": "Sort the words by spelling.",
       "categories": [
         {
@@ -1740,7 +1740,7 @@
     },
     "sort-oi-oy": {
       "type": "word-sort",
-      "title": "Sort oi and oy",
+      "title": "Sort *oi* and *oy*",
       "instruction": "Sort the words by spelling.",
       "categories": [
         {
@@ -1781,7 +1781,7 @@
     },
     "sort-er-ir-ur": {
       "type": "word-sort",
-      "title": "Sort er, ir and ur",
+      "title": "Sort *er*, *ir* and *ur*",
       "instruction": "Sort the words by spelling.",
       "categories": [
         {
@@ -1826,7 +1826,7 @@
     },
     "sort-or-al-au-aw": {
       "type": "word-sort",
-      "title": "Sort or, al, au and aw",
+      "title": "Sort *or*, *al*, *au* and *aw*",
       "instruction": "Sort the words by spelling.",
       "categories": [
         {
@@ -1883,12 +1883,12 @@
     },
     "sort-ew": {
       "type": "word-sort",
-      "title": "Sort the two sounds of ew",
+      "title": "Sort the two sounds of *ew*",
       "instruction": "Read each word aloud, then sort it by pronunciation.",
       "categories": [
         {
           "id": "oo",
-          "label": "Long oo sound"
+          "label": "Long *oo* sound"
         },
         {
           "id": "yoo",
@@ -1920,16 +1920,16 @@
     },
     "sort-ow": {
       "type": "word-sort",
-      "title": "Sort the two sounds of ow",
+      "title": "Sort the two sounds of *ow*",
       "instruction": "Read each word aloud, then sort it by pronunciation.",
       "categories": [
         {
           "id": "snow",
-          "label": "As in snow"
+          "label": "As in *snow*"
         },
         {
           "id": "cow",
-          "label": "As in cow"
+          "label": "As in *cow*"
         }
       ],
       "words": [
@@ -1953,8 +1953,8 @@
     },
     "sort-y": {
       "type": "word-sort",
-      "title": "Sort the four sounds of y",
-      "instruction": "Read each word aloud, then sort it by the sound of y.",
+      "title": "Sort the four sounds of *y*",
+      "instruction": "Read each word aloud, then sort it by the sound of *y*.",
       "categories": [
         {
           "id": "c",
@@ -1962,15 +1962,15 @@
         },
         {
           "id": "e",
-          "label": "Long e sound"
+          "label": "Long *e* sound"
         },
         {
           "id": "i",
-          "label": "Long i sound"
+          "label": "Long *i* sound"
         },
         {
           "id": "s",
-          "label": "Short i sound"
+          "label": "Short *i* sound"
         }
       ],
       "words": [
@@ -2063,20 +2063,20 @@
       "instruction": "Choose the spelling that can represent the same sound.",
       "pairs": [
         {
-          "left": "ai, as in rain",
-          "right": "ay, as in play"
+          "left": "*ai*, as in *rain*",
+          "right": "*ay*, as in *play*"
         },
         {
-          "left": "oi, as in coin",
-          "right": "oy, as in toy"
+          "left": "*oi*, as in *coin*",
+          "right": "*oy*, as in *toy*"
         },
         {
-          "left": "er, as in her",
-          "right": "ur, as in turn"
+          "left": "*er*, as in *her*",
+          "right": "*ur*, as in *turn*"
         },
         {
-          "left": "or, as in fork",
-          "right": "aw, as in saw"
+          "left": "*or*, as in *fork*",
+          "right": "*aw*, as in *saw*"
         }
       ]
     },
@@ -2096,19 +2096,19 @@
       ],
       "words": [
         {
-          "text": "snow and grow",
+          "text": "*snow* and *grow*",
           "category": "same"
         },
         {
-          "text": "cow and now",
+          "text": "*cow* and *now*",
           "category": "same"
         },
         {
-          "text": "snow and cow",
+          "text": "*snow* and *cow*",
           "category": "diff"
         },
         {
-          "text": "yes and happy",
+          "text": "*yes* and *happy*",
           "category": "diff"
         }
       ]
@@ -2177,7 +2177,7 @@
         },
         {
           "title": "Omits sounds in consonant blends",
-          "text": "Build from a familiar word, such as lip to slip, and point to the sound that was left out."
+          "text": "Build from a familiar word, such as *lip* to *slip*, and point to the sound that was left out."
         },
         {
           "title": "Says digraphs as separate letters",
@@ -2261,10 +2261,10 @@
         },
         {
           "left": "Leaves out a consonant in a blend",
-          "right": "Build from a familiar word, such as lip to slip"
+          "right": "Build from a familiar word, such as *lip* to *slip*"
         },
         {
-          "left": "Says sh as two separate sounds",
+          "left": "Says *sh* as two separate sounds",
           "right": "Point to both letters and say one sound"
         },
         {

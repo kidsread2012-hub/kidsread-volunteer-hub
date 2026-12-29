@@ -295,7 +295,7 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "A child in your group writes the letter 'd' by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
+          "situation": "A child in your group writes the letter *d* by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
           "question": "What would you do?",
           "explanation": "Formation habits set early tend to stick, and incorrect ones can affect writing speed and neatness later. Correct it in an encouraging way by modelling the right formation, so the child doesn't feel they've failed.",
           "options": [
@@ -316,11 +316,11 @@
       ],
       "rehearsal": {
         "goal": "Help a child form letters correctly, linking each letter to its sound.",
-        "setting": "You are sitting at a low table with a small group of two 5-year-olds who know the sounds s, a, t, i, p, n, c and d. You have paper, pencils and a sand tray.",
+        "setting": "You are sitting at a low table with a small group of two 5-year-olds who know the sounds *s*, *a*, *t*, *i*, *p*, *n*, *c* and *d*. You have paper, pencils and a sand tray.",
         "steps": [
           {
-            "task": "Show the children how to form the letter 'c'. Describe what you say and do, including a short story for the letter.",
-            "example": "“This is /k/. A caterpillar curls round.” I write a large c slowly, saying the sound, then invite the children to copy the shape in the air.",
+            "task": "Show the children how to form the letter *c*. Describe what you say and do, including a short story for the letter.",
+            "example": "“This is /k/. A caterpillar curls round.” I write a large *c* slowly, saying the sound, then invite the children to copy the shape in the air.",
             "children": "Both children love the caterpillar and curl their fingers in the air.",
             "lookFor": [
               "Saying the letter's sound while forming it",
@@ -328,17 +328,17 @@
             ]
           },
           {
-            "task": "One child writes 'd' by starting with the stick and then adding the circle. Decide how you respond.",
+            "task": "One child writes *d* by starting with the stick and then adding the circle. Decide how you respond.",
             "example": "“You know the sound /d/. Let me show you a trick: start with the round part, then go up and down for the stick. Let's try one together.”",
             "children": "The child watches you model it once or twice, then starts with the circle.",
             "lookFor": [
-              "Gently correcting the start point: the circle first for 'd'",
+              "Gently correcting the start point: the circle first for *d*",
               "Modelling the correct formation, not just describing it"
             ]
           },
           {
-            "task": "Plan one playful, multisensory way to practise 'd' (e.g. in the air or in sand) and lead the children through it.",
-            "example": "“Let's write d in the sand. Round like a donut, then up and down for the door. /d/!” I join in and praise the effort: “You started with the circle. Well done!”",
+            "task": "Plan one playful, multisensory way to practise *d* (e.g. in the air or in sand) and lead the children through it.",
+            "example": "“Let's write *d* in the sand. Round like a donut, then up and down for the door. /d/!” I join in and praise the effort: “You started with the circle. Well done!”",
             "children": "The children enjoy the sand and say the sound as they write. They lose interest if they repeat it too many times, so change to air writing after a few turns.",
             "lookFor": [
               "Encouraging, playful practice and specific praise"
@@ -355,7 +355,7 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "You are working with a child on blending the word 'sit'. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
+          "situation": "You are working with a child on blending the word *sit*. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
           "question": "What would you do?",
           "explanation": "Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word skips the learning, and moving on leaves the gap unaddressed.",
           "options": [
@@ -364,11 +364,11 @@
               "correct": true
             },
             {
-              "text": "Tell the child the word is 'sit' so they don't get frustrated, then move on.",
+              "text": "Tell the child the word is *sit* so they don't get frustrated, then move on.",
               "correct": false
             },
             {
-              "text": "Move on to a different word and come back to 'sit' another day.",
+              "text": "Move on to a different word and come back to *sit* another day.",
               "correct": false
             }
           ]
@@ -379,7 +379,7 @@
         "setting": "You are sitting at a low table with one 5-year-old who knows all the letter sounds. You have letter cards and a toy car.",
         "steps": [
           {
-            "task": "Show the child the word 'sit'. They say /s/ /i/ /t/ but can't join the sounds. Decide what you try first.",
+            "task": "Show the child the word *sit*. They say /s/ /i/ /t/ but can't join the sounds. Decide what you try first.",
             "example": "“You know all the sounds. Listen while I join them: sssiiit, sit. Now let's do it together.”",
             "children": "The child copies the stretched sounds. After one or two tries, they say “sit!”",
             "lookFor": [
@@ -389,7 +389,7 @@
             ]
           },
           {
-            "task": "Use arm blending to help them read 'cat'. Describe exactly what you and the child do.",
+            "task": "Use arm blending to help them read *cat*. Describe exactly what you and the child do.",
             "example": "I tap /k/ on the shoulder, /a/ on the elbow and /t/ on the wrist, then sweep down the arm and say “cat”. Then the child does the same on their own arm.",
             "children": "The child enjoys the sweep and wants to do it again.",
             "lookFor": [
@@ -397,8 +397,8 @@
             ]
           },
           {
-            "task": "Try drive-through blending with the toy car for 'pan', then praise their effort.",
-            "example": "“Drive over each letter and say its sound: /p/ /a/ /n/. Now drive faster… pan!” Then: “You kept the sounds moving and read the whole word yourself.”",
+            "task": "Try drive-through blending with the toy car for *pan*, then praise their effort.",
+            "example": "“Drive over each letter and say its sound: /p/ /a/ /n/. Now drive faster… *pan*!” Then: “You kept the sounds moving and read the whole word yourself.”",
             "children": "The child loves the car and drives faster each time. They get frustrated if the same word is repeated too often, so stop while it is fun.",
             "lookFor": [
               "Drive-through blending: driving the car over the letters, faster each time",
@@ -416,16 +416,16 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "You ask a child to segment the word 'jump'. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
+          "situation": "You ask a child to segment the word *jump*. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
           "question": "What would you do?",
-          "explanation": "The final blend /mp/ is made of two separate sounds, so 'jump' has four sounds. Finger-tapping is a perfectly good technique for segmenting, so praise him and keep going.",
+          "explanation": "The final blend /mp/ is made of two separate sounds, so *jump* has four sounds. Finger-tapping is a perfectly good technique for segmenting, so praise him and keep going.",
           "options": [
             {
-              "text": "Yes, he's correct. 'Jump' has four sounds, /j/ /u/ /m/ /p/, so praise him and move on to the next word.",
+              "text": "Yes, he's correct. *Jump* has four sounds, /j/ /u/ /m/ /p/, so praise him and move on to the next word.",
               "correct": true
             },
             {
-              "text": "No. /mp/ is one blend, so 'jump' has three sounds; show him how to count it as three.",
+              "text": "No. /mp/ is one blend, so *jump* has three sounds; show him how to count it as three.",
               "correct": false
             },
             {
@@ -440,8 +440,8 @@
         "setting": "You are sitting at a low table with a small group of two 5-year-olds. You have a soft ball and some playdough.",
         "steps": [
           {
-            "task": "Ask a child to segment 'pin' using finger counting. Describe how you model it and what you say.",
-            "example": "“Watch my fingers. pin: /p/ /i/ /n/.” I hold up one finger for each sound. “Three sounds. Now you try.”",
+            "task": "Ask a child to segment *pin* using finger counting. Describe how you model it and what you say.",
+            "example": "“Watch my fingers. *pin*: /p/ /i/ /n/.” I hold up one finger for each sound. “Three sounds. Now you try.”",
             "children": "The children copy with their own fingers and count three.",
             "lookFor": [
               "Modelling segmenting first, saying each sound clearly",
@@ -449,18 +449,18 @@
             ]
           },
           {
-            "task": "The child segments 'jump' as /j/ /p/, missing the middle sounds. Decide how you help.",
+            "task": "The child segments *jump* as /j/ /p/, missing the middle sounds. Decide how you help.",
             "example": "“You heard the first and last sounds. Let's say it slowly: j-u-m-p. What do you hear after /j/?”",
             "children": "Hearing the word slowly helps the child to notice /u/ and then /m/. Together you count four sounds.",
             "lookFor": [
               "Stretching the word slowly so the middle sounds can be heard",
-              "Checking that 'jump' has four sounds: /j/ /u/ /m/ /p/"
+              "Checking that *jump* has four sounds: /j/ /u/ /m/ /p/"
             ]
           },
           {
-            "task": "Lead a quick ball-toss or playdough segmenting game with the word 'tent'.",
+            "task": "Lead a quick ball-toss or playdough segmenting game with the word *tent*.",
             "example": "“We toss the ball once for each sound: /t/, /e/, /n/, /t/. How many tosses?” Then: “You listened for every sound. Well done!”",
-            "children": "The children love the ball toss. If one child tosses once for each letter rather than each sound, show the difference with a word such as ship.",
+            "children": "The children love the ball toss. If one child tosses once for each letter rather than each sound, show the difference with a word such as *ship*.",
             "lookFor": [
               "One finger, toss or playdough piece per sound",
               "Keeping it playful and praising effort"
@@ -477,7 +477,7 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "A child asks why the word 'the' cannot be sounded out the way she has learnt. How should the volunteer explain this?",
+          "situation": "A child asks why the word *the* cannot be sounded out the way she has learnt. How should the volunteer explain this?",
           "question": "What would you do?",
           "explanation": "Naming 'tricky words' helps her understand why sounding out doesn't work here. Reassuring her that even strong readers know these by heart builds confidence; repetition without explanation misses the chance to build understanding.",
           "options": [
@@ -486,7 +486,7 @@
               "correct": true
             },
             {
-              "text": "Ask her to write 'the' ten times so she memorises it.",
+              "text": "Ask her to write *the* ten times so she memorises it.",
               "correct": false
             },
             {
@@ -498,11 +498,11 @@
       ],
       "rehearsal": {
         "goal": "Introduce a tricky word that can't be sounded out, and build quick recognition.",
-        "setting": "You are sitting at a low table with one 5-year-old who knows the letter sounds but hasn't learnt the word 'the'. You have flashcards and a few short sentence strips.",
+        "setting": "You are sitting at a low table with one 5-year-old who knows the letter sounds but hasn't learnt the word *the*. You have flashcards and a few short sentence strips.",
         "steps": [
           {
-            "task": "The child tries to sound out 'the' as /t/ /h/ /e/ and looks confused. Decide how you explain tricky words.",
-            "example": "“You tried hard to sound that out. ‘The’ is a tricky word. It doesn't follow the usual sounds, so we learn to remember it. Everyone has to learn these words by heart.”",
+            "task": "The child tries to sound out *the* as /t/ /h/ /e/ and looks confused. Decide how you explain tricky words.",
+            "example": "“You tried hard to sound that out. *The* is a tricky word. It doesn't follow the usual sounds, so we learn to remember it. Everyone has to learn these words by heart.”",
             "children": "The child relaxes when they hear that it is a special word and not a mistake.",
             "lookFor": [
               "Explaining simply that some words don't follow the sound rules and are remembered by sight",
@@ -510,8 +510,8 @@
             ]
           },
           {
-            "task": "Teach 'the' using a flashcard. Describe what you say and do.",
-            "example": "I show the card and say “the”. “Look at the e. That is the tricky part, because it doesn't make its usual sound.” We say it together, hide the card, then look again.",
+            "task": "Teach *the* using a flashcard. Describe what you say and do.",
+            "example": "I show the card and say “the”. “Look at the *e*. That is the tricky part, because it doesn't make its usual sound.” We say it together, hide the card, then look again.",
             "children": "The child repeats the word and recognises it more quickly each time.",
             "lookFor": [
               "Pointing out the tricky part of the word",
@@ -519,8 +519,8 @@
             ]
           },
           {
-            "task": "Run a short word hunt for 'the' in the sentence strips and praise the child's finds.",
-            "example": "“Let's be word detectives. How many times can you find ‘the’ in these sentences?” Then: “You spotted it three times. Sharp eyes!”",
+            "task": "Run a short word hunt for *the* in the sentence strips and praise the child's finds.",
+            "example": "“Let's be word detectives. How many times can you find *the* in these sentences?” Then: “You spotted it three times. Sharp eyes!”",
             "children": "The child enjoys the hunt and points to the word faster each time.",
             "lookFor": [
               "Short, playful, repeated practice (flashcards, word hunt)",
@@ -538,7 +538,7 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "A child in your group can blend CVC words confidently but freezes when she sees the word 'frog'. She says 'f... r... o... g' but cannot blend it into a word. What is the most likely reason, and what should you do?",
+          "situation": "A child in your group can blend CVC words confidently but freezes when she sees the word *frog*. She says “f… r… o… g” but cannot blend it into a word. What is the most likely reason, and what should you do?",
           "question": "What would you do?",
           "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /fr/ modelled a few times shows her how the two sounds run together, so she can then blend the whole word herself.",
           "options": [
@@ -551,19 +551,19 @@
               "correct": false
             },
             {
-              "text": "Tell her the word is 'frog' and move on so she doesn't lose confidence.",
+              "text": "Tell her the word is *frog* and move on so she doesn't lose confidence.",
               "correct": false
             }
           ]
         },
         {
           "type": "scenario",
-          "situation": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in 'ship' rather than every sound — four tosses instead of three. How do you address this?",
+          "situation": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in *ship* rather than every sound — four tosses instead of three. How do you address this?",
           "question": "What would you do?",
-          "explanation": "Mixing up letters and sounds is a common misconception, and it's best addressed straight away. Using 'ship' as the example makes the difference clear; correct it gently and keep the child in the game.",
+          "explanation": "Mixing up letters and sounds is a common misconception, and it's best addressed straight away. Using *ship* as the example makes the difference clear; correct it gently and keep the child in the game.",
           "options": [
             {
-              "text": "Pause the game and gently show that 'ship' has three sounds, /sh/ /i/ /p/, even though it has four letters.",
+              "text": "Pause the game and gently show that *ship* has three sounds, /sh/ /i/ /p/, even though it has four letters.",
               "correct": true
             },
             {
@@ -579,12 +579,12 @@
       ],
       "rehearsal": {
         "goal": "Help a child read words with a consonant blend and a digraph.",
-        "setting": "You are sitting at a low table with one 5-year-old who reads simple three-letter words confidently. You have word cards for 'frog' and 'ship'.",
+        "setting": "You are sitting at a low table with one 5-year-old who reads simple three-letter words confidently. You have word cards for *frog* and *ship*.",
         "steps": [
           {
-            "task": "The child says /f/ /r/ /o/ /g/ but can't blend 'frog'. Decide how you help, using \"I do, we do, you do\".",
-            "example": "“You can read words like fog. The new part is f and r together. My turn: /f/ /r/, fr… frog. Now together: frog. Now you try.”",
-            "children": "The child hesitates at the two consonants, then reads frog after hearing it modelled a few times.",
+            "task": "The child says /f/ /r/ /o/ /g/ but can't blend *frog*. Decide how you help, using \"I do, we do, you do\".",
+            "example": "“You can read words like *fog*. The new part is *f* and *r* together. My turn: /f/ /r/, *fr*… *frog*. Now together: *frog*. Now you try.”",
+            "children": "The child hesitates at the two consonants, then reads *frog* after hearing it modelled a few times.",
             "lookFor": [
               "Recognising that the blend, not blending in general, is the difficulty",
               "Slowing the word down and modelling /fr/ said quickly together",
@@ -592,19 +592,19 @@
             ]
           },
           {
-            "task": "Show the child 'ship' and explain that 'sh' makes one sound. Describe what you say and do.",
-            "example": "“Look at s and h. Together they make one sound, like when we ask for quiet. Let's say that sound, then /i/ /p/: ship.”",
+            "task": "Show the child *ship* and explain that *sh* makes one sound. Describe what you say and do.",
+            "example": "“Look at *s* and *h*. Together they make one sound, like when we ask for quiet. Let's say that sound, then /i/ /p/: *ship*.”",
             "children": "The child puts a finger to their lips as they say the sound, then blends the word.",
             "lookFor": [
               "Explaining that a digraph is two letters making one sound"
             ]
           },
           {
-            "task": "Check their understanding: ask how many sounds are in 'ship', and respond to their answer.",
-            "example": "“How many sounds do you hear in ship?” If the child says four: “There are four letters. Let's count the sounds: sh, i, p. Three!”",
+            "task": "Check their understanding: ask how many sounds are in *ship*, and respond to their answer.",
+            "example": "“How many sounds do you hear in *ship*?” If the child says four: “There are four letters. Let's count the sounds: *sh*, *i*, *p*. Three!”",
             "children": "At first the child counts one sound for each letter. They count three after gentle correction.",
             "lookFor": [
-              "Clear correction of letters vs sounds: 'ship' has three sounds"
+              "Clear correction of letters vs sounds: *ship* has three sounds"
             ]
           }
         ]
@@ -618,29 +618,29 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "You are teaching the Floss rule. You ask a child to spell 'puff' and she writes 'puf', saying, 'It ends in /f/ so I just need one f.' How do you respond?",
+          "situation": "You are teaching the Floss rule. You ask a child to spell *puff* and she writes “puf”, saying, “It ends in /f/ so I just need one *f*.” How do you respond?",
           "question": "What would you do?",
-          "explanation": "Walking her through the Floss rule's questions lets her reach 'puff' through her own reasoning. That builds real understanding she can use on new words, rather than simply being corrected.",
+          "explanation": "Walking her through the Floss rule's questions lets her reach *puff* through her own reasoning. That builds real understanding she can use on new words, rather than simply being corrected.",
           "options": [
             {
-              "text": "Ask guiding questions: one syllable? What's the last sound? Is there a short vowel before it? Help her work out 'puff' herself.",
+              "text": "Ask guiding questions: one syllable? What's the last sound? Is there a short vowel before it? Help her work out *puff* herself.",
               "correct": true
             },
             {
-              "text": "Tell her the correct spelling is 'puff' and ask her to copy it out.",
+              "text": "Tell her the correct spelling is *puff* and ask her to copy it out.",
               "correct": false
             },
             {
-              "text": "Accept 'puf', since it sounds right, and move on to the next word.",
+              "text": "Accept “puf”, since it sounds right, and move on to the next word.",
               "correct": false
             }
           ]
         },
         {
           "type": "scenario",
-          "situation": "A child reads the word 'cape' as 'cap'. What is the most likely reason for this error?",
+          "situation": "A child reads the word *cape* as “cap”. What is the most likely reason for this error?",
           "question": "What would you do?",
-          "explanation": "Without the Magic E rule, 'cape' looks like a simple short-vowel word. Use it as a teaching moment: show how the silent 'e' changes the vowel from short to long, then invite her to read it again.",
+          "explanation": "Without the Magic E rule, *cape* looks like a simple short-vowel word. Use it as a teaching moment: show how the silent *e* changes the vowel from short to long, then invite her to read it again.",
           "options": [
             {
               "text": "She hasn't learnt the Magic E rule yet and is reading it as a simple word with a short vowel.",
@@ -662,27 +662,27 @@
         "setting": "You are sitting at a low table with one 5-year-old who reads and spells simple three-letter words. You have word cards and a whiteboard.",
         "steps": [
           {
-            "task": "The child reads 'cape' as 'cap'. Decide how you introduce the Magic E.",
-            "example": "“You read cap very well. Now look at the end: there is an e. We don't hear it, but it changes the a. cap… cape. You try.”",
+            "task": "The child reads *cape* as “cap”. Decide how you introduce the Magic E.",
+            "example": "“You read *cap* very well. Now look at the end: there is an *e*. We don't hear it, but it changes the *a*. *cap*… *cape*. You try.”",
             "children": "The child looks again, tries the long sound and reads “cape”.",
             "lookFor": [
-              "Showing how the silent 'e' changes the vowel from short to long",
+              "Showing how the silent *e* changes the vowel from short to long",
               "Inviting the child to try reading the word again"
             ]
           },
           {
-            "task": "Ask the child to spell 'puff'. They write 'puf'. Guide them with questions rather than telling them.",
-            "example": "“You heard every sound. How many syllables does it have? What is the last sound? Is there a short vowel just before it? So what happens to the f?”",
-            "children": "The child thinks it through and adds the second f. They are pleased to have worked it out.",
+            "task": "Ask the child to spell *puff*. They write “puf”. Guide them with questions rather than telling them.",
+            "example": "“You heard every sound. How many syllables does it have? What is the last sound? Is there a short vowel just before it? So what happens to the *f*?”",
+            "children": "The child thinks it through and adds the second *f*. They are pleased to have worked it out.",
             "lookFor": [
-              "Floss rule guiding questions: one syllable? last sound f, l, s or z? short vowel before it?",
+              "Floss rule guiding questions: one syllable? last sound *f*, *l*, *s* or *z*? short vowel before it?",
               "Letting the child arrive at the answer themselves"
             ]
           },
           {
-            "task": "Give one more word for each rule (e.g. 'bike' and 'hill') and respond to how the child does.",
-            "example": "“Try reading bike.” Then: “How would you spell hill?” I praise the reasoning: “You noticed the short vowel before the l. That is just what readers look for.”",
-            "children": "The child reads bike quickly, but needs one more prompt to double the l in hill.",
+            "task": "Give one more word for each rule (e.g. *bike* and *hill*) and respond to how the child does.",
+            "example": "“Try reading *bike*.” Then: “How would you spell *hill*?” I praise the reasoning: “You noticed the short vowel before the *l*. That is just what readers look for.”",
+            "children": "The child reads *bike* quickly, but needs one more prompt to double the *l* in *hill*.",
             "lookFor": [
               "Praise for reasoning, not just the right answer"
             ]
@@ -698,12 +698,12 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "You show the letter m, and the child says “em”.",
+          "situation": "You show the letter *m*, and the child says “em”.",
           "question": "What would you do?",
           "explanation": "This recognises what the child knows and moves them on to the sound, which is what they need for blending.",
           "options": [
             {
-              "text": "Say: “That is its name. Its sound is /m/, like the start of mat. Can you say it with me?”",
+              "text": "Say: “That is its name. Its sound is /m/, like the start of *mat*. Can you say it with me?”",
               "correct": true
             },
             {
@@ -718,12 +718,12 @@
         },
         {
           "type": "scenario",
-          "situation": "A child mixes up b and d, and becomes upset when it happens again.",
+          "situation": "A child mixes up *b* and *d*, and becomes upset when it happens again.",
           "question": "What would you do?",
           "explanation": "Looking at the two letters side by side makes the difference clear. A calm response keeps the child willing to try.",
           "options": [
             {
-              "text": "Place b and d side by side, compare their shapes, say each sound and reassure the child that many readers mix them up.",
+              "text": "Place *b* and *d* side by side, compare their shapes, say each sound and reassure the child that many readers mix them up.",
               "correct": true
             },
             {
@@ -739,11 +739,11 @@
       ],
       "rehearsal": {
         "goal": "Introduce a letter sound and revise it with a game.",
-        "setting": "You are with two 4-year-olds. You have sound cards for s, a and t, and a bag holding a sock, a spoon and some soap.",
+        "setting": "You are with two 4-year-olds. You have sound cards for *s*, *a* and *t*, and a bag holding a sock, a spoon and some soap.",
         "steps": [
           {
-            "task": "Introduce the sound for s. Show how you use the letter, its sound and a familiar word.",
-            "example": "“This is s. Its sound is /sss/. /sss/ is at the start of sun. Your turn: /sss/.”",
+            "task": "Introduce the sound for *s*. Show how you use the letter, its sound and a familiar word.",
+            "example": "“This is *s*. Its sound is /sss/. /sss/ is at the start of *sun*. Your turn: /sss/.”",
             "children": "Both children repeat the sound. One adds “uh” and says “suh”.",
             "lookFor": [
               "Showing the letter as you say the sound",
@@ -764,7 +764,7 @@
           },
           {
             "task": "Play the sound bag game. Give a clue for one object and draw attention to its first sound.",
-            "example": "“You wear this on your foot. It starts with /s/. What is it?” … “Yes, sock! What sound does sock start with?”",
+            "example": "“You wear this on your foot. It starts with /s/. What is it?” … “Yes, *sock*! What sound does *sock* start with?”",
             "children": "The children guess eagerly and want to give the next clue themselves.",
             "lookFor": [
               "A clear clue",
@@ -783,16 +783,16 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "A child reads the word cow as if it rhymes with snow, then stops because it does not sound right.",
+          "situation": "A child reads the word *cow* as if it rhymes with *snow*, then stops because it does not sound right.",
           "question": "What would you do?",
           "explanation": "Praising the child for checking and prompting the other sound builds flexible decoding.",
           "options": [
             {
-              "text": "Say: “Well noticed. ow can make another sound. Let's try it and blend the word again.”",
+              "text": "Say: “Well noticed. *ow* can make another sound. Let's try it and blend the word again.”",
               "correct": true
             },
             {
-              "text": "Tell the child the word is cow and move on.",
+              "text": "Tell the child the word is *cow* and move on.",
               "correct": false
             },
             {
@@ -803,12 +803,12 @@
         },
         {
           "type": "scenario",
-          "situation": "A child spells the word day as “dai”.",
+          "situation": "A child spells the word *day* as “dai”.",
           "question": "What would you do?",
-          "explanation": "The child heard the sound correctly and chose a real spelling for it. They now need to know where ay is often used.",
+          "explanation": "The child heard the sound correctly and chose a real spelling for it. They now need to know where *ay* is often used.",
           "options": [
             {
-              "text": "Say: “You heard the long a sound. At the end of a word, it is often spelt ay.”",
+              "text": "Say: “You heard the long *a* sound. At the end of a word, it is often spelt *ay*.”",
               "correct": true
             },
             {
@@ -824,12 +824,12 @@
       ],
       "rehearsal": {
         "goal": "Help a child try another sound when the first attempt does not make a word.",
-        "setting": "You are sitting with one 7-year-old, who reads simple words with confidence. You have word cards for snow, cow, my and happy.",
+        "setting": "You are sitting with one 7-year-old, who reads simple words with confidence. You have word cards for *snow*, *cow*, *my* and *happy*.",
         "steps": [
           {
-            "task": "The child reads snow using the ow sound in cow. Decide what you say.",
-            "example": "“You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
-            "children": "The child tries the second sound, then says “snow!”",
+            "task": "The child reads *snow* using the *ow* sound in *cow*. Decide what you say.",
+            "example": "“You've recognised the letters *ow*. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+            "children": "The child tries the second sound, then says “*snow*!”",
             "lookFor": [
               "Recognising what the child got right",
               "Prompting another sound rather than giving the word",
@@ -837,9 +837,9 @@
             ]
           },
           {
-            "task": "Show my and happy. Explain that y can make different sounds.",
-            "example": "“Both words have y at the end. Read my. Now read happy. What do you notice about the y?”",
-            "children": "The child hears the difference and says that y “changes”.",
+            "task": "Show *my* and *happy*. Explain that *y* can make different sounds.",
+            "example": "“Both words have *y* at the end. Read *my*. Now read *happy*. What do you notice about the *y*?”",
+            "children": "The child hears the difference and says that *y* “changes”.",
             "lookFor": [
               "Placing the words side by side",
               "Asking what the child notices",
@@ -908,11 +908,11 @@
       ],
       "rehearsal": {
         "goal": "Use I Do, We Do, You Do with children who need different support.",
-        "setting": "You are with two 6-year-olds. One reads short words with confidence. The other finds blending difficult. You have word cards for up, cup and clap.",
+        "setting": "You are with two 6-year-olds. One reads short words with confidence. The other finds blending difficult. You have word cards for *up*, *cup* and *clap*.",
         "steps": [
           {
-            "task": "Model reading cup for both children. Say what you would do in the I Do step.",
-            "example": "“Watch and listen to how I read this word: /k/ /u/ /p/, cup.” I point to each letter as I say its sound.",
+            "task": "Model reading *cup* for both children. Say what you would do in the I Do step.",
+            "example": "“Watch and listen to how I read this word: /k/ /u/ /p/, *cup*.” I point to each letter as I say its sound.",
             "children": "Both children watch your finger move from left to right.",
             "lookFor": [
               "Pointing from left to right",
@@ -922,7 +922,7 @@
           },
           {
             "task": "Lead the We Do step so that both children take part.",
-            "example": "“Let's say the sounds together.” I stay with the child who finds blending difficult: “Let's join the first two: /k/ /u/, cu… cup.”",
+            "example": "“Let's say the sounds together.” I stay with the child who finds blending difficult: “Let's join the first two: /k/ /u/, cu… *cup*.”",
             "children": "The less confident child joins in on the last sound, then says the whole word.",
             "lookFor": [
               "Practising together before asking a child to try alone",
@@ -932,7 +932,7 @@
           },
           {
             "task": "Choose a You Do task for each child, and give each one specific praise.",
-            "example": "I give one child up and the other clap. “You joined both sounds by yourself.” “You kept the /k/ and the /l/. Well spotted.”",
+            "example": "I give one child *up* and the other *clap*. “You joined both sounds by yourself.” “You kept the /k/ and the /l/. Well spotted.”",
             "children": "Both children succeed at their own level and ask for another word.",
             "lookFor": [
               "A task that matches each child's level",
@@ -1200,16 +1200,16 @@
       "questions": [
         {
           "type": "scenario",
-          "situation": "A child reads boat as “bot”.",
+          "situation": "A child reads *boat* as “bot”.",
           "question": "What would you do?",
-          "explanation": "The other sounds were right. The child needs to see that o and a work together here.",
+          "explanation": "The other sounds were right. The child needs to see that *o* and *a* work together here.",
           "options": [
             {
-              "text": "Point to oa and say its sound together, then blend the whole word again.",
+              "text": "Point to *oa* and say its sound together, then blend the whole word again.",
               "correct": true
             },
             {
-              "text": "Say: “It's boat,” and move on to the next word.",
+              "text": "Say: “It's *boat*,” and move on to the next word.",
               "correct": false
             },
             {
@@ -1220,7 +1220,7 @@
         },
         {
           "type": "scenario",
-          "situation": "A child reads pin as “pen”.",
+          "situation": "A child reads *pin* as “pen”.",
           "question": "What would you do?",
           "explanation": "Short vowels are easily confused. Comparing two at a time helps the child to hear the difference.",
           "options": [
@@ -1229,7 +1229,7 @@
               "correct": true
             },
             {
-              "text": "Ask the child to memorise the word pin.",
+              "text": "Ask the child to memorise the word *pin*.",
               "correct": false
             },
             {
@@ -1260,12 +1260,12 @@
         },
         {
           "type": "scenario",
-          "situation": "A child says, “duck: d, u, k,” and writes duk.",
+          "situation": "A child says, “*duck*: *d*, *u*, *k*,” and writes “duk”.",
           "question": "What would you do?",
           "explanation": "This recognises the correct sounds, then teaches the spelling convention.",
           "options": [
             {
-              "text": "Say: “You heard each sound. After a short vowel, we often write ck at the end.”",
+              "text": "Say: “You heard each sound. After a short vowel, we often write *ck* at the end.”",
               "correct": true
             },
             {
@@ -1285,11 +1285,11 @@
           "explanation": "The child used a pattern they had learnt. Some words are exceptions, and that is worth saying.",
           "options": [
             {
-              "text": "Praise the child for trying Magic e, explain that have is an exception and model the word.",
+              "text": "Praise the child for trying Magic *e*, explain that *have* is an exception and model the word.",
               "correct": true
             },
             {
-              "text": "Say that Magic e is not a useful rule.",
+              "text": "Say that Magic *e* is not a useful rule.",
               "correct": false
             },
             {

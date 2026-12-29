@@ -1,5 +1,6 @@
 import React from 'react';
 import { CheckCircle2, Circle, CircleDot, Info, Lightbulb } from 'lucide-react';
+import Rich from '@/components/hub/Rich';
 
 export const PAGE = 'max-w-5xl mx-auto px-4 md:px-8 py-8 md:py-10 pb-28 md:pb-12';
 export const CARD = 'rounded-2xl border border-border bg-card';
@@ -78,7 +79,7 @@ export function Feedback({ correct, title, children }) {
     >
       <Icon className="w-5 h-5 mt-1 shrink-0" aria-hidden="true" />
       <div>
-        <p className="font-semibold">{title}</p>
+        <p className="font-semibold"><Rich>{title}</Rich></p>
         {children}
       </div>
     </div>

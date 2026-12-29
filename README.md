@@ -42,7 +42,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | `scenarios.json`  | Scenario questions and step-by-step rehearsals |
 | `play.json`       | Tuning In activities, and links to the Volunteer Resource Guidebooks |
 | `pilot.json`     | The 2027 pilot clubs page: book schedule and session plans |
-| `games.json`     | The Power Up Games Bank for pilot clubs: nine games, each with two Power Up variations |
+| `games.json`     | The Power Up Games Bank for pilot clubs: quick games with no preparation, and the words to use in them |
 | `coach.json`      | The Coach's topics, answers, synonyms and safeguarding rules |
 
 The files point to each other by `id`, so each word, recording and tip is
@@ -74,6 +74,7 @@ written once.
 - **Module numbers:** `number` is what volunteers see. The `id` never changes,
   because saved progress uses it, so `module-2` is Power Up Module 1. The first
   module, `module-1`, holds the slides and the welcome lessons and has no number.
+- **Example words and letters:** write them between single asterisks, such as `*cat*` or `*sh*`, and the site shows them in italics. Sounds go between slashes, such as /s/. What a child says or misreads goes in quotation marks.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
 - **Drafts:** scenarios and Coach answers have `"status": "draft"`. Remove it once
   the kidsREAD team has approved the item. The draft notice disappears when none

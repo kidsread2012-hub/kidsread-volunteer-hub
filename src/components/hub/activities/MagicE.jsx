@@ -3,6 +3,7 @@ import { Minus, Plus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { RecordingButton } from '../useRecording';
 import { Stepper } from '../common';
+import Rich from '@/components/hub/Rich';
 
 export default function MagicE({ activity }) {
   const [index, setIndex] = useState(0);
@@ -10,7 +11,7 @@ export default function MagicE({ activity }) {
   return (
     <div>
       <MagicPair key={pair.base.word} pair={pair} />
-      {activity.note && <p className="mt-6 rounded-xl bg-muted p-4">{activity.note}</p>}
+      {activity.note && <p className="mt-6 rounded-xl bg-muted p-4"><Rich>{activity.note}</Rich></p>}
       <Stepper index={index} count={activity.pairs.length} onChange={setIndex} noun="pair" />
     </div>
   );
@@ -33,18 +34,20 @@ function MagicPair({ pair: { base, withE, vowel } }) {
         <span className={`${tile} ${hasE ? 'border-primary bg-card' : 'border-dashed border-input text-transparent'}`}>e</span>
       </div>
       <p className="mt-5 text-lg" aria-live="polite">
-        <b className="font-literacy text-2xl">{word}</b>
+        <b className="font-literacy text-2xl italic">{word}</b>
         <br />
-        The letter {vowel} makes its <b>{hasE ? 'long' : 'short'}</b> vowel sound
-        {hasE && ', and the final e is silent'}.
+        The letter <em>{vowel}</em> makes its <b>{hasE ? 'long' : 'short'}</b> vowel sound
+        {hasE && <>, and the final <em>e</em> is silent</>}.
       </p>
       <Button className="h-11 px-5 mt-4" onClick={() => setHasE(!hasE)}>
         {hasE ? <Minus aria-hidden="true" /> : <Plus aria-hidden="true" />}
-        {hasE ? 'Remove the final e' : 'Add a final e'}
+        <span>
+          {hasE ? 'Remove the final' : 'Add a final'} <em>e</em>
+        </span>
       </Button>
       <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-5">
-        <RecordingButton id={base.recordingId} label={base.word} />
-        <RecordingButton id={withE.recordingId} label={withE.word} />
+        <RecordingButton id={base.recordingId} label={`*${base.word}*`} />
+        <RecordingButton id={withE.recordingId} label={`*${withE.word}*`} />
       </div>
     </div>
   );

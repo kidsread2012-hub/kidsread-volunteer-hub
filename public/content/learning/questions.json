@@ -103,7 +103,7 @@
     },
     "m2-pure-m": {
       "type": "audio-compare",
-      "question": "Listen to both recordings of m. Which one is accurate?",
+      "question": "Listen to both recordings of *m*. Which one is accurate?",
       "options": [
         {
           "text": "Recording 1",
@@ -125,7 +125,7 @@
     },
     "m2-pure-t": {
       "type": "audio-compare",
-      "question": "Listen to both recordings of t. Which one is accurate?",
+      "question": "Listen to both recordings of *t*. Which one is accurate?",
       "options": [
         {
           "text": "Recording 1",
@@ -177,7 +177,7 @@
         {
           "text": "A digraph",
           "correct": true,
-          "feedback": "For example, sh in ship."
+          "feedback": "For example, *sh* in *ship*."
         },
         {
           "text": "A trigraph",
@@ -202,7 +202,7 @@
         {
           "text": "Letter sounds join together to make the word",
           "correct": true,
-          "feedback": "/s/ /a/ /t/ blends into sat, but “ess”, “ay”, “tee” does not."
+          "feedback": "/s/ /a/ /t/ blends into *sat*, but “ess”, “ay”, “tee” does not."
         },
         {
           "text": "Letter names are harder to say",
@@ -227,22 +227,22 @@
         {
           "text": "m",
           "correct": true,
-          "feedback": "That is the sound for m."
+          "feedback": "That is the sound for *m*."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
         },
         {
           "text": "s",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for s in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *s* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
         }
       ],
       "review": {
@@ -258,7 +258,7 @@
     },
     "m2-uh": {
       "type": "scenario",
-      "situation": "A child is sounding out mat and says “muh-a-tuh”. The child cannot hear the word.",
+      "situation": "A child is sounding out *mat* and says “muh-a-tuh”. The child cannot hear the word.",
       "question": "How would you respond?",
       "options": [
         {
@@ -289,22 +289,22 @@
         {
           "text": "p",
           "correct": true,
-          "feedback": "That is the sound for p."
+          "feedback": "That is the sound for *p*."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
         },
         {
           "text": "i",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for i in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *i* in the Sound Library."
         }
       ],
       "review": {
@@ -320,22 +320,22 @@
         {
           "text": "h",
           "correct": true,
-          "feedback": "That is the sound for h."
+          "feedback": "That is the sound for *h*."
         },
         {
           "text": "r",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for r in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *r* in the Sound Library."
         },
         {
           "text": "m",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for m in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *m* in the Sound Library."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
         }
       ],
       "review": {
@@ -351,22 +351,22 @@
         {
           "text": "f",
           "correct": true,
-          "feedback": "That is the sound for f."
+          "feedback": "That is the sound for *f*."
         },
         {
           "text": "l",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for l in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *l* in the Sound Library."
         },
         {
           "text": "b",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for b in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *b* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
         }
       ],
       "review": {
@@ -382,22 +382,22 @@
         {
           "text": "v",
           "correct": true,
-          "feedback": "That is the sound for v."
+          "feedback": "That is the sound for *v*."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
         },
         {
           "text": "z",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for z in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *z* in the Sound Library."
         },
         {
           "text": "j",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for j in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *j* in the Sound Library."
         }
       ],
       "review": {
@@ -408,22 +408,22 @@
     },
     "m3-x": {
       "type": "multiple-choice",
-      "question": "Which sounds does x commonly represent?",
+      "question": "Which sounds does *x* commonly represent?",
       "options": [
         {
           "text": "/k/ and /s/",
           "correct": true,
-          "feedback": "Listen to the end of box: two sounds, one letter."
+          "feedback": "Listen to the end of *box*: two sounds, one letter."
         },
         {
           "text": "/z/",
           "correct": false,
-          "feedback": "Say box slowly and listen to the end."
+          "feedback": "Say *box* slowly and listen to the end."
         },
         {
           "text": "/e/ and /k/",
           "correct": false,
-          "feedback": "That is close to the letter name. Listen to the end of box."
+          "feedback": "That is close to the letter name. Listen to the end of *box*."
         }
       ],
       "review": {
@@ -436,19 +436,19 @@
       "question": "Which two letters in Group 2 can represent the same sound?",
       "options": [
         {
-          "text": "c and k",
+          "text": "*c* and *k*",
           "correct": true,
-          "feedback": "Listen to the start of cat and kit."
+          "feedback": "Listen to the start of *cat* and *kit*."
         },
         {
-          "text": "m and d",
+          "text": "*m* and *d*",
           "correct": false,
-          "feedback": "Listen to the start of mat and dog. They are different."
+          "feedback": "Listen to the start of *mat* and *dog*. They are different."
         },
         {
-          "text": "h and r",
+          "text": "*h* and *r*",
           "correct": false,
-          "feedback": "Listen to the start of hat and rat. They are different."
+          "feedback": "Listen to the start of *hat* and *rat*. They are different."
         }
       ],
       "review": {
@@ -458,11 +458,11 @@
     },
     "m3-forget": {
       "type": "scenario",
-      "situation": "Mei learnt the sound for h last week but cannot remember it today.",
+      "situation": "Mei learnt the sound for *h* last week but cannot remember it today.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "Show the letter, model /h/, connect it to hat and invite Mei to repeat it",
+          "text": "Show the letter, model /h/, connect it to *hat* and invite Mei to repeat it",
           "correct": true,
           "feedback": "This revisits the sound using the familiar steps, without pressure."
         },
@@ -484,7 +484,7 @@
     },
     "m4-s1": {
       "type": "scenario",
-      "situation": "Arjun points to pin and says /p/ /i/ /n/ correctly, then stops.",
+      "situation": "Arjun points to *pin* and says /p/ /i/ /n/ correctly, then stops.",
       "question": "How would you respond?",
       "options": [
         {
@@ -493,7 +493,7 @@
           "feedback": "This recognises what Arjun can do and models the next step."
         },
         {
-          "text": "“The word is pin. Next word.”",
+          "text": "“The word is *pin*. Next word.”",
           "correct": false,
           "feedback": "Giving the answer takes away the chance to practise blending."
         },
@@ -510,7 +510,7 @@
     },
     "m4-s2": {
       "type": "scenario",
-      "situation": "Sara sees hen and says “chicken” after looking at the picture.",
+      "situation": "Sara sees *hen* and says “chicken” after looking at the picture.",
       "question": "How would you respond?",
       "options": [
         {
@@ -541,7 +541,7 @@
         {
           "text": "Combining individual sounds to read a word",
           "correct": true,
-          "feedback": "/s/ /a/ /t/ blends into sat."
+          "feedback": "/s/ /a/ /t/ blends into *sat*."
         },
         {
           "text": "Breaking a spoken word into sounds",
@@ -564,19 +564,19 @@
       "question": "Which of these is a VC word?",
       "options": [
         {
-          "text": "up",
+          "text": "*up*",
           "correct": true,
           "feedback": "up is a vowel followed by a consonant."
         },
         {
-          "text": "cup",
+          "text": "*cup*",
           "correct": false,
-          "feedback": "cup is a consonant, a vowel and a consonant: a CVC word."
+          "feedback": "*cup* is a consonant, a vowel and a consonant: a CVC word."
         },
         {
-          "text": "dog",
+          "text": "*dog*",
           "correct": false,
-          "feedback": "dog is a CVC word."
+          "feedback": "*dog* is a CVC word."
         }
       ],
       "review": {
@@ -586,7 +586,7 @@
     },
     "m4-seg": {
       "type": "multiple-choice",
-      "question": "How would you segment cat?",
+      "question": "How would you segment *cat*?",
       "options": [
         {
           "text": "/k/ /a/ /t/",
@@ -616,7 +616,7 @@
         {
           "text": "e",
           "correct": true,
-          "feedback": "That is the sound for e."
+          "feedback": "That is the sound for *e*."
         },
         {
           "text": "a",
@@ -626,12 +626,12 @@
         {
           "text": "o",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for o in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *o* in the Sound Library."
         },
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
         }
       ],
       "review": {
@@ -642,7 +642,7 @@
     },
     "m4-forgets": {
       "type": "scenario",
-      "situation": "A child sounds out cup as /k/ /u/ /p/ and then says “up”.",
+      "situation": "A child sounds out *cup* as /k/ /u/ /p/ and then says “up”.",
       "question": "How would you respond?",
       "options": [
         {
@@ -668,7 +668,7 @@
     },
     "m5-o1": {
       "type": "multiple-choice",
-      "question": "A child reads frog as “fog”. Which sound was left out?",
+      "question": "A child reads *frog* as “fog”. Which sound was left out?",
       "options": [
         {
           "text": "/r/",
@@ -693,7 +693,7 @@
     },
     "m5-o2": {
       "type": "multiple-choice",
-      "question": "A child reads tent as “ten”. Which sound was left out?",
+      "question": "A child reads *tent* as “ten”. Which sound was left out?",
       "options": [
         {
           "text": "the last /t/",
@@ -718,7 +718,7 @@
     },
     "m5-o3": {
       "type": "multiple-choice",
-      "question": "A child reads swim as “sim”. Which sound was left out?",
+      "question": "A child reads *swim* as “sim”. Which sound was left out?",
       "options": [
         {
           "text": "/w/",
@@ -748,12 +748,12 @@
         {
           "text": "Each consonant keeps its own sound",
           "correct": true,
-          "feedback": "In frog, you can hear both /f/ and /r/."
+          "feedback": "In *frog*, you can hear both /f/ and /r/."
         },
         {
           "text": "The letters make one new sound",
           "correct": false,
-          "feedback": "That describes a digraph, such as sh."
+          "feedback": "That describes a digraph, such as *sh*."
         },
         {
           "text": "One of the letters is silent",
@@ -776,19 +776,19 @@
       "question": "Which word contains an end-blend?",
       "options": [
         {
-          "text": "lamp",
+          "text": "*lamp*",
           "correct": true,
-          "feedback": "The blend mp is at the end."
+          "feedback": "The blend *mp* is at the end."
         },
         {
-          "text": "plug",
+          "text": "*plug*",
           "correct": false,
-          "feedback": "pl is an L-blend at the start."
+          "feedback": "*pl* is an L-blend at the start."
         },
         {
-          "text": "skip",
+          "text": "*skip*",
           "correct": false,
-          "feedback": "sk is at the start here, so it is an S-blend."
+          "feedback": "*sk* is at the start here, so it is an S-blend."
         }
       ],
       "review": {
@@ -798,7 +798,7 @@
     },
     "m5-frog": {
       "type": "multiple-choice",
-      "question": "How many sounds are in frog?",
+      "question": "How many sounds are in *frog*?",
       "options": [
         {
           "text": "4",
@@ -808,7 +808,7 @@
         {
           "text": "3",
           "correct": false,
-          "feedback": "Remember that f and r keep their own sounds."
+          "feedback": "Remember that *f* and *r* keep their own sounds."
         },
         {
           "text": "2",
@@ -828,22 +828,22 @@
         {
           "text": "l",
           "correct": true,
-          "feedback": "That is the sound for l."
+          "feedback": "That is the sound for *l*."
         },
         {
           "text": "r",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for r in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *r* in the Sound Library."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
         }
       ],
       "review": {
@@ -854,7 +854,7 @@
     },
     "m5-support": {
       "type": "scenario",
-      "situation": "A child reads slip as “sip”.",
+      "situation": "A child reads *slip* as “sip”.",
       "question": "How would you respond?",
       "options": [
         {
@@ -863,7 +863,7 @@
           "feedback": "This recognises what was right and guides the child to the missed sound."
         },
         {
-          "text": "“Wrong. It's slip.”",
+          "text": "“Wrong. It's *slip*.”",
           "correct": false,
           "feedback": "The child does not find out which sound was missed."
         },
@@ -885,12 +885,12 @@
         {
           "text": "Two letters represent one sound",
           "correct": true,
-          "feedback": "For example, sh in ship."
+          "feedback": "For example, *sh* in *ship*."
         },
         {
           "text": "Two letters keep two separate sounds",
           "correct": false,
-          "feedback": "That describes a consonant blend, such as st in stop."
+          "feedback": "That describes a consonant blend, such as *st* in *stop*."
         },
         {
           "text": "Three letters represent one sound",
@@ -913,19 +913,19 @@
       "question": "Which word contains a digraph from Group 1?",
       "options": [
         {
-          "text": "coat",
+          "text": "*coat*",
           "correct": true,
-          "feedback": "oa is in Group 1."
+          "feedback": "*oa* is in Group 1."
         },
         {
-          "text": "shop",
+          "text": "*shop*",
           "correct": false,
-          "feedback": "sh is in Group 2."
+          "feedback": "*sh* is in Group 2."
         },
         {
-          "text": "farm",
+          "text": "*farm*",
           "correct": false,
-          "feedback": "ar is in Group 3."
+          "feedback": "*ar* is in Group 3."
         }
       ],
       "review": {
@@ -935,22 +935,22 @@
     },
     "m6-g2": {
       "type": "multiple-choice",
-      "question": "Which word has the short oo sound?",
+      "question": "Which word has the short *oo* sound?",
       "options": [
         {
-          "text": "book",
+          "text": "*book*",
           "correct": true,
-          "feedback": "The oo in book is short."
+          "feedback": "The *oo* in *book* is short."
         },
         {
-          "text": "moon",
+          "text": "*moon*",
           "correct": false,
-          "feedback": "The oo in moon is long."
+          "feedback": "The *oo* in *moon* is long."
         },
         {
-          "text": "food",
+          "text": "*food*",
           "correct": false,
-          "feedback": "The oo in food is long."
+          "feedback": "The *oo* in *food* is long."
         }
       ],
       "review": {
@@ -960,22 +960,22 @@
     },
     "m6-g3": {
       "type": "multiple-choice",
-      "question": "How many sounds does qu commonly represent?",
+      "question": "How many sounds does *qu* commonly represent?",
       "options": [
         {
           "text": "Two: /k/ and /w/",
           "correct": true,
-          "feedback": "You can hear both at the start of quiz."
+          "feedback": "You can hear both at the start of *quiz*."
         },
         {
           "text": "One: /k/",
           "correct": false,
-          "feedback": "Listen again to the start of quiz."
+          "feedback": "Listen again to the start of *quiz*."
         },
         {
           "text": "None, because it is silent",
           "correct": false,
-          "feedback": "qu is heard clearly at the start of quit."
+          "feedback": "*qu* is heard clearly at the start of *quit*."
         }
       ],
       "review": {
@@ -985,7 +985,7 @@
     },
     "m6-short": {
       "type": "multiple-choice",
-      "question": "How many sounds are in ship?",
+      "question": "How many sounds are in *ship*?",
       "options": [
         {
           "text": "3",
@@ -995,7 +995,7 @@
         {
           "text": "4",
           "correct": false,
-          "feedback": "ship has four letters, but sh represents one sound."
+          "feedback": "*ship* has four letters, but *sh* represents one sound."
         },
         {
           "text": "2",
@@ -1015,22 +1015,22 @@
         {
           "text": "d",
           "correct": true,
-          "feedback": "That is the sound for d."
+          "feedback": "That is the sound for *d*."
         },
         {
           "text": "b",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for b in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *b* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
         }
       ],
       "review": {
@@ -1041,7 +1041,7 @@
     },
     "m6-separate": {
       "type": "scenario",
-      "situation": "A child reads chip as /k/ /h/ /i/ /p/.",
+      "situation": "A child reads *chip* as /k/ /h/ /i/ /p/.",
       "question": "How would you respond?",
       "options": [
         {
@@ -1055,9 +1055,9 @@
           "feedback": "Saying separate letters faster will not produce the digraph sound."
         },
         {
-          "text": "“Just remember that this word is chip.”",
+          "text": "“Just remember that this word is *chip*.”",
           "correct": false,
-          "feedback": "The child needs to recognise ch in other words too."
+          "feedback": "The child needs to recognise *ch* in other words too."
         }
       ],
       "review": {
@@ -1070,12 +1070,12 @@
       "question": "How do you spell the word for something you wear on your foot?",
       "options": [
         {
-          "text": "sock",
+          "text": "*sock*",
           "correct": true,
-          "feedback": "The /k/ sound comes immediately after a short vowel, so ck is used."
+          "feedback": "The /k/ sound comes immediately after a short vowel, so *ck* is used."
         },
         {
-          "text": "sok",
+          "text": "*sok*",
           "correct": false,
           "feedback": "There is a short vowel just before /k/ at the end of the word. Which spelling is used there?"
         }
@@ -1090,14 +1090,14 @@
       "question": "Which spelling is right for the drink?",
       "options": [
         {
-          "text": "milk",
+          "text": "*milk*",
           "correct": true,
-          "feedback": "The /k/ sound comes after l, not immediately after the short vowel, so ck is not used."
+          "feedback": "The /k/ sound comes after *l*, not immediately after the short vowel, so *ck* is not used."
         },
         {
-          "text": "milck",
+          "text": "*milck*",
           "correct": false,
-          "feedback": "ck is used only when /k/ comes immediately after the short vowel. Here, l comes first."
+          "feedback": "*ck* is used only when /k/ comes immediately after the short vowel. Here, *l* comes first."
         }
       ],
       "review": {
@@ -1110,14 +1110,14 @@
       "question": "Which spelling is right for a small mountain?",
       "options": [
         {
-          "text": "hill",
+          "text": "*hill*",
           "correct": true,
-          "feedback": "l is doubled after the short vowel."
+          "feedback": "*l* is doubled after the short vowel."
         },
         {
-          "text": "hil",
+          "text": "*hil*",
           "correct": false,
-          "feedback": "Think about the FLOSS rule: there is a short vowel before the final l."
+          "feedback": "Think about the FLOSS rule: there is a short vowel before the final *l*."
         }
       ],
       "review": {
@@ -1130,14 +1130,14 @@
       "question": "Which spelling is right for a diagram that shows data?",
       "options": [
         {
-          "text": "graph",
+          "text": "*graph*",
           "correct": true,
-          "feedback": "ph represents the /f/ sound here."
+          "feedback": "*ph* represents the /f/ sound here."
         },
         {
-          "text": "graf",
+          "text": "*graf*",
           "correct": false,
-          "feedback": "The /f/ sound in this word is spelt with the ph pattern."
+          "feedback": "The /f/ sound in this word is spelt with the *ph* pattern."
         }
       ],
       "review": {
@@ -1147,22 +1147,22 @@
     },
     "m7-ea": {
       "type": "multiple-choice",
-      "question": "Which sound does ea represent in team?",
+      "question": "Which sound does *ea* represent in *team*?",
       "options": [
         {
-          "text": "The long e sound",
+          "text": "The long *e* sound",
           "correct": true,
-          "feedback": "It is the same sound as in leaf, meat and seat."
+          "feedback": "It is the same sound as in *leaf*, *meat* and *seat*."
         },
         {
-          "text": "The short e sound",
+          "text": "The short *e* sound",
           "correct": false,
-          "feedback": "Say team slowly and listen to the vowel."
+          "feedback": "Say *team* slowly and listen to the vowel."
         },
         {
           "text": "Two separate sounds, /e/ and /a/",
           "correct": false,
-          "feedback": "In this word, ea works together to represent one sound."
+          "feedback": "In this word, *ea* works together to represent one sound."
         }
       ],
       "review": {
@@ -1172,12 +1172,12 @@
     },
     "m7-ph": {
       "type": "multiple-choice",
-      "question": "Which sound does ph represent in photo?",
+      "question": "Which sound does *ph* represent in *photo*?",
       "options": [
         {
           "text": "/f/",
           "correct": true,
-          "feedback": "ph represents the /f/ sound."
+          "feedback": "*ph* represents the /f/ sound."
         },
         {
           "text": "/p/ and /h/",
@@ -1187,7 +1187,7 @@
         {
           "text": "/p/",
           "correct": false,
-          "feedback": "Listen to the start of photo."
+          "feedback": "Listen to the start of *photo*."
         }
       ],
       "review": {
@@ -1197,22 +1197,22 @@
     },
     "m7-igh": {
       "type": "multiple-choice",
-      "question": "How many sounds does igh represent in night?",
+      "question": "How many sounds does *igh* represent in *night*?",
       "options": [
         {
           "text": "1",
           "correct": true,
-          "feedback": "igh is a trigraph: three letters representing one sound."
+          "feedback": "*igh* is a trigraph: three letters representing one sound."
         },
         {
           "text": "2",
           "correct": false,
-          "feedback": "Say night slowly: /n/, the long i sound, /t/."
+          "feedback": "Say *night* slowly: /n/, the long *i* sound, /t/."
         },
         {
           "text": "3",
           "correct": false,
-          "feedback": "igh has three letters, but count what you hear."
+          "feedback": "*igh* has three letters, but count what you hear."
         }
       ],
       "review": {
@@ -1222,22 +1222,22 @@
     },
     "m7-ck": {
       "type": "multiple-choice",
-      "question": "Which word follows the ck spelling rule?",
+      "question": "Which word follows the *ck* spelling rule?",
       "options": [
         {
-          "text": "neck",
+          "text": "*neck*",
           "correct": true,
           "feedback": "The /k/ sound comes immediately after a short vowel."
         },
         {
-          "text": "milk",
+          "text": "*milk*",
           "correct": false,
-          "feedback": "The /k/ sound comes after l, so ck is not used."
+          "feedback": "The /k/ sound comes after *l*, so *ck* is not used."
         },
         {
-          "text": "desk",
+          "text": "*desk*",
           "correct": false,
-          "feedback": "The /k/ sound comes after s, so ck is not used."
+          "feedback": "The /k/ sound comes after *s*, so *ck* is not used."
         }
       ],
       "review": {
@@ -1250,17 +1250,17 @@
       "question": "Which letters does the FLOSS rule describe?",
       "options": [
         {
-          "text": "f, l, s and z",
+          "text": "*f*, *l*, *s* and *z*",
           "correct": true,
           "feedback": "They are often doubled after a short vowel in one-syllable words."
         },
         {
-          "text": "b, d, p and t",
+          "text": "*b*, *d*, *p* and *t*",
           "correct": false,
-          "feedback": "Look at the final letters in puff, bell, miss and buzz."
+          "feedback": "Look at the final letters in *puff*, *bell*, *miss* and *buzz*."
         },
         {
-          "text": "a, e, i, o and u",
+          "text": "*a*, *e*, *i*, *o* and *u*",
           "correct": false,
           "feedback": "These are vowels. The FLOSS rule is about final consonants."
         }
@@ -1272,22 +1272,22 @@
     },
     "m7-magic": {
       "type": "multiple-choice",
-      "question": "What happens when you add a final e to hop?",
+      "question": "What happens when you add a final *e* to *hop*?",
       "options": [
         {
-          "text": "The vowel sound changes from short to long, making hope",
+          "text": "The vowel sound changes from short to long, making *hope*",
           "correct": true,
-          "feedback": "The final e is silent, but it changes the vowel sound."
+          "feedback": "The final *e* is silent, but it changes the vowel sound."
         },
         {
           "text": "You hear an extra sound at the end",
           "correct": false,
-          "feedback": "The final e is silent."
+          "feedback": "The final *e* is silent."
         },
         {
           "text": "Nothing changes",
           "correct": false,
-          "feedback": "Read hop and hope aloud and compare the vowel sounds."
+          "feedback": "Read *hop* and *hope* aloud and compare the vowel sounds."
         }
       ],
       "review": {
@@ -1307,22 +1307,22 @@
         {
           "text": "f",
           "correct": true,
-          "feedback": "That is the sound for f."
+          "feedback": "That is the sound for *f*."
         },
         {
           "text": "s",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for s in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *s* in the Sound Library."
         },
         {
           "text": "v",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for v in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *v* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
         }
       ],
       "review": {
@@ -1333,11 +1333,11 @@
     },
     "m7-give": {
       "type": "scenario",
-      "situation": "A child reads give with a long i, to rhyme with five.",
+      "situation": "A child reads *give* with a long *i*, to rhyme with *five*.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“You used Magic e. Good thinking! This word is an exception. Let's try the short sound.”",
+          "text": "“You used Magic *e*. Good thinking! This word is an exception. Let's try the short sound.”",
           "correct": true,
           "feedback": "This recognises good reasoning and explains that conventions have exceptions."
         },
@@ -1347,7 +1347,7 @@
           "feedback": "The child applied the pattern correctly. The word is an exception."
         },
         {
-          "text": "“Never use Magic e.”",
+          "text": "“Never use Magic *e*.”",
           "correct": false,
           "feedback": "The pattern is useful for many words."
         }
@@ -1359,21 +1359,21 @@
     },
     "m8-s1": {
       "type": "scenario",
-      "situation": "A child reads snow using the ow sound in cow, then looks puzzled.",
+      "situation": "A child reads *snow* using the *ow* sound in *cow*, then looks puzzled.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+          "text": "“You've recognised the letters *ow*. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
           "correct": true,
           "feedback": "This builds on what the child knows and encourages flexible decoding."
         },
         {
-          "text": "“It's snow. Read the next word.”",
+          "text": "“It's *snow*. Read the next word.”",
           "correct": false,
           "feedback": "The child does not get to try the other sound."
         },
         {
-          "text": "“You always get ow wrong.”",
+          "text": "“You always get *ow* wrong.”",
           "correct": false,
           "feedback": "The child made a sensible first attempt. Encourage another try."
         }
@@ -1385,11 +1385,11 @@
     },
     "m8-s2": {
       "type": "scenario",
-      "situation": "A child writes the word play as “plai”.",
+      "situation": "A child writes the word *play* as “plai”.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“You heard the sound correctly. At the end of a word, this sound is often spelt ay.”",
+          "text": "“You heard the sound correctly. At the end of a word, this sound is often spelt *ay*.”",
           "correct": true,
           "feedback": "This recognises good listening and shares a helpful convention."
         },
@@ -1401,7 +1401,7 @@
         {
           "text": "“Any spelling is fine.”",
           "correct": false,
-          "feedback": "The child would benefit from learning where ay is often used."
+          "feedback": "The child would benefit from learning where *ay* is often used."
         }
       ],
       "review": {
@@ -1411,22 +1411,22 @@
     },
     "m8-ay": {
       "type": "multiple-choice",
-      "question": "Where is ay often found in a word?",
+      "question": "Where is *ay* often found in a word?",
       "options": [
         {
           "text": "At the end",
           "correct": true,
-          "feedback": "For example, day, play and stay."
+          "feedback": "For example, *day*, *play* and *stay*."
         },
         {
           "text": "In the middle",
           "correct": false,
-          "feedback": "ai is often found within words."
+          "feedback": "*ai* is often found within words."
         },
         {
           "text": "Only at the start",
           "correct": false,
-          "feedback": "Look at day, play and stay."
+          "feedback": "Look at *day*, *play* and *stay*."
         }
       ],
       "review": {
@@ -1436,22 +1436,22 @@
     },
     "m8-oy": {
       "type": "multiple-choice",
-      "question": "Which word has the same sound as oi in coin?",
+      "question": "Which word has the same sound as *oi* in *coin*?",
       "options": [
         {
-          "text": "toy",
+          "text": "*toy*",
           "correct": true,
-          "feedback": "oi and oy are alternative spellings of the same sound."
+          "feedback": "*oi* and *oy* are alternative spellings of the same sound."
         },
         {
-          "text": "cow",
+          "text": "*cow*",
           "correct": false,
-          "feedback": "Say coin and cow aloud and compare the vowel sounds."
+          "feedback": "Say *coin* and *cow* aloud and compare the vowel sounds."
         },
         {
-          "text": "snow",
+          "text": "*snow*",
           "correct": false,
-          "feedback": "Say coin and snow aloud and compare the vowel sounds."
+          "feedback": "Say *coin* and *snow* aloud and compare the vowel sounds."
         }
       ],
       "review": {
@@ -1466,22 +1466,22 @@
     },
     "m8-aw": {
       "type": "multiple-choice",
-      "question": "Which group shows the spelling patterns or, al, au and aw?",
+      "question": "Which group shows the spelling patterns *or*, *al*, *au* and *aw*?",
       "options": [
         {
-          "text": "fork, walk, haul, saw",
+          "text": "*fork*, *walk*, *haul*, *saw*",
           "correct": true,
           "feedback": "Each word contains one of the four patterns."
         },
         {
-          "text": "coin, toy, boil, joy",
+          "text": "*coin*, *toy*, *boil*, *joy*",
           "correct": false,
-          "feedback": "These words contain oi and oy."
+          "feedback": "These words contain *oi* and *oy*."
         },
         {
-          "text": "her, bird, turn, girl",
+          "text": "*her*, *bird*, *turn*, *girl*",
           "correct": false,
-          "feedback": "These words contain er, ir and ur."
+          "feedback": "These words contain *er*, *ir* and *ur*."
         }
       ],
       "review": {
@@ -1491,22 +1491,22 @@
     },
     "m8-ew": {
       "type": "multiple-choice",
-      "question": "Which word has the /yoo/ sound of ew?",
+      "question": "Which word has the /yoo/ sound of *ew*?",
       "options": [
         {
-          "text": "few",
+          "text": "*few*",
           "correct": true,
-          "feedback": "few and pew have the /yoo/ sound."
+          "feedback": "*few* and *pew* have the /yoo/ sound."
         },
         {
-          "text": "grew",
+          "text": "*grew*",
           "correct": false,
-          "feedback": "grew has the long oo sound."
+          "feedback": "*grew* has the long *oo* sound."
         },
         {
-          "text": "chew",
+          "text": "*chew*",
           "correct": false,
-          "feedback": "chew has the long oo sound."
+          "feedback": "*chew* has the long *oo* sound."
         }
       ],
       "review": {
@@ -1516,27 +1516,27 @@
     },
     "m8-ow-q": {
       "type": "word-sort",
-      "question": "Sort the words by the sound of ow.",
+      "question": "Sort the words by the sound of *ow*.",
       "activityId": "sort-ow"
     },
     "m8-y": {
       "type": "multiple-choice",
-      "question": "Which sound does y represent in gym?",
+      "question": "Which sound does *y* represent in *gym*?",
       "options": [
         {
-          "text": "Short i sound",
+          "text": "Short *i* sound",
           "correct": true,
-          "feedback": "gym and myth have this sound."
+          "feedback": "*gym* and *myth* have this sound."
         },
         {
-          "text": "Long i sound",
+          "text": "Long *i* sound",
           "correct": false,
-          "feedback": "That is the sound in my and fly."
+          "feedback": "That is the sound in *my* and *fly*."
         },
         {
-          "text": "Long e sound",
+          "text": "Long *e* sound",
           "correct": false,
-          "feedback": "That is the sound in happy and funny."
+          "feedback": "That is the sound in *happy* and *funny*."
         }
       ],
       "review": {
@@ -1551,22 +1551,22 @@
         {
           "text": "y",
           "correct": true,
-          "feedback": "That is the sound for y."
+          "feedback": "That is the sound for *y*."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
         },
         {
           "text": "j",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for j in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *j* in the Sound Library."
         },
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
         }
       ],
       "review": {
@@ -1577,11 +1577,11 @@
     },
     "m8-check": {
       "type": "scenario",
-      "situation": "A child reads brown using the ow sound in snow and says, “That isn't a word.”",
+      "situation": "A child reads *brown* using the *ow* sound in *snow* and says, “That isn't a word.”",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“Well noticed! What other sound can ow make? Let's try it.”",
+          "text": "“Well noticed! What other sound can *ow* make? Let's try it.”",
           "correct": true,
           "feedback": "This praises the child for checking and prompts an alternative sound."
         },
@@ -1608,22 +1608,22 @@
         {
           "text": "b",
           "correct": true,
-          "feedback": "That is the sound for b."
+          "feedback": "That is the sound for *b*."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
         },
         {
           "text": "p",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for p in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *p* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
         }
       ],
       "review": {
@@ -1639,12 +1639,12 @@
         {
           "text": "i",
           "correct": true,
-          "feedback": "That is the sound for i."
+          "feedback": "That is the sound for *i*."
         },
         {
           "text": "e",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for e in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *e* in the Sound Library."
         },
         {
           "text": "a",
@@ -1654,7 +1654,7 @@
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
         }
       ],
       "review": {
@@ -1665,7 +1665,7 @@
     },
     "f3": {
       "type": "multiple-choice",
-      "question": "Which is the best way to model the sound of m?",
+      "question": "Which is the best way to model the sound of *m*?",
       "options": [
         {
           "text": "/m/, held cleanly",
@@ -1693,19 +1693,19 @@
       "question": "Which word ends with the sound sequence /k/ and /s/?",
       "options": [
         {
-          "text": "box",
+          "text": "*box*",
           "correct": true,
-          "feedback": "x commonly represents /k/ and /s/."
+          "feedback": "*x* commonly represents /k/ and /s/."
         },
         {
-          "text": "zip",
+          "text": "*zip*",
           "correct": false,
-          "feedback": "zip ends with /p/."
+          "feedback": "*zip* ends with /p/."
         },
         {
-          "text": "web",
+          "text": "*web*",
           "correct": false,
-          "feedback": "web ends with /b/."
+          "feedback": "*web* ends with /b/."
         }
       ],
       "review": {
@@ -1715,7 +1715,7 @@
     },
     "f5": {
       "type": "multiple-choice",
-      "question": "A child wants to read hen. What should the child do after saying /h/ /e/ /n/?",
+      "question": "A child wants to read *hen*. What should the child do after saying /h/ /e/ /n/?",
       "options": [
         {
           "text": "Bring the sounds together to say the word",
@@ -1743,17 +1743,17 @@
       "question": "Which shows segmenting?",
       "options": [
         {
-          "text": "dog → /d/ /o/ /g/",
+          "text": "*dog* → /d/ /o/ /g/",
           "correct": true,
           "feedback": "The spoken word is broken into its individual sounds."
         },
         {
-          "text": "/d/ /o/ /g/ → dog",
+          "text": "/d/ /o/ /g/ → *dog*",
           "correct": false,
           "feedback": "This shows blending."
         },
         {
-          "text": "dog → “dee”, “oh”, “jee”",
+          "text": "*dog* → “dee”, “oh”, “jee”",
           "correct": false,
           "feedback": "These are letter names, not sounds."
         }
@@ -1768,17 +1768,17 @@
       "question": "Which word is the best first step for a child who finds three-sound words difficult?",
       "options": [
         {
-          "text": "in",
+          "text": "*in*",
           "correct": true,
           "feedback": "A VC word has only two sounds to blend."
         },
         {
-          "text": "pin",
+          "text": "*pin*",
           "correct": false,
           "feedback": "This has three sounds. Try a two-sound word first."
         },
         {
-          "text": "spin",
+          "text": "*spin*",
           "correct": false,
           "feedback": "This has four sounds."
         }
@@ -1793,19 +1793,19 @@
       "question": "Which word contains an R-blend?",
       "options": [
         {
-          "text": "trip",
+          "text": "*trip*",
           "correct": true,
-          "feedback": "tr is an R-blend."
+          "feedback": "*tr* is an R-blend."
         },
         {
-          "text": "flag",
+          "text": "*flag*",
           "correct": false,
-          "feedback": "fl is an L-blend."
+          "feedback": "*fl* is an L-blend."
         },
         {
-          "text": "nest",
+          "text": "*nest*",
           "correct": false,
-          "feedback": "st at the end is an end-blend."
+          "feedback": "*st* at the end is an end-blend."
         }
       ],
       "review": {
@@ -1825,7 +1825,7 @@
         {
           "text": "3",
           "correct": false,
-          "feedback": "Both l and p keep their own sounds."
+          "feedback": "Both *l* and *p* keep their own sounds."
         },
         {
           "text": "2",
@@ -1840,17 +1840,17 @@
     },
     "f10": {
       "type": "multiple-choice",
-      "question": "How many sounds are in boat?",
+      "question": "How many sounds are in *boat*?",
       "options": [
         {
           "text": "3",
           "correct": true,
-          "feedback": "/b/, the sound for oa, and /t/."
+          "feedback": "/b/, the sound for *oa*, and /t/."
         },
         {
           "text": "4",
           "correct": false,
-          "feedback": "boat has four letters, but oa represents one sound."
+          "feedback": "*boat* has four letters, but *oa* represents one sound."
         },
         {
           "text": "2",
@@ -1865,22 +1865,22 @@
     },
     "f11": {
       "type": "multiple-choice",
-      "question": "Which word has the voiced th sound?",
+      "question": "Which word has the voiced *th* sound?",
       "options": [
         {
-          "text": "this",
+          "text": "*this*",
           "correct": true,
           "feedback": "You can feel a buzz in your throat."
         },
         {
-          "text": "thin",
+          "text": "*thin*",
           "correct": false,
-          "feedback": "The th in thin is unvoiced."
+          "feedback": "The *th* in *thin* is unvoiced."
         },
         {
-          "text": "bath",
+          "text": "*bath*",
           "correct": false,
-          "feedback": "The th in bath is unvoiced."
+          "feedback": "The *th* in *bath* is unvoiced."
         }
       ],
       "review": {
@@ -1893,19 +1893,19 @@
       "question": "Which word contains a digraph and not a consonant blend at the start?",
       "options": [
         {
-          "text": "shop",
+          "text": "*shop*",
           "correct": true,
-          "feedback": "sh represents one sound."
+          "feedback": "*sh* represents one sound."
         },
         {
-          "text": "stop",
+          "text": "*stop*",
           "correct": false,
-          "feedback": "st is a consonant blend with two sounds."
+          "feedback": "*st* is a consonant blend with two sounds."
         },
         {
-          "text": "clap",
+          "text": "*clap*",
           "correct": false,
-          "feedback": "cl is a consonant blend with two sounds."
+          "feedback": "*cl* is a consonant blend with two sounds."
         }
       ],
       "review": {
@@ -1915,7 +1915,7 @@
     },
     "f13": {
       "type": "multiple-choice",
-      "question": "What do we call igh in light?",
+      "question": "What do we call *igh* in *light*?",
       "options": [
         {
           "text": "A trigraph",
@@ -1943,19 +1943,19 @@
       "question": "Which word follows the FLOSS rule?",
       "options": [
         {
-          "text": "dress",
+          "text": "*dress*",
           "correct": true,
-          "feedback": "s is doubled after a short vowel."
+          "feedback": "*s* is doubled after a short vowel."
         },
         {
-          "text": "desk",
+          "text": "*desk*",
           "correct": false,
-          "feedback": "The final letters are s and k. Nothing is doubled."
+          "feedback": "The final letters are *s* and *k*. Nothing is doubled."
         },
         {
-          "text": "leaf",
+          "text": "*leaf*",
           "correct": false,
-          "feedback": "The f is not doubled, because ea is a long vowel sound."
+          "feedback": "The *f* is not doubled, because *ea* is a long vowel sound."
         }
       ],
       "review": {
@@ -1965,22 +1965,22 @@
     },
     "f15": {
       "type": "multiple-choice",
-      "question": "What does the final e do in kite?",
+      "question": "What does the final *e* do in *kite*?",
       "options": [
         {
           "text": "It is silent and changes the vowel sound",
           "correct": true,
-          "feedback": "Compare kit and kite."
+          "feedback": "Compare *kit* and *kite*."
         },
         {
           "text": "It adds a sound at the end",
           "correct": false,
-          "feedback": "Say kite aloud. You cannot hear the e."
+          "feedback": "Say *kite* aloud. You cannot hear the *e*."
         },
         {
-          "text": "It doubles the t",
+          "text": "It doubles the *t*",
           "correct": false,
-          "feedback": "Compare kit and kite, and listen to the vowel."
+          "feedback": "Compare *kit* and *kite*, and listen to the vowel."
         }
       ],
       "review": {
@@ -1993,17 +1993,17 @@
       "question": "Which pair shows the same sound with different spellings?",
       "options": [
         {
-          "text": "rain and play",
+          "text": "*rain* and *play*",
           "correct": true,
-          "feedback": "ai and ay both represent the long a sound."
+          "feedback": "*ai* and *ay* both represent the long *a* sound."
         },
         {
-          "text": "snow and cow",
+          "text": "*snow* and *cow*",
           "correct": false,
           "feedback": "These have the same spelling with different sounds."
         },
         {
-          "text": "grew and few",
+          "text": "*grew* and *few*",
           "correct": false,
           "feedback": "These have the same spelling with different sounds."
         }
@@ -2015,22 +2015,22 @@
     },
     "f17": {
       "type": "multiple-choice",
-      "question": "Which word has the same ow sound as brown?",
+      "question": "Which word has the same *ow* sound as *brown*?",
       "options": [
         {
-          "text": "now",
+          "text": "*now*",
           "correct": true,
-          "feedback": "now and brown both have the ow sound in cow."
+          "feedback": "*now* and *brown* both have the *ow* sound in *cow*."
         },
         {
-          "text": "show",
+          "text": "*show*",
           "correct": false,
-          "feedback": "show has the ow sound in snow."
+          "feedback": "*show* has the *ow* sound in *snow*."
         },
         {
-          "text": "grow",
+          "text": "*grow*",
           "correct": false,
-          "feedback": "grow has the ow sound in snow."
+          "feedback": "*grow* has the *ow* sound in *snow*."
         }
       ],
       "review": {
@@ -2040,22 +2040,22 @@
     },
     "f18": {
       "type": "multiple-choice",
-      "question": "Which sound does y represent in funny?",
+      "question": "Which sound does *y* represent in *funny*?",
       "options": [
         {
-          "text": "Long e sound",
+          "text": "Long *e* sound",
           "correct": true,
-          "feedback": "funny and happy have this sound."
+          "feedback": "*funny* and *happy* have this sound."
         },
         {
-          "text": "Long i sound",
+          "text": "Long *i* sound",
           "correct": false,
-          "feedback": "That is the sound in my and fly."
+          "feedback": "That is the sound in *my* and *fly*."
         },
         {
           "text": "Consonant sound",
           "correct": false,
-          "feedback": "That is the sound in yes and yellow."
+          "feedback": "That is the sound in *yes* and *yellow*."
         }
       ],
       "review": {
@@ -2065,7 +2065,7 @@
     },
     "f19": {
       "type": "scenario",
-      "situation": "You have modelled how to read ship, and the child has watched carefully. This is the child's first time with sh.",
+      "situation": "You have modelled how to read *ship*, and the child has watched carefully. This is the child's first time with *sh*.",
       "question": "What should you do next?",
       "options": [
         {
@@ -2091,7 +2091,7 @@
     },
     "f20": {
       "type": "scenario",
-      "situation": "A child reads frog as “fog” and looks unsure.",
+      "situation": "A child reads *frog* as “fog” and looks unsure.",
       "question": "How would you respond?",
       "options": [
         {
@@ -2117,11 +2117,11 @@
     },
     "m9-j1": {
       "type": "scenario",
-      "situation": "Junior: Kai says “ess” when you show the letter s.",
+      "situation": "Junior: Kai says “ess” when you show the letter *s*.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“That's the letter's name. Its sound is /s/, like the start of sun. Can you say it with me?”",
+          "text": "“That's the letter's name. Its sound is /s/, like the start of *sun*. Can you say it with me?”",
           "correct": true,
           "feedback": "This acknowledges what Kai knows and models the sound."
         },
@@ -2143,11 +2143,11 @@
     },
     "m9-j2": {
       "type": "scenario",
-      "situation": "Junior: Lina reads rain as four separate sounds.",
+      "situation": "Junior: Lina reads *rain* as four separate sounds.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“Look, a and i work together to make one sound. Let's say it, then blend the word.”",
+          "text": "“Look, *a* and *i* work together to make one sound. Let's say it, then blend the word.”",
           "correct": true,
           "feedback": "This draws attention to the digraph before blending."
         },
@@ -2169,23 +2169,23 @@
     },
     "m9-s1": {
       "type": "scenario",
-      "situation": "Senior: Ravi reads cape as “cap”.",
+      "situation": "Senior: Ravi reads *cape* as “cap”.",
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“You read the first part well. What do you notice at the end? Let's see what the final e does.”",
+          "text": "“You read the first part well. What do you notice at the end? Let's see what the final *e* does.”",
           "correct": true,
           "feedback": "This recognises success and guides Ravi to the pattern."
         },
         {
           "text": "“You missed a letter.”",
           "correct": false,
-          "feedback": "This does not explain what the final e does."
+          "feedback": "This does not explain what the final *e* does."
         },
         {
           "text": "“Close enough.”",
           "correct": false,
-          "feedback": "Ravi needs help to notice how the final e changes the vowel sound."
+          "feedback": "Ravi needs help to notice how the final *e* changes the vowel sound."
         }
       ],
       "review": {
@@ -2281,22 +2281,22 @@
         {
           "text": "t",
           "correct": true,
-          "feedback": "That is the sound for t."
+          "feedback": "That is the sound for *t*."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
         },
         {
           "text": "p",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for p in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *p* in the Sound Library."
         },
         {
           "text": "k",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for k in the Sound Library."
+          "feedback": "Play the recording again and compare it with the sound for *k* in the Sound Library."
         }
       ],
       "review": {
@@ -2307,7 +2307,7 @@
     },
     "m9-story": {
       "type": "scenario",
-      "situation": "You are reading an exciting part of a story and notice a word with ch, which the children learnt today.",
+      "situation": "You are reading an exciting part of a story and notice a word with *ch*, which the children learnt today.",
       "question": "How would you respond?",
       "options": [
         {

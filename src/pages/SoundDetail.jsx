@@ -3,11 +3,12 @@ import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, BookOpen, TriangleAlert } from 'lucide-react';
 import { stopAll } from '@/lib/letterAudioManager';
 import { useHub } from '@/components/hub/HubProvider';
-import { SaveButton, partName } from '@/components/hub/SoundCard';
+import { SaveButton, partName, spellingName } from '@/components/hub/SoundCard';
 import { RecordingButton } from '@/components/hub/useRecording';
 import PatternWord from '@/components/hub/PatternWord';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, PAGE } from '@/components/hub/common';
+import Rich from '@/components/hub/Rich';
 
 export default function SoundDetail() {
   const { entryId } = useParams();
@@ -41,7 +42,7 @@ function Detail({ entry }) {
   const category = find('categories', entry.category);
   const tip = guidance[entry.guidanceId];
   // {spelling} lets one tip serve every sound that is taught the same way.
-  const text = (value) => value.replaceAll('{spelling}', entry.title);
+  const text = (value) => value.replaceAll('{spelling}', spellingName(entry));
   const video = videos.find((v) => v.id === entry.videoId);
   const module = modules.find((m) => m.id === entry.lesson.moduleId);
   const lesson = module?.screens.find((s) => s.id === entry.lesson.screenId);
@@ -86,12 +87,12 @@ function Detail({ entry }) {
           <div className="space-y-6">
             {entry.parts.map((part) => (
               <div key={part.id}>
-                {entry.parts.length > 1 && <h3 className="font-semibold mb-2">{partName(entry, part)}</h3>}
+                {entry.parts.length > 1 && <h3 className="font-semibold mb-2"><Rich>{partName(entry, part)}</Rich></h3>}
                 <ul className="grid sm:grid-cols-2 gap-3">
                   {part.words.map((w) => (
                     <li key={w.word} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-xl border border-border px-4 py-2 min-h-16">
                       <PatternWord word={w.word} patterns={part.patterns} className="text-2xl" />
-                      <RecordingButton id={w.recordingId} label={w.word} />
+                      <RecordingButton id={w.recordingId} label={`*${w.word}*`} />
                     </li>
                   ))}
                 </ul>
@@ -101,11 +102,11 @@ function Detail({ entry }) {
         </Section>
 
         <Section title="What you need to know">
-          <p>{text(tip.explanation)}</p>
+          <p><Rich>{text(tip.explanation)}</Rich></p>
         </Section>
 
         <Section title="How to guide children">
-          <p>{text(tip.guide)}</p>
+          <p><Rich>{text(tip.guide)}</Rich></p>
           {graphemes?.length > 1 && (
             <p className="mt-3">
               For example:{' '}
@@ -120,7 +121,7 @@ function Detail({ entry }) {
         <Section title="Common mistake to look out for">
           <p className="flex gap-3">
             <TriangleAlert className="w-5 h-5 mt-1 text-amber-700 dark:text-amber-300 shrink-0" aria-hidden="true" />
-            {text(tip.mistake)}
+            <Rich>{text(tip.mistake)}</Rich>
           </p>
         </Section>
 
@@ -141,7 +142,7 @@ function Detail({ entry }) {
               <span>
                 {module.heading}
                 <br />
-                {lesson.title}
+                <Rich>{lesson.title}</Rich>
               </span>
             </Link>
           </Section>

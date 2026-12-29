@@ -416,7 +416,7 @@
     {
       "id": "reading-ea",
       "moduleId": "module-7",
-      "title": "Reading Words Containing ea",
+      "title": "Reading Words Containing *ea*",
       "description": "Goes with Lesson 6.1.",
       "source": null,
       "duration": null,
@@ -428,7 +428,7 @@
     {
       "id": "reading-ph",
       "moduleId": "module-7",
-      "title": "Reading Words Containing ph",
+      "title": "Reading Words Containing *ph*",
       "description": "Goes with Lesson 6.2.",
       "source": null,
       "duration": null,
@@ -440,7 +440,7 @@
     {
       "id": "reading-igh",
       "moduleId": "module-7",
-      "title": "Reading Words Containing igh",
+      "title": "Reading Words Containing *igh*",
       "description": "Goes with Lesson 6.3.",
       "source": null,
       "duration": null,
@@ -452,7 +452,7 @@
     {
       "id": "ck-rule",
       "moduleId": "module-7",
-      "title": "Understanding the ck Spelling Rule",
+      "title": "Understanding the *ck* Spelling Rule",
       "description": "Goes with Lesson 6.4.",
       "source": null,
       "duration": null,
@@ -476,7 +476,7 @@
     {
       "id": "magic-e",
       "moduleId": "module-7",
-      "title": "Exploring Magic e",
+      "title": "Exploring Magic *e*",
       "description": "Goes with Lesson 6.6.",
       "source": null,
       "duration": null,
@@ -488,7 +488,7 @@
     {
       "id": "alt-ai-ay",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: ai/ay",
+      "title": "Alternative Spellings: *ai*/*ay*",
       "description": "Goes with Lesson 7.2.",
       "source": null,
       "duration": null,
@@ -500,7 +500,7 @@
     {
       "id": "alt-oi-oy",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: oi/oy",
+      "title": "Alternative Spellings: *oi*/*oy*",
       "description": "Goes with Lesson 7.3.",
       "source": null,
       "duration": null,
@@ -512,7 +512,7 @@
     {
       "id": "alt-er-ir-ur",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: er/ir/ur",
+      "title": "Alternative Spellings: *er*/*ir*/*ur*",
       "description": "Goes with Lesson 7.4.",
       "source": null,
       "duration": null,
@@ -524,7 +524,7 @@
     {
       "id": "alt-or-al-au-aw",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: or/al/au/aw",
+      "title": "Alternative Spellings: *or*/*al*/*au*/*aw*",
       "description": "Goes with Lesson 7.5.",
       "source": null,
       "duration": null,
@@ -536,7 +536,7 @@
     {
       "id": "two-sounds-ew",
       "moduleId": "module-8",
-      "title": "Two Sounds of ew",
+      "title": "Two Sounds of *ew*",
       "description": "Goes with Lesson 7.6.",
       "source": null,
       "duration": null,
@@ -548,7 +548,7 @@
     {
       "id": "two-sounds-ow",
       "moduleId": "module-8",
-      "title": "Two Sounds of ow",
+      "title": "Two Sounds of *ow*",
       "description": "Goes with Lesson 7.7.",
       "source": null,
       "duration": null,
@@ -560,7 +560,7 @@
     {
       "id": "four-sounds-y",
       "moduleId": "module-8",
-      "title": "Four Sounds of y",
+      "title": "Four Sounds of *y*",
       "description": "Goes with Lesson 7.8.",
       "source": null,
       "duration": null,

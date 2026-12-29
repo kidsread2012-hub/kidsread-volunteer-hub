@@ -76,7 +76,7 @@ function BlendWord({ item }) {
       <p className="min-h-10 mt-4 text-xl" aria-live="polite">
         {blended && (
           <>
-            The sounds blend to make <b className="font-literacy">{word}</b>
+            The sounds blend to make <b className="font-literacy italic">{word}</b>
           </>
         )}
       </p>
@@ -85,7 +85,7 @@ function BlendWord({ item }) {
           {blended ? <RotateCcw aria-hidden="true" /> : <MoveRight aria-hidden="true" />}
           {blended ? 'Blend again' : 'Blend the sounds'}
         </Button>
-        {blended && <RecordingButton id={recordingId} label={word} />}
+        {blended && <RecordingButton id={recordingId} label={`*${word}*`} />}
       </div>
     </div>
   );

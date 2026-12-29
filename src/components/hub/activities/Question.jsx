@@ -6,6 +6,7 @@ import { RecordingButton } from '../useRecording';
 import { Feedback, PlaceholderNote } from '../common';
 import WordSort from './WordSort';
 import { shuffle } from './shuffle';
+import Rich from '@/components/hub/Rich';
 
 /** False while a question that depends on recordings is still missing one. */
 export function isAnswerable(question, audio) {
@@ -23,7 +24,7 @@ function ReviewLink({ review }) {
     <p className="mt-1">
       Revisit{' '}
       <Link to={`/learning/${module.id}/${screen.id}`} className="font-medium underline underline-offset-4">
-        {module.label}, {screen.title}
+        {module.label}, <Rich>{screen.title}</Rich>
       </Link>
     </p>
   );
@@ -46,7 +47,7 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
   if (type === 'word-sort') {
     return (
       <div>
-        <p className="font-semibold mb-3">{question.question}</p>
+        <p className="font-semibold mb-3"><Rich>{question.question}</Rich></p>
         {resumed ? (
           <Feedback correct title="You have already sorted these words" />
         ) : (
@@ -58,9 +59,9 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
 
   return (
     <div>
-      {question.situation && <p className="mb-4 rounded-xl bg-muted p-4">{question.situation}</p>}
+      {question.situation && <p className="mb-4 rounded-xl bg-muted p-4"><Rich>{question.situation}</Rich></p>}
       <fieldset>
-        <legend className="font-semibold mb-3">{question.question}</legend>
+        <legend className="font-semibold mb-3"><Rich>{question.question}</Rich></legend>
         {type === 'audio-match' && (
           <div className="mb-4">
             <RecordingButton id={question.recordingId} label="the sound" />
@@ -92,7 +93,7 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
                   } ${type === 'audio-match' ? 'font-literacy text-2xl' : ''}`}
                 >
                   <Icon className="w-5 h-5 mt-1 shrink-0 text-primary" aria-hidden="true" />
-                  {option.text}
+                  <Rich>{option.text}</Rich>
                 </button>
               </div>
             );
@@ -101,7 +102,7 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
         <div aria-live="polite" className="mt-4">
           {picked && (
             <Feedback correct={solved} title={solved ? 'That’s right' : 'Not quite yet'}>
-              <p>{picked.feedback ?? question.explanation}</p>
+              <p><Rich>{picked.feedback ?? question.explanation}</Rich></p>
               {!solved && (
                 <>
                   <p className="mt-1">Choose another answer whenever you are ready.</p>

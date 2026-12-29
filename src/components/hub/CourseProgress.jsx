@@ -5,6 +5,7 @@ import { getModuleState, getResumePoint, isCourseComplete } from '@/services';
 import { Button } from '@/components/ui/button';
 import { useHub } from './HubProvider';
 import { CARD, ProgressBar } from './common';
+import Rich from '@/components/hub/Rich';
 
 /** Overall progress with a button that returns to the last visited screen. */
 export default function CourseProgress() {
@@ -28,7 +29,7 @@ export default function CourseProgress() {
             <p>
               <span className="block text-sm text-muted-foreground">{started ? 'Pick up where you left off' : 'Your first step'}</span>
               <span className="font-semibold">
-                {resume.module.label}: {resume.screen.title}
+                {resume.module.label}: <Rich>{resume.screen.title}</Rich>
               </span>
             </p>
             <Button asChild className="h-11 px-5">

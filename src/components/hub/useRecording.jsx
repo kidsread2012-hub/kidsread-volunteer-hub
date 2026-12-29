@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { RotateCcw, Square, Volume2, VolumeX } from 'lucide-react';
 import { onPlayingChange, playAudio, stopAll } from '@/lib/letterAudioManager';
 import { useHub } from './HubProvider';
+import Rich from '@/components/hub/Rich';
 
 /**
  * Plays an approved recording from audio.json.
@@ -38,7 +39,9 @@ export function RecordingButton({ id, label }) {
     return (
       <span className="inline-flex items-center gap-1.5 text-sm text-muted-foreground">
         <VolumeX className="w-4 h-4" aria-hidden="true" />
-        {label}: recording to come
+        <span>
+          <Rich>{label}</Rich>: recording to come
+        </span>
       </span>
     );
   }
@@ -52,7 +55,9 @@ export function RecordingButton({ id, label }) {
         className="inline-flex items-center gap-2 min-h-11 px-4 rounded-lg border border-input bg-card text-sm font-medium hover:bg-accent"
       >
         <Icon className="w-4 h-4 text-primary" aria-hidden="true" />
-        {verb} {label}
+        <span>
+          {verb} <Rich>{label}</Rich>
+        </span>
       </button>
       {rec.failed && (
         <span role="alert" className="text-sm">

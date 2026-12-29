@@ -15,6 +15,7 @@ import SlideDeck from '@/components/hub/SlideDeck';
 import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
+import Rich from '@/components/hub/Rich';
 
 function KnowledgeCheck({ module, screen }) {
   const { audio, questions, progress, passCheck, finish, solve, retry } = useHub();
@@ -122,7 +123,7 @@ function Summary({ module, screen }) {
                 {skipped.map((s) => (
                   <li key={s.id}>
                     <Link className="text-primary underline underline-offset-4" to={`/learning/${module.id}/${s.id}`}>
-                      {s.title}
+                      <Rich>{s.title}</Rich>
                     </Link>
                   </li>
                 ))}
@@ -157,7 +158,7 @@ function Screen({ module, screen }) {
             {screen.items.map((item) => (
               <li key={item} className="flex gap-3">
                 <Target className="w-5 h-5 mt-1 text-primary shrink-0" aria-hidden="true" />
-                {item}
+                <Rich>{item}</Rich>
               </li>
             ))}
           </ul>
@@ -219,7 +220,7 @@ function Outline({ module, screen, done }) {
             <span className="w-5 h-5 rounded-full border border-input flex items-center justify-center shrink-0">
               {done.includes(s.id) && <Check className="w-3.5 h-3.5 text-primary" aria-hidden="true" />}
             </span>
-            {s.title}
+            <Rich>{s.title}</Rich>
             {done.includes(s.id) && <span className="sr-only">(completed)</span>}
           </Link>
         </li>
@@ -289,7 +290,7 @@ function Player({ module, screen }) {
         </details>
         <article className={`${CARD} p-4 sm:p-5 md:p-8`}>
           <h2 ref={heading} tabIndex={-1} className="text-2xl mb-4 focus-visible:outline-none">
-            {screen.title}
+            <Rich>{screen.title}</Rich>
           </h2>
           <Screen module={module} screen={screen} />
           <div className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">

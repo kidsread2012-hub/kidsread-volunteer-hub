@@ -1,6 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
 import { ArrowRight, Eye, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import Rich from '@/components/hub/Rich';
 
 /**
  * A stored rehearsal: read the step, decide what to do, then compare with how
@@ -30,8 +31,8 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
 
   return (
     <section>
-      <h4 className="text-lg">Rehearse: {goal}</h4>
-      <p className="mt-2">{setting}</p>
+      <h4 className="text-lg">Rehearse: <Rich>{goal}</Rich></h4>
+      <p className="mt-2"><Rich>{setting}</Rich></p>
       <div className="mt-5 rounded-xl border border-border p-4 sm:p-5">
         <p ref={top} tabIndex={-1} className="font-semibold text-primary outline-none">
           {finished ? 'Rehearsal complete' : `Step ${index + 1} of ${steps.length}`}
@@ -48,7 +49,7 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
         ) : (
           <>
             <label htmlFor={field} className="block mt-2 font-medium">
-              {step.task}
+              <Rich>{step.task}</Rich>
             </label>
             <textarea
               id={field}
@@ -71,19 +72,19 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
                 <div className="mt-5 space-y-4">
                   <div>
                     <p className="font-semibold">How the children might respond</p>
-                    <p>{step.children}</p>
+                    <p><Rich>{step.children}</Rich></p>
                   </div>
                   <div>
                     <p className="font-semibold">Look for these in your response</p>
                     <ul className="list-disc pl-6 mt-1 space-y-1">
                       {step.lookFor.map((item) => (
-                        <li key={item}>{item}</li>
+                        <li key={item}><Rich>{item}</Rich></li>
                       ))}
                     </ul>
                   </div>
                   <div className="rounded-xl bg-secondary p-4">
                     <p className="font-semibold">One way to do it</p>
-                    <p>{step.example}</p>
+                    <p><Rich>{step.example}</Rich></p>
                   </div>
                 </div>
               )}

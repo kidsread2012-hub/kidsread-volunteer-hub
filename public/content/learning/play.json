@@ -65,7 +65,7 @@
       "id": "if-your-name-begins-with",
       "type": "game",
       "title": "If your name begins with…",
-      "text": "Gather the children and sing the alphabet song to the tune of ‘Twinkle, Twinkle, Little Star’.\n\nExplain that a first name is the name most people call them by. If a child cannot identify theirs, let them use a name they are comfortable with.\n\nStart the game with: ‘If your name begins with the letter J, please stand up and touch your ear.’\n\nRepeat with different letters and actions until every child has had a turn.",
+      "text": "Gather the children and sing the alphabet song to the tune of ‘Twinkle, Twinkle, Little Star’.\n\nExplain that a first name is the name most people call them by. If a child cannot identify theirs, let them use a name they are comfortable with.\n\nStart the game with: ‘If your name begins with the letter *J*, please stand up and touch your ear.’\n\nRepeat with different letters and actions until every child has had a turn.",
       "guide": "junior-1",
       "page": 19,
       "book": "Chicka Chicka Boom Boom"
@@ -567,7 +567,7 @@
       "id": "chinese-new-year-letter-quiz",
       "type": "game",
       "title": "Chinese New Year letter quiz",
-      "text": "Call out a letter and ask the children to say anything related to Chinese New Year that begins with it. For example, ‘lantern’, ‘lion dance’ and ‘luck’ for the letter L.\n\nPrompt them to share with their friends what each item means to the festival.",
+      "text": "Call out a letter and ask the children to say anything related to Chinese New Year that begins with it. For example, *lantern*, *lion dance* and *luck* for the letter *L*.\n\nPrompt them to share with their friends what each item means to the festival.",
       "prepare": "Choose your letters in advance, as some have no words related to Chinese New Year.",
       "guide": "senior-1",
       "page": 100,

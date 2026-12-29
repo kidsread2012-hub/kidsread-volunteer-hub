@@ -1044,7 +1044,7 @@
           "id": "lesson-2-1",
           "type": "lesson",
           "title": "Lesson 1.1: What is phonics?",
-          "body": "Phonics teaches children that written letters represent spoken sounds. Once children recognise the sounds, they can combine them to read a word, even one they have never seen before.\n\nIn the word **sat**, each letter represents one sound. A child who knows the three sounds can join them and read the word.",
+          "body": "Phonics teaches children that written letters represent spoken sounds. Once children recognise the sounds, they can combine them to read a word, even one they have never seen before.\n\nIn the word *sat*, each letter represents one sound. A child who knows the three sounds can join them and read the word.",
           "visual": {
             "type": "words",
             "caption": "Each dot shows one sound.",
@@ -1066,13 +1066,13 @@
           "id": "lesson-2-3",
           "type": "lesson",
           "title": "Lesson 1.3: Letter names versus letter sounds",
-          "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter **s** is “ess”. Its sound is /s/, as at the start of **sun**.\n- The name of the letter **m** is “em”. Its sound is /m/, as at the start of **mat**.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make **sat**. The letter names “ess”, “ay”, “tee” do not."
+          "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter *s* is “ess”. Its sound is /s/, as at the start of *sun*.\n- The name of the letter *m* is “em”. Its sound is /m/, as at the start of *mat*.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make *sat*. The letter names “ess”, “ay”, “tee” do not."
         },
         {
           "id": "lesson-2-4",
           "type": "lesson",
           "title": "Lesson 1.4: Pronouncing sounds accurately",
-          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like **mat**, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light.",
+          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light.",
           "videoIds": [
             "pronounce-accurately"
           ]
@@ -1138,7 +1138,7 @@
           "id": "lesson-3-1",
           "type": "lesson",
           "title": "Lesson 2.1: Letter-Sound Group 1",
-          "body": "In this group, children learn **s, a, t, i, p, n**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "body": "In this group, children learn *s*, *a*, *t*, *i*, *p*, *n*.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-1"
           ],
@@ -1151,7 +1151,7 @@
           "id": "lesson-3-2",
           "type": "lesson",
           "title": "Lesson 2.2: Letter-Sound Group 2",
-          "body": "In this group, children learn **c/k, e, h, r, m, d**. The letters **c** and **k** can represent the same sound, so they are taught together.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "body": "In this group, children learn *c/k*, *e*, *h*, *r*, *m*, *d*. The letters *c* and *k* can represent the same sound, so they are taught together.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-2"
           ],
@@ -1164,7 +1164,7 @@
           "id": "lesson-3-3",
           "type": "lesson",
           "title": "Lesson 2.3: Letter-Sound Group 3",
-          "body": "In this group, children learn **g, o, u, l, f, b**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "body": "In this group, children learn *g*, *o*, *u*, *l*, *f*, *b*.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-3"
           ],
@@ -1177,7 +1177,7 @@
           "id": "lesson-3-4",
           "type": "lesson",
           "title": "Lesson 2.4: Letter-Sound Group 4",
-          "body": "In this group, children learn **j, z, w, v, y, x**. The letter **x** commonly represents the sound sequence /k/ and /s/, as at the end of **box**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "body": "In this group, children learn *j*, *z*, *w*, *v*, *y*, *x*. The letter *x* commonly represents the sound sequence /k/ and /s/, as at the end of *box*.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-4"
           ],
@@ -1208,7 +1208,7 @@
               },
               {
                 "title": "Connect it to a familiar word",
-                "text": "“/s/ is at the start of sun.”"
+                "text": "“/s/ is at the start of *sun*.”"
               },
               {
                 "title": "Revisit the sound",
@@ -1256,7 +1256,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "You have met all four Letter-Sound Groups:\n\n- **Group 1:** s, a, t, i, p, n\n- **Group 2:** c/k, e, h, r, m, d\n- **Group 3:** g, o, u, l, f, b\n- **Group 4:** j, z, w, v, y, x\n\nShow the letter, model its sound, invite the child to repeat it, connect it to a word and revisit it often."
+          "body": "You have met all four Letter-Sound Groups:\n\n- **Group 1:** *s*, *a*, *t*, *i*, *p*, *n*\n- **Group 2:** *c*/*k*, *e*, *h*, *r*, *m*, *d*\n- **Group 3:** *g*, *o*, *u*, *l*, *f*, *b*\n- **Group 4:** *j*, *z*, *w*, *v*, *y*, *x*\n\nShow the letter, model its sound, invite the child to repeat it, connect it to a word and revisit it often."
         }
       ]
     },
@@ -1290,7 +1290,7 @@
           "id": "lesson-4-1",
           "type": "lesson",
           "title": "Lesson 3.1: Understanding blending",
-          "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → **sat**",
+          "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → *sat*",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1357,10 +1357,10 @@
           "id": "lesson-4-5",
           "type": "lesson",
           "title": "Lesson 3.5: Understanding segmenting",
-          "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n**cat** → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
+          "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n*cat* → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
           "visual": {
             "type": "words",
-            "caption": "Three sound boxes for cat.",
+            "caption": "Three sound boxes for *cat*.",
             "wordIds": [
               "word-cat"
             ]
@@ -1453,7 +1453,7 @@
           "id": "lesson-5-2",
           "type": "lesson",
           "title": "Lesson 4.2: What are consonant blends?",
-          "body": "A consonant blend is two or more consonants next to each other that **keep their individual sounds**.\n\nIn **frog**, you can hear both /f/ and /r/. The word has four sounds.",
+          "body": "A consonant blend is two or more consonants next to each other that **keep their individual sounds**.\n\nIn *frog*, you can hear both /f/ and /r/. The word has four sounds.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1468,7 +1468,7 @@
           "id": "lesson-5-3",
           "type": "lesson",
           "title": "Lesson 4.3: L-blends",
-          "body": "In an L-blend, a consonant is followed by **l**: bl, cl, fl, gl, pl, sl.\n\nBlend each word, making sure that both consonants can be heard.",
+          "body": "In an L-blend, a consonant is followed by *l*: *bl*, *cl*, *fl*, *gl*, *pl*, *sl*.\n\nBlend each word, making sure that both consonants can be heard.",
           "activityIds": [
             "blend-l"
           ]
@@ -1477,7 +1477,7 @@
           "id": "lesson-5-4",
           "type": "lesson",
           "title": "Lesson 4.4: R-blends",
-          "body": "In an R-blend, a consonant is followed by **r**: br, cr, dr, fr, gr, pr, tr.",
+          "body": "In an R-blend, a consonant is followed by *r*: *br*, *cr*, *dr*, *fr*, *gr*, *pr*, *tr*.",
           "videoIds": [
             "teaching-l-r-blends"
           ],
@@ -1489,7 +1489,7 @@
           "id": "lesson-5-5",
           "type": "lesson",
           "title": "Lesson 4.5: S-blends",
-          "body": "An S-blend begins with **s**: sc, sk, sm, sn, sp, st, sw.",
+          "body": "An S-blend begins with *s*: *sc*, *sk*, *sm*, *sn*, *sp*, *st*, *sw*.",
           "activityIds": [
             "blend-s"
           ]
@@ -1498,7 +1498,7 @@
           "id": "lesson-5-6",
           "type": "lesson",
           "title": "Lesson 4.6: End-blends",
-          "body": "An end-blend comes at the end of a word: nd, nt, mp, st, ft, sk, lk, ld, lt, lp.",
+          "body": "An end-blend comes at the end of a word: *nd*, *nt*, *mp*, *st*, *ft*, *sk*, *lk*, *ld*, *lt*, *lp*.",
           "videoIds": [
             "teaching-s-end-blends"
           ],
@@ -1510,7 +1510,7 @@
           "id": "lesson-5-7",
           "type": "lesson",
           "title": "Lesson 4.7: Supporting children in blending consonant blends",
-          "body": "Start from a word the child can already read, then add one consonant.\n\n- lip → **slip**\n- top → **stop**\n- fog → **frog**\n- pan → **pant**\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.",
+          "body": "Start from a word the child can already read, then add one consonant.\n\n- *lip* → *slip*\n- *top* → *stop*\n- *fog* → *frog*\n- *pan* → *pant*\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.",
           "videoIds": [
             "longer-words"
           ],
@@ -1580,7 +1580,7 @@
           "id": "lesson-6-1",
           "type": "lesson",
           "title": "Lesson 5.1: Understanding digraphs",
-          "body": "A digraph is **two letters representing one sound**: sh in **ship**, ch in **chip** and ai in **rain**.\n\nA consonant blend is different, because each letter keeps its own sound.\n\n- **st** in stop: two letters representing two sounds.\n- **sh** in ship: two letters representing one sound.",
+          "body": "A digraph is **two letters representing one sound**: *sh* in *ship*, *ch* in *chip* and *ai* in *rain*.\n\nA consonant blend is different, because each letter keeps its own sound.\n\n- *st* in *stop*: two letters representing two sounds.\n- *sh* in *ship*: two letters representing one sound.",
           "visual": {
             "type": "words",
             "caption": "Both words have four letters, but they do not have the same number of sounds.",
@@ -1597,7 +1597,7 @@
           "id": "lesson-6-2",
           "type": "lesson",
           "title": "Lesson 5.2: Digraph Group 1",
-          "body": "This group introduces **ai**, **oa**, **ie**, **ee** and **or**.\n\nWatch the video, listen to each card, then blend the words.",
+          "body": "This group introduces *ai*, *oa*, *ie*, *ee* and *or*.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-1"
           ],
@@ -1611,7 +1611,7 @@
           "id": "lesson-6-3",
           "type": "lesson",
           "title": "Lesson 5.3: Digraph Group 2",
-          "body": "This group introduces **ng**, **oo**, **ch**, **sh** and **th**. Two of these spellings have two sounds:\n\n- **oo** has a long sound, as in moon, and a short sound, as in book.\n- **th** is unvoiced in thin and voiced in this. Rest a hand on your throat: you can feel a buzz only when it is voiced.\n\nWatch the video, listen to each card, then blend the words.",
+          "body": "This group introduces *ng*, *oo*, *ch*, *sh* and *th*. Two of these spellings have two sounds:\n\n- *oo* has a long sound, as in *moon*, and a short sound, as in *book*.\n- *th* is unvoiced in *thin* and voiced in *this*. Rest a hand on your throat: you can feel a buzz only when it is voiced.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-2"
           ],
@@ -1625,7 +1625,7 @@
           "id": "lesson-6-4",
           "type": "lesson",
           "title": "Lesson 5.4: Digraph Group 3",
-          "body": "This group introduces **qu**, **oi**, **ue**, **er** and **ar**.\n\nThe spelling **qu** is taught in this group, but it commonly represents two sounds: /k/ and /w/.\n\nWatch the video, listen to each card, then blend the words.",
+          "body": "This group introduces *qu*, *oi*, *ue*, *er* and *ar*.\n\nThe spelling *qu* is taught in this group, but it commonly represents two sounds: /k/ and /w/.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-3"
           ],
@@ -1639,7 +1639,7 @@
           "id": "lesson-6-5",
           "type": "lesson",
           "title": "Lesson 5.5: Blending words containing digraphs",
-          "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- sh – i – p → **ship**\n- r – ai – n → **rain**\n- ch – i – p → **chip**\n- b – oa – t → **boat**",
+          "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- *sh* – *i* – *p* → *ship*\n- *r* – *ai* – *n* → *rain*\n- *ch* – *i* – *p* → *chip*\n- *b* – *oa* – *t* → *boat*",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1702,7 +1702,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "A **digraph** is two letters representing one sound. In a consonant blend, each letter keeps its own sound.\n\n- **Group 1:** ai, oa, ie, ee, or\n- **Group 2:** ng, oo (long and short), ch, sh, th (unvoiced and voiced)\n- **Group 3:** qu, oi, ue, er, ar\n\nLook for the letter combination first, then blend."
+          "body": "A **digraph** is two letters representing one sound. In a consonant blend, each letter keeps its own sound.\n\n- **Group 1:** *ai*, *oa*, *ie*, *ee*, *or*\n- **Group 2:** *ng*, *oo* (long and short), *ch*, *sh*, *th* (unvoiced and voiced)\n- **Group 3:** *qu*, *oi*, *ue*, *er*, *ar*\n\nLook for the letter combination first, then blend."
         }
       ]
     },
@@ -1735,8 +1735,8 @@
         {
           "id": "lesson-7-1",
           "type": "lesson",
-          "title": "Lesson 6.1: The ea pattern",
-          "body": "In words such as **leaf**, **meat**, **seat** and **team**, the letters **ea** represent the long e sound.\n\nPoint to both letters together, say the sound, then blend the word.",
+          "title": "Lesson 6.1: The *ea* pattern",
+          "body": "In words such as *leaf*, *meat*, *seat* and *team*, the letters *ea* represent the long *e* sound.\n\nPoint to both letters together, say the sound, then blend the word.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1754,8 +1754,8 @@
         {
           "id": "lesson-7-2",
           "type": "lesson",
-          "title": "Lesson 6.2: The ph pattern",
-          "body": "The letters **ph** represent the /f/ sound, as in **phone**, **photo** and **graph**.",
+          "title": "Lesson 6.2: The *ph* pattern",
+          "body": "The letters *ph* represent the /f/ sound, as in *phone*, *photo* and *graph*.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1773,8 +1773,8 @@
         {
           "id": "lesson-7-3",
           "type": "lesson",
-          "title": "Lesson 6.3: The igh pattern",
-          "body": "**igh** is a **trigraph**: three letters representing one sound. In **night**, **light** and **right**, it represents the long i sound.",
+          "title": "Lesson 6.3: The *igh* pattern",
+          "body": "*igh* is a **trigraph**: three letters representing one sound. In *night*, *light* and *right*, it represents the long *i* sound.",
           "visual": {
             "type": "words",
             "caption": "Five letters, but only three sounds.",
@@ -1793,8 +1793,8 @@
         {
           "id": "lesson-7-4",
           "type": "lesson",
-          "title": "Lesson 6.4: The ck spelling rule",
-          "body": "**ck** commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in duck, back, pick, sock and neck.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”",
+          "title": "Lesson 6.4: The *ck* spelling rule",
+          "body": "*ck* commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in *duck*, *back*, *pick*, *sock* and *neck*.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1813,7 +1813,7 @@
           "id": "lesson-7-5",
           "type": "lesson",
           "title": "Lesson 6.5: The FLOSS rule",
-          "body": "The final consonants **f**, **l**, **s** and **z** are often doubled after a short vowel in one-syllable words.\n\n- **ff:** puff, cliff\n- **ll:** bell, hill\n- **ss:** miss, dress\n- **zz:** buzz, fizz\n\nIn these words, the doubled letters represent **one** consonant sound.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as **bus** and **yes** do not follow it.",
+          "body": "The final consonants *f*, *l*, *s* and *z* are often doubled after a short vowel in one-syllable words.\n\n- ***ff*:** *puff*, *cliff*\n- ***ll*:** *bell*, *hill*\n- ***ss*:** *miss*, *dress*\n- ***zz*:** *buzz*, *fizz*\n\nIn these words, the doubled letters represent **one** consonant sound.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as *bus* and *yes* do not follow it.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1830,8 +1830,8 @@
         {
           "id": "lesson-7-6",
           "type": "lesson",
-          "title": "Lesson 6.6: Magic e",
-          "body": "A final silent **e** often changes the vowel sound before it. The short vowel in **cap** becomes a long vowel in **cape**.\n\nAdd and remove the final e to see and hear the difference.",
+          "title": "Lesson 6.6: Magic *e*",
+          "body": "A final silent *e* often changes the vowel sound before it. The short vowel in *cap* becomes a long vowel in *cape*.\n\nAdd and remove the final *e* to see and hear the difference.",
           "videoIds": [
             "magic-e"
           ],
@@ -1880,7 +1880,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "You have explored six advanced patterns and conventions:\n\n- **ea** represents the long e sound in words such as leaf.\n- **ph** represents the /f/ sound.\n- **igh** is a trigraph representing the long i sound.\n- **ck** commonly follows a short vowel at the end of a one-syllable word.\n- **FLOSS:** f, l, s and z are often doubled after a short vowel.\n- **Magic e** often changes the vowel sound before it.\n\nThese are helpful conventions, and some words are exceptions."
+          "body": "You have explored six advanced patterns and conventions:\n\n- *ea* represents the long *e* sound in words such as *leaf*.\n- *ph* represents the /f/ sound.\n- *igh* is a trigraph representing the long *i* sound.\n- *ck* commonly follows a short vowel at the end of a one-syllable word.\n- **FLOSS:** *f*, *l*, *s* and *z* are often doubled after a short vowel.\n- **Magic *e*** often changes the vowel sound before it.\n\nThese are helpful conventions, and some words are exceptions."
         }
       ]
     },
@@ -1914,7 +1914,7 @@
           "id": "lesson-8-1",
           "type": "lesson",
           "title": "Lesson 7.1: Understanding alternative spellings and sounds",
-          "body": "There are two ideas to tell apart.\n\n- **Same sound, different spellings.** In **rain** and **play**, the long a sound is spelt ai and ay.\n- **Same spelling, different sounds.** In **snow** and **cow**, the letters ow represent two different sounds.",
+          "body": "There are two ideas to tell apart.\n\n- **Same sound, different spellings.** In *rain* and *play*, the long *a* sound is spelt *ai* and *ay*.\n- **Same spelling, different sounds.** In *snow* and *cow*, the letters *ow* represent two different sounds.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1928,8 +1928,8 @@
         {
           "id": "lesson-8-2",
           "type": "lesson",
-          "title": "Lesson 7.2: ai and ay",
-          "body": "**ai** and **ay** are alternative spellings of the long a sound.\n\n- **ai:** rain, train, tail\n- **ay:** day, play, stay\n\n**ai** is often found within words, while **ay** is often found at the end.",
+          "title": "Lesson 7.2: *ai* and *ay*",
+          "body": "*ai* and *ay* are alternative spellings of the long *a* sound.\n\n- ***ai*:** *rain*, *train*, *tail*\n- ***ay*:** *day*, *play*, *stay*\n\n*ai* is often found within words, while *ay* is often found at the end.",
           "videoIds": [
             "alt-ai-ay"
           ],
@@ -1941,8 +1941,8 @@
         {
           "id": "lesson-8-3",
           "type": "lesson",
-          "title": "Lesson 7.3: oi and oy",
-          "body": "**oi** and **oy** are alternative spellings of the same sound.\n\n- **oi:** coin, boil, soil\n- **oy:** boy, toy, joy\n\n**oi** is often found within words, while **oy** is often found at the end.",
+          "title": "Lesson 7.3: *oi* and *oy*",
+          "body": "*oi* and *oy* are alternative spellings of the same sound.\n\n- ***oi*:** *coin*, *boil*, *soil*\n- ***oy*:** *boy*, *toy*, *joy*\n\n*oi* is often found within words, while *oy* is often found at the end.",
           "videoIds": [
             "alt-oi-oy"
           ],
@@ -1954,8 +1954,8 @@
         {
           "id": "lesson-8-4",
           "type": "lesson",
-          "title": "Lesson 7.4: er, ir and ur",
-          "body": "These three spellings can represent the same sound.\n\n- **er:** her, fern\n- **ir:** bird, girl\n- **ur:** turn, burn",
+          "title": "Lesson 7.4: *er*, *ir* and *ur*",
+          "body": "These three spellings can represent the same sound.\n\n- ***er*:** *her*, *fern*\n- ***ir*:** *bird*, *girl*\n- ***ur*:** *turn*, *burn*",
           "videoIds": [
             "alt-er-ir-ur"
           ],
@@ -1967,8 +1967,8 @@
         {
           "id": "lesson-8-5",
           "type": "lesson",
-          "title": "Lesson 7.5: or, al, au and aw",
-          "body": "Use these example words to introduce the four spelling patterns.\n\n- **or:** fork, short\n- **al:** walk, talk\n- **au:** haul, Paul\n- **aw:** saw, draw\n\nFollow the approved recordings when you model these words.",
+          "title": "Lesson 7.5: *or*, *al*, *au* and *aw*",
+          "body": "Use these example words to introduce the four spelling patterns.\n\n- ***or*:** *fork*, *short*\n- ***al*:** *walk*, *talk*\n- ***au*:** *haul*, *Paul*\n- ***aw*:** *saw*, *draw*\n\nFollow the approved recordings when you model these words.",
           "videoIds": [
             "alt-or-al-au-aw"
           ],
@@ -1980,8 +1980,8 @@
         {
           "id": "lesson-8-6",
           "type": "lesson",
-          "title": "Lesson 7.6: Two sounds of ew",
-          "body": "The spelling **ew** has two common pronunciations.\n\n- **Long oo sound:** grew, flew, chew\n- **/yoo/ sound:** few, pew",
+          "title": "Lesson 7.6: Two sounds of *ew*",
+          "body": "The spelling *ew* has two common pronunciations.\n\n- **Long *oo* sound:** *grew*, *flew*, *chew*\n- **/yoo/ sound:** *few*, *pew*",
           "videoIds": [
             "two-sounds-ew"
           ],
@@ -1993,8 +1993,8 @@
         {
           "id": "lesson-8-7",
           "type": "lesson",
-          "title": "Lesson 7.7: Two sounds of ow",
-          "body": "The spelling **ow** has two pronunciations.\n\n- **As in snow:** snow, grow, show\n- **As in cow:** cow, now, brown",
+          "title": "Lesson 7.7: Two sounds of *ow*",
+          "body": "The spelling *ow* has two pronunciations.\n\n- **As in *snow*:** *snow*, *grow*, *show*\n- **As in *cow*:** *cow*, *now*, *brown*",
           "videoIds": [
             "two-sounds-ow"
           ],
@@ -2006,8 +2006,8 @@
         {
           "id": "lesson-8-8",
           "type": "lesson",
-          "title": "Lesson 7.8: Four sounds of y",
-          "body": "The letter **y** can represent four sounds.\n\n- **Consonant sound:** yes, yellow\n- **Long e sound:** happy, funny\n- **Long i sound:** my, fly\n- **Short i sound:** gym, myth",
+          "title": "Lesson 7.8: Four sounds of *y*",
+          "body": "The letter *y* can represent four sounds.\n\n- **Consonant sound:** *yes*, *yellow*\n- **Long *e* sound:** *happy*, *funny*\n- **Long *i* sound:** *my*, *fly*\n- **Short *i* sound:** *gym*, *myth*",
           "videoIds": [
             "four-sounds-y"
           ],
@@ -2020,13 +2020,13 @@
           "id": "lesson-8-9",
           "type": "lesson",
           "title": "Lesson 7.9: Supporting flexible decoding",
-          "body": "Sometimes a child's first attempt does not make a word they recognise. Encourage them to try another sound for the same letters.\n\n**Example:** A child reads **snow** using the ow sound in **cow**. The volunteer responds:\n\n> “You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+          "body": "Sometimes a child's first attempt does not make a word they recognise. Encourage them to try another sound for the same letters.\n\n**Example:** A child reads *snow* using the *ow* sound in *cow*. The volunteer responds:\n\n> “You've recognised the letters *ow*. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
           "visual": {
             "type": "steps",
             "steps": [
               {
                 "title": "Recognise what is right",
-                "text": "“You've recognised the letters ow.”"
+                "text": "“You've recognised the letters *ow*.”"
               },
               {
                 "title": "Prompt another sound",
@@ -2073,7 +2073,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "You have explored seven categories.\n\n**Same sound, different spellings:** ai/ay, oi/oy, er/ir/ur and or/al/au/aw.\n\n**Same spelling, different sounds:** two sounds of ew, two sounds of ow and four sounds of y.\n\nWhen a first attempt does not make a recognisable word, encourage the child to try another sound and blend again."
+          "body": "You have explored seven categories.\n\n**Same sound, different spellings:** *ai*/*ay*, *oi*/*oy*, *er*/*ir*/*ur* and *or*/*al*/*au*/*aw*.\n\n**Same spelling, different sounds:** two sounds of *ew*, two sounds of *ow* and four sounds of *y*.\n\nWhen a first attempt does not make a recognisable word, encourage the child to try another sound and blend again."
         }
       ]
     },
@@ -2161,7 +2161,7 @@
           "id": "lesson-9-5",
           "type": "lesson",
           "title": "Lesson 8.5: Connecting Power Up to storybooks",
-          "body": "Storybooks are a natural place to meet familiar sounds and patterns. Keep the joy of the story first.\n\n- Before or after reading, invite children to find a word with a sound they know.\n- Choose one or two words, not every word on the page.\n- Avoid stopping in the middle of an exciting moment.\n\nFor example, after the story you might say: “We learnt sh today. Can you find a word with sh on this page?”",
+          "body": "Storybooks are a natural place to meet familiar sounds and patterns. Keep the joy of the story first.\n\n- Before or after reading, invite children to find a word with a sound they know.\n- Choose one or two words, not every word on the page.\n- Avoid stopping in the middle of an exciting moment.\n\nFor example, after the story you might say: “We learnt *sh* today. Can you find a word with *sh* on this page?”",
           "videoIds": [
             "storybooks"
           ]
