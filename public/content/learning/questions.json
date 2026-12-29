@@ -2330,6 +2330,190 @@
         "moduleId": "module-9",
         "screenId": "lesson-9-5"
       }
+    },
+    "read-1-check": {
+      "type": "scenario",
+      "situation": "You're about to read to a group of restless 5-year-olds for the first time. What would you do to settle them before you start?",
+      "question": "What would you do?",
+      "explanation": "A prop and a guessing question give restless children something to focus on. Lowering your voice, rather than competing with their noise, makes them quieten down to hear you. Wait for quiet before you begin.",
+      "options": [
+        {
+          "text": "Hold up the book, ask a guessing question about the cover, and wait quietly with a calm, low voice until they settle.",
+          "correct": true
+        },
+        {
+          "text": "Raise your voice so everyone can hear you over the noise, and ask them to stop talking.",
+          "correct": false
+        },
+        {
+          "text": "Start reading straight away; the story will catch their attention once it gets going.",
+          "correct": false
+        }
+      ]
+    },
+    "read-2-check": {
+      "type": "scenario",
+      "situation": "You're reading a story with a big scary bear and a tiny mouse. How would you use the C.A.P Technique and the 3Ps to bring them to life?",
+      "question": "What would you do?",
+      "explanation": "Distinct voices and expressions (Characterisation and Animation) help children tell the characters apart, and the 3Ps (clear pronunciation, well-timed pauses and good projection) build suspense so everyone can follow. Small, consistent shifts are enough; there's no need to overdo it.",
+      "options": [
+        {
+          "text": "Give the bear a deep, slow voice and the mouse a high, quick one, match your expressions and gestures to the action, and pause at suspenseful moments.",
+          "correct": true
+        },
+        {
+          "text": "Read in a clear, even voice for both characters so the children can follow every word.",
+          "correct": false
+        },
+        {
+          "text": "Act out the bear loudly and dramatically to make it as scary and exciting as possible.",
+          "correct": false
+        }
+      ]
+    },
+    "read-3-check": {
+      "type": "scenario",
+      "situation": "You've been given a new storybook to read at tomorrow's session but you haven't read it yet. What would you do to prepare?",
+      "question": "What would you do?",
+      "explanation": "Knowing the plot, characters and feelings lets you read with confidence. Practising aloud helps you decide on voices and where to pause, and planning questions makes the session interactive. The preparation checklist helps you cover everything.",
+      "options": [
+        {
+          "text": "Read the whole story beforehand, practise it aloud with character voices and pauses, and plan a question or two to ask.",
+          "correct": true
+        },
+        {
+          "text": "Skim the first few pages so you know roughly what it's about, and read the rest fresh with the children.",
+          "correct": false
+        },
+        {
+          "text": "Don't read it in advance, so your reactions during the session are genuine and spontaneous.",
+          "correct": false
+        }
+      ]
+    },
+    "read-4-check": {
+      "type": "scenario",
+      "situation": "You're halfway through a story and the children seem to be losing focus. What kind of question could you ask to bring them back in?",
+      "question": "What would you do?",
+      "explanation": "A prediction or 'find it' question pulls children back into the story by getting them thinking and looking. Adjust based on their response: build on eager answers, or ask a more specific question about the pictures if they're still distracted.",
+      "options": [
+        {
+          "text": "Ask a 'during reading' question, like 'What do you think happens next?' or 'Can you find the hidden bird?'",
+          "correct": true
+        },
+        {
+          "text": "Stop and remind the children that they need to listen quietly until the end of the story.",
+          "correct": false
+        },
+        {
+          "text": "Read faster so you reach the exciting part before they lose interest completely.",
+          "correct": false
+        }
+      ]
+    },
+    "read-5-frequent-interruptions": {
+      "type": "scenario",
+      "situation": "Frequent interruptions",
+      "question": "Which response is positive and constructive?",
+      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
+      "options": [
+        {
+          "text": "“I love your excitement, but let's take turns talking so everyone can share.”",
+          "correct": true
+        },
+        {
+          "text": "“Please stop interrupting, it's disruptive.”",
+          "correct": false
+        }
+      ]
+    },
+    "read-5-disengaged-child": {
+      "type": "scenario",
+      "situation": "Disengaged child",
+      "question": "Which response is positive and constructive?",
+      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
+      "options": [
+        {
+          "text": "“Can you help me guess what might happen next in our story?”",
+          "correct": true
+        },
+        {
+          "text": "“Can you pay attention, please?”",
+          "correct": false
+        }
+      ]
+    },
+    "read-5-disruptive-behaviour": {
+      "type": "scenario",
+      "situation": "Disruptive behaviour",
+      "question": "Which response is positive and constructive?",
+      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
+      "options": [
+        {
+          "text": "“Let's use our quiet voices so that everyone can enjoy the story.”",
+          "correct": true
+        },
+        {
+          "text": "“Stop making noise and sit still.”",
+          "correct": false
+        }
+      ]
+    },
+    "read-5-engaging-a-quiet-group": {
+      "type": "scenario",
+      "situation": "Engaging a quiet group",
+      "question": "Which response is positive and constructive?",
+      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
+      "options": [
+        {
+          "text": "“Let's try a fun activity. Raise your hand if you have a guess about what happens next!”",
+          "correct": true
+        },
+        {
+          "text": "“Everyone seems very quiet. I hope you're paying attention.”",
+          "correct": false
+        }
+      ]
+    },
+    "read-5-check": {
+      "type": "scenario",
+      "situation": "A child in your group keeps calling out and interrupting while you're reading. Which approach is most positive and constructive?",
+      "question": "What would you do?",
+      "explanation": "Positive redirection acknowledges the child's enthusiasm while guiding them towards taking turns. It keeps the mood warm and doesn't discourage them from joining in, which a sharp 'stop interrupting' can do.",
+      "options": [
+        {
+          "text": "Say: 'I love your excitement, but let's take turns talking so everyone can share.'",
+          "correct": true
+        },
+        {
+          "text": "Say firmly: 'Stop interrupting, please. It's not your turn.'",
+          "correct": false
+        },
+        {
+          "text": "Ignore the calling out and keep reading so it doesn't disrupt the story further.",
+          "correct": false
+        }
+      ]
+    },
+    "read-6-check": {
+      "type": "scenario",
+      "situation": "You're preparing to read Little Red Riding Hood for your first session. How would you use the C.A.P Technique and engagement questions together?",
+      "question": "What would you do?",
+      "explanation": "Your first session brings all the skills together: the C.A.P Technique and the 3Ps make the characters come alive, and questions before, during and after reading keep children engaged and thinking about the story.",
+      "options": [
+        {
+          "text": "Give the Wolf and Red Riding Hood distinct voices, pause for suspense, and ask questions before, during and after reading.",
+          "correct": true
+        },
+        {
+          "text": "Focus on reading every word perfectly, and save all questions for the end so the story isn't interrupted.",
+          "correct": false
+        },
+        {
+          "text": "Use lots of voices and sound effects, but skip the questions to leave more time for the story.",
+          "correct": false
+        }
+      ]
     }
   }
 }

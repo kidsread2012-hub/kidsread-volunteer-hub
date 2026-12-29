@@ -5,7 +5,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 
 const read = (name) => JSON.parse(readFileSync(`public/content/learning/${name}.json`, 'utf8'));
-const { modules, tracks } = read('modules');
+const { modules, tracks, components } = read('modules');
 const { levels, categories, groups, entries } = read('sounds');
 const { words } = read('words');
 const { recordings } = read('audio');
@@ -24,6 +24,7 @@ const parts = entries.flatMap((e) => e.parts);
 
 const known = {
   module: byId(modules),
+  component: byId(components),
   track: byId(tracks),
   level: byId(levels),
   category: byId(categories),
@@ -63,7 +64,8 @@ for (const m of modules) {
     check(SCREENS.includes(s.type), `${at}: unknown screen type "${s.type}"`);
     if (s.type === 'objectives') check(s.items?.length, `${at}: no objectives listed`);
     if (s.type === 'video') check(s.videoIds?.length, `${at}: no videos listed`);
-    if (s.type === 'practice') check(s.activityIds?.length, `${at}: no activities listed`);
+    if (s.rehearsalId) check(byId(scenarios).has(s.rehearsalId), `${at}: unknown scenario "${s.rehearsalId}"`);
+    if (s.type === 'practice') check(s.activityIds?.length || s.rehearsalId, `${at}: no activities listed`);
     if (s.type === 'check') check(s.questionIds?.length, `${at}: no questions listed`);
     for (const id of s.videoIds ?? []) link('video', id, at);
     for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
@@ -92,9 +94,14 @@ for (const e of entries) {
     }
   }
 }
+for (const t of tracks) link('component', t.component, `track ${t.id}`);
+for (const s of segments) link('component', s.component, `segment ${s.id}`);
 for (const c of categories) link('level', c.level, `category ${c.id}`);
 for (const g of groups) link('category', g.category, `group ${g.id}`);
-for (const v of videos) if (v.moduleId) link('module', v.moduleId, `video ${v.id}`);
+for (const v of videos) {
+  if (v.moduleId) link('module', v.moduleId, `video ${v.id}`);
+  if (v.source) check(['file', 'youtube', 'drive'].includes(v.source.type), `video ${v.id}: unknown source "${v.source.type}"`);
+}
 
 for (const w of words) {
   link('recording', w.recordingId, w.id);
@@ -150,7 +157,10 @@ for (const [id, q] of Object.entries(questions)) checkQuestion(q, `question ${id
 for (const s of scenarios) {
   const at = `scenario ${s.id}`;
   link('segment', s.segment, at);
-  s.questions.forEach((q) => checkQuestion(q, at));
+  for (const q of s.questions) {
+    if (!q.questionId) checkQuestion(q, at);
+    else check(questions[q.questionId], `${at}: unknown question "${q.questionId}"`);
+  }
   check(s.rehearsal?.steps?.length, `${at}: no rehearsal steps`);
   for (const step of s.rehearsal?.steps ?? []) {
     check(step.task && step.example && step.children && step.lookFor?.length, `${at}: a rehearsal step is incomplete`);

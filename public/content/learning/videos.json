@@ -1,6 +1,111 @@
 {
   "videos": [
     {
+      "id": "read-characterisation-in-action",
+      "moduleId": "read-2",
+      "title": "Characterisation in action",
+      "description": "Watch how a reader brings characters to life through voice and expression.",
+      "source": {
+        "type": "drive",
+        "id": "15KhcvFS-4aCuDlA_H5KXR_WmR-vREcAO"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-animation-in-action",
+      "moduleId": "read-2",
+      "title": "Animation in action",
+      "description": "Watch how movement and energy bring a story to life.",
+      "source": {
+        "type": "drive",
+        "id": "1JfI1_G8kLXHno99tZAPN8zerY8gtXkVp"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-the-3ps-in-action",
+      "moduleId": "read-2",
+      "title": "The 3Ps in action",
+      "description": "Watch how pronunciation, pause, and projection shape a read-aloud.",
+      "source": {
+        "type": "drive",
+        "id": "1AlVXY8KV5yyi3c7ZNSCd1_jXvqKkpbZS"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-reading-aloud-techniques",
+      "moduleId": "read-3",
+      "title": "Reading Aloud Techniques",
+      "description": "Watch this video to see reading aloud techniques in action.",
+      "source": {
+        "type": "drive",
+        "id": "1_Q54SPQapJ3drKBffJqY--lQ9XFZi5Li"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-engaging-children",
+      "moduleId": "read-4",
+      "title": "Engaging Children",
+      "description": "Watch this video to see how to engage children during a reading session.",
+      "source": {
+        "type": "drive",
+        "id": "1x7AaxzrqDzZXEJIf-_OVgaajH3gW2neH"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-effective-child-communication",
+      "moduleId": "read-5",
+      "title": "Effective Child Communication",
+      "description": "Watch this video to learn effective communication techniques with children.",
+      "source": {
+        "type": "drive",
+        "id": "1J6y9daYaVBxcwhtpMtWtzrRJ4QH2dU-X"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "read-preparing-your-first-session",
+      "moduleId": "read-6",
+      "title": "Preparing Your First Session",
+      "description": "Watch this video to see how to prepare for your first kidsREAD session.",
+      "source": {
+        "type": "drive",
+        "id": "1yYOmB20pPvWUKrxwFwDXbse4zpemNzu0"
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
       "id": "welcome",
       "moduleId": "module-1",
       "title": "Welcome to kidsREAD",

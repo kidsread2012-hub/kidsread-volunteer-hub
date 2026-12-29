@@ -42,6 +42,23 @@ const linkScreen = (screen, words) =>
     ? { ...screen, visual: { ...screen.visual, words: screen.visual.wordIds.map((wordId) => linkWord(words)({ wordId })) } }
     : screen;
 
+// Every module belongs to Read, Play or Power Up through its track. The label
+// always names it, because Read and Power Up both have a module 1.
+const linkModule = (module, words, tracks, components) => {
+  const component = components.find((c) => c.id === tracks.find((t) => t.id === module.track).component);
+  return {
+    ...module,
+    component,
+    label: `${component.title} Module ${module.number}`,
+    screens: module.screens.map((s) => linkScreen(s, words)),
+  };
+};
+
+const linkScenario = (scenario, questions) => ({
+  ...scenario,
+  questions: scenario.questions.map((q) => (q.questionId ? questions[q.questionId] : q)),
+});
+
 const linkActivity = (activity, words) => ({
   ...activity,
   ...(activity.words && { words: activity.words.map(linkWord(words)) }),
@@ -66,12 +83,15 @@ async function loadContent() {
   );
   const files = Object.fromEntries(parts);
   const words = byId(files.words.words);
+  const { components, tracks } = files.modules;
+  const { questions } = files.questions;
   const entries = files.sounds.entries.map((e) => linkEntry(e, words));
   return {
     version: files.modules.version,
     course: files.modules.course,
-    tracks: files.modules.tracks,
-    modules: files.modules.modules.map((m) => ({ ...m, screens: m.screens.map((s) => linkScreen(s, words)) })),
+    components,
+    tracks,
+    modules: files.modules.modules.map((m) => linkModule(m, words, tracks, components)),
     library: { ...files.sounds, entries },
     entries: byId(entries),
     sounds: byId(entries.flatMap((e) => e.parts)),
@@ -81,8 +101,8 @@ async function loadContent() {
     activities: Object.fromEntries(
       Object.entries(files.activities.activities).map(([id, a]) => [id, linkActivity(a, words)])
     ),
-    questions: files.questions.questions,
-    practice: files.scenarios,
+    questions,
+    practice: { ...files.scenarios, scenarios: files.scenarios.scenarios.map((s) => linkScenario(s, questions)) },
     coach: files.coach,
   };
 }

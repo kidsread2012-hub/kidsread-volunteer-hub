@@ -1,11 +1,32 @@
 {
   "version": 2,
+  "components": [
+    {
+      "id": "read",
+      "title": "Read",
+      "focus": "Storytelling",
+      "description": "Discover the joy of stories through storytelling and story play."
+    },
+    {
+      "id": "play",
+      "title": "Play",
+      "focus": "Hands-on activities",
+      "description": "Explore story themes through engaging, hands-on activities.",
+      "placeholder": "Placeholder: Play training content to be supplied"
+    },
+    {
+      "id": "power-up",
+      "title": "Power Up",
+      "focus": "Phonics",
+      "description": "Build reading confidence through bite-sized reading activities."
+    }
+  ],
   "course": {
     "title": "Supporting Children to Become Confident Readers",
     "welcome": "Welcome to the kidsREAD Volunteer Learning Hub!",
     "introduction": [
       "As a kidsREAD volunteer, you play an important role in nurturing children's love for reading and helping them develop the skills and confidence to become independent readers.",
-      "Through these nine self-paced learning modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",
+      "Through these nine self-paced Power Up modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",
       "No prior experience in teaching phonics is required. Each module includes explanations, video demonstrations, interactive activities and opportunities to practise what you have learnt."
     ],
     "outcomes": [
@@ -27,22 +48,420 @@
   },
   "tracks": [
     {
+      "id": "read",
+      "component": "read",
+      "title": "Storytelling and reading aloud",
+      "description": "How to prepare, tell a story and keep children involved."
+    },
+    {
       "id": "foundational",
       "title": "Foundational learning",
-      "description": "For every volunteer. These modules cover the Junior curriculum."
+      "description": "For every volunteer. These modules cover the Junior curriculum.",
+      "component": "power-up"
     },
     {
       "id": "senior",
       "title": "Senior curriculum",
-      "description": "Advanced patterns, alternative spellings and alternative sounds."
+      "description": "Advanced patterns, alternative spellings and alternative sounds.",
+      "component": "power-up"
     },
     {
       "id": "practice",
       "title": "Putting it into practice",
-      "description": "For volunteers with Junior or Senior children."
+      "description": "For volunteers with Junior or Senior children.",
+      "component": "power-up"
     }
   ],
   "modules": [
+    {
+      "id": "read-1",
+      "number": 1,
+      "title": "Welcome to Storytelling",
+      "description": "Discover what storytelling is, why it matters, and the key skills you'll build in the Read modules.",
+      "minutes": 8,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Discover what storytelling is, why it matters, and the key skills you'll build in the Read modules."
+        },
+        {
+          "id": "what-is-storytelling",
+          "type": "lesson",
+          "title": "What is storytelling?",
+          "body": "Storytelling is a magical way to:\n\n- **Educate** — introduce children to new concepts, life lessons and ideas\n- **Entertain** — make reading fun and exciting\n- **Express emotions** — help children feel and understand emotions like joy and empathy"
+        },
+        {
+          "id": "key-benefits",
+          "type": "lesson",
+          "title": "Key benefits",
+          "body": "Storytelling boosts:\n\n- **Imagination and creativity** — children picture worlds and characters in their minds\n- **Listening and language skills** — sustained attention grows with every story\n- **Emotional understanding** — children learn to recognise and name feelings through characters"
+        },
+        {
+          "id": "becoming-a-great-storyteller",
+          "type": "lesson",
+          "title": "Becoming a great storyteller",
+          "body": "You don't need to be a perfect performer. You need to be **warm, present, and willing to play**. Children respond to your enthusiasm far more than your technique."
+        },
+        {
+          "id": "what-you-will-learn",
+          "type": "lesson",
+          "title": "What you will learn",
+          "body": "The Read modules cover five key skills, in order:\n\n1. **The C.A.P Technique & the 3Ps** — characterisation, animation, pronunciation, pause and projection\n2. **Reading aloud techniques** — preparing and delivering a read-aloud session\n3. **Engaging children through questions** — before, during and after reading\n4. **Communication & behaviour management** — keeping sessions positive and focused\n5. **Preparing for your first session** — putting it all together"
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "welcome-to-storytelling"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-1-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "Relax, have fun, and the children will too. Your enthusiasm is the most important thing you bring."
+        }
+      ]
+    },
+    {
+      "id": "read-2",
+      "number": 2,
+      "title": "The C.A.P Technique & the 3Ps",
+      "description": "Master the C.A.P Technique (Characterisation, Animation) and the 3Ps (Pronunciation, Pause, Projection) to bring stories to life.",
+      "minutes": 12,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Master the C.A.P Technique (Characterisation, Animation) and the 3Ps (Pronunciation, Pause, Projection) to bring stories to life."
+        },
+        {
+          "id": "characterisation",
+          "type": "lesson",
+          "title": "Characterisation",
+          "body": "The C.A.P Technique helps you bring stories to life through **Characterisation** and **Animation**.\n\nHow to characterise a story:\n\n- **Connect** with the characters in the picture book — understand their feelings and motivations\n- **Develop non-verbal communication** — use facial expressions and gestures to convey emotions\n- **Use clear descriptions and specific details** to help children visualise the story clearly",
+          "videoIds": [
+            "read-characterisation-in-action"
+          ]
+        },
+        {
+          "id": "animation",
+          "type": "lesson",
+          "title": "Animation",
+          "body": "Animation in storytelling means using your **voice and body** to bring stories to life, making them exciting and engaging for children.\n\nWhy it's crucial:\n\n- Creates **emotional connections** with the audience\n- Adds **depth** to characters\n- Enhances the overall communication of the story\n\nKey aspects of animation include varying your **tone, pace, and volume**, and using **gestures and facial expressions** to match the mood of the story.",
+          "videoIds": [
+            "read-animation-in-action"
+          ]
+        },
+        {
+          "id": "practise-phrases-with-feeling",
+          "type": "lesson",
+          "title": "Practise: phrases with feeling",
+          "body": "Practise reading these phrases with different emotions. Then record yourself and listen back to see if you conveyed the emotions successfully:\n\n- **Happy:** \"I'm so excited to see you!\"\n- **Sad:** \"I'm feeling a little down today.\"\n- **Excited:** \"I can't wait for the fun to begin!\"\n- **Scared:** \"That noise scared me!\"\n\nPay attention to how your **voice** (tone, pace), **face**, and **body** change with each emotion."
+        },
+        {
+          "id": "the-3ps-pronunciation-pause-projection",
+          "type": "lesson",
+          "title": "The 3Ps: Pronunciation, Pause, Projection",
+          "body": "Pronunciation, Pause, and Projection make your storytelling **clear, exciting, and engaging**. Master these and you will keep your audience hooked.\n\n### Pronunciation\n\nSay each word **clearly and correctly**. Children are building their vocabulary from what they hear — clear pronunciation helps them learn.\n\n### Pause\n\nUse **silence deliberately**. Pause at suspenseful moments to build anticipation. Pause after a key event to let it land. Pauses give children time to process and feel.\n\n### Projection\n\nMake sure your voice is **loud enough for everyone to hear** — without shouting. Project from your chest, not your throat. A voice that fills the room keeps every child included.",
+          "videoIds": [
+            "read-the-3ps-in-action"
+          ]
+        },
+        {
+          "id": "practise-the-3ps",
+          "type": "lesson",
+          "title": "Practise: the 3Ps",
+          "body": "Try reading this paragraph while applying the 3Ps:\n\n> \"Once upon a time, in a land far away, a mysterious figure appeared at the castle gates. The guards, puzzled and unsure, stood still. But as the figure drew closer, they noticed something strange...\"",
+          "activityIds": [
+            "read-3ps-checklist"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "the-cap-technique-the-3ps"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-2-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "The C.A.P Technique uses **Characterisation** and **Animation** to bring a story to life. The 3Ps, **Pronunciation**, **Pause** and **Projection**, keep it clear, exciting and engaging."
+        }
+      ]
+    },
+    {
+      "id": "read-3",
+      "number": 3,
+      "title": "Reading Aloud Techniques",
+      "description": "Learn how to prepare for a successful read-aloud session, avoid common pitfalls, and use a preparation checklist.",
+      "minutes": 10,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Learn how to prepare for a successful read-aloud session, avoid common pitfalls, and use a preparation checklist."
+        },
+        {
+          "id": "why-reading-aloud-matters",
+          "type": "lesson",
+          "title": "Why reading aloud matters",
+          "body": "Reading aloud isn't just about saying the words. It's about **bringing the story to life** for your audience — making it fun, exciting, and unforgettable.",
+          "videoIds": [
+            "read-reading-aloud-techniques"
+          ]
+        },
+        {
+          "id": "preparing-for-a-successful-session",
+          "type": "lesson",
+          "title": "Preparing for a successful session",
+          "body": "### Understand the Story\n\n- **Read it fully beforehand** — know the plot, the characters, and the ending\n- **Understand the characters' feelings and actions** — so you can convey them authentically\n- **Note the key moments** — where to build suspense, where to speed up, where to pause\n\n### Practise Reading Aloud\n\n- **Try different voices for characters** — even small shifts help children tell them apart\n- **Decide where to pause for suspense** — mark these moments in the book if it helps\n- **Read it aloud at least once** before the session — you'll catch tricky words and flow\n\n### Engage Your Audience\n\n- **Plan to use gestures** — mime actions where natural\n- **Ask questions** — prepare one or two to ask at key moments\n- **Invite participation** — let children join in with repeated phrases or sound effects"
+        },
+        {
+          "id": "common-pitfalls-and-how-to-avoid-them",
+          "type": "lesson",
+          "title": "Common pitfalls and how to avoid them",
+          "body": "- **Reading too fast** — slow down; children need time to picture the story\n- **Monotone voice** — vary your tone and expression to match the story's mood\n- **Never looking up** — make eye contact with different children around the group\n- **Rushing through suspense** — pause and let the moment land\n- **Ignoring the audience** — watch the children and adjust if they're restless"
+        },
+        {
+          "id": "preparation-checklist",
+          "type": "lesson",
+          "title": "Preparation checklist",
+          "body": "Before every session, check that you are ready.",
+          "activityIds": [
+            "read-preparation-checklist"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "reading-aloud-techniques"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-3-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "Prepare by understanding the story, practising it aloud and planning how to involve the children. During the session, read slowly, vary your voice, look up and give suspenseful moments time to land."
+        }
+      ]
+    },
+    {
+      "id": "read-4",
+      "number": 4,
+      "title": "Engaging Children Through Questions",
+      "description": "Learn how to use questions before, during, and after reading to boost engagement and make sessions interactive.",
+      "minutes": 10,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Learn how to use questions before, during, and after reading to boost engagement and make sessions interactive."
+        },
+        {
+          "id": "why-questions-matter",
+          "type": "lesson",
+          "title": "Why questions matter",
+          "body": "Asking the right questions at the right times during storytelling can dramatically boost engagement and interaction. It makes the experience **fun and educational** for both you and the children.",
+          "videoIds": [
+            "read-engaging-children"
+          ]
+        },
+        {
+          "id": "using-questions-effectively",
+          "type": "lesson",
+          "title": "Using questions effectively",
+          "body": "### Before Reading\n\nAsk questions that make children **speculate about the story**:\n\n- \"What do you think this story is about?\"\n- \"What is the little girl wearing on the cover?\"\n- \"What do you think will happen?\"\n\nThese spark curiosity before you even open the book.\n\n### During Reading\n\nAsk questions that **keep children involved in the storyline**:\n\n- \"What do you think happens next?\"\n- \"How do you think the character feels right now?\"\n- \"Can you find the cat on this page?\"\n\nThese keep children actively thinking and looking.\n\n### After Reading\n\nAsk questions that encourage children to **reflect on the story and their feelings**:\n\n- \"What was your favourite part?\"\n- \"Why do you think the character made that choice?\"\n- \"How would you feel if that happened to you?\"\n\nThese build comprehension and emotional understanding."
+        },
+        {
+          "id": "practise-create-your-own-questions",
+          "type": "lesson",
+          "title": "Practise: create your own questions",
+          "body": "Choose your favourite storybook and come up with your own list of questions for before, during, and after reading:\n\n1. **Before:** Think of questions that make children speculate about the story\n2. **During:** Create questions that keep children involved in the storyline\n3. **After:** Formulate questions that encourage children to reflect on the story and their feelings\n\nTry your questions out in a reading session or share them with peers for feedback."
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "engaging-children-through-questions"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-4-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "- **Be creative** with your questions to spark lively discussions\n- **Adjust** your questions based on the children's responses to keep them engaged\n- The goal is to make reading a **dynamic and interactive experience** that children enjoy and learn from"
+        }
+      ]
+    },
+    {
+      "id": "read-5",
+      "number": 5,
+      "title": "Communication & Behaviour Management",
+      "description": "Learn positive communication techniques and behaviour management strategies to keep sessions focused and supportive.",
+      "minutes": 10,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Learn positive communication techniques and behaviour management strategies to keep sessions focused and supportive."
+        },
+        {
+          "id": "effective-communication",
+          "type": "lesson",
+          "title": "Effective communication",
+          "body": "Effective communication is crucial for creating a **supportive and engaging environment** during storytelling sessions.\n\n### Techniques for Positive Communication\n\n- **Use a warm, calm tone** — children respond to how you say things, not just what you say\n- **Be specific with praise** — \"I love how you're listening\" works better than a generic \"good job\"\n- **Give clear, simple instructions** — children follow short, direct requests more easily\n- **Acknowledge feelings** — \"I can see you're excited\" validates the child before you guide them",
+          "videoIds": [
+            "read-effective-child-communication"
+          ]
+        },
+        {
+          "id": "behaviour-management-strategies",
+          "type": "lesson",
+          "title": "Behaviour management strategies",
+          "body": "Adopting effective behaviour management strategies is key to maintaining a **focused and interactive session**.\n\n- **Set expectations early** — let children know what you expect at the start\n- **Use positive redirection** — guide children toward the behaviour you want rather than punishing what you don't\n- **Keep the pace moving** — boredom breeds disruption; vary your activities\n- **Give children roles** — letting a child hold a prop or turn a page channels energy productively"
+        },
+        {
+          "id": "responses",
+          "type": "practice",
+          "title": "Practise: choosing the right response",
+          "activityIds": [
+            "read-responses"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "communication-behaviour-management"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-5-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "- **Practise regularly** — different techniques work with different groups\n- **Tailor your strategies** to fit the dynamic of each group of children\n- **Stay patient and flexible** — adapt to the needs of the session"
+        }
+      ]
+    },
+    {
+      "id": "read-6",
+      "number": 6,
+      "title": "Preparing for Your First Session",
+      "description": "Put all your skills together using a worked example to prepare for your first kidsREAD storytelling session.",
+      "minutes": 8,
+      "track": "read",
+      "required": false,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Put all your skills together using a worked example to prepare for your first kidsREAD storytelling session."
+        },
+        {
+          "id": "putting-it-all-together",
+          "type": "lesson",
+          "title": "Putting it all together",
+          "body": "You are ready to start your journey as a kidsREAD volunteer! Let's use the example of **Little Red Riding Hood** to see how to prepare for a storytelling session.",
+          "videoIds": [
+            "read-preparing-your-first-session"
+          ]
+        },
+        {
+          "id": "steps-to-prepare",
+          "type": "lesson",
+          "title": "Steps to prepare",
+          "body": "### 1. Understand the Story\n\nRead the story fully beforehand. Know the characters — Little Red Riding Hood, the Wolf, the Grandmother, the Woodcutter. Understand their feelings and actions.\n\n### 2. Apply the C.A.P Technique\n\n- **Characterisation:** Give the Wolf a sly, deep voice. Give Little Red Riding Hood a bright, cheerful voice. Use facial expressions to show the Wolf's cunning and Red's surprise.\n- **Animation:** Vary your tone, pace and volume. Slow down and lower your voice when the Wolf appears. Speed up when the Woodcutter rushes in.\n\n### 3. Apply the 3Ps\n\n- **Pronunciation:** Say each word clearly so children can follow\n- **Pause:** Pause just before the Wolf reveals himself — let the suspense build\n- **Projection:** Make sure your voice reaches the back of the room"
+        },
+        {
+          "id": "engagement-activities",
+          "type": "lesson",
+          "title": "Engagement activities",
+          "body": "### Before Reading\n\nAsk questions about the cover: \"What is the little girl wearing? Where do you think she's going?\" to spark curiosity.\n\n### During Reading\n\nPause to ask predictive and reflective questions: \"What do you think the Wolf is planning? Should she go into the house?\" to keep children engaged.\n\n### After Reading\n\nDiscuss characters' decisions and story outcomes: \"Why did the Wolf dress up? What would you do if a stranger talked to you?\" to enhance comprehension and reflection."
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse with a story",
+          "body": "Put this module into practice with a short rehearsal. Decide what you would say and do at each step, then compare your approach.",
+          "rehearsalId": "preparing-for-your-first-session"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "read-6-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "- **Practise multiple times** to get comfortable with the story and characters\n- **Use your recordings** to refine your storytelling techniques\n- Your **enthusiasm and expressiveness** are key to captivating your audience\n\nBy following these steps and mastering the art of storytelling with C.A.P., you will ensure your first storytelling session as a kidsREAD volunteer is a success. Enjoy the journey and the joy of bringing stories to life for children!"
+        }
+      ]
+    },
     {
       "id": "module-1",
       "number": 1,

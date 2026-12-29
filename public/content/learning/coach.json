@@ -1,20 +1,20 @@
 {
   "topics": [
     {
+      "id": "reading",
+      "title": "Read: storytelling and reading aloud"
+    },
+    {
       "id": "letters",
-      "title": "Letter sounds"
+      "title": "Power Up: letter sounds"
     },
     {
       "id": "blending",
-      "title": "Blending and tricky words"
+      "title": "Power Up: blending and tricky words"
     },
     {
       "id": "patterns",
-      "title": "Blends, digraphs and spelling patterns"
-    },
-    {
-      "id": "reading",
-      "title": "Reading aloud and storytelling"
+      "title": "Power Up: blends, digraphs and spelling patterns"
     },
     {
       "id": "behaviour",
@@ -1040,6 +1040,14 @@
       "answer": "Before the session:\n\n- Read the whole story, so that you know the characters and the ending.\n- Practise it aloud at least once, trying a voice for each character.\n- Decide where to pause.\n- Plan one or two questions and a line that children can join in with.\n- Check how you will hold the book so that everyone can see.",
       "links": [
         {
+          "to": "/videos#read-reading-aloud-techniques",
+          "label": "Watch: Reading aloud techniques"
+        },
+        {
+          "to": "/learning/read-3/preparing-for-a-successful-session",
+          "label": "Read: preparing for a successful session"
+        },
+        {
           "to": "/scenarios#reading-aloud-techniques",
           "label": "Practise: Reading Aloud Techniques"
         }
@@ -1061,6 +1069,14 @@
       "answer": "**The C.A.P Technique** brings a story to life:\n\n- **Characterisation:** show each character's feelings through your voice, face and gestures.\n- **Animation:** vary your tone, pace and volume, and move with the story.\n\n**The 3Ps** keep it clear:\n\n- **Pronunciation:** say each word clearly.\n- **Pause:** use silence to build suspense.\n- **Projection:** make sure everyone can hear, without shouting.",
       "links": [
         {
+          "to": "/videos#read-the-3ps-in-action",
+          "label": "Watch: The 3Ps in action"
+        },
+        {
+          "to": "/learning/read-2/characterisation",
+          "label": "Read: the C.A.P Technique & the 3Ps"
+        },
+        {
           "to": "/scenarios#the-cap-technique-the-3ps",
           "label": "Practise: The C.A.P Technique & the 3Ps"
         }
@@ -1078,6 +1094,10 @@
       ],
       "answer": "- **Before reading:** “What do you think this story is about?”\n- **During reading:** “What do you think happens next?” or “Can you find the cat on this page?”\n- **After reading:** “What was your favourite part?” or “How would you feel if that happened to you?”\n\nBuild on the children's answers. There does not have to be one right answer.",
       "links": [
+        {
+          "to": "/learning/read-4/using-questions-effectively",
+          "label": "Read: using questions effectively"
+        },
         {
           "to": "/scenarios#engaging-children-through-questions",
           "label": "Practise: Engaging Children Through Questions"
@@ -1099,6 +1119,10 @@
       "answer": "**Try this:** Pause and ask children to predict or to find something in the picture. Invite them to join in with a repeated line, or give a child a job, such as turning the page.\n\n**You can say:** “Raise your hand if you have a guess about what happens next!”\n\n**Remember:** Watch the children as you read. A change of pace or voice often brings them back.",
       "links": [
         {
+          "to": "/videos#read-engaging-children",
+          "label": "Watch: Engaging children"
+        },
+        {
           "to": "/scenarios#engaging-children-through-questions",
           "label": "Practise: Engaging Children Through Questions"
         }
@@ -1117,6 +1141,14 @@
       ],
       "answer": "You do not need to be a perfect storyteller. Children respond to someone who is warm, present and willing to play.\n\n- Practise the story aloud beforehand.\n- Prepare one question and one moment to pause.\n- Notice who is joining in, and enjoy the story with them.",
       "links": [
+        {
+          "to": "/videos#read-preparing-your-first-session",
+          "label": "Watch: Preparing your first session"
+        },
+        {
+          "to": "/learning/read-6/steps-to-prepare",
+          "label": "Read: steps to prepare"
+        },
         {
           "to": "/scenarios#preparing-for-your-first-session",
           "label": "Practise: Preparing for Your First Session"
@@ -1155,6 +1187,10 @@
       "answer": "**Try this:** Acknowledge the child's energy, then guide them towards taking turns. Praise them when they wait.\n\n**You can say:** “I love your excitement! Let's take turns, so that everyone can share.”\n\n**Remember:** Say what you want the child to do, not only what to stop.",
       "links": [
         {
+          "to": "/learning/read-5/responses",
+          "label": "Read: choosing the right response"
+        },
+        {
           "to": "/scenarios#communication-behaviour-management",
           "label": "Practise: Communication & Behaviour Management"
         }
@@ -1175,6 +1211,10 @@
       ],
       "answer": "1. **Pause.** Steady yourself first. Use a calm voice.\n2. **Connect.** Acknowledge the feeling: “I can see you're upset.”\n3. **Redirect.** Say what you expect and offer a simple choice: “Gentle hands, please. Do you want my help, or do you want to try again?”\n4. **Follow through.** If a consequence is needed, keep it calm, brief and consistent.\n\nNever use hitting, humiliation or shaming. If the behaviour is a serious safety concern, get help immediately from your club coordinator and fellow volunteers.",
       "links": [
+        {
+          "to": "/learning/read-5/behaviour-management-strategies",
+          "label": "Read: behaviour management strategies"
+        },
         {
           "to": "/scenarios#communication-behaviour-management",
           "label": "Practise: Communication & Behaviour Management"

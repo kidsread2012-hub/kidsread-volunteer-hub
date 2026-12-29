@@ -2283,6 +2283,38 @@
         "I have practised the example words aloud.",
         "I am familiar with the activity instructions and materials."
       ]
+    },
+    "read-3ps-checklist": {
+      "type": "checklist",
+      "title": "The 3Ps checklist",
+      "instruction": "Read the paragraph aloud, then check your reading. Your ticks are not saved.",
+      "items": [
+        "I said each word clearly. (Pronunciation)",
+        "I paused at the suspenseful moments. (Pause)",
+        "My voice was loud enough for everyone to hear. (Projection)"
+      ]
+    },
+    "read-preparation-checklist": {
+      "type": "checklist",
+      "title": "Storytelling preparation checklist",
+      "instruction": "Use this list before every session. Your ticks are not saved.",
+      "items": [
+        "I understand the story.",
+        "I've practised my delivery.",
+        "I know how I'll position the book so all children can see.",
+        "I have engagement strategies planned (questions, gestures, participation).",
+        "I've planned where to pause."
+      ]
+    },
+    "read-responses": {
+      "type": "questions",
+      "title": "Choosing the right response",
+      "questionIds": [
+        "read-5-frequent-interruptions",
+        "read-5-disengaged-child",
+        "read-5-disruptive-behaviour",
+        "read-5-engaging-a-quiet-group"
+      ]
     }
   }
 }

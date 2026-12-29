@@ -1,7 +1,7 @@
 # kidsREAD Volunteer Learning Hub
 
-A self-paced training site for NLB kidsREAD reading volunteers: nine learning
-modules, a Sound Library, a Video Library, scenario practice, a Coach with
+A self-paced training site for NLB kidsREAD reading volunteers: learning
+modules for Read (storytelling) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with
 prepared answers, and a child reading assessment tool.
 
 React + Tailwind + Vite. There is no login, no database server and no outside
@@ -31,7 +31,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 
 | File in `public/content/learning/` | Holds |
 | ---------------------------------- | ----- |
-| `modules.json`    | Course text, the nine modules and their screens |
+| `modules.json`    | Read, Play and Power Up, course text, modules and their screens |
 | `activities.json` | Interactive activities |
 | `questions.json`  | Knowledge check questions, answers and feedback |
 | `sounds.json`     | Sound Library levels, categories, groups and entries |
@@ -49,7 +49,11 @@ written once.
   `audio.json`. The app never generates pronunciation. A question that needs a
   missing recording does not count until the recording is added.
 - **Videos:** use `{ "type": "file", "url": "…" }` or
-  `{ "type": "youtube", "id": "…" }`. `captions` is the address of a WebVTT file.
+  `{ "type": "youtube", "id": "…" }` or `{ "type": "drive", "id": "…" }`. A Google
+  Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
+- **Read, Play and Power Up** are listed in `components`. Each track belongs to one,
+  and each module belongs to a track. Play has a `placeholder` message until its
+  content is added: give it a track and modules, then remove the message.
 - **Screens** can be `intro`, `objectives`, `lesson`, `visual`, `video`,
   `practice`, `check` or `summary`. `body` is Markdown.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.

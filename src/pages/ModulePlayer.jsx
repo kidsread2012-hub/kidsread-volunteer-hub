@@ -8,6 +8,8 @@ import { stopAll } from '@/lib/letterAudioManager';
 import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
+import { ComponentBadge } from '@/components/hub/ComponentHeading';
+import Rehearsal from '@/components/hub/Rehearsal';
 import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
@@ -111,7 +113,7 @@ function Summary({ module, screen }) {
             {next && (
               <Button asChild className="h-11 px-5">
                 <Link to={`/learning/${next.id}`}>
-                  Go to module {next.number} <ArrowRight aria-hidden="true" />
+                  Go to {next.label} <ArrowRight aria-hidden="true" />
                 </Link>
               </Button>
             )}
@@ -147,7 +149,8 @@ function Summary({ module, screen }) {
 
 // Every screen can hold text, a worked example, videos and activities, in that order.
 function Screen({ module, screen }) {
-  const { videos, library, activities } = useHub();
+  const { videos, library, activities, practice } = useHub();
+  const rehearsal = practice.scenarios.find((s) => s.id === screen.rehearsalId)?.rehearsal;
   // Sounds introduced here. Flashcards already carry their own link.
   const onCards = (screen.activityIds ?? []).flatMap((id) => activities[id]?.entryIds ?? []);
   const introduced = library.entries.filter(
@@ -183,6 +186,7 @@ function Screen({ module, screen }) {
           <Activity id={id} />
         </div>
       ))}
+      {rehearsal && <Rehearsal rehearsal={rehearsal} />}
       {introduced.length > 0 && (
         <div className="mt-8 rounded-xl bg-secondary p-4">
           <p className="font-medium">View in Sound Library</p>
@@ -243,7 +247,7 @@ export default function ModulePlayer() {
 }
 
 function Player({ module, screen }) {
-  const { tracks, progress, visit, finish } = useHub();
+  const { progress, visit, finish } = useHub();
   const navigate = useNavigate();
   const heading = useRef(null);
   const index = module.screens.indexOf(screen);
@@ -270,9 +274,9 @@ function Player({ module, screen }) {
         <ArrowLeft className="w-4 h-4" aria-hidden="true" /> All modules
       </Link>
       <div className="mt-2 mb-6">
-        <p className="text-sm text-muted-foreground">{tracks.find((t) => t.id === module.track)?.title}</p>
-        <h1 className="text-2xl md:text-3xl font-bold mb-4">
-          Module {module.number}: {module.title}
+        <ComponentBadge component={module.component} />
+        <h1 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
+          {module.label}: {module.title}
         </h1>
         <ProgressBar value={done.length} max={module.screens.length} label="Screens completed" />
       </div>
