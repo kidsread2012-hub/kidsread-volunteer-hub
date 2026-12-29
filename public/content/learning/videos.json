@@ -110,7 +110,12 @@
       "moduleId": "play-1",
       "title": "Good example: leading a song or rhyme",
       "description": "See how a volunteer teaches a short song and gets everyone to join in.",
-      "source": null,
+      "source": {
+        "type": "youtube",
+        "id": "UN_8Lc_w5fU",
+        "start": 52,
+        "end": 103
+      },
       "duration": null,
       "thumbnail": null,
       "captions": null,

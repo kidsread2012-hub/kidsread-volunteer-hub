@@ -52,7 +52,8 @@ written once.
   `audio.json`. The app never generates pronunciation. A question that needs a
   missing recording does not count until the recording is added.
 - **Videos:** use `{ "type": "file", "url": "…" }` or
-  `{ "type": "youtube", "id": "…" }` or `{ "type": "drive", "id": "…" }`. A Google
+  `{ "type": "youtube", "id": "…" }` or `{ "type": "drive", "id": "…" }`. For a clip
+  from a YouTube video, add `"start"` and `"end"` in seconds. A Google
   Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
 - **Getting Started, Read, Play and Power Up** are listed in `components`.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
