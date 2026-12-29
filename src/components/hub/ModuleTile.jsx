@@ -9,6 +9,7 @@ import { CARD, StatusLabel } from './common';
 export default function ModuleTile({ module }) {
   const { progress } = useHub();
   const state = getModuleState(module, progress);
+  const onlyModule = module.title === module.component.title;
   const action = { completed: 'Review', in_progress: 'Continue', not_started: 'Start' }[state.status];
   return (
     <li className={`${CARD} p-5 flex flex-col`}>
@@ -23,8 +24,9 @@ export default function ModuleTile({ module }) {
         <StatusLabel status={state.status} />
       </div>
       {module.number && <p className="text-sm text-muted-foreground mt-4">{module.label}</p>}
-      <h4 className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</h4>
-      <p className="text-muted-foreground mt-1 flex-1">{module.description}</p>
+      {/* Getting Started is a section with one module, so its title is already in the heading above. */}
+      {!onlyModule && <h4 className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</h4>}
+      <p className={`text-muted-foreground flex-1 ${onlyModule ? 'mt-4' : 'mt-1'}`}>{module.description}</p>
       <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-4">
         <Clock className="w-4 h-4" aria-hidden="true" />
         {module.minutes ? `About ${module.minutes} minutes` : 'Time to be confirmed'}

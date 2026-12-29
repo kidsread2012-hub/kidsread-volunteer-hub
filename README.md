@@ -61,8 +61,8 @@ written once.
   `title`. `text` is the text version, which screen readers and phones rely on, so
   update it whenever a picture changes. `links` and `section` are optional.
 - **Module numbers:** `number` is what volunteers see. The `id` never changes,
-  because saved progress uses it, so `module-2` is Power Up Module 1. The slides
-  and the welcome module, `module-1`, have no number.
+  because saved progress uses it, so `module-2` is Power Up Module 1. The first
+  module, `module-1`, holds the slides and the welcome lessons and has no number.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
 - **Drafts:** scenarios and Coach answers have `"status": "draft"`. Remove it once
   the kidsREAD team has approved the item. The draft notice disappears when none

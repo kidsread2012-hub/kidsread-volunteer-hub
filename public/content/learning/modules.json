@@ -3,8 +3,7 @@
   "components": [
     {
       "id": "getting-started",
-      "title": "Getting Started with kidsREAD",
-      "description": "Click through the training slides, then try the short welcome lessons and quiz."
+      "title": "Getting Started with kidsREAD"
     },
     {
       "id": "read",
@@ -83,10 +82,10 @@
   ],
   "modules": [
     {
-      "id": "training-slides",
-      "title": "kidsREAD Volunteer Training",
-      "description": "See the full training slides: the programme, volunteer registration, the Code of Conduct, session structure and behaviour management.",
-      "minutes": 15,
+      "id": "module-1",
+      "title": "Getting Started with kidsREAD",
+      "description": "Click through the training slides, then build on them with short lessons, practice and a quiz.",
+      "minutes": 20,
       "track": "getting-started",
       "required": true,
       "screens": [
@@ -94,7 +93,7 @@
           "id": "slides",
           "type": "slides",
           "title": "Training slides",
-          "body": "Click through the slides, or choose a section to go straight to it.",
+          "body": "Click through the slides, or choose a section to go straight to it. When you reach the end, select **Next** to carry on with the lessons.",
           "slides": [
             {
               "image": "/slides/training/01.webp",
@@ -409,49 +408,22 @@
           ]
         },
         {
-          "id": "summary",
-          "type": "summary",
-          "title": "Finish the slides",
-          "body": "You have reached the end of the training slides. You can come back to them at any time."
-        }
-      ]
-    },
-    {
-      "id": "module-1",
-      "title": "Welcome to kidsREAD",
-      "description": "Learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys.",
-      "minutes": 5,
-      "track": "getting-started",
-      "required": true,
-      "screens": [
-        {
-          "id": "intro",
-          "type": "intro",
-          "title": "Introduction",
-          "body": "Every child learns to read at a different pace. As a kidsREAD volunteer, you can help children develop positive reading experiences, strengthen their reading skills and build the confidence to read independently.\n\nIn this module, you will learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys."
-        },
-        {
           "id": "objectives",
           "type": "objectives",
-          "title": "Learning objectives",
+          "title": "From the slides to the lessons",
           "items": [
             "Understand the purpose of kidsREAD.",
             "Understand the three components of the enhanced kidsREAD curriculum.",
             "Recognise the intended learning outcomes for Junior and Senior children.",
             "Understand the role of volunteers in supporting children's reading development."
-          ]
-        },
-        {
-          "id": "lesson-1-1",
-          "type": "lesson",
-          "title": "About kidsREAD",
-          "body": "kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families."
+          ],
+          "body": "The slides showed you how kidsREAD works. The lessons that follow look more closely at the curriculum and at how you support each child's reading.\n\nEvery child learns to read at a different pace. As a kidsREAD volunteer, you can help children develop positive reading experiences, strengthen their reading skills and build the confidence to read independently."
         },
         {
           "id": "lesson-1-2",
           "type": "lesson",
           "title": "Read, Play, Power Up",
-          "body": "The enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
+          "body": "As you saw in the slides, kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families.\n\nThe enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
           "activityIds": [
             "components"
           ]
@@ -496,7 +468,7 @@
           "id": "lesson-1-4",
           "type": "lesson",
           "title": "Your role as a volunteer",
-          "body": "You help children grow as readers in four ways.\n\n- **Model the skill.** Show children what it looks and sounds like before asking them to try.\n- **Provide guided practice.** Work through it together, and step back as they become more confident.\n- **Encourage.** Notice effort, and make it safe to try again.\n- **Recognise individual progress.** Children learn at different paces. Compare a child with where they started, not with other children."
+          "body": "The slides described what you bring to a session. When a child is learning to read, you help them grow in four ways.\n\n- **Model the skill.** Show children what it looks and sounds like before asking them to try.\n- **Provide guided practice.** Work through it together, and step back as they become more confident.\n- **Encourage.** Notice effort, and make it safe to try again.\n- **Recognise individual progress.** Children learn at different paces. Compare a child with where they started, not with other children."
         },
         {
           "id": "practice",
