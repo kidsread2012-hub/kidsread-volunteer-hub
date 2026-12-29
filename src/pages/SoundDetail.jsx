@@ -139,7 +139,7 @@ function Detail({ entry }) {
             >
               <BookOpen className="w-5 h-5 shrink-0" aria-hidden="true" />
               <span>
-                {module.label}: {module.title}
+                {module.heading}
                 <br />
                 {lesson.title}
               </span>

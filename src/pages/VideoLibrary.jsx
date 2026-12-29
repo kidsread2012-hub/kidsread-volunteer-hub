@@ -17,15 +17,16 @@ export default function VideoLibrary() {
   const groupsFor = (component) => [
     ...modules
       .filter((m) => m.component.id === component.id)
-      .map((m) => ({ title: `${m.label}: ${m.title}`, list: videos.filter((v) => v.moduleId === m.id) })),
+      .map((m) => ({ title: m.heading, list: videos.filter((v) => v.moduleId === m.id) })),
     ...(component.id === 'power-up' ? [{ title: 'More Power Up videos', list: videos.filter((v) => !v.moduleId) }] : []),
   ].filter((g) => g.list.length);
+  const shown = components.filter((c) => c.placeholder || groupsFor(c).length);
   return (
     <div className={PAGE}>
       <PageHeader title="Video Library">
         Watch and replay demonstrations at your own pace. Videos load only when you ask for them, and some are hosted on YouTube or Google Drive.
       </PageHeader>
-      {components.map((component) => (
+      {shown.map((component) => (
         <section key={component.id} className="mb-14">
           <ComponentHeading component={component} />
           {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}

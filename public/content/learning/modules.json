@@ -2,6 +2,11 @@
   "version": 2,
   "components": [
     {
+      "id": "getting-started",
+      "title": "Getting Started with kidsREAD",
+      "description": "Click through the training slides, then try the short welcome lessons and quiz."
+    },
+    {
       "id": "read",
       "title": "Read",
       "focus": "Storytelling",
@@ -26,7 +31,7 @@
     "welcome": "Welcome to the kidsREAD Volunteer Learning Hub!",
     "introduction": [
       "As a kidsREAD volunteer, you play an important role in nurturing children's love for reading and helping them develop the skills and confidence to become independent readers.",
-      "Through these nine self-paced Power Up modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",
+      "Through these eight self-paced Power Up modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",
       "No prior experience in teaching phonics is required. Each module includes explanations, video demonstrations, interactive activities and opportunities to practise what you have learnt."
     ],
     "outcomes": [
@@ -47,6 +52,10 @@
     }
   },
   "tracks": [
+    {
+      "id": "getting-started",
+      "component": "getting-started"
+    },
     {
       "id": "read",
       "component": "read",
@@ -73,6 +82,450 @@
     }
   ],
   "modules": [
+    {
+      "id": "training-slides",
+      "title": "kidsREAD Volunteer Training",
+      "description": "See the full training slides: the programme, volunteer registration, the Code of Conduct, session structure and behaviour management.",
+      "minutes": 15,
+      "track": "getting-started",
+      "required": true,
+      "screens": [
+        {
+          "id": "slides",
+          "type": "slides",
+          "title": "Training slides",
+          "body": "Click through the slides, or choose a section to go straight to it.",
+          "slides": [
+            {
+              "image": "/slides/training/01.webp",
+              "title": "kidsREAD Volunteer Training",
+              "section": "Introduction",
+              "text": "An NLB initiative."
+            },
+            {
+              "image": "/slides/training/03.webp",
+              "title": "Introduction to kidsREAD"
+            },
+            {
+              "image": "/slides/training/04.webp",
+              "title": "Objectives of kidsREAD",
+              "text": "kidsREAD is a nationwide reading programme initiated by NLB since 2004, that aims to:\n\n- Promote the love of reading and cultivate good reading habits among young Singaporeans, specifically children from the less privileged families.\n- Leverage the strengths of various partners to create a reading programme for all children between the ages of 4 and 8 in Singapore.\n- Help enhance the quality of life of the children and their families.\n- Provide an avenue for children from various races to interact from an early age.",
+              "links": [
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=sJhaoRPn32s"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/05.webp",
+              "title": "Eligibility Criteria for kidsREAD Participants",
+              "text": "- Between 4 and 8 years of age\n- Singaporeans or Singaporean PR\n- Gross monthly household income not exceeding $7,500 OR per capita income not exceeding $1,875"
+            },
+            {
+              "image": "/slides/training/06.webp",
+              "title": "What is kidsREAD@Home?",
+              "text": "- In 2024, NLB expanded the kidsREAD programme by launching **kidsREAD@Home**.\n- kidsREAD@Home aims to provide children from rental flats with greater accessibility to kidsREAD sessions by volunteers who conduct kidsREAD sessions at the children’s homes."
+            },
+            {
+              "image": "/slides/training/07.webp",
+              "title": "The kidsREAD Volunteer",
+              "text": "- **You model it:** Children see an adult choosing books, listening, wondering and enjoying a story.\n- **You make space:** You notice answers, questions and attempts. You give children room to participate.\n- **You build trust:** You can help a child feel that reading time is a place where they belong.\n- **You bring it to life:** Your energy, voice and enthusiasm can turn a book into an experience worth remembering.\n\n**What does a volunteer change?**\n\n- A routine: “This is our reading time.”\n- A relationship: “Someone is here for me.”\n- A memory: “Books can be fun.”"
+            },
+            {
+              "image": "/slides/training/08.webp",
+              "title": "You are not “just reading a book”.",
+              "text": "The goal is not to be the “perfect storyteller”. **The goal is to help children feel connected to reading.**\n\n**Just the task**\n\n- Finish the story\n- Ask for the “right” answer\n- Move on quickly\n- Keep everyone on the same pace\n\n**Create the experience**\n\n- **Notice:** Who is joining in?\n- **Invite:** What could we try together?\n- **Encourage:** What can I affirm?\n- **Connect:** How can this book feel relevant?"
+            },
+            {
+              "image": "/slides/training/09.webp",
+              "title": "The role is a commitment",
+              "text": "- Age criteria: 15 years old and above for kidsREAD, and 18 years old and above for kidsREAD@Home.\n- Willing to engage children between the ages of 4 to 8.\n- Good command of the English language.\n- Willing to commit for at least 6 months.\n\n**What does it mean to volunteer with kidsREAD?** As you watch the video, think about:\n\n- What does the volunteer notice?\n- How does the volunteer create connection?\n- What might the child remember?",
+              "links": [
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=20y-rLJguVA"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/10.webp",
+              "title": "Volunteer Registration",
+              "section": "Volunteer registration"
+            },
+            {
+              "image": "/slides/training/11.webp",
+              "title": "Sign up for an NLB Volunteer Account!",
+              "text": "Mandatory for all.\n\n- **Track your volunteering hours!** 1 kidsREAD session = 3 volunteering hours credited.\n- **Earn rewards!** Accumulate volunteering hours to unlock various reward tiers and enjoy exciting perks: Bronze (51–75 hours), Silver (76–100 hours), Gold (101–150 hours) and Platinum (151 hours and above).\n\n**“But… how do I sign up?”** It’s easy! Scan the QR code or visit the link below. Then, fill up the form.\n\nGot any questions? Reach out to the kidsREAD team (kidsread@nlb.gov.sg) and we will be happy to assist!",
+              "links": [
+                {
+                  "label": "Sign up for an NLB Volunteer Account",
+                  "url": "https://go.gov.sg/nlbvolunteerkidsread"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/12.webp",
+              "title": "Volunteering Hours",
+              "text": "- 1 session of kidsREAD/kidsREAD@Home = 3 hours (includes preparation time)\n- kidsREAD volunteering hours will be credited into your account on a **quarterly basis**.\n\n**Important:** Please ensure that you are at the correct registration page. The header should say “Corporate Giving at National Library Board with kidsREAD”."
+            },
+            {
+              "image": "/slides/training/13.webp",
+              "title": "Examples of Volunteer Rewards",
+              "text": "- **Rewards tours (Bronze and above):** Invitations to exclusive tours for Bronze-tier and above volunteers.\n- **Rewards card (Bronze and above):** Rewards card entitles Bronze-tier and above volunteers to enjoy exclusive discounts at merchants within NLB.\n- **Volunteers’ appreciation event (Silver and above):** Annual Volunteers’ Appreciation Event (VAE) for Silver Tier and above volunteers."
+            },
+            {
+              "image": "/slides/training/14.webp",
+              "title": "Code of Conduct for Volunteers",
+              "section": "Code of Conduct"
+            },
+            {
+              "image": "/slides/training/15.webp",
+              "title": "Your Role as a Volunteer",
+              "text": "- You are allocated to either a kidsREAD or kidsREAD@Home club.\n- Serve as a positive role model for the children.\n- Tasked with reading aloud a story to the children and conducting the book related activities during the session.\n- Guide the children in the activities and share fascinating information with them on the books."
+            },
+            {
+              "image": "/slides/training/16.webp",
+              "title": "Attendance and Punctuality",
+              "text": "- Commitment to attend sessions regularly for at least 6 months.\n- Please be punctual for sessions.\n- Inform your club coordinator in advance if you are unable to make it for sessions or if you have to leave early. This is so that they can make the necessary arrangements."
+            },
+            {
+              "image": "/slides/training/17.webp",
+              "title": "Dress Code",
+              "text": "Dress appropriately and comfortably for sessions. As a general guideline, you can wear:\n\n- Plain T-shirt/shirt/polo tee/blouse without offensive messages or images\n- Full length jeans/pants\n- Comfortable covered shoes, including sneakers or school shoes\n- School uniform (if you are coming after school)"
+            },
+            {
+              "image": "/slides/training/18.webp",
+              "title": "Communication and Interaction with Others",
+              "text": "- Use friendly, respectful language\n- Be mindful of your tone and gestures\n- Avoid harsh words or vulgarities\n- Exercise discretion in attitude and language used when communicating to the children. E.g., commenting on children’s bodies in an inappropriate manner, talking about a child’s sexuality, teasing about gender stereotypes/orientation.\n- Steer clear of hurtful and insensitive comments about people or groups\n- Share knowledge in a respectful manner, while being mindful that the experience of others may be different from yours\n- Be sensitive to different cultures, religions and backgrounds"
+            },
+            {
+              "image": "/slides/training/19.webp",
+              "title": "Maintain a personal boundary when interacting with the children and other volunteers.",
+              "text": "- Avoid unnecessary physical contact with the children and fellow volunteers.\n- Avoid being alone in an enclosed room or secluded space with a child.\n- Exercise discretion in deciding what is appropriate physical contact (e.g. hugging, kissing the cheek or head, versus patting on the head).\n- Remember that the onus is on the volunteer (not the child) to distance himself/herself from any potentially inappropriate behaviour."
+            },
+            {
+              "image": "/slides/training/20.webp",
+              "title": "Respect and uphold the dignity of every child when managing and disciplining them",
+              "text": "- Manage the child in a considerate manner.\n- Always act in the child’s best interests.\n- There should not be criticism, ridicule or teasing, hostility, verbal abuse, rejection or the imposition of social isolation with the intention to belittle or discredit the child.\n- No bullying or harm done to or by the children."
+            },
+            {
+              "image": "/slides/training/21.webp",
+              "title": "Ensure the physical and emotional safety and security of the children at all times",
+              "text": "Safety first."
+            },
+            {
+              "image": "/slides/training/22.webp",
+              "title": "Maintain a professional relationship with the parents and stakeholders (e.g. teachers, principals, community organisation staff, etc)",
+              "text": "- Do not solicit for funds from them.\n- Do not write to them to promote any specific cause."
+            },
+            {
+              "image": "/slides/training/23.webp",
+              "title": "The interest and welfare of the volunteer is important to us",
+              "text": "- When aggressive behaviour is displayed by the children and directed at the volunteer or another child, the volunteer could assess the situation and determine if it is of serious safety concern.\n- If so, assistance should be sought immediately from your club coordinator and fellow volunteers."
+            },
+            {
+              "image": "/slides/training/24.webp",
+              "title": "The interest and welfare of the volunteer is important to us",
+              "text": "The volunteer is advised not to reciprocate the aggressive behaviour, whether in word or action, unless circumstances require the volunteer to:\n\n- Defend himself/herself because of personal safety concerns\n- Intervene to protect another colleague/child from potential harm\n- Use reasonable physical restraint to prevent the child from injuring himself/herself\n\nIf reciprocal force is necessary to restrain the child/children, the volunteer needs to be mindful that it is:\n\n- Proportionate to the threat\n- No greater than reasonably necessary\n- For the minimum time required to stop the aggressive behaviour"
+            },
+            {
+              "image": "/slides/training/25.webp",
+              "title": "Confidentiality",
+              "text": "- Always protect the confidentiality of the children. Any confidential information and data collected from the children and their families should be for official purposes only and should not be disclosed (e.g., personal identification, family details, health or personal records).\n- Privileged information shared by NLB or learnt during volunteering must be kept confidential.\n- Photos taken during volunteering must not be shared on your social media or with others without NLB’s approval.\n- Do not disclose confidential information to the media or to individuals not employed with NLB."
+            },
+            {
+              "image": "/slides/training/26.webp",
+              "title": "Media Engagement",
+              "text": "- All media queries and requests pertaining to NLB and our programmes, including your volunteering experiences, must be referred to NLB for our follow-up.\n- Please do not accept any interview requests, or write to the media in your capacity as an NLB volunteer."
+            },
+            {
+              "image": "/slides/training/27.webp",
+              "title": "Harassment, aggression and abuse",
+              "text": "- NLB adopts a zero-tolerance policy towards harassment, abuse, and aggression.\n- We believe that our volunteers and staff deserve a safe environment that is free from any form of violence, harassment, intimidation, or aggression.\n- If you ever feel that this right has been compromised, please inform the NLB kidsREAD Team immediately. We will take the necessary actions to support you."
+            },
+            {
+              "image": "/slides/training/28.webp",
+              "title": "Termination Policy",
+              "text": "Any violation of the Code of Conduct can be considered as misconduct. In such situations, NLB reserves the right to terminate any volunteer without prior notice if he/she:\n\n- Breaches any of the code of conduct set out in NLB’s Volunteer Handbook.\n- Is found to have harassed or abused others whom he/she came in contact during the voluntary service at NLB.\n- Conducts himself/herself such that the staff in charge considers the termination warranted."
+            },
+            {
+              "image": "/slides/training/29.webp",
+              "title": "kidsREAD Structure & Resources",
+              "section": "Structure and resources"
+            },
+            {
+              "image": "/slides/training/30.webp",
+              "title": "kidsREAD Overview",
+              "text": "1. **NLB:** Each club has a designated kidsREAD librarian IC.\n2. **kidsREAD / kidsREAD@Home Club:** Set up by organisations or community groups.\n3. **Club Coordinator:** Primary contact between NLB, volunteers and the organisation. Manages club operations, coordinates attendance, sessions and logistics, contacts parents and supports volunteers.\n\n**About each club**\n\n- **Curriculum:** Junior (4–6 years) is a 3-year curriculum: Junior 1, 2 and 3. Senior (7–8 years) is a 2-year curriculum: Senior 1 and 2.\n- **Children:** Minimum of 8 children per club.\n- **Recommended volunteer to child ratio:** 1 volunteer to 5 children in kidsREAD clubs, and 2 volunteers to 1 family for kidsREAD@Home."
+            },
+            {
+              "image": "/slides/training/31.webp",
+              "title": "Session Structure",
+              "text": "- **kidsREAD:** Once a week, 1 hour per session.\n- **kidsREAD@Home:** Once a month, 30 minutes per session. The frequency may be adjusted depending on the arrangements that volunteers have made with families. Duration may vary between 30 mins to 1 hour depending on the time needed for children to warm up and do the various activities.\n\n**Parts of a session**\n\n1. **Tuning In / Warm Up (5 minutes):** Getting into the session with songs, games, etc. as a lead-in to story time.\n2. **Story Telling (15 minutes):** Volunteer reads to the children.\n3. **kidsREAD Activities (25 minutes):** Book-related activities (Science, Technology, Engineering, Art, Mathematics) to reinforce the story.\n4. **Independent / Guided Reading (15 minutes):** Children get to select a book to read independently or with volunteers and friends. This segment is not conducted for kidsREAD@Home sessions."
+            },
+            {
+              "image": "/slides/training/32.webp",
+              "title": "1. Tuning In / Warm Up (5 mins)",
+              "text": "- Poems, songs, games and discussion for Tuning In time.\n- Get the children’s attention and get them thinking about the topic of the book before starting the story time.\n- Lead volunteer takes the lead while the rest support."
+            },
+            {
+              "image": "/slides/training/33.webp",
+              "title": "2. Storytelling",
+              "text": "kidsREAD: 15 mins. kidsREAD@Home: 10 mins.\n\n- Curriculum books will be provided to each club.\n- Volunteer storyteller makes story come alive.\n- Questions to engage the children and get them thinking about the story.\n- Involve the children in the repetitive phrases and participation.",
+              "links": [
+                {
+                  "label": "Full list of curriculum books",
+                  "url": "https://go.gov.sg/krbooklist26"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/34.webp",
+              "title": "3. kidsREAD Activities",
+              "text": "kidsREAD: 25 mins. kidsREAD@Home: 15 mins.\n\n- Activities are related to the curriculum storybooks\n- Spark creativity and imagination\n- Connect and engage with the children\n- Be clear and provide guidance"
+            },
+            {
+              "image": "/slides/training/35.webp",
+              "title": "Volunteer Resource Guidebook (VRG)",
+              "text": "Contains information and helping points for volunteers to conduct each session. For each storybook, the following is provided:\n\n- Synopsis\n- Note to Volunteers\n- Tuning In\n- Storytelling Tips\n- Instructions for activities\n- Quick look at the activity",
+              "links": [
+                {
+                  "label": "Junior 3 guidebook",
+                  "url": "https://go.gov.sg/krj3"
+                },
+                {
+                  "label": "Senior 2 guidebook",
+                  "url": "https://go.gov.sg/krs2"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/36.webp",
+              "title": "Volunteer Resource Guidebook (VRG): Volunteer Annex",
+              "text": "- Placed at the last few pages of the VRG.\n- Contains some activity materials such as memory game/charade cards, craft die-cuts, etc."
+            },
+            {
+              "image": "/slides/training/37.webp",
+              "title": "Activity Book (for the children)",
+              "text": "- Most activities can be found in the Activity Book but there will be some that requires the volunteer to refer to the Volunteer Resource Guidebook and/or the Activity Annex.\n- Each activity will include instructions on where you will need to refer to."
+            },
+            {
+              "image": "/slides/training/38.webp",
+              "title": "Conducting the Activities",
+              "text": "- Each curriculum storybook title will have 2-3 activities.\n- Volunteers may decide 1 activity to conduct.\n- Refer to the Volunteer Resource Guidebook for tips."
+            },
+            {
+              "image": "/slides/training/39.webp",
+              "title": "Conducting the Activities - Tips",
+              "text": "1. **Prepare:** Know the activity and theme. Prepare materials / craft work.\n2. **Explain:** Connect the activity to the story / theme. Explain instructions and key words.\n3. **Engage:** Ask questions and give examples. Invite children to share ideas.\n4. **Check:** Check understanding as they work. Review answers together.\n5. **Reinforce:** Recap what was learnt. Use follow-up questions to reinforce questions."
+            },
+            {
+              "image": "/slides/training/40.webp",
+              "title": "4. Independent Reading (15 mins)",
+              "text": "This segment is not conducted for kidsREAD@Home sessions.\n\n- **Offer a variety of books** with engaging themes and topics.\n- **Let children choose** what they want to read to build interest and ownership.\n- **Read with them, not just to them.** Encourage children to participate.\n- **Explore the pictures together.** Talk about what they see, think and notice.\n\nEach kidsREAD club will receive one set of Independent Reading storybooks (30-40 titles)."
+            },
+            {
+              "image": "/slides/training/41.webp",
+              "title": "Classroom & Behavioural Management Tips",
+              "section": "Behaviour management",
+              "links": [
+                {
+                  "label": "Download the resources",
+                  "url": "https://go.gov.sg/krvolguideline"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/42.webp",
+              "title": "Classroom & Behaviour Management",
+              "text": "A simple approach for kidsREAD Volunteers to **create a safe, predictable space where children can participate and learn.**\n\n1. **Connect:** Know the child. Notice needs, feelings and strengths.\n2. **Structure:** Set routines and simple expectations. Keep the session predictable.\n3. **Engage:** Keep children involved. Give clear guidance and choices.\n4. **Respond:** Stay calm and positive. Use teaching, not punishment."
+            },
+            {
+              "image": "/slides/training/43.webp",
+              "title": "Start strong: make the session predictable",
+              "text": "Children do better when they know what is happening and what is expected.\n\n- **Show the order:** Share the sequence of activities and timings at the start. E.g. write it down / draw it out / show visual cards.\n- **Set and recap 4–5 simple rules:** For example: Watching eyes, Listening ears, Hands to self, Raise your hand, Indoor voice.\n- **Use the same and simple cues:** Pick simple attention signals such as “One silent clap” or “Eyes on me”.\n- **Use routines:** Keep seating, transitions and activity flow consistent. Use a timer or countdown when helpful.\n\nThe photo shows an example of a visual schedule and classroom rules at a kidsREAD Club."
+            },
+            {
+              "image": "/slides/training/44.webp",
+              "title": "Keep children engaged and on track",
+              "text": "Clear instructions, active participation and timely transitions reduce many disruptions.\n\n- **Be clear:** Give short, simple instructions. Demonstrate first when useful. Explain difficult words and give examples.\n- **Be active:** Ask questions and invite responses. Encourage participation in repeated phrases and activities. Observe and support children who need help.\n- **Keep it moving:** Use a timer or countdown for transitions. Number children or use turn-taking cues. Pre-empt transitions before they happen.\n- **Use choices:** Offer two acceptable choices rather than an open-ended “Do you want to…?” E.g. “Would you like me to help or would you like to try it yourself first?”\n- **Praise the behaviour you want to see:** Use specific praises, for e.g.: “Great job listening quietly.” “I noticed you waited for your turn patiently, well done!”"
+            },
+            {
+              "image": "/slides/training/45.webp",
+              "title": "Communicate for co-operation",
+              "text": "Children respond better when adults are calm, clear, respectful and consistent.\n\n**Use positive language** to focus on what you want the child to do, not only what to stop.\n\n- Instead of “Calm down now”, say “How can I help you?”\n- Instead of “Stop crying”, say “I can see this is hard for you.”\n- Instead of “You are okay”, say “Are you okay?”\n- Instead of “Be quiet”, say “Please use a soft voice.”\n- Instead of “Don’t hit”, say “Gentle hands please.”\n- Instead of “Stop shouting”, say “Let’s take a deep breath together. Tell me what happened.”\n- Instead of “Don’t cry”, say “It’s okay to feel sad.”\n- Instead of “That’s enough”, say “I’m here for you.”\n\n**Be mindful of your body language**\n\n- Use confident posture and calm hand gestures.\n- Use firm facial expressions and appropriate eye contact.\n- Give your full attention when a child is speaking.\n- Notice non-verbal cues and listen without judgement."
+            },
+            {
+              "image": "/slides/training/46.webp",
+              "title": "Look beneath the behaviour",
+              "text": "When behaviour is challenging, be a **“stress detective”**! Behaviour may signal a need, feeling or skill gap.\n\nThe picture shows an iceberg. Above the water: “The behaviour we see.” Below the water: “What’s happening under here?”"
+            },
+            {
+              "image": "/slides/training/47.webp",
+              "title": "Look beneath the behaviour",
+              "text": "**Pause** before labelling the child. **Think:** “What might be some stressor / unmet need / skill gap?”\n\n- Find the stressor → reduce it\n- Find the unmet need → meet it\n- Find the skill gap → teach it\n\n**When we react to the behaviour, it increases.** Above the water: aggression, disrespectful, shouting, biting, anger.\n\n**When we proactively support what is “below the surface”, the behaviour decreases.** Below the water: trauma, hunger, fear, stress at home, lacking self-regulation, anxiety, shame, low self-esteem."
+            },
+            {
+              "image": "/slides/training/48.webp",
+              "title": "When challenging behaviour happens:",
+              "text": "1. **Pause:** Regulate yourself first. Use a calm, confident tone and body language.\n2. **Connect:** Acknowledge the child’s feelings or need. E.g. when a child spills too much glue on his craftwork and is frustrated, he bangs the table loudly and repeatedly. “I can see you’re upset.”\n3. **Redirect:** State the expected behaviour and offer a simple choice. E.g. “Gentle hands, please. Do you want my help or do you want to try it again?”\n4. **Follow through:** Use a natural/logical consequence when needed. Keep it calm, brief and consistent.\n\n**NEVER use hitting, humiliation or shaming.** Use positive discipline, repair the situation where possible, and help the child return to the activity when ready."
+            },
+            {
+              "image": "/slides/training/49.webp",
+              "title": "Visit Our Website!",
+              "section": "Find out more",
+              "text": "- Learn more about kidsREAD’s milestones\n- Hear impact stories from our clubs, volunteers and kidsREAD alumni\n\nScroll to the bottom of the page.",
+              "links": [
+                {
+                  "label": "Visit the kidsREAD website",
+                  "url": "https://go.gov.sg/nlb-kidsread"
+                },
+                {
+                  "label": "Stories of kidsREAD’s Impact",
+                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Stories-of-kidsREADS-Impact"
+                },
+                {
+                  "label": "Milestones and Other News",
+                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Milestones-and-Other-News"
+                },
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=xRRuQxfesdo"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/50.webp",
+              "title": "Thank you",
+              "text": "- For club-related queries, please approach your club coordinator.\n- For general kidsREAD programme enquiries/suggestions, you may submit the form below or contact us at **kidsread@nlb.gov.sg**.",
+              "links": [
+                {
+                  "label": "Submit an enquiry or suggestion",
+                  "url": "https://go.gov.sg/krvolenf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Finish the slides",
+          "body": "You have reached the end of the training slides. You can come back to them at any time."
+        }
+      ]
+    },
+    {
+      "id": "module-1",
+      "title": "Welcome to kidsREAD",
+      "description": "Learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys.",
+      "minutes": 5,
+      "track": "getting-started",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Every child learns to read at a different pace. As a kidsREAD volunteer, you can help children develop positive reading experiences, strengthen their reading skills and build the confidence to read independently.\n\nIn this module, you will learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand the purpose of kidsREAD.",
+            "Understand the three components of the enhanced kidsREAD curriculum.",
+            "Recognise the intended learning outcomes for Junior and Senior children.",
+            "Understand the role of volunteers in supporting children's reading development."
+          ]
+        },
+        {
+          "id": "lesson-1-1",
+          "type": "lesson",
+          "title": "About kidsREAD",
+          "body": "kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families."
+        },
+        {
+          "id": "lesson-1-2",
+          "type": "lesson",
+          "title": "Read, Play, Power Up",
+          "body": "The enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
+          "activityIds": [
+            "components"
+          ]
+        },
+        {
+          "id": "lesson-1-3",
+          "type": "lesson",
+          "title": "Understanding the learning pathway",
+          "body": "Children build their reading skills step by step.\n\n## Junior (ages 4–6)\n\n- Single-letter sounds and basic blending\n- Consonant blends\n- Digraphs\n\n**Intended outcome:** Develop confidence in recognising sounds, blending and reading simple words.\n\n## Senior (ages 7–8)\n\n- Foundational phonics consolidation\n- Advanced phonics patterns and rules\n- Alternative spellings and sounds\n\n**Intended outcome:** Develop greater accuracy and confidence in decoding unfamiliar words.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Letter sounds and basic blending",
+                "text": "Junior"
+              },
+              {
+                "title": "Consonant blends",
+                "text": "Junior"
+              },
+              {
+                "title": "Digraphs",
+                "text": "Junior"
+              },
+              {
+                "title": "Foundational consolidation",
+                "text": "Senior"
+              },
+              {
+                "title": "Advanced patterns and rules",
+                "text": "Senior"
+              },
+              {
+                "title": "Alternative spellings and sounds",
+                "text": "Senior"
+              }
+            ],
+            "caption": "The learning pathway from Junior to Senior."
+          }
+        },
+        {
+          "id": "lesson-1-4",
+          "type": "lesson",
+          "title": "Your role as a volunteer",
+          "body": "You help children grow as readers in four ways.\n\n- **Model the skill.** Show children what it looks and sounds like before asking them to try.\n- **Provide guided practice.** Work through it together, and step back as they become more confident.\n- **Encourage.** Notice effort, and make it safe to try again.\n- **Recognise individual progress.** Children learn at different paces. Compare a child with where they started, not with other children."
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m1-match",
+            "m1-pathway"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m1-purpose",
+            "m1-powerup",
+            "m1-senior",
+            "m1-role"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "kidsREAD nurtures a love for reading among children aged 4 to 8. Its three components are **Read**, **Play** and **Power Up**.\n\nJunior children build confidence with sounds, blending and simple words. Senior children work towards decoding unfamiliar words accurately.\n\nYour role is to model, guide, encourage and recognise each child's progress."
+        }
+      ]
+    },
     {
       "id": "read-1",
       "number": 1,
@@ -463,127 +916,8 @@
       ]
     },
     {
-      "id": "module-1",
-      "number": 1,
-      "title": "Welcome to kidsREAD",
-      "description": "Learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys.",
-      "minutes": 5,
-      "track": "foundational",
-      "required": true,
-      "screens": [
-        {
-          "id": "intro",
-          "type": "intro",
-          "title": "Introduction",
-          "body": "Every child learns to read at a different pace. As a kidsREAD volunteer, you can help children develop positive reading experiences, strengthen their reading skills and build the confidence to read independently.\n\nIn this module, you will learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys."
-        },
-        {
-          "id": "objectives",
-          "type": "objectives",
-          "title": "Learning objectives",
-          "items": [
-            "Understand the purpose of kidsREAD.",
-            "Understand the three components of the enhanced kidsREAD curriculum.",
-            "Recognise the intended learning outcomes for Junior and Senior children.",
-            "Understand the role of volunteers in supporting children's reading development."
-          ]
-        },
-        {
-          "id": "lesson-1-1",
-          "type": "lesson",
-          "title": "Lesson 1.1: About kidsREAD",
-          "body": "kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families."
-        },
-        {
-          "id": "lesson-1-2",
-          "type": "lesson",
-          "title": "Lesson 1.2: Read, Play, Power Up",
-          "body": "The enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
-          "activityIds": [
-            "components"
-          ]
-        },
-        {
-          "id": "video-welcome",
-          "type": "video",
-          "title": "Video: Welcome to kidsREAD",
-          "videoIds": [
-            "welcome"
-          ]
-        },
-        {
-          "id": "lesson-1-3",
-          "type": "lesson",
-          "title": "Lesson 1.3: Understanding the learning pathway",
-          "body": "Children build their reading skills step by step.\n\n## Junior (ages 4–6)\n\n- Single-letter sounds and basic blending\n- Consonant blends\n- Digraphs\n\n**Intended outcome:** Develop confidence in recognising sounds, blending and reading simple words.\n\n## Senior (ages 7–8)\n\n- Foundational phonics consolidation\n- Advanced phonics patterns and rules\n- Alternative spellings and sounds\n\n**Intended outcome:** Develop greater accuracy and confidence in decoding unfamiliar words.",
-          "visual": {
-            "type": "steps",
-            "steps": [
-              {
-                "title": "Letter sounds and basic blending",
-                "text": "Junior"
-              },
-              {
-                "title": "Consonant blends",
-                "text": "Junior"
-              },
-              {
-                "title": "Digraphs",
-                "text": "Junior"
-              },
-              {
-                "title": "Foundational consolidation",
-                "text": "Senior"
-              },
-              {
-                "title": "Advanced patterns and rules",
-                "text": "Senior"
-              },
-              {
-                "title": "Alternative spellings and sounds",
-                "text": "Senior"
-              }
-            ],
-            "caption": "The learning pathway from Junior to Senior."
-          }
-        },
-        {
-          "id": "lesson-1-4",
-          "type": "lesson",
-          "title": "Lesson 1.4: Your role as a volunteer",
-          "body": "You help children grow as readers in four ways.\n\n- **Model the skill.** Show children what it looks and sounds like before asking them to try.\n- **Provide guided practice.** Work through it together, and step back as they become more confident.\n- **Encourage.** Notice effort, and make it safe to try again.\n- **Recognise individual progress.** Children learn at different paces. Compare a child with where they started, not with other children."
-        },
-        {
-          "id": "practice",
-          "type": "practice",
-          "title": "Practice",
-          "activityIds": [
-            "m1-match",
-            "m1-pathway"
-          ]
-        },
-        {
-          "id": "check",
-          "type": "check",
-          "title": "Knowledge check",
-          "questionIds": [
-            "m1-purpose",
-            "m1-powerup",
-            "m1-senior",
-            "m1-role"
-          ]
-        },
-        {
-          "id": "summary",
-          "type": "summary",
-          "title": "Module summary",
-          "body": "kidsREAD nurtures a love for reading among children aged 4 to 8. Its three components are **Read**, **Play** and **Power Up**.\n\nJunior children build confidence with sounds, blending and simple words. Senior children work towards decoding unfamiliar words accurately.\n\nYour role is to model, guide, encourage and recognise each child's progress."
-        }
-      ]
-    },
-    {
       "id": "module-2",
-      "number": 2,
+      "number": 1,
       "title": "Understanding Phonics",
       "description": "Explore the foundational concepts that underpin the Power Up curriculum.",
       "minutes": 8,
@@ -610,7 +944,7 @@
         {
           "id": "lesson-2-1",
           "type": "lesson",
-          "title": "Lesson 2.1: What is phonics?",
+          "title": "Lesson 1.1: What is phonics?",
           "body": "Phonics teaches children that written letters represent spoken sounds. Once children recognise the sounds, they can combine them to read a word, even one they have never seen before.\n\nIn the word **sat**, each letter represents one sound. A child who knows the three sounds can join them and read the word.",
           "visual": {
             "type": "words",
@@ -623,7 +957,7 @@
         {
           "id": "lesson-2-2",
           "type": "lesson",
-          "title": "Lesson 2.2: Key phonics terminology",
+          "title": "Lesson 1.2: Key phonics terminology",
           "body": "You will meet these terms throughout the course. Select each card to read its meaning.",
           "activityIds": [
             "terms"
@@ -632,13 +966,13 @@
         {
           "id": "lesson-2-3",
           "type": "lesson",
-          "title": "Lesson 2.3: Letter names versus letter sounds",
+          "title": "Lesson 1.3: Letter names versus letter sounds",
           "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter **s** is “ess”. Its sound is /s/, as at the start of **sun**.\n- The name of the letter **m** is “em”. Its sound is /m/, as at the start of **mat**.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make **sat**. The letter names “ess”, “ay”, “tee” do not."
         },
         {
           "id": "lesson-2-4",
           "type": "lesson",
-          "title": "Lesson 2.4: Pronouncing sounds accurately",
+          "title": "Lesson 1.4: Pronouncing sounds accurately",
           "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like **mat**, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light.",
           "videoIds": [
             "pronounce-accurately"
@@ -677,7 +1011,7 @@
     },
     {
       "id": "module-3",
-      "number": 3,
+      "number": 2,
       "title": "Single-Letter Sounds",
       "description": "Learn the single-letter sounds in the kidsREAD curriculum and how to help children remember them.",
       "minutes": 15,
@@ -704,7 +1038,7 @@
         {
           "id": "lesson-3-1",
           "type": "lesson",
-          "title": "Lesson 3.1: Letter-Sound Group 1",
+          "title": "Lesson 2.1: Letter-Sound Group 1",
           "body": "In this group, children learn **s, a, t, i, p, n**.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-1"
@@ -717,7 +1051,7 @@
         {
           "id": "lesson-3-2",
           "type": "lesson",
-          "title": "Lesson 3.2: Letter-Sound Group 2",
+          "title": "Lesson 2.2: Letter-Sound Group 2",
           "body": "In this group, children learn **c/k, e, h, r, m, d**. The letters **c** and **k** can represent the same sound, so they are taught together.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-2"
@@ -730,7 +1064,7 @@
         {
           "id": "lesson-3-3",
           "type": "lesson",
-          "title": "Lesson 3.3: Letter-Sound Group 3",
+          "title": "Lesson 2.3: Letter-Sound Group 3",
           "body": "In this group, children learn **g, o, u, l, f, b**.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-3"
@@ -743,7 +1077,7 @@
         {
           "id": "lesson-3-4",
           "type": "lesson",
-          "title": "Lesson 3.4: Letter-Sound Group 4",
+          "title": "Lesson 2.4: Letter-Sound Group 4",
           "body": "In this group, children learn **j, z, w, v, y, x**. The letter **x** commonly represents the sound sequence /k/ and /s/, as at the end of **box**.\n\nWatch the video, then play the sound on each card and say it aloud.",
           "videoIds": [
             "letter-sounds-group-4"
@@ -756,7 +1090,7 @@
         {
           "id": "lesson-3-5",
           "type": "lesson",
-          "title": "Lesson 3.5: Helping children recognise and recall sounds",
+          "title": "Lesson 2.5: Helping children recognise and recall sounds",
           "body": "Use the same five steps each time you introduce or revise a sound.",
           "visual": {
             "type": "steps",
@@ -790,7 +1124,7 @@
         {
           "id": "lesson-3-6",
           "type": "lesson",
-          "title": "Lesson 3.6: Addressing common difficulties",
+          "title": "Lesson 2.6: Addressing common difficulties",
           "body": "Children often need extra help with letter sounds. Select each card for a way to respond.",
           "activityIds": [
             "m3-difficulties"
@@ -829,7 +1163,7 @@
     },
     {
       "id": "module-4",
-      "number": 4,
+      "number": 3,
       "title": "Blending and Segmenting",
       "description": "Guide children in blending sounds and breaking words into their individual sounds.",
       "minutes": 12,
@@ -856,7 +1190,7 @@
         {
           "id": "lesson-4-1",
           "type": "lesson",
-          "title": "Lesson 4.1: Understanding blending",
+          "title": "Lesson 3.1: Understanding blending",
           "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → **sat**",
           "visual": {
             "type": "words",
@@ -868,7 +1202,7 @@
         {
           "id": "lesson-4-2",
           "type": "lesson",
-          "title": "Lesson 4.2: Blending VC words",
+          "title": "Lesson 3.2: Blending VC words",
           "body": "A vowel-consonant (VC) word has two sounds, so it is a gentle place to begin. Say the first sound, then slide into the second.",
           "videoIds": [
             "blending-two"
@@ -880,7 +1214,7 @@
         {
           "id": "lesson-4-3",
           "type": "lesson",
-          "title": "Lesson 4.3: Blending CVC words",
+          "title": "Lesson 3.3: Blending CVC words",
           "body": "A consonant-vowel-consonant (CVC) word has three sounds. Keep the first sound in mind as you move through the vowel to the last sound.",
           "videoIds": [
             "blending-three"
@@ -892,7 +1226,7 @@
         {
           "id": "lesson-4-4",
           "type": "lesson",
-          "title": "Lesson 4.4: How to guide children in blending",
+          "title": "Lesson 3.4: How to guide children in blending",
           "body": "Follow these steps, and give a little less help each time.",
           "visual": {
             "type": "steps",
@@ -923,7 +1257,7 @@
         {
           "id": "lesson-4-5",
           "type": "lesson",
-          "title": "Lesson 4.5: Understanding segmenting",
+          "title": "Lesson 3.5: Understanding segmenting",
           "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n**cat** → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
           "visual": {
             "type": "words",
@@ -942,7 +1276,7 @@
         {
           "id": "lesson-4-6",
           "type": "lesson",
-          "title": "Lesson 4.6: Addressing common blending difficulties",
+          "title": "Lesson 3.6: Addressing common blending difficulties",
           "body": "Select each card for a way to help.",
           "videoIds": [
             "struggles-to-blend"
@@ -982,7 +1316,7 @@
     },
     {
       "id": "module-5",
-      "number": 5,
+      "number": 4,
       "title": "Consonant Blends",
       "description": "Help children read adjacent consonant sounds without leaving any out.",
       "minutes": 10,
@@ -1009,7 +1343,7 @@
         {
           "id": "lesson-5-1",
           "type": "lesson",
-          "title": "Lesson 5.1: Revisiting foundational skills",
+          "title": "Lesson 4.1: Revisiting foundational skills",
           "body": "Warm up with single-letter sounds, then blend some VC and CVC words.",
           "activityIds": [
             "m5-revise-sounds",
@@ -1019,7 +1353,7 @@
         {
           "id": "lesson-5-2",
           "type": "lesson",
-          "title": "Lesson 5.2: What are consonant blends?",
+          "title": "Lesson 4.2: What are consonant blends?",
           "body": "A consonant blend is two or more consonants next to each other that **keep their individual sounds**.\n\nIn **frog**, you can hear both /f/ and /r/. The word has four sounds.",
           "visual": {
             "type": "words",
@@ -1034,7 +1368,7 @@
         {
           "id": "lesson-5-3",
           "type": "lesson",
-          "title": "Lesson 5.3: L-blends",
+          "title": "Lesson 4.3: L-blends",
           "body": "In an L-blend, a consonant is followed by **l**: bl, cl, fl, gl, pl, sl.\n\nBlend each word, making sure that both consonants can be heard.",
           "activityIds": [
             "blend-l"
@@ -1043,7 +1377,7 @@
         {
           "id": "lesson-5-4",
           "type": "lesson",
-          "title": "Lesson 5.4: R-blends",
+          "title": "Lesson 4.4: R-blends",
           "body": "In an R-blend, a consonant is followed by **r**: br, cr, dr, fr, gr, pr, tr.",
           "videoIds": [
             "teaching-l-r-blends"
@@ -1055,7 +1389,7 @@
         {
           "id": "lesson-5-5",
           "type": "lesson",
-          "title": "Lesson 5.5: S-blends",
+          "title": "Lesson 4.5: S-blends",
           "body": "An S-blend begins with **s**: sc, sk, sm, sn, sp, st, sw.",
           "activityIds": [
             "blend-s"
@@ -1064,7 +1398,7 @@
         {
           "id": "lesson-5-6",
           "type": "lesson",
-          "title": "Lesson 5.6: End-blends",
+          "title": "Lesson 4.6: End-blends",
           "body": "An end-blend comes at the end of a word: nd, nt, mp, st, ft, sk, lk, ld, lt, lp.",
           "videoIds": [
             "teaching-s-end-blends"
@@ -1076,7 +1410,7 @@
         {
           "id": "lesson-5-7",
           "type": "lesson",
-          "title": "Lesson 5.7: Supporting children in blending consonant blends",
+          "title": "Lesson 4.7: Supporting children in blending consonant blends",
           "body": "Start from a word the child can already read, then add one consonant.\n\n- lip → **slip**\n- top → **stop**\n- fog → **frog**\n- pan → **pant**\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.",
           "videoIds": [
             "longer-words"
@@ -1119,7 +1453,7 @@
     },
     {
       "id": "module-6",
-      "number": 6,
+      "number": 5,
       "title": "Digraphs",
       "description": "Learn the Junior digraph groups and how to guide children in blending words that contain them.",
       "minutes": 15,
@@ -1146,7 +1480,7 @@
         {
           "id": "lesson-6-1",
           "type": "lesson",
-          "title": "Lesson 6.1: Understanding digraphs",
+          "title": "Lesson 5.1: Understanding digraphs",
           "body": "A digraph is **two letters representing one sound**: sh in **ship**, ch in **chip** and ai in **rain**.\n\nA consonant blend is different, because each letter keeps its own sound.\n\n- **st** in stop: two letters representing two sounds.\n- **sh** in ship: two letters representing one sound.",
           "visual": {
             "type": "words",
@@ -1163,7 +1497,7 @@
         {
           "id": "lesson-6-2",
           "type": "lesson",
-          "title": "Lesson 6.2: Digraph Group 1",
+          "title": "Lesson 5.2: Digraph Group 1",
           "body": "This group introduces **ai**, **oa**, **ie**, **ee** and **or**.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-1"
@@ -1177,7 +1511,7 @@
         {
           "id": "lesson-6-3",
           "type": "lesson",
-          "title": "Lesson 6.3: Digraph Group 2",
+          "title": "Lesson 5.3: Digraph Group 2",
           "body": "This group introduces **ng**, **oo**, **ch**, **sh** and **th**. Two of these spellings have two sounds:\n\n- **oo** has a long sound, as in moon, and a short sound, as in book.\n- **th** is unvoiced in thin and voiced in this. Rest a hand on your throat: you can feel a buzz only when it is voiced.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-2"
@@ -1191,7 +1525,7 @@
         {
           "id": "lesson-6-4",
           "type": "lesson",
-          "title": "Lesson 6.4: Digraph Group 3",
+          "title": "Lesson 5.4: Digraph Group 3",
           "body": "This group introduces **qu**, **oi**, **ue**, **er** and **ar**.\n\nThe spelling **qu** is taught in this group, but it commonly represents two sounds: /k/ and /w/.\n\nWatch the video, listen to each card, then blend the words.",
           "videoIds": [
             "digraph-sounds-group-3"
@@ -1205,7 +1539,7 @@
         {
           "id": "lesson-6-5",
           "type": "lesson",
-          "title": "Lesson 6.5: Blending words containing digraphs",
+          "title": "Lesson 5.5: Blending words containing digraphs",
           "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- sh – i – p → **ship**\n- r – ai – n → **rain**\n- ch – i – p → **chip**\n- b – oa – t → **boat**",
           "visual": {
             "type": "words",
@@ -1223,7 +1557,7 @@
         {
           "id": "lesson-6-6",
           "type": "lesson",
-          "title": "Lesson 6.6: Addressing common difficulties",
+          "title": "Lesson 5.6: Addressing common difficulties",
           "body": "Select each card for a way to help.",
           "activityIds": [
             "m6-difficulties"
@@ -1232,7 +1566,7 @@
         {
           "id": "lesson-6-7",
           "type": "lesson",
-          "title": "Lesson 6.7: Foundational phonics consolidation",
+          "title": "Lesson 5.7: Foundational phonics consolidation",
           "body": "This revision brings together single-letter sounds, VC and CVC words, consonant blends and digraphs, with words that become gradually more complex.\n\nIt also prepares volunteers who will be supporting the Senior curriculum.",
           "activityIds": [
             "m6-cons-sounds",
@@ -1275,7 +1609,7 @@
     },
     {
       "id": "module-7",
-      "number": 7,
+      "number": 6,
       "title": "Advanced Phonics Patterns and Rules",
       "description": "Learn the advanced phonics patterns and rules introduced in the Senior curriculum.",
       "minutes": 15,
@@ -1302,7 +1636,7 @@
         {
           "id": "lesson-7-1",
           "type": "lesson",
-          "title": "Lesson 7.1: The ea pattern",
+          "title": "Lesson 6.1: The ea pattern",
           "body": "In words such as **leaf**, **meat**, **seat** and **team**, the letters **ea** represent the long e sound.\n\nPoint to both letters together, say the sound, then blend the word.",
           "visual": {
             "type": "words",
@@ -1321,7 +1655,7 @@
         {
           "id": "lesson-7-2",
           "type": "lesson",
-          "title": "Lesson 7.2: The ph pattern",
+          "title": "Lesson 6.2: The ph pattern",
           "body": "The letters **ph** represent the /f/ sound, as in **phone**, **photo** and **graph**.",
           "visual": {
             "type": "words",
@@ -1340,7 +1674,7 @@
         {
           "id": "lesson-7-3",
           "type": "lesson",
-          "title": "Lesson 7.3: The igh pattern",
+          "title": "Lesson 6.3: The igh pattern",
           "body": "**igh** is a **trigraph**: three letters representing one sound. In **night**, **light** and **right**, it represents the long i sound.",
           "visual": {
             "type": "words",
@@ -1360,7 +1694,7 @@
         {
           "id": "lesson-7-4",
           "type": "lesson",
-          "title": "Lesson 7.4: The ck spelling rule",
+          "title": "Lesson 6.4: The ck spelling rule",
           "body": "**ck** commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in duck, back, pick, sock and neck.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”",
           "visual": {
             "type": "words",
@@ -1379,7 +1713,7 @@
         {
           "id": "lesson-7-5",
           "type": "lesson",
-          "title": "Lesson 7.5: The FLOSS rule",
+          "title": "Lesson 6.5: The FLOSS rule",
           "body": "The final consonants **f**, **l**, **s** and **z** are often doubled after a short vowel in one-syllable words.\n\n- **ff:** puff, cliff\n- **ll:** bell, hill\n- **ss:** miss, dress\n- **zz:** buzz, fizz\n\nIn these words, the doubled letters represent **one** consonant sound.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as **bus** and **yes** do not follow it.",
           "visual": {
             "type": "words",
@@ -1397,7 +1731,7 @@
         {
           "id": "lesson-7-6",
           "type": "lesson",
-          "title": "Lesson 7.6: Magic e",
+          "title": "Lesson 6.6: Magic e",
           "body": "A final silent **e** often changes the vowel sound before it. The short vowel in **cap** becomes a long vowel in **cape**.\n\nAdd and remove the final e to see and hear the difference.",
           "videoIds": [
             "magic-e"
@@ -1409,7 +1743,7 @@
         {
           "id": "lesson-7-7",
           "type": "lesson",
-          "title": "Lesson 7.7: Applying advanced phonics patterns",
+          "title": "Lesson 6.7: Applying advanced phonics patterns",
           "body": "Now bring all six patterns and conventions together. Before you blend, look for the pattern in each word.",
           "activityIds": [
             "apply-advanced"
@@ -1453,7 +1787,7 @@
     },
     {
       "id": "module-8",
-      "number": 8,
+      "number": 7,
       "title": "Alternative Spellings and Sounds",
       "description": "Explore sounds with more than one spelling, and spellings with more than one sound.",
       "minutes": 18,
@@ -1480,7 +1814,7 @@
         {
           "id": "lesson-8-1",
           "type": "lesson",
-          "title": "Lesson 8.1: Understanding alternative spellings and sounds",
+          "title": "Lesson 7.1: Understanding alternative spellings and sounds",
           "body": "There are two ideas to tell apart.\n\n- **Same sound, different spellings.** In **rain** and **play**, the long a sound is spelt ai and ay.\n- **Same spelling, different sounds.** In **snow** and **cow**, the letters ow represent two different sounds.",
           "visual": {
             "type": "words",
@@ -1495,7 +1829,7 @@
         {
           "id": "lesson-8-2",
           "type": "lesson",
-          "title": "Lesson 8.2: ai and ay",
+          "title": "Lesson 7.2: ai and ay",
           "body": "**ai** and **ay** are alternative spellings of the long a sound.\n\n- **ai:** rain, train, tail\n- **ay:** day, play, stay\n\n**ai** is often found within words, while **ay** is often found at the end.",
           "videoIds": [
             "alt-ai-ay"
@@ -1508,7 +1842,7 @@
         {
           "id": "lesson-8-3",
           "type": "lesson",
-          "title": "Lesson 8.3: oi and oy",
+          "title": "Lesson 7.3: oi and oy",
           "body": "**oi** and **oy** are alternative spellings of the same sound.\n\n- **oi:** coin, boil, soil\n- **oy:** boy, toy, joy\n\n**oi** is often found within words, while **oy** is often found at the end.",
           "videoIds": [
             "alt-oi-oy"
@@ -1521,7 +1855,7 @@
         {
           "id": "lesson-8-4",
           "type": "lesson",
-          "title": "Lesson 8.4: er, ir and ur",
+          "title": "Lesson 7.4: er, ir and ur",
           "body": "These three spellings can represent the same sound.\n\n- **er:** her, fern\n- **ir:** bird, girl\n- **ur:** turn, burn",
           "videoIds": [
             "alt-er-ir-ur"
@@ -1534,7 +1868,7 @@
         {
           "id": "lesson-8-5",
           "type": "lesson",
-          "title": "Lesson 8.5: or, al, au and aw",
+          "title": "Lesson 7.5: or, al, au and aw",
           "body": "Use these example words to introduce the four spelling patterns.\n\n- **or:** fork, short\n- **al:** walk, talk\n- **au:** haul, Paul\n- **aw:** saw, draw\n\nFollow the approved recordings when you model these words.",
           "videoIds": [
             "alt-or-al-au-aw"
@@ -1547,7 +1881,7 @@
         {
           "id": "lesson-8-6",
           "type": "lesson",
-          "title": "Lesson 8.6: Two sounds of ew",
+          "title": "Lesson 7.6: Two sounds of ew",
           "body": "The spelling **ew** has two common pronunciations.\n\n- **Long oo sound:** grew, flew, chew\n- **/yoo/ sound:** few, pew",
           "videoIds": [
             "two-sounds-ew"
@@ -1560,7 +1894,7 @@
         {
           "id": "lesson-8-7",
           "type": "lesson",
-          "title": "Lesson 8.7: Two sounds of ow",
+          "title": "Lesson 7.7: Two sounds of ow",
           "body": "The spelling **ow** has two pronunciations.\n\n- **As in snow:** snow, grow, show\n- **As in cow:** cow, now, brown",
           "videoIds": [
             "two-sounds-ow"
@@ -1573,7 +1907,7 @@
         {
           "id": "lesson-8-8",
           "type": "lesson",
-          "title": "Lesson 8.8: Four sounds of y",
+          "title": "Lesson 7.8: Four sounds of y",
           "body": "The letter **y** can represent four sounds.\n\n- **Consonant sound:** yes, yellow\n- **Long e sound:** happy, funny\n- **Long i sound:** my, fly\n- **Short i sound:** gym, myth",
           "videoIds": [
             "four-sounds-y"
@@ -1586,7 +1920,7 @@
         {
           "id": "lesson-8-9",
           "type": "lesson",
-          "title": "Lesson 8.9: Supporting flexible decoding",
+          "title": "Lesson 7.9: Supporting flexible decoding",
           "body": "Sometimes a child's first attempt does not make a word they recognise. Encourage them to try another sound for the same letters.\n\n**Example:** A child reads **snow** using the ow sound in **cow**. The volunteer responds:\n\n> “You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
           "visual": {
             "type": "steps",
@@ -1646,7 +1980,7 @@
     },
     {
       "id": "module-9",
-      "number": 9,
+      "number": 8,
       "title": "Putting It into Practice",
       "description": "Bring your learning together with practical strategies for Power Up activities.",
       "minutes": 12,
@@ -1674,7 +2008,7 @@
         {
           "id": "lesson-9-1",
           "type": "lesson",
-          "title": "Lesson 9.1: Preparing for Power Up",
+          "title": "Lesson 8.1: Preparing for Power Up",
           "body": "A little preparation helps you to feel confident and gives children clear support. Before each session:\n\n- Review the session's learning objectives.\n- Revisit the target sounds and spelling patterns.\n- Practise the example words aloud.\n- Familiarise yourself with the activity instructions and materials.",
           "videoIds": [
             "preparing"
@@ -1683,7 +2017,7 @@
         {
           "id": "lesson-9-2",
           "type": "lesson",
-          "title": "Lesson 9.2: I Do, We Do, You Do",
+          "title": "Lesson 8.2: I Do, We Do, You Do",
           "body": "This three-step approach moves gradually from your support to the child's independence.",
           "visual": {
             "type": "steps",
@@ -1709,13 +2043,13 @@
         {
           "id": "lesson-9-3",
           "type": "lesson",
-          "title": "Lesson 9.3: Providing helpful feedback",
+          "title": "Lesson 8.3: Providing helpful feedback",
           "body": "Good feedback acknowledges effort, corrects errors constructively and encourages the child to try again.\n\nYou could say:\n\n- “Let's look at the sounds again.”\n- “Take your time. We can work through it together.”\n- “What sounds do you recognise in this word?”\n- “Well done! You remembered all the sounds and blended them together.”"
         },
         {
           "id": "lesson-9-4",
           "type": "lesson",
-          "title": "Lesson 9.4: Supporting children with different reading abilities",
+          "title": "Lesson 8.4: Supporting children with different reading abilities",
           "body": "Children in the same group may need different kinds of help. Select each card for a strategy.",
           "videoIds": [
             "different-abilities"
@@ -1727,7 +2061,7 @@
         {
           "id": "lesson-9-5",
           "type": "lesson",
-          "title": "Lesson 9.5: Connecting Power Up to storybooks",
+          "title": "Lesson 8.5: Connecting Power Up to storybooks",
           "body": "Storybooks are a natural place to meet familiar sounds and patterns. Keep the joy of the story first.\n\n- Before or after reading, invite children to find a word with a sound they know.\n- Choose one or two words, not every word on the page.\n- Avoid stopping in the middle of an exciting moment.\n\nFor example, after the story you might say: “We learnt sh today. Can you find a word with sh on this page?”",
           "videoIds": [
             "storybooks"
@@ -1736,7 +2070,7 @@
         {
           "id": "lesson-9-6",
           "type": "lesson",
-          "title": "Lesson 9.6: Power Up in action",
+          "title": "Lesson 8.6: Power Up in action",
           "body": "The two videos show a complete Power Up activity, one for Junior and one for Senior. Look for each of these parts.",
           "visual": {
             "type": "steps",
@@ -1779,7 +2113,7 @@
         {
           "id": "lesson-9-7",
           "type": "lesson",
-          "title": "Lesson 9.7: Scenario-based practice",
+          "title": "Lesson 8.7: Scenario-based practice",
           "body": "Read each situation, then choose the most appropriate response.",
           "activityIds": [
             "m9-junior",
@@ -1789,7 +2123,7 @@
         {
           "id": "lesson-9-8",
           "type": "lesson",
-          "title": "Lesson 9.8: Preparing for the in-person workshop",
+          "title": "Lesson 8.8: Preparing for the in-person workshop",
           "body": "Before the workshop, revisit any sounds or concepts that still feel unfamiliar. The Sound Library is a quick way to do this.\n\nThe workshop will give you opportunities for hands-on practice, micro-teaching and applying the strategies covered in these modules."
         },
         {

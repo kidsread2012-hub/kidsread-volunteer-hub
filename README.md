@@ -51,11 +51,18 @@ written once.
 - **Videos:** use `{ "type": "file", "url": "…" }` or
   `{ "type": "youtube", "id": "…" }` or `{ "type": "drive", "id": "…" }`. A Google
   Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
-- **Read, Play and Power Up** are listed in `components`. Each track belongs to one,
+- **Getting Started, Read, Play and Power Up** are listed in `components`.
+  Only Read, Play and Power Up have a `focus`. Each track belongs to one,
   and each module belongs to a track. Play has a `placeholder` message until its
   content is added: give it a track and modules, then remove the message.
 - **Screens** can be `intro`, `objectives`, `lesson`, `visual`, `video`,
-  `practice`, `check` or `summary`. `body` is Markdown.
+  `slides`, `practice`, `check` or `summary`. `body` is Markdown.
+- **Slides:** put pictures in `public/slides/` and set each slide's `image` and
+  `title`. `text` is the text version, which screen readers and phones rely on, so
+  update it whenever a picture changes. `links` and `section` are optional.
+- **Module numbers:** `number` is what volunteers see. The `id` never changes,
+  because saved progress uses it, so `module-2` is Power Up Module 1. The slides
+  and the welcome module, `module-1`, have no number.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
 - **Drafts:** scenarios and Coach answers have `"status": "draft"`. Remove it once
   the kidsREAD team has approved the item. The draft notice disappears when none

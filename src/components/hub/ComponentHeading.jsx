@@ -1,8 +1,9 @@
 import React from 'react';
-import { BookOpen, Shapes, Zap } from 'lucide-react';
+import { BookOpen, Presentation, Shapes, Zap } from 'lucide-react';
 
-// One colour and icon for each part of the curriculum, always with its name.
+// One colour and icon for each part of the training, always with its name.
 const STYLE = {
+  'getting-started': { icon: Presentation, cls: 'bg-secondary text-secondary-foreground' },
   read: { icon: BookOpen, cls: 'bg-blue-100 text-blue-900 dark:bg-blue-900 dark:text-blue-50' },
   play: { icon: Shapes, cls: 'bg-amber-100 text-amber-900 dark:bg-amber-900 dark:text-amber-50' },
   'power-up': { icon: Zap, cls: 'bg-teal-100 text-teal-900 dark:bg-teal-900 dark:text-teal-50' },
@@ -17,7 +18,7 @@ export function ComponentBadge({ component }) {
     <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold ${cls}`}>
       <Icon className="w-4 h-4" aria-hidden="true" />
       {component.title}
-      <span className="font-normal">· {component.focus}</span>
+      {component.focus && <span className="font-normal">· {component.focus}</span>}
     </span>
   );
 }
@@ -37,7 +38,7 @@ export default function ComponentHeading({ component }) {
       <ComponentIcon component={component} />
       <div>
         <h2 className="text-2xl font-bold">
-          {component.title}: {component.focus.toLowerCase()}
+          {[component.title, component.focus].filter(Boolean).join(': ')}
         </h2>
         <p className="text-muted-foreground">{component.description}</p>
       </div>

@@ -55,7 +55,7 @@ for (const [list, where] of [
   [answers, 'coach.json'],
 ]) unique(list, where);
 
-const SCREENS = ['intro', 'objectives', 'lesson', 'visual', 'video', 'practice', 'check', 'summary'];
+const SCREENS = ['intro', 'objectives', 'lesson', 'visual', 'video', 'slides', 'practice', 'check', 'summary'];
 for (const m of modules) {
   unique(m.screens, m.id);
   link('track', m.track, m.id);
@@ -63,6 +63,11 @@ for (const m of modules) {
     const at = `${m.id}/${s.id}`;
     check(SCREENS.includes(s.type), `${at}: unknown screen type "${s.type}"`);
     if (s.type === 'objectives') check(s.items?.length, `${at}: no objectives listed`);
+    if (s.type === 'slides') check(s.slides?.length, `${at}: no slides listed`);
+    for (const slide of s.slides ?? []) {
+      check(slide.title, `${at}: a slide has no title`);
+      check(existsSync(`public${slide.image}`), `${at}: slide picture not found: ${slide.image}`);
+    }
     if (s.type === 'video') check(s.videoIds?.length, `${at}: no videos listed`);
     if (s.rehearsalId) check(byId(scenarios).has(s.rehearsalId), `${at}: unknown scenario "${s.rehearsalId}"`);
     if (s.type === 'practice') check(s.activityIds?.length || s.rehearsalId, `${at}: no activities listed`);
