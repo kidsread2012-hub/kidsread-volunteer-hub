@@ -15,6 +15,7 @@ const { activities } = read('activities');
 const { questions } = read('questions');
 const { segments, scenarios } = read('scenarios');
 const { topics, assessment, safeguarding, answers } = read('coach');
+const pilot = read('pilot');
 
 const { guides, types, activities: playActivities } = read('play');
 
@@ -103,7 +104,7 @@ for (const e of entries) {
   }
 }
 for (const t of tracks) link('component', t.component, `track ${t.id}`);
-for (const s of segments) link('component', s.component, `segment ${s.id}`);
+for (const s of segments) if (s.component) link('component', s.component, `segment ${s.id}`);
 for (const c of categories) link('level', c.level, `category ${c.id}`);
 for (const g of groups) link('category', g.category, `group ${g.id}`);
 for (const v of videos) {
@@ -169,7 +170,8 @@ for (const s of scenarios) {
     if (!q.questionId) checkQuestion(q, at);
     else check(questions[q.questionId], `${at}: unknown question "${q.questionId}"`);
   }
-  check(s.rehearsal?.steps?.length, `${at}: no rehearsal steps`);
+  check(s.questions.length, `${at}: no questions`);
+  if (s.rehearsal) check(s.rehearsal.steps?.length, `${at}: no rehearsal steps`);
   for (const step of s.rehearsal?.steps ?? []) {
     check(step.task && step.example && step.children && step.lookFor?.length, `${at}: a rehearsal step is incomplete`);
   }
@@ -183,7 +185,13 @@ for (const a of playActivities) {
   if (a.video) check(a.video.label && a.video.url?.startsWith('https://'), `${at}: the video needs a label and an https address`);
 }
 
-const PAGES = ['/resources', '/play', '/assessment', '/sounds', '/videos', '/scenarios', '/learning'];
+const books = [...pilot.before.months.flatMap((m) => m.sessions), ...pilot.pilot.themes.flatMap((t) => t.books)].flatMap((b) => [b.junior, b.senior]);
+for (const b of books) check(byId(playActivities).has(b.tuningIn), `pilot schedule: "${b.title}" links to an unknown Tuning In activity "${b.tuningIn}"`);
+for (const s of pilot.sessions) {
+  for (const x of s.segments) check(x.minutes && x.part && x.title && x.text && x.objective, `pilot ${s.id}: a segment is incomplete`);
+}
+
+const PAGES = ['/pilot', '/resources', '/play', '/assessment', '/sounds', '/videos', '/scenarios', '/learning'];
 for (const a of answers) {
   const at = `coach answer ${a.id}`;
   link('topic', a.topic, at);
@@ -191,7 +199,9 @@ for (const a of answers) {
   for (const { to } of a.links) {
     const [path, target] = to.split(/[#?]/);
     const [, page, id, screenId] = path.split('/');
-    if (page === 'learning' && screenId) linkScreen({ moduleId: id, screenId }, at);
+    if (page === 'pilot' && id) check(byId(pilot.sessions).has(id), `${at}: unknown session plan "${id}"`);
+    else if (page === 'pilot') check(!target || target === 'schedule', `${at}: unknown link "${to}"`);
+    else if (page === 'learning' && screenId) linkScreen({ moduleId: id, screenId }, at);
     else if (page === 'learning' && id) link('module', id, at);
     else if (page === 'sounds' && id) link('entry', id, at);
     else if (page === 'scenarios' && target) check(byId(scenarios).has(target), `${at}: unknown scenario "${target}"`);

@@ -156,7 +156,13 @@ function BookList({ title, play }) {
   return (
     <details className={`${CARD} p-5 md:p-6`}>
       <summary className="cursor-pointer text-lg font-semibold">Using the {title}?</summary>
-      <p className="mt-2">Select a storybook to see the Tuning In activity that goes with it.</p>
+      <p className="mt-2">
+        Select a storybook to see the Tuning In activity that goes with it. Pilot clubs can also see the{' '}
+        <Link to="/pilot#schedule" className="text-primary underline underline-offset-4">
+          2027 book schedule
+        </Link>
+        .
+      </p>
       <div className="grid md:grid-cols-2 gap-x-8">
         {play.guides.map((g) => (
           <div key={g.id} className="mt-4">

@@ -17,6 +17,8 @@ const clean = (text) =>
     .replace(/[’']/g, '')
     .replace(/\b([a-z])\.(?=[a-z]\b)/g, '$1') // C.A.P is CAP
     .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/\btime out\b/g, 'timeout')
+    .replace(/\bdie cuts?\b/g, 'diecut') // craft pieces, not a worrying word
     .trim();
 
 const stem = (word) => {

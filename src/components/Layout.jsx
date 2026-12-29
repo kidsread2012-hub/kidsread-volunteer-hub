@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Outlet, NavLink } from 'react-router-dom';
-import { BarChart3, BookOpen, ClipboardCheck, Home, Library, Menu, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2, X } from 'lucide-react';
+import { BarChart3, BookOpen, CalendarDays, ClipboardCheck, Home, Library, Menu, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2, X } from 'lucide-react';
 import AccessibilityControl from '@/components/AccessibilityControl';
 
 const NAV_ITEMS = [
@@ -12,6 +12,7 @@ const NAV_ITEMS = [
 ];
 
 const TOOL_ITEMS = [
+  { to: '/pilot', label: '2027 Pilot Clubs', icon: CalendarDays },
   { to: '/play', label: 'Tuning In Activities', icon: Shapes },
   { to: '/scenarios', label: 'Scenario Practice', icon: MessagesSquare },
   { to: '/resources', label: 'Resources', icon: Library },
