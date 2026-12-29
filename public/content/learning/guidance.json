@@ -3,20 +3,23 @@
     {
       "id": "tip-letter-held",
       "explanation": "The letter {spelling} represents one sound that you can hold for a moment.",
-      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Holding the sound helps the child hear how it joins the next one.",
-      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. When you blend, hold the sound and slide into the next one, then go faster each time.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you.",
+      "status": "draft"
     },
     {
       "id": "tip-letter-short",
       "explanation": "The letter {spelling} represents one short sound.",
-      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light.",
-      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light. When you blend, say it once and go straight into the vowel.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you.",
+      "status": "draft"
     },
     {
       "id": "tip-letter-b-d",
       "explanation": "The letter {spelling} represents one short sound.",
-      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light.",
-      "mistake": "Children may confuse *b* and *d* because they look similar. Place the two letters side by side, compare their shapes and say each sound."
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light. When you blend, say it once and go straight into the vowel.",
+      "mistake": "Children may confuse *b* and *d* because they look similar. Place the two letters side by side, compare their shapes and say each sound.",
+      "status": "draft"
     },
     {
       "id": "tip-letter-vowel",
@@ -27,8 +30,9 @@
     {
       "id": "tip-letter-c-k",
       "explanation": "The letters *c* and *k* can represent the same sound, so they are taught together.",
-      "guide": "Show both letters and say the one sound they share. Then connect each letter to a familiar word.",
-      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+      "guide": "Show both letters and say the one sound they share. Then connect each letter to a familiar word. Keep the sound short and light. When you blend, say it once and go straight into the vowel.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you.",
+      "status": "draft"
     },
     {
       "id": "tip-letter-x",
@@ -39,38 +43,44 @@
     {
       "id": "tip-letter-y",
       "explanation": "At the start of a word, the letter *y* represents its consonant sound. Senior children also learn other sounds for *y*.",
-      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word.",
-      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light. When you blend, say it once and go straight into the vowel.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you.",
+      "status": "draft"
     },
     {
       "id": "tip-vc",
       "explanation": "A VC word is a vowel followed by a consonant. It has two sounds to blend.",
-      "guide": "Point to each letter from left to right. Say the first sound, then slide into the second.",
-      "mistake": "Children may say the two sounds without joining them. Model bringing the sounds closer together, then blend with the child."
+      "guide": "Point to each letter from left to right. Stretch the first sound and slide into the second, then go faster until the child hears the word: “aaaat”, “aat”, *at*.",
+      "mistake": "Children may say the two sounds without joining them. Model bringing the sounds closer together, then blend with the child.",
+      "status": "draft"
     },
     {
       "id": "tip-cvc",
       "explanation": "A CVC word is a consonant, a vowel and a consonant. It has three sounds to blend.",
-      "guide": "Point to each letter from left to right. If three sounds are difficult, blend the first two, then add the last one.",
-      "mistake": "Children may forget the first sound before they reach the last. Go back and blend in smaller steps."
+      "guide": "Point to each letter from left to right. Stretch the first sound, slide into the next, then go faster: “ssssaaaat”, “ssaat”, *sat*. If the first sound cannot be stretched, say it once and stretch the vowel: “caaaat”, “caat”, *cat*.",
+      "mistake": "Children may forget the first sound before they reach the last. Join the first two sounds into one chunk, then add the last one: “ca”, “ca-t”, *cat*.",
+      "status": "draft"
     },
     {
       "id": "tip-l-blend",
       "explanation": "{spelling} is an L-blend: a consonant followed by *l*. Each consonant keeps its own sound.",
-      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
-      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word. Stretch the sounds that can be held, keep the others crisp, and go faster each time.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again.",
+      "status": "draft"
     },
     {
       "id": "tip-r-blend",
       "explanation": "{spelling} is an R-blend: a consonant followed by *r*. Each consonant keeps its own sound.",
-      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
-      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word. Stretch the sounds that can be held, keep the others crisp, and go faster each time.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again.",
+      "status": "draft"
     },
     {
       "id": "tip-s-blend",
       "explanation": "{spelling} is an S-blend: it begins with *s*. Each consonant keeps its own sound.",
-      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
-      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word. Stretch the sounds that can be held, keep the others crisp, and go faster each time.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again.",
+      "status": "draft"
     },
     {
       "id": "tip-end-blend",

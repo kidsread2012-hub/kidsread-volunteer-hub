@@ -1073,7 +1073,7 @@
           "id": "lesson-2-4",
           "type": "lesson",
           "title": "Lesson 1.4: Pronouncing sounds accurately",
-          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light.",
+          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light. [Module 3 shows you how to blend words that begin with them](/learning/module-4/sounds-that-cannot-be-stretched).",
           "videoIds": [
             "pronounce-accurately"
           ]
@@ -1283,51 +1283,57 @@
           "items": [
             "Understand blending and segmenting.",
             "Model blending using VC and CVC words.",
+            "Blend words that begin with a sound you cannot stretch.",
+            "Choose between different ways of blending, including rhyme.",
             "Guide children from recognising individual sounds to reading simple words.",
             "Support children who experience difficulty blending."
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-4-1",
           "type": "lesson",
           "title": "Lesson 3.1: Understanding blending",
-          "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → *sat*",
+          "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → *sat*\n\nThe secret is to **keep your voice going**. If you stop after every sound, the child hears three separate noises. If you stretch the sounds so that they run into each other, the child begins to hear a word.",
           "visual": {
             "type": "words",
             "wordIds": [
               "word-sat"
             ]
-          }
+          },
+          "status": "draft"
         },
         {
           "id": "lesson-4-2",
           "type": "lesson",
           "title": "Lesson 3.2: Blending VC words",
-          "body": "A vowel-consonant (VC) word has two sounds, so it is a gentle place to begin. Say the first sound, then slide into the second.",
+          "body": "A vowel-consonant (VC) word has two sounds, so it is a gentle place to begin. Every vowel can be stretched, so hold the first sound and slide into the second. Then say it faster: “aaaat”, “aat”, *at*.",
           "videoIds": [
             "blending-two"
           ],
           "activityIds": [
             "blend-vc"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-4-3",
           "type": "lesson",
           "title": "Lesson 3.3: Blending CVC words",
-          "body": "A consonant-vowel-consonant (CVC) word has three sounds. Keep the first sound in mind as you move through the vowel to the last sound.",
+          "body": "A consonant-vowel-consonant (CVC) word has three sounds. Keep the first sound in mind as you move through the vowel to the last sound.\n\n- **If the first sound can be stretched,** hold it and slide into the vowel: “ssssaaaat”, “ssaat”, *sat*.\n- **If it cannot be stretched,** say it once and stretch the vowel: “caaaat”, “caat”, *cat*.\n\nThe next lessons show you how to do each one, and other ways to try.",
           "videoIds": [
             "blending-three"
           ],
           "activityIds": [
             "blend-cvc"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-4-4",
           "type": "lesson",
           "title": "Lesson 3.4: How to guide children in blending",
-          "body": "Follow these steps, and give a little less help each time.",
+          "body": "**Stretch the first sound, then go faster and faster.** That is how separate sounds turn into a word. Start with words that begin with a sound you can hold, such as *sat*, *man* and *fig*.\n\nFollow these steps, and give a little less help each time.",
           "visual": {
             "type": "steps",
             "steps": [
@@ -1341,23 +1347,82 @@
               },
               {
                 "title": "Bring the sounds closer",
-                "text": "Model saying them with smaller gaps."
+                "text": "Stretch the first sound and slide into the next, without stopping: “ssssaaaat”."
               },
               {
                 "title": "Blend the word",
-                "text": "Guide the child to join the sounds and say the word."
+                "text": "Say it again, faster each time, until the child hears the word: “ssaat”, *sat*!"
               },
               {
                 "title": "Reduce your support",
                 "text": "Step back gradually as the child becomes more confident."
               }
             ]
-          }
+          },
+          "activityIds": [
+            "blend-faster-stretch"
+          ],
+          "status": "draft"
+        },
+        {
+          "id": "sounds-that-cannot-be-stretched",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 3.5: Sounds that cannot be stretched",
+          "body": "Some sounds stop as soon as you say them. You can hold /s/ for as long as you have breath, but you cannot hold /t/.\n\n- **Can be stretched:** /s/, /m/, /f/, /n/, /l/, /r/, /v/, /z/ and all the vowels\n- **Cannot be stretched:** /b/, /d/, /g/, /j/, /k/ (spelt *c*, *k* or *ck*), /p/, /t/ and /ch/\n- **Best kept short too:** /h/, /w/ and /y/\n\n### What to do\n\nWhen a word begins with one of these sounds, **let the vowel do the stretching**.\n\n1. Say the first sound once, short and crisp.\n2. Go straight into the vowel, with no gap, and stretch it: “caaaat”.\n3. Say it again, faster each time: “caat”, *cat*!\n\nKeep the vowel the same as you stretch it. In *cat*, it is a long, steady /a/, not the letter name.",
+          "activityIds": [
+            "blend-faster-short",
+            "stretch-guide",
+            "sort-stretch"
+          ]
+        },
+        {
+          "id": "four-ways-to-blend",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 3.6: Four ways to blend a word",
+          "body": "There is more than one good way to blend. If one way does not work for a child, try another.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Stretch the first sound",
+                "text": "“ssssaaaat”, “ssaat”, *sat*. Use it when the first sound can be held."
+              },
+              {
+                "title": "Say the first sound once, stretch the vowel",
+                "text": "“caaaat”, “caat”, *cat*. Use it when the first sound cannot be held."
+              },
+              {
+                "title": "Join the first two sounds, then add the last",
+                "text": "“ca”, “ca-t”, *cat*. Use it when a child loses the first sound."
+              },
+              {
+                "title": "Start with the ending, then add the first sound",
+                "text": "“aaaat”, “at”, *cat*. Use it when three sounds are too many at once."
+              }
+            ],
+            "caption": "Whichever way you use, finish by pointing to the letters from left to right and reading the whole word together."
+          },
+          "activityIds": [
+            "blend-four-ways",
+            "match-blending-way"
+          ]
+        },
+        {
+          "id": "blending-with-rhyme",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 3.7: Using rhyme to teach blending",
+          "body": "Words that rhyme often share an ending. Once a child can read *at*, they are only one sound away from *cat*, *sat*, *mat* and *hat*.\n\n1. **Read the ending.** Blend it together: “aaaat”, “aat”, *at*.\n2. **Add a first sound.** Put *c* in front. “/k/… at… *cat*!”\n3. **Change only the first letter.** Now *s*: *sat*. Then *m*: *mat*.\n4. **Listen for the rhyme.** “*cat*, *sat*, *mat*. What do you notice?” They end with the same sound.\n5. **Move to a new ending,** such as *in* or *og*, when the child is confident.\n\n### Make sure the child is reading\n\nSome children catch the rhyme and call out words without looking. Point to the first letter and ask for its sound before the child says the word. Mix up the order, so that they cannot say the words from memory.\n\n**Want a game?** Pilot clubs can play a [rhyming game from the Power Up Games Bank](/pilot/games?skill=rhyming).",
+          "activityIds": [
+            "word-families"
+          ]
         },
         {
           "id": "lesson-4-5",
           "type": "lesson",
-          "title": "Lesson 3.5: Understanding segmenting",
+          "title": "Lesson 3.8: Understanding segmenting",
           "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n*cat* → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
           "visual": {
             "type": "words",
@@ -1376,14 +1441,15 @@
         {
           "id": "lesson-4-6",
           "type": "lesson",
-          "title": "Lesson 3.6: Addressing common blending difficulties",
+          "title": "Lesson 3.9: Addressing common blending difficulties",
           "body": "Select each card for a way to help.",
           "videoIds": [
             "struggles-to-blend"
           ],
           "activityIds": [
             "m4-difficulties"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "practice",
@@ -1410,7 +1476,8 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "**Blending** combines sounds to read a word. **Segmenting** breaks a spoken word into its sounds.\n\nBegin with VC words, then move to CVC words. Point from left to right, model bringing the sounds closer together and reduce your support as the child becomes more confident."
+          "body": "**Blending** combines sounds to read a word. **Segmenting** breaks a spoken word into its sounds.\n\nBegin with VC words, then move to CVC words. Point from left to right, and reduce your support as the child becomes more confident.\n\n- **Stretch the first sound if you can,** slide into the next, then go faster and faster: “ssssaaaat”, “ssaat”, *sat*.\n- **If you cannot stretch it,** say it once, short and crisp, and stretch the vowel instead: “caaaat”, “caat”, *cat*.\n- **If one way does not work, try another.** Join the first two sounds first, or start with the ending.\n- **Use rhyme.** Keep the ending and change the first sound: *cat*, *sat*, *mat*.",
+          "status": "draft"
         }
       ]
     },
@@ -1511,13 +1578,15 @@
           "id": "lesson-5-7",
           "type": "lesson",
           "title": "Lesson 4.7: Supporting children in blending consonant blends",
-          "body": "Start from a word the child can already read, then add one consonant.\n\n- *lip* → *slip*\n- *top* → *stop*\n- *fog* → *frog*\n- *pan* → *pant*\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.",
+          "body": "Start from a word the child can already read, then add one consonant.\n\n- *lip* → *slip*\n- *top* → *stop*\n- *fog* → *frog*\n- *pan* → *pant*\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.\n\n### Stretch what you can\n\nThe same method works here. Hold the sounds that can be stretched, keep the others crisp, then go faster and faster.",
           "videoIds": [
             "longer-words"
           ],
           "activityIds": [
+            "blend-faster-clusters",
             "m5-build"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "practice",

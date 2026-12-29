@@ -351,63 +351,555 @@
     {
       "id": "blending",
       "segment": "power_up",
-      "title": "Blending",
+      "title": "Blending: Stretch, Then Faster and Faster",
       "questions": [
         {
           "type": "scenario",
-          "situation": "You are working with a child on blending the word *sit*. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
-          "question": "What would you do?",
-          "explanation": "Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word skips the learning, and moving on leaves the gap unaddressed.",
+          "situation": "You are helping a child to read *sit*. The child says each sound correctly, /s/, /i/, /t/, but cannot hear the word. What do you say next?",
+          "question": "What would you say?",
+          "explanation": "Stretching /s/ into the vowel closes the gaps, and speeding up turns the sounds into a word. Longer gaps make the word harder to hear, and giving the answer takes away the practice.",
           "options": [
             {
-              "text": "Model the blending yourself, sweeping your hand down your arm as you run the sounds together: 'sssiiit, sit!'",
+              "text": "“Listen: ‘ssssiiiit’. A bit faster: ‘ssiit’. Faster again: *sit*! Now let’s do it together.”",
               "correct": true
             },
             {
-              "text": "Tell the child the word is *sit* so they don't get frustrated, then move on.",
+              "text": "“The word is *sit*. Let’s try the next one.”",
               "correct": false
             },
             {
-              "text": "Move on to a different word and come back to *sit* another day.",
+              "text": "“Say the three sounds again, and leave a clear gap between them.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "situation": "You are modelling how to blend *man*.",
+          "question": "Put what you say in order.",
+          "explanation": "Say the sounds, stretch them so that they join, then get faster until the word pops out.",
+          "items": [
+            "“/m/ /a/ /n/.”",
+            "“mmmmaaaan.”",
+            "“mmaan.”",
+            "“*man*!”"
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You model “ssssuuuun”. The child copies you well, but still cannot say what the word is.",
+          "question": "What would you do?",
+          "explanation": "Stretching joins the sounds. **Speeding up** is what lets the child hear the word, so do not stop at the slow version.",
+          "options": [
+            {
+              "text": "Stay with the same word. Say it together a little faster, “ssuun”, then faster still, and listen for the child to say *sun*.",
+              "correct": true
+            },
+            {
+              "text": "Ask the child to look at the picture and guess.",
+              "correct": false
+            },
+            {
+              "text": "Stretch it even more slowly each time until the child gets it.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You want to teach blending to a child for the first time. You have word cards for *mat*, *cat*, *top* and *big*.",
+          "question": "Which word makes blending easiest to hear?",
+          "explanation": "With *mat* the child can hear the first sound flow into the next. Move on to *cat*, *top* and *big* once the child knows what blending feels like.",
+          "options": [
+            {
+              "text": "*mat*",
+              "correct": true
+            },
+            {
+              "text": "*cat*",
+              "correct": false
+            },
+            {
+              "text": "*top*",
               "correct": false
             }
           ]
         }
       ],
       "rehearsal": {
-        "goal": "Help a child move from saying separate sounds to blending them into a word.",
-        "setting": "You are sitting at a low table with one 5-year-old who knows all the letter sounds. You have letter cards and a toy car.",
+        "goal": "Help a child to hear a word by stretching the sounds, then going faster and faster.",
+        "setting": "You are sitting at a low table with one 5-year-old who knows all the letter sounds. You have letter cards for *sat*, *man* and *fig*.",
         "steps": [
           {
-            "task": "Show the child the word *sit*. They say /s/ /i/ /t/ but can't join the sounds. Decide what you try first.",
-            "example": "“You know all the sounds. Listen while I join them: sssiiit, sit. Now let's do it together.”",
-            "children": "The child copies the stretched sounds. After one or two tries, they say “sit!”",
+            "task": "Show the child *sat*. They say /s/ /a/ /t/ with a gap after each sound, then look at you. Say aloud exactly what you would model.",
+            "example": "“You know all the sounds! Now listen to me join them.” I run my finger under the letters and say, “ssssaaaat… ssaat… *sat*!”",
+            "children": "The child watches your finger and smiles when they hear the word at the end.",
             "lookFor": [
-              "Modelling the blend yourself before asking the child to try",
-              "Stretching the sounds so they run together (\"sssiiit\")",
-              "Letting the child have a go rather than telling them the word"
+              "Praising the sounds the child already knows",
+              "Holding /s/ and sliding into /a/ without a gap",
+              "Getting faster each time, until it is a normal word"
             ]
           },
           {
-            "task": "Use arm blending to help them read *cat*. Describe exactly what you and the child do.",
-            "example": "I tap /k/ on the shoulder, /a/ on the elbow and /t/ on the wrist, then sweep down the arm and say “cat”. Then the child does the same on their own arm.",
-            "children": "The child enjoys the sweep and wants to do it again.",
+            "task": "Now do it together. What do you say, and what does your finger do?",
+            "example": "“Let’s do it together. Take a big breath. ssssaaaat.” My finger moves slowly under the letters. “A bit faster. ssaat. Super fast!” I sweep my finger across. “*sat*!”",
+            "children": "The child joins in, runs out of breath and laughs. On the fast one, they shout “sat!”",
             "lookFor": [
-              "Arm blending: tapping each sound down the arm, then sweeping to say the word"
+              "Saying it with the child, not for the child",
+              "A finger that moves without stopping, and speeds up with your voice",
+              "Letting the child say the final word"
             ]
           },
           {
-            "task": "Try drive-through blending with the toy car for *pan*, then praise their effort.",
-            "example": "“Drive over each letter and say its sound: /p/ /a/ /n/. Now drive faster… *pan*!” Then: “You kept the sounds moving and read the whole word yourself.”",
-            "children": "The child loves the car and drives faster each time. They get frustrated if the same word is repeated too often, so stop while it is fun.",
+            "task": "Give the child a new word, *man*, and step back. The child says “mmmm… aaaa… n”, stopping after each sound. How do you help without giving the word?",
+            "example": "“Lovely long sounds. Can you keep your voice on, with no stops? mmmmaaa…” I let the child finish. “Now you make it faster.”",
+            "children": "The child tries again: “mmmmaaaan… mmaan… man! It’s man!”",
             "lookFor": [
-              "Drive-through blending: driving the car over the letters, faster each time",
-              "Specific praise for effort"
+              "Noticing that the gaps are the problem, not the sounds",
+              "Starting the stretch and letting the child finish it",
+              "Asking the child to speed up by themselves"
+            ]
+          },
+          {
+            "task": "The child reads *fig* without help. Praise them and say what they did.",
+            "example": "“You held the /f/, slid into the next sound and got faster until you heard the word. You read that all by yourself!”",
+            "children": "The child asks for another word.",
+            "lookFor": [
+              "Praise that names what the child did",
+              "Another word that begins with a sound that can be stretched"
             ]
           }
         ]
       },
-      "status": "draft"
+      "status": "draft",
+      "intro": "Children often know every sound in a word but cannot hear the word itself. Help them by **stretching the first sound**, sliding into the next one, then saying it **faster and faster** until the word pops out.\n\n> “ssssaaaat… ssaat… *sat*!”",
+      "activityIds": [
+        "blend-faster-stretch"
+      ]
+    },
+    {
+      "id": "blending-short-sounds",
+      "segment": "power_up",
+      "title": "Blending: When the First Sound Cannot Be Stretched",
+      "status": "draft",
+      "intro": "You can hold /s/, but you cannot hold /k/, /t/ or /b/. Try it and your voice stops, or an “uh” slips in. For these words, say the first sound **once, short and crisp**, and **stretch the vowel instead**.\n\n> “caaaat… caat… *cat*!”\n\nThe sounds to keep short are /b/, /d/, /g/, /j/, /k/ (spelt *c*, *k* or *ck*), /p/, /t/ and /ch/. Keep /h/, /w/ and /y/ short too.",
+      "activityIds": [
+        "blend-faster-short"
+      ],
+      "questions": [
+        {
+          "type": "word-sort",
+          "question": "Say the first sound of each word aloud. Which ones can you stretch?",
+          "activityId": "sort-stretch"
+        },
+        {
+          "type": "scenario",
+          "situation": "A child is stuck on *tap*. You want to model it, but /t/ cannot be stretched. What do you say?",
+          "question": "What would you say?",
+          "explanation": "Say /t/ once and go straight into the vowel. Repeating /t/ or adding “uh” puts sounds in the word that are not there.",
+          "options": [
+            {
+              "text": "“taaaap… taap… *tap*!”",
+              "correct": true
+            },
+            {
+              "text": "“t-t-t-t-tap!”",
+              "correct": false
+            },
+            {
+              "text": "“tuuuuh… aaaa… puh.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "situation": "You are modelling how to blend *big*.",
+          "question": "Put the steps in order.",
+          "explanation": "The vowel does the stretching. There is no gap between /b/ and the vowel.",
+          "items": [
+            "Point to *b* and say /b/ once, short and crisp.",
+            "Go straight into the vowel and stretch it: “biiiig”.",
+            "Say it again, a little faster: “biig”.",
+            "Say it at normal speed: *big*!"
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child sounds out *dig* as “duh-i-guh” and says, “Duhiguh?”",
+          "question": "What would you do?",
+          "explanation": "The extra “uh” sounds are hiding the word, and going faster will not remove them. Fix the /d/ and /g/ first, then blend.",
+          "options": [
+            {
+              "text": "Model a crisp /d/ with no “uh”, then go straight into the vowel: “diiiig… diig… *dig*”. Invite the child to copy you.",
+              "correct": true
+            },
+            {
+              "text": "Ask the child to say “duh-i-guh” faster.",
+              "correct": false
+            },
+            {
+              "text": "Tell the child that *dig* is a tricky word to learn by heart.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You have tried “caaaat… caat” twice. The child still cannot hear the word.",
+          "question": "What would you do?",
+          "explanation": "Two pieces, “ca” and /t/, are easier to hold in mind than three. The child still does the joining. Starting with the ending, “at”, then adding /k/ is another good way.",
+          "options": [
+            {
+              "text": "Make a chunk: say “ca” together, then add the last sound: “ca… ca-t… *cat*!”",
+              "correct": true
+            },
+            {
+              "text": "Say “c-c-c-cat” to make the first sound stand out.",
+              "correct": false
+            },
+            {
+              "text": "Move on, because the child is not ready for words that begin with /k/.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Blend words that begin with sounds you cannot stretch.",
+        "setting": "The same 5-year-old can now blend *sat* and *man*. Today you have letter cards for *cat*, *pig* and *bag*.",
+        "steps": [
+          {
+            "task": "Show the child *cat*. They try to stretch the first sound and say “cuuuuh-a-t”. Say aloud what you would model.",
+            "example": "“Good try! That sound is a quick one, so we only say it once. Listen: caaaat… caat… *cat*!”",
+            "children": "The child tries again: “caaaat… cat!”",
+            "lookFor": [
+              "A kind response to a sensible mistake",
+              "/k/ said once, with no “uh”",
+              "The vowel stretched straight after it, with no gap",
+              "Going faster until it is a word"
+            ]
+          },
+          {
+            "task": "The next word is *pig*. The child says /p/, stops, then says “iiiig” and reads “ig”. The first sound has dropped off. How do you help?",
+            "example": "“You stretched it beautifully. Let’s glue the /p/ on. Say ‘pi’ with me: pi. Now add /g/: pi-g… *pig*!”",
+            "children": "The child says “pi… pi-g… pig!” and makes a snorting noise.",
+            "lookFor": [
+              "Joining the first two sounds into one chunk",
+              "Adding the last sound at the end",
+              "Letting the child say the whole word"
+            ]
+          },
+          {
+            "task": "On *bag*, the child ends with “guh”: “baaaa-guh”. Show them how to finish the word.",
+            "example": "“The last sound is a quick one too. Just tap it: /g/. Now let’s say it: baaaag… baag… *bag*.”",
+            "children": "The child taps the table as they say /g/, and reads “bag”.",
+            "lookFor": [
+              "Noticing the “uh” at the end",
+              "A crisp last sound",
+              "Blending the whole word again from the start"
+            ]
+          },
+          {
+            "task": "Explain to another volunteer, in your own words, how to blend *sat* and how to blend *cat*.",
+            "example": "“For *sat*, hold the /s/ and slide: ssssaaaat. For *cat*, say /k/ once and stretch the vowel: caaaat. For both, go faster until you hear the word.”",
+            "children": "The volunteer tries *man* and *top* to check that they have understood.",
+            "lookFor": [
+              "Stretching the first sound when it can be held",
+              "Stretching the vowel when it cannot",
+              "Going faster and faster for both"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "blending-rhyme-practice",
+      "segment": "power_up",
+      "title": "Blending: Using Rhyme",
+      "status": "draft",
+      "intro": "Once a child can read *at*, change only the first sound to read *cat*, *sat* and *mat*. The rhyme helps them, as long as they look at the first letter each time.",
+      "activityIds": [
+        "word-families"
+      ],
+      "questions": [
+        {
+          "type": "order",
+          "situation": "A child finds three sounds too many at once, but can read *at*. Teach *cat* from the ending.",
+          "question": "Put the steps in order.",
+          "explanation": "Start with what the child can read, then add one sound. Reading from left to right at the end helps to build the habit they need for reading.",
+          "items": [
+            "Show *at* and read it together: “aaaat… *at*”.",
+            "Put *c* in front and say its sound once: /k/.",
+            "Join them: “/k/… at… *cat*!”",
+            "Point from left to right and read the whole word together: *cat*."
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You have made *cat*, *sat* and *mat*. You change the first letter to *h*. The child calls out “bat!” without looking at the card.",
+          "question": "What would you say?",
+          "explanation": "The child hears the rhyme but is guessing. Pointing to the first letter turns the guess into reading.",
+          "options": [
+            {
+              "text": "“*Bat* rhymes too! Look at this letter. What sound does it make? Now put it in front of ‘at’.”",
+              "correct": true
+            },
+            {
+              "text": "“Well done, *bat* rhymes,” and show the next card.",
+              "correct": false
+            },
+            {
+              "text": "“No, it’s *hat*. Look properly.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads *cat*, *sat*, *mat* and *hat* with no help.",
+          "question": "What would you do?",
+          "explanation": "Hearing that the words rhyme helps the child to notice the shared ending. A new ending checks that they are reading and not remembering.",
+          "options": [
+            {
+              "text": "Ask what the words have in common, then try a new ending, such as *in*: *in*, *pin*, *fin*.",
+              "correct": true
+            },
+            {
+              "text": "Read the same four words in the same order until the end of Power Up.",
+              "correct": false
+            },
+            {
+              "text": "Move straight to long words, because the child can now read.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You ask, “Which word rhymes with *dog*: *log* or *dig*?” The child says *dig*.",
+          "question": "What would you do?",
+          "explanation": "*Dog* and *dig* begin with the same sound, which is an easy mix-up. Making the endings clear helps the child to listen in the right place.",
+          "options": [
+            {
+              "text": "Say each pair slowly and make the endings clear: “*dog*, *log*. *dog*, *dig*. Which two sound the same at the end?”",
+              "correct": true
+            },
+            {
+              "text": "Explain that a rhyme is when words begin with the same letter.",
+              "correct": false
+            },
+            {
+              "text": "Skip rhyme, because the child cannot hear it.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use one ending to help a child read a family of words.",
+        "setting": "You are with one 5-year-old who can read *at* but gets stuck on three-letter words. You have a card for *at* and letter cards for *c*, *s*, *m*, *h* and *b*.",
+        "steps": [
+          {
+            "task": "Start with what the child knows, then make *cat*. What do you say and do?",
+            "example": "“You know this one: aaaat… *at*. I’m going to put *c* in front. /k/… at… *cat*! Your turn.” I point from left to right as we read it together.",
+            "children": "The child reads *at*, then says “k… at… cat!”",
+            "lookFor": [
+              "Reading the ending first",
+              "/k/ said once, with no “uh”",
+              "Finishing with the whole word, from left to right"
+            ]
+          },
+          {
+            "task": "Swap *c* for *s*, then *m*. How do you help the child to do the work?",
+            "example": "“Only the first letter changes. What sound is this? Good. Now put it in front of ‘at’.” I wait.",
+            "children": "The child says “sss… at… sat!” and reads *mat* faster.",
+            "lookFor": [
+              "Changing one letter at a time",
+              "Asking for the first sound before the word",
+              "Waiting for the child to join them"
+            ]
+          },
+          {
+            "task": "Help the child to notice the rhyme.",
+            "example": "“Listen: *cat*, *sat*, *mat*. What sounds the same?” Then: “They all end with ‘at’, so they rhyme. Can you think of another?”",
+            "children": "The child says “hat!” and then a made-up word, “zat!”, and laughs.",
+            "lookFor": [
+              "Saying the words together, so that the rhyme is easy to hear",
+              "Linking the rhyme to the letters they share",
+              "Welcoming made-up words that rhyme"
+            ]
+          },
+          {
+            "task": "The child starts to call out words before you put the letter down. What do you do?",
+            "example": "“You’re so quick! Wait for the letter. This one is tricky… What sound does it make? Now read it.” I show *b*, out of order.",
+            "children": "The child looks at the letter, says /b/ and reads “bat”.",
+            "lookFor": [
+              "Bringing the child’s eyes back to the first letter",
+              "Mixing up the order",
+              "Keeping it fun"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "blending-problems",
+      "segment": "power_up",
+      "title": "Blending: When a Child Gets Stuck",
+      "status": "draft",
+      "activityIds": [
+        "blend-four-ways"
+      ],
+      "intro": "Listen to what the child says. It tells you what to do next. There are four good ways to blend a word, so **if one does not work, switch to another**.",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "The word is *cup*. The child says /k/ /u/ /p/, then reads “up”.",
+          "question": "What would you say?",
+          "explanation": "The child has lost the first sound by the time they reach the last. A chunk, “cu”, keeps the first sound joined to the vowel.",
+          "options": [
+            {
+              "text": "“You heard the end! Let’s start with ‘cu’. Now add /p/: ‘cu-p’… *cup*.”",
+              "correct": true
+            },
+            {
+              "text": "“Up is close enough. Well done!”",
+              "correct": false
+            },
+            {
+              "text": "“You forgot the first sound. Start again.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "The word is *fin*. The child says /f/, looks at the picture and guesses “shark!”",
+          "question": "What would you say?",
+          "explanation": "Welcome the idea, then bring the child back to the letters. Stretching the word gives them another way to work it out.",
+          "options": [
+            {
+              "text": "“I can see why you said that! Let’s check the letters. ffffiiiin… can you make it faster?”",
+              "correct": true
+            },
+            {
+              "text": "“Good guess!” Then turn the page.",
+              "correct": false
+            },
+            {
+              "text": "“No. Stop guessing.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "The word is *mat*. The child says “muh… a… tuh” and cannot hear a word.",
+          "question": "What would you do?",
+          "explanation": "Take away the “uh” first. /m/ can be held, so a hum shows the child what a clean sound feels like.",
+          "options": [
+            {
+              "text": "Model /m/ as one long hum with nothing on the end, “mmmm”, then slide on: “mmmmaaaat… mmaat… *mat*”.",
+              "correct": true
+            },
+            {
+              "text": "Ask the child to say “muh-a-tuh” again, louder.",
+              "correct": false
+            },
+            {
+              "text": "Say the letter names instead.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You have stretched and sped up *fan* three times. The child is getting tired and says, “I can’t.”",
+          "question": "What would you do?",
+          "explanation": "A two-sound word has only one join, so the child can feel blending work. You can return to *fan* another day.",
+          "options": [
+            {
+              "text": "“You’re working hard. Let’s try a shorter one: ‘aaaat… at’.” Go back to a two-sound word and finish with something the child can do.",
+              "correct": true
+            },
+            {
+              "text": "Keep going with *fan* until the child gets it.",
+              "correct": false
+            },
+            {
+              "text": "Read all the words aloud yourself and end the activity.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "The word is *stop*. The child reads “sop”.",
+          "question": "What would you do?",
+          "explanation": "Hold /s/, then say /t/ short and crisp. The child can then hear both consonants.",
+          "options": [
+            {
+              "text": "Point to the *t*. “Let’s keep this one in: ‘sssstop… sstop… *stop*’.”",
+              "correct": true
+            },
+            {
+              "text": "“It’s *stop*. Remember that for next time.”",
+              "correct": false
+            },
+            {
+              "text": "“Sop” is close enough, so move to the next word.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Work out what is stopping a child from blending, and choose what helps.",
+        "setting": "You are with two 6-year-olds. Both know their letter sounds. You have cards for *up*, *run* and *pan*, and a toy car.",
+        "steps": [
+          {
+            "task": "The first child says /r/ /u/ /n/ again and again, quickly, but always with gaps. Use arm blending. What do you and the child do?",
+            "example": "“Put your hand on your shoulder. We’ll slide all the way down without stopping: rrrruuuun.” We slide from shoulder to wrist. “Faster: rruun. Zoom! *run*!”",
+            "children": "The child slides a little faster each time and shouts “run!” on the last one.",
+            "lookFor": [
+              "One smooth slide with the voice kept going",
+              "A faster slide each time",
+              "Fun, with movement that matches the sound"
+            ]
+          },
+          {
+            "task": "The second child wants the car. Use it to blend *pan*, which begins with a sound that cannot be stretched.",
+            "example": "“Beep the horn on /p/, once! Then drive: paaaan. Drive faster: paan. Race: *pan*!”",
+            "children": "The child beeps once, then drives across the letters, faster each time.",
+            "lookFor": [
+              "/p/ said once, with no “uh”",
+              "The car moving through the vowel without stopping",
+              "Speeding up until it is a word"
+            ]
+          },
+          {
+            "task": "With *pan*, the second child still says “p… an” and cannot hear the word. Switch to another way.",
+            "example": "“You already know the end! What does this say? aaaan… *an*.” I cover the *p*, then uncover it. “Now put /p/ in front: *pan*!” I point from left to right. “Let’s read the whole word together.”",
+            "children": "The child reads *an* easily, then says “p-an… pan!”",
+            "lookFor": [
+              "Changing the way, instead of repeating the same one",
+              "Using the ending the child can already read, or joining “pa” and adding /n/",
+              "Pointing from left to right to read the whole word at the end"
+            ]
+          },
+          {
+            "task": "The first child is tired and starts to guess. Choose what to do next, and end well.",
+            "example": "I put the other cards away and show *up*. “Two sounds: uuuup… *up*! You joined those by yourself. Let’s stop there.”",
+            "children": "The child reads *up*, looks pleased and gives you a high five.",
+            "lookFor": [
+              "Going back to a two-sound word",
+              "Ending with a word the child can read",
+              "Praise for joining the sounds"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "segmenting",
@@ -540,10 +1032,10 @@
           "type": "scenario",
           "situation": "A child in your group can blend CVC words confidently but freezes when she sees the word *frog*. She says “f… r… o… g” but cannot blend it into a word. What is the most likely reason, and what should you do?",
           "question": "What would you do?",
-          "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /fr/ modelled a few times shows her how the two sounds run together, so she can then blend the whole word herself.",
+          "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /f/ slide into /r/ a few times, faster each time, shows her how the two sounds run together, so she can then blend the whole word herself.",
           "options": [
             {
-              "text": "The /fr/ blend is new to her. Model saying /f/ and /r/ quickly together before the vowel, then invite her to try.",
+              "text": "The /fr/ blend is new to her. Stretch /f/ into /r/ and on into the vowel, “ffffrrrrog… ffrrog… *frog*”, then invite her to try.",
               "correct": true
             },
             {
@@ -583,11 +1075,11 @@
         "steps": [
           {
             "task": "The child says /f/ /r/ /o/ /g/ but can't blend *frog*. Decide how you help, using \"I do, we do, you do\".",
-            "example": "“You can read words like *fog*. The new part is *f* and *r* together. My turn: /f/ /r/, *fr*… *frog*. Now together: *frog*. Now you try.”",
+            "example": "“You can read words like *fog*. The new part is *f* and *r* together. My turn: ffffrrrrog… ffrrog… *frog*! Now together. Now you try.”",
             "children": "The child hesitates at the two consonants, then reads *frog* after hearing it modelled a few times.",
             "lookFor": [
               "Recognising that the blend, not blending in general, is the difficulty",
-              "Slowing the word down and modelling /fr/ said quickly together",
+              "Stretching /f/ into /r/, then going faster until it is a word",
               "\"I do, we do, you do\" scaffolding"
             ]
           },

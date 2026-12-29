@@ -4,6 +4,7 @@ import { CheckCircle2, Circle, CircleDot } from 'lucide-react';
 import { useHub } from '../HubProvider';
 import { RecordingButton } from '../useRecording';
 import { Feedback, PlaceholderNote } from '../common';
+import PutInOrder from './PutInOrder';
 import WordSort from './WordSort';
 import { shuffle } from './shuffle';
 import Rich from '@/components/hub/Rich';
@@ -43,6 +44,8 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
     setPicked(option);
     if (option.correct) onSolved?.();
   };
+
+  if (type === 'order') return <PutInOrder question={question} onSolved={onSolved} />;
 
   if (type === 'word-sort') {
     return (

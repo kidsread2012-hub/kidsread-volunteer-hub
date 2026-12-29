@@ -8,6 +8,7 @@ import { RecordingButton } from '@/components/hub/useRecording';
 import PatternWord from '@/components/hub/PatternWord';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, PAGE } from '@/components/hub/common';
+import DraftNote from '@/components/hub/DraftNote';
 import Rich from '@/components/hub/Rich';
 
 export default function SoundDetail() {
@@ -106,6 +107,9 @@ function Detail({ entry }) {
         </Section>
 
         <Section title="How to guide children">
+          <div className="mb-3 empty:hidden">
+            <DraftNote items={[tip]}>This tip has new wording, waiting for review by the kidsREAD team</DraftNote>
+          </div>
           <p><Rich>{text(tip.guide)}</Rich></p>
           {graphemes?.length > 1 && (
             <p className="mt-3">

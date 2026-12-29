@@ -130,10 +130,12 @@ for (const r of recordings) {
 }
 
 const ACTIVITIES = ['flip-cards', 'match', 'word-sort', 'questions', 'flashcards', 'listen-pick', 'blending', 'build-word',
-  'sound-count', 'highlight', 'magic-e', 'checklist'];
+  'sound-count', 'highlight', 'magic-e', 'checklist', 'speed-up', 'word-family'];
 for (const [id, a] of Object.entries(activities)) {
   const at = `activity ${id}`;
   check(ACTIVITIES.includes(a.type), `${at}: unknown type "${a.type}"`);
+  if (a.type === 'speed-up') check(a.items?.every((x) => x.lines?.length > 1), `${at}: a word has no steps`);
+  if (a.type === 'word-family') check(a.families?.every((x) => x.ending && x.starts?.length), `${at}: a family is incomplete`);
   for (const x of a.entryIds ?? []) link('entry', x, at);
   for (const x of a.soundIds ?? []) link('part', x, at);
   for (const x of a.questionIds ?? []) check(questions[x], `${at}: unknown question "${x}"`);
@@ -150,12 +152,13 @@ for (const [id, a] of Object.entries(activities)) {
   }
 }
 
-const QUESTIONS = ['multiple-choice', 'audio-match', 'audio-compare', 'word-sort', 'scenario'];
+const QUESTIONS = ['multiple-choice', 'audio-match', 'audio-compare', 'word-sort', 'scenario', 'order'];
 const checkQuestion = (q, at) => {
   check(QUESTIONS.includes(q.type), `${at}: unknown type "${q.type}"`);
   if (q.type === 'word-sort') {
     return check(activities[q.activityId]?.type === 'word-sort', `${at}: unknown sorting activity "${q.activityId}"`);
   }
+  if (q.type === 'order') return check(q.items?.length > 1 && q.explanation, `${at}: steps or explanation missing`);
   check(q.options?.filter((o) => o.correct).length === 1, `${at}: exactly one answer must be marked correct`);
   check(q.options?.every((o) => o.feedback || q.explanation), `${at}: an answer has no feedback`);
   if (q.type === 'audio-match') link('recording', q.recordingId, at);
@@ -172,6 +175,7 @@ for (const s of scenarios) {
     else check(questions[q.questionId], `${at}: unknown question "${q.questionId}"`);
   }
   check(s.questions.length, `${at}: no questions`);
+  for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
   if (s.rehearsal) check(s.rehearsal.steps?.length, `${at}: no rehearsal steps`);
   for (const step of s.rehearsal?.steps ?? []) {
     check(step.task && step.example && step.children && step.lookFor?.length, `${at}: a rehearsal step is incomplete`);

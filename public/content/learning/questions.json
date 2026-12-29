@@ -488,9 +488,9 @@
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“You know all the sounds. Listen as I bring them closer together, then let's do it together.”",
+          "text": "“You know all the sounds. Listen: ‘piiiin, piin, pin’. Now let’s do it together.”",
           "correct": true,
-          "feedback": "This recognises what Arjun can do and models the next step."
+          "feedback": "This recognises what Arjun can do. /p/ cannot be stretched, so you say it once and stretch the vowel."
         },
         {
           "text": "“The word is *pin*. Next word.”",
@@ -566,7 +566,7 @@
         {
           "text": "*up*",
           "correct": true,
-          "feedback": "up is a vowel followed by a consonant."
+          "feedback": "*up* is a vowel followed by a consonant."
         },
         {
           "text": "*cup*",
@@ -646,7 +646,7 @@
       "question": "How would you respond?",
       "options": [
         {
-          "text": "“Let's blend the first two sounds, then add the last one.”",
+          "text": "“Let’s join the first two sounds, ‘cu’, then add the last one: ‘cu-p’, cup.”",
           "correct": true,
           "feedback": "Blending in smaller steps helps the child hold on to the first sound."
         },

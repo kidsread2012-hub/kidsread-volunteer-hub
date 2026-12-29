@@ -5,7 +5,8 @@ import { stopAll } from '@/lib/letterAudioManager';
 import { useRecording, RecordingButton } from '../useRecording';
 import { Stepper } from '../common';
 
-const STEP_MS = 700;
+// Each go is faster than the last, as in the lesson.
+const SPEEDS = [800, 500, 250];
 const SILENT = 'silent';
 
 function Tile({ grapheme, recordingId, active }) {
@@ -42,24 +43,26 @@ export default function Blending({ activity }) {
 function BlendWord({ item }) {
   const { word, pattern, graphemes, soundIds, recordingId } = item;
   const [step, setStep] = useState(-1); // -1 separate; 0…n-1 sweeping; n blended
+  const [go, setGo] = useState(0);
   const blended = step >= graphemes.length;
   const sweeping = step >= 0 && !blended;
 
   useEffect(() => {
     if (!sweeping) return undefined;
-    const timer = setTimeout(() => setStep((s) => s + 1), STEP_MS);
+    const timer = setTimeout(() => setStep((s) => s + 1), SPEEDS[go]);
     return () => clearTimeout(timer);
-  }, [step, sweeping]);
+  }, [step, sweeping, go]);
 
   const start = () => {
     stopAll();
+    if (blended) setGo((go + 1) % SPEEDS.length);
     setStep(0);
   };
 
   return (
     <div className="text-center">
       <p className="text-sm font-medium text-muted-foreground">{pattern}</p>
-      <p className="mt-1">Select each tile to hear its sound, then blend from left to right.</p>
+      <p className="mt-1">Select each tile to hear its sound, then say the word aloud as the tiles join. Blend it again to go faster.</p>
       <div
         className={`flex justify-center mt-6 transition-[gap] duration-700 motion-reduce:transition-none ${step >= 0 ? 'gap-0' : 'gap-2 sm:gap-4'}`}
       >
@@ -83,7 +86,7 @@ function BlendWord({ item }) {
       <div className="flex flex-wrap items-center justify-center gap-3 mt-3">
         <Button className="h-11 px-5" onClick={start} disabled={sweeping}>
           {blended ? <RotateCcw aria-hidden="true" /> : <MoveRight aria-hidden="true" />}
-          {blended ? 'Blend again' : 'Blend the sounds'}
+          {!blended ? 'Blend the sounds' : go < SPEEDS.length - 1 ? 'Blend again, faster' : 'Blend again, slowly'}
         </Button>
         {blended && <RecordingButton id={recordingId} label={`*${word}*`} />}
       </div>

@@ -4,7 +4,9 @@ import { ChevronDown } from 'lucide-react';
 import { useHub } from '@/components/hub/HubProvider';
 import ComponentHeading from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
+import Markdown from '@/components/hub/Markdown';
 import Rehearsal from '@/components/hub/Rehearsal';
+import Activity from '@/components/hub/activities';
 import Question from '@/components/hub/activities/Question';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
@@ -67,12 +69,18 @@ export default function Scenarios() {
   );
 }
 
-function Scenario({ scenario: { questions, rehearsal } }) {
+function Scenario({ scenario: { intro, activityIds, questions, rehearsal } }) {
   return (
     <div className="px-5 pb-6">
+      {intro && <Markdown>{intro}</Markdown>}
+      {activityIds?.map((id) => (
+        <div key={id} className="mb-8 rounded-xl bg-secondary p-4 sm:p-5">
+          <Activity id={id} />
+        </div>
+      ))}
       <div className="space-y-8 pt-2">
         {questions.map((q) => (
-          <Question key={q.situation} question={q} />
+          <Question key={q.situation ?? q.question} question={q} />
         ))}
       </div>
       {rehearsal && (
