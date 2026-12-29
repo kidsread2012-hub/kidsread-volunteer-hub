@@ -195,10 +195,11 @@ for (const s of pilot.sessions) {
 unique(bank.games, 'games');
 for (const g of bank.games) {
   const at = `game ${g.id}`;
-  check(g.title && g.original.steps.length && g.original.tips.length, `${at}: the title, instructions or tips are missing`);
+  check(g.title && g.summary && g.variations.length, `${at}: the title, summary or ways to play are missing`);
+  for (const t of g.tags) check(byId(bank.tags).has(t), `${at}: unknown tag "${t}"`);
   for (const v of g.variations) {
     check(byId(bank.skills).has(v.skill), `${at}: unknown skill "${v.skill}"`);
-    check(v.title && v.steps.length && v.tips.length, `${at}: the variation "${v.title}" is incomplete`);
+    check(v.title && v.objective && v.steps.length && v.tips.length && v.easier && v.harder, `${at}: the variation "${v.title}" is incomplete`);
   }
 }
 

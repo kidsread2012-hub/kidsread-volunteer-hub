@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Feedback, Stepper } from '../common';
+import Rich from '@/components/hub/Rich';
 
 export default function Highlight({ activity }) {
   const [index, setIndex] = useState(0);
   const item = activity.words[index];
   return (
     <div>
-      <p className="text-center">{activity.instruction}</p>
+      <p className="text-center"><Rich>{activity.instruction}</Rich></p>
       <HighlightWord key={item.word} item={item} />
       <Stepper index={index} count={activity.words.length} onChange={setIndex} />
     </div>
@@ -48,8 +49,10 @@ function HighlightWord({ item: { word, pattern, note } }) {
       </Button>
       <div aria-live="polite" className="mt-4 text-left">
         {checked && (
-          <Feedback correct={correct} title={correct ? `Yes, ${pattern} in ${word}` : 'Not quite yet'}>
-            <p>{correct ? note : 'Look for the letters that work together, then check again.'}</p>
+          <Feedback correct={correct} title={correct ? `Yes, *${pattern}* in *${word}*` : 'Not quite yet'}>
+            <p>
+              <Rich>{correct ? note : 'Look for the letters that work together, then check again.'}</Rich>
+            </p>
           </Feedback>
         )}
       </div>

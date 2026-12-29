@@ -5,6 +5,7 @@ import { getModuleState, getResumePoint, isCourseComplete } from '@/services';
 import { Button } from '@/components/ui/button';
 import { useHub } from './HubProvider';
 import { CARD, ProgressBar } from './common';
+import Rich from '@/components/hub/Rich';
 
 /** Overall progress with a button that returns to the last visited screen. */
 export default function CourseProgress() {
@@ -15,7 +16,7 @@ export default function CourseProgress() {
   return (
     <section aria-label="Course progress" className={`${CARD} p-5 md:p-6`}>
       <h2 className="text-lg mb-4">Modules completed</h2>
-      <div className="grid sm:grid-cols-3 items-end gap-x-8 gap-y-4">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 items-end gap-x-8 gap-y-4">
         {components.map((c) => {
           const list = modules.filter((m) => m.component.id === c.id);
           const completed = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
@@ -28,7 +29,7 @@ export default function CourseProgress() {
             <p>
               <span className="block text-sm text-muted-foreground">{started ? 'Pick up where you left off' : 'Your first step'}</span>
               <span className="font-semibold">
-                {resume.module.label}: {resume.screen.title}
+                {resume.module.label}: <Rich>{resume.screen.title}</Rich>
               </span>
             </p>
             <Button asChild className="h-11 px-5">

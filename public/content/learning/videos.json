@@ -106,6 +106,86 @@
       "keyPoints": []
     },
     {
+      "id": "play-leading-a-song",
+      "moduleId": "play-1",
+      "title": "Good example: leading a song or rhyme",
+      "description": "See how a volunteer teaches a short song and gets everyone to join in.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Showing the actions first",
+        "Singing a line at a time",
+        "Making it easy for shy children to join in"
+      ]
+    },
+    {
+      "id": "play-leading-a-game",
+      "moduleId": "play-1",
+      "title": "Good example: leading a game",
+      "description": "See how a volunteer explains a simple game and keeps it playful and safe.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Short instructions, shown as well as said",
+        "A clear signal for “stop”",
+        "Praise for trying, not only for the right answer"
+      ]
+    },
+    {
+      "id": "play-getting-children-talking",
+      "moduleId": "play-1",
+      "title": "Good example: getting children talking",
+      "description": "See how a volunteer uses a picture, an object or a question to start a conversation.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Questions about children’s own lives",
+        "Time to think before answering",
+        "Building on what a child says"
+      ]
+    },
+    {
+      "id": "play-linking-to-the-story",
+      "moduleId": "play-1",
+      "title": "Good example: linking the play to the story",
+      "description": "See the moment when the game ends and the story begins.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "A slower, quieter voice",
+        "What the game and the story have in common",
+        "A question that the story will answer"
+      ]
+    },
+    {
+      "id": "play-tuning-in-start-to-finish",
+      "moduleId": "play-1",
+      "title": "Good example: Tuning In from start to finish",
+      "description": "Watch a whole Tuning In with a group, from the greeting to the first page.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "How the volunteer welcomes the children",
+        "How every child can take part",
+        "How the play leads into the story"
+      ]
+    },
+    {
       "id": "pronounce-accurately",
       "moduleId": "module-2",
       "title": "How to Pronounce Letter Sounds Accurately",
@@ -336,7 +416,7 @@
     {
       "id": "reading-ea",
       "moduleId": "module-7",
-      "title": "Reading Words Containing ea",
+      "title": "Reading Words Containing *ea*",
       "description": "Goes with Lesson 6.1.",
       "source": null,
       "duration": null,
@@ -348,7 +428,7 @@
     {
       "id": "reading-ph",
       "moduleId": "module-7",
-      "title": "Reading Words Containing ph",
+      "title": "Reading Words Containing *ph*",
       "description": "Goes with Lesson 6.2.",
       "source": null,
       "duration": null,
@@ -360,7 +440,7 @@
     {
       "id": "reading-igh",
       "moduleId": "module-7",
-      "title": "Reading Words Containing igh",
+      "title": "Reading Words Containing *igh*",
       "description": "Goes with Lesson 6.3.",
       "source": null,
       "duration": null,
@@ -372,7 +452,7 @@
     {
       "id": "ck-rule",
       "moduleId": "module-7",
-      "title": "Understanding the ck Spelling Rule",
+      "title": "Understanding the *ck* Spelling Rule",
       "description": "Goes with Lesson 6.4.",
       "source": null,
       "duration": null,
@@ -396,7 +476,7 @@
     {
       "id": "magic-e",
       "moduleId": "module-7",
-      "title": "Exploring Magic e",
+      "title": "Exploring Magic *e*",
       "description": "Goes with Lesson 6.6.",
       "source": null,
       "duration": null,
@@ -408,7 +488,7 @@
     {
       "id": "alt-ai-ay",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: ai/ay",
+      "title": "Alternative Spellings: *ai*/*ay*",
       "description": "Goes with Lesson 7.2.",
       "source": null,
       "duration": null,
@@ -420,7 +500,7 @@
     {
       "id": "alt-oi-oy",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: oi/oy",
+      "title": "Alternative Spellings: *oi*/*oy*",
       "description": "Goes with Lesson 7.3.",
       "source": null,
       "duration": null,
@@ -432,7 +512,7 @@
     {
       "id": "alt-er-ir-ur",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: er/ir/ur",
+      "title": "Alternative Spellings: *er*/*ir*/*ur*",
       "description": "Goes with Lesson 7.4.",
       "source": null,
       "duration": null,
@@ -444,7 +524,7 @@
     {
       "id": "alt-or-al-au-aw",
       "moduleId": "module-8",
-      "title": "Alternative Spellings: or/al/au/aw",
+      "title": "Alternative Spellings: *or*/*al*/*au*/*aw*",
       "description": "Goes with Lesson 7.5.",
       "source": null,
       "duration": null,
@@ -456,7 +536,7 @@
     {
       "id": "two-sounds-ew",
       "moduleId": "module-8",
-      "title": "Two Sounds of ew",
+      "title": "Two Sounds of *ew*",
       "description": "Goes with Lesson 7.6.",
       "source": null,
       "duration": null,
@@ -468,7 +548,7 @@
     {
       "id": "two-sounds-ow",
       "moduleId": "module-8",
-      "title": "Two Sounds of ow",
+      "title": "Two Sounds of *ow*",
       "description": "Goes with Lesson 7.7.",
       "source": null,
       "duration": null,
@@ -480,7 +560,7 @@
     {
       "id": "four-sounds-y",
       "moduleId": "module-8",
-      "title": "Four Sounds of y",
+      "title": "Four Sounds of *y*",
       "description": "Goes with Lesson 7.8.",
       "source": null,
       "duration": null,

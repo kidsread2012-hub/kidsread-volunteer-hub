@@ -75,6 +75,12 @@ export default function PlayActivities() {
           Pick any activity here to use as your Tuning In. You do not need a particular storybook, so choose one that suits
           your story and your children. Tuning In takes about 5 minutes.
         </p>
+        <p className="mt-3">
+          New to Tuning In?{' '}
+          <Link to="/learning/play-1" className="font-medium text-primary underline underline-offset-4">
+            Start with the training: why it matters and how to lead it
+          </Link>
+        </p>
       </div>
       <div className="mb-6 empty:hidden">
         <DraftNote items={play.activities}>

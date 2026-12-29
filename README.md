@@ -1,7 +1,7 @@
 # kidsREAD Volunteer Learning Hub
 
 A self-paced training site for NLB kidsREAD reading volunteers: learning
-modules for Read (storytelling) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with
+modules for Read (storytelling), Play (Tuning In) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with
 prepared answers, and a child reading assessment tool.
 
 React + Tailwind + Vite. There is no login, no database server and no outside
@@ -42,7 +42,7 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | `scenarios.json`  | Scenario questions and step-by-step rehearsals |
 | `play.json`       | Tuning In activities, and links to the Volunteer Resource Guidebooks |
 | `pilot.json`     | The 2027 pilot clubs page: book schedule and session plans |
-| `games.json`     | The Power Up Games Bank for pilot clubs: nine games, each with two Power Up variations |
+| `games.json`     | The Power Up Games Bank for pilot clubs: quick games with no preparation, and the words to use in them |
 | `coach.json`      | The Coach's topics, answers, synonyms and safeguarding rules |
 
 The files point to each other by `id`, so each word, recording and tip is
@@ -56,8 +56,9 @@ written once.
   Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
 - **Getting Started, Read, Play and Power Up** are listed in `components`.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
-  and each module belongs to a track. Play has no modules. It shows the
-  collection in `play.json` instead.
+  and each module belongs to a track. Play also shows the
+  collection in `play.json` after its module. A module with `"status": "draft"`
+  is labelled as one.
 - **Tuning In activities (`play.json`):** they are written to suit any storybook.
   Each one has a `type`, and the `guide` and printed `page` it came from. `book` is
   its storybook on the 2027 book list. When that list ends, set `bookList.show` to
@@ -73,6 +74,7 @@ written once.
 - **Module numbers:** `number` is what volunteers see. The `id` never changes,
   because saved progress uses it, so `module-2` is Power Up Module 1. The first
   module, `module-1`, holds the slides and the welcome lessons and has no number.
+- **Example words and letters:** write them between single asterisks, such as `*cat*` or `*sh*`, and the site shows them in italics. Sounds go between slashes, such as /s/. What a child says or misreads goes in quotation marks.
 - **Words:** `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
 - **Drafts:** scenarios and Coach answers have `"status": "draft"`. Remove it once
   the kidsREAD team has approved the item. The draft notice disappears when none

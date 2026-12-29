@@ -53,7 +53,7 @@ export default function ListenPick({ activity }) {
       </div>
       <div aria-live="polite" className="text-left">
         {picked && (
-          <Feedback correct={solved} title={solved ? `Yes, that is ${round.target.spelling}` : 'Not quite yet'}>
+          <Feedback correct={solved} title={solved ? `Yes, that is *${round.target.spelling}*` : 'Not quite yet'}>
             {!solved && <p>Play the sound again, then choose another spelling.</p>}
           </Feedback>
         )}

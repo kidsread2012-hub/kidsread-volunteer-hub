@@ -67,9 +67,15 @@ export default function SoundCard({ entry, linkLabel = 'More examples and guidan
   );
 }
 
+/** The spelling an entry teaches, marked as an example: *sh*, Magic *e*, FLOSS rule. */
+export function spellingName({ title }) {
+  if (/ (words|rule)$/.test(title)) return title;
+  return title === 'Magic e' ? 'Magic *e*' : `*${title}*`;
+}
+
 /** "sound" for a simple entry; otherwise which of its sounds this one is. */
 export function partName(entry, part) {
   if (entry.parts.length === 1) return part.label?.startsWith('example') ? part.label : 'sound';
   const spelling = entry.title === part.spelling ? '' : part.spelling;
-  return [spelling, part.label].filter(Boolean).join(', ');
+  return [spelling && `*${spelling}*`, part.label].filter(Boolean).join(', ');
 }

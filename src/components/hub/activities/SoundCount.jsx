@@ -23,7 +23,7 @@ function CountWord({ item: { word, graphemes, recordingId } }) {
     <div className="text-center">
       <p className="font-literacy text-5xl font-bold">{word}</p>
       <div className="mt-3">
-        <RecordingButton id={recordingId} label={word} />
+        <RecordingButton id={recordingId} label={`*${word}*`} />
       </div>
       <fieldset className="mt-5">
         <legend className="mx-auto font-medium mb-3">How many individual sounds are in this word?</legend>
@@ -52,7 +52,7 @@ function CountWord({ item: { word, graphemes, recordingId } }) {
         {correct && (
           <Feedback correct title={`Yes, ${plural(total, 'sound')}`}>
             <p>
-              “{word}” has {plural(word.length, 'letter')} and {plural(total, 'sound')}. Each dot below is one sound.
+              <em>{word}</em> has {plural(word.length, 'letter')} and {plural(total, 'sound')}. Each dot below is one sound.
             </p>
           </Feedback>
         )}

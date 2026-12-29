@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Captions, Clock, ExternalLink, Eye, FileText, Play, Video } from 'lucide-react';
 import { CARD, PlaceholderNote } from './common';
+import Rich from '@/components/hub/Rich';
+import { plainText } from '@/lib/rich';
 
 function youtubeUrl({ id, start, end }) {
   const params = new URLSearchParams({ rel: '0', cc_load_policy: '1' });
@@ -22,10 +24,10 @@ function Player({ video }) {
   const frame = 'absolute inset-0 w-full h-full';
 
   if (loaded && source.type === 'youtube') {
-    return <iframe src={youtubeUrl(source)} title={title} className={frame} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen />;
+    return <iframe src={youtubeUrl(source)} title={plainText(title)} className={frame} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen />;
   }
   if (loaded && source.type === 'drive') {
-    return <iframe src={`https://drive.google.com/file/d/${source.id}/preview`} title={title} className={frame} allow="fullscreen" allowFullScreen />;
+    return <iframe src={`https://drive.google.com/file/d/${source.id}/preview`} title={plainText(title)} className={frame} allow="fullscreen" allowFullScreen />;
   }
   if (loaded) {
     return (
@@ -42,7 +44,7 @@ function Player({ video }) {
           <button
             type="button"
             onClick={() => setLoaded(true)}
-            aria-label={`Load video: ${title}`}
+            aria-label={`Load video: ${plainText(title)}`}
             className="inline-flex items-center gap-2 min-h-11 px-5 rounded-full bg-primary text-primary-foreground font-medium hover:bg-primary/90"
           >
             <Play className="w-4 h-4" aria-hidden="true" /> Load video
@@ -83,18 +85,18 @@ export default function VideoPlayerCard({ video }) {
         <Player video={video} />
       </div>
       <div className="p-5">
-        <h3 className="text-lg">{title}</h3>
+        <h3 className="text-lg"><Rich>{title}</Rich></h3>
         <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-1">
           <Clock className="w-4 h-4" aria-hidden="true" />
           {duration || 'Duration to be confirmed'}
         </p>
-        <p className="mt-3">{description}</p>
+        <p className="mt-3"><Rich>{description}</Rich></p>
         {source && watchUrl(source) && (
           <a
             href={watchUrl(source)}
             target="_blank"
             rel="noreferrer"
-            aria-label={`Open in a new tab: ${title}`}
+            aria-label={`Open in a new tab: ${plainText(title)}`}
             className="mt-1 inline-flex items-center gap-1.5 min-h-11 text-primary font-medium underline underline-offset-4"
           >
             Open in a new tab <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -105,7 +107,7 @@ export default function VideoPlayerCard({ video }) {
             {keyPoints.length ? (
               <ul className="list-disc pl-5">
                 {keyPoints.map((point) => (
-                  <li key={point}>{point}</li>
+                  <li key={point}><Rich>{point}</Rich></li>
                 ))}
               </ul>
             ) : (

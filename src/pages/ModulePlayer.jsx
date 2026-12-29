@@ -8,12 +8,14 @@ import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
+import DraftNote from '@/components/hub/DraftNote';
 import Markdown from '@/components/hub/Markdown';
 import Rehearsal from '@/components/hub/Rehearsal';
 import SlideDeck from '@/components/hub/SlideDeck';
 import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
+import Rich from '@/components/hub/Rich';
 
 function KnowledgeCheck({ module, screen }) {
   const { audio, questions, progress, passCheck, finish, solve, retry } = useHub();
@@ -121,7 +123,7 @@ function Summary({ module, screen }) {
                 {skipped.map((s) => (
                   <li key={s.id}>
                     <Link className="text-primary underline underline-offset-4" to={`/learning/${module.id}/${s.id}`}>
-                      {s.title}
+                      <Rich>{s.title}</Rich>
                     </Link>
                   </li>
                 ))}
@@ -156,7 +158,7 @@ function Screen({ module, screen }) {
             {screen.items.map((item) => (
               <li key={item} className="flex gap-3">
                 <Target className="w-5 h-5 mt-1 text-primary shrink-0" aria-hidden="true" />
-                {item}
+                <Rich>{item}</Rich>
               </li>
             ))}
           </ul>
@@ -218,7 +220,7 @@ function Outline({ module, screen, done }) {
             <span className="w-5 h-5 rounded-full border border-input flex items-center justify-center shrink-0">
               {done.includes(s.id) && <Check className="w-3.5 h-3.5 text-primary" aria-hidden="true" />}
             </span>
-            {s.title}
+            <Rich>{s.title}</Rich>
             {done.includes(s.id) && <span className="sr-only">(completed)</span>}
           </Link>
         </li>
@@ -270,6 +272,9 @@ function Player({ module, screen }) {
           {module.heading}
         </h1>
         <ProgressBar value={module.screens.filter((s) => done.includes(s.id)).length} max={module.screens.length} label="Screens completed" />
+        <div className="mt-4 empty:hidden">
+          <DraftNote items={[module]}>This module is a draft, waiting for review by the kidsREAD team</DraftNote>
+        </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
         <nav aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>
@@ -285,7 +290,7 @@ function Player({ module, screen }) {
         </details>
         <article className={`${CARD} p-4 sm:p-5 md:p-8`}>
           <h2 ref={heading} tabIndex={-1} className="text-2xl mb-4 focus-visible:outline-none">
-            {screen.title}
+            <Rich>{screen.title}</Rich>
           </h2>
           <Screen module={module} screen={screen} />
           <div className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">

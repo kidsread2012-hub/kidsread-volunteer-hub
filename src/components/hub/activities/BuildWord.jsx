@@ -27,13 +27,13 @@ function Builder({ item: { word, graphemes, from, recordingId } }) {
       <p>
         {from && (
           <>
-            Start with <b className="font-literacy">{from}</b>.{' '}
+            Start with <b className="font-literacy italic">{from}</b>.{' '}
           </>
         )}
-        Build <b className="font-literacy text-xl">{word}</b>. Put one tile in each sound box.
+        Build <b className="font-literacy text-xl italic">{word}</b>. Put one tile in each sound box.
       </p>
       <div className="mt-2">
-        <RecordingButton id={recordingId} label={word} />
+        <RecordingButton id={recordingId} label={`*${word}*`} />
       </div>
       <div role="group" aria-label="Sound boxes" className="flex justify-center gap-2 mt-5">
         {graphemes.map((_, i) =>
@@ -69,7 +69,7 @@ function Builder({ item: { word, graphemes, from, recordingId } }) {
       </div>
       <div aria-live="polite" className="mt-5 text-left">
         {full && (
-          <Feedback correct={correct} title={correct ? `You built ${word}` : 'Not quite yet'}>
+          <Feedback correct={correct} title={correct ? `You built *${word}*` : 'Not quite yet'}>
             {!correct && <p>Say the word slowly. Select a tile in a box to take it out, then try again.</p>}
           </Feedback>
         )}

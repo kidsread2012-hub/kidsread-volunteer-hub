@@ -1,6 +1,6 @@
 {
   "title": "Power Up Games Bank",
-  "introduction": "Nine familiar games, each with two Power Up variations that practise letter sounds, rhyming, blending or segmenting.",
+  "introduction": "21 quick games that practise letter sounds, rhyming, blending or segmenting. There is nothing to print, cut out or set up, so you can start on the spot.",
   "guidingQuestions": [
     {
       "stage": "Before the game",
@@ -46,6 +46,10 @@
       "title": "Ending sounds"
     },
     {
+      "id": "digraphs",
+      "title": "Digraphs"
+    },
+    {
       "id": "rhyming",
       "title": "Rhyming"
     },
@@ -58,63 +62,6 @@
       "title": "Segmenting"
     }
   ],
-  "wordFamilies": [
-    {
-      "vowel": "a",
-      "family": "-at",
-      "examples": "cat, bat, mat, hat, rat, pat, sat"
-    },
-    {
-      "vowel": "a",
-      "family": "-an",
-      "examples": "can, pan, man, fan, ran, van"
-    },
-    {
-      "vowel": "a",
-      "family": "-ap",
-      "examples": "cap, nap, map, gap, tap, lap"
-    },
-    {
-      "vowel": "e",
-      "family": "-en",
-      "examples": "hen, pen, ten, men, den"
-    },
-    {
-      "vowel": "e",
-      "family": "-et",
-      "examples": "net, wet, pet, jet, vet, let, met, set"
-    },
-    {
-      "vowel": "i",
-      "family": "-ig",
-      "examples": "pig, wig, dig, fig, big, jig"
-    },
-    {
-      "vowel": "i",
-      "family": "-ip",
-      "examples": "rip, lip, zip, sip, tip, dip"
-    },
-    {
-      "vowel": "o",
-      "family": "-ot",
-      "examples": "pot, hot, lot, not, dot, got"
-    },
-    {
-      "vowel": "o",
-      "family": "-og",
-      "examples": "dog, log, fog, jog, hog"
-    },
-    {
-      "vowel": "u",
-      "family": "-ut",
-      "examples": "cut, hut, nut, rut, gut"
-    },
-    {
-      "vowel": "u",
-      "family": "-ug",
-      "examples": "bug, hug, jug, mug, rug, tug"
-    }
-  ],
   "games": [
     {
       "id": "duck-duck-goose",
@@ -123,8 +70,8 @@
         "steps": [
           "Ask the children and Reading Buddies to sit in a circle.",
           "Choose one player to be the ‘Picker’.",
-          "The Picker walks around the outside of the circle, gently tapping each player’s head and saying “Duck”.",
-          "At any point, the Picker chooses one player to be the ‘Goose’ by tapping their head and saying “Goose” instead.",
+          "The Picker walks around the outside of the circle, gently tapping each player’s shoulder and saying “Duck”.",
+          "At any point, the Picker chooses one player to be the ‘Goose’ by tapping their shoulder and saying “Goose” instead.",
           "The Goose stands up and chases the Picker around the circle. The Picker must try to run back to the Goose’s empty spot and sit down before being caught.",
           "If the Picker reaches the empty spot without being caught, the Goose becomes the new Picker.",
           "If the Goose catches the Picker before they sit down, the Picker remains as the Picker for another round.",
@@ -133,10 +80,10 @@
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
           "Remind children to tap gently and avoid pushing or pulling others.",
-          "Ensure there is enough space for children to run safely around the circle.",
+          "If there is no space to run, the Picker and the Goose walk around the circle, or simply swap places.",
           "Encourage children to take turns being the Picker so everyone has a chance to participate.",
-          "Offer guidance or assistance to children who may need help understanding the rules.",
-          "Remind children to run carefully and watch out for others to avoid collisions."
+          "Some children do not like to be tapped. The Picker can point instead.",
+          "Remind children to watch out for others as they move."
         ]
       },
       "variations": [
@@ -146,19 +93,18 @@
           "skill": "rhyming",
           "steps": [
             "Follow the rules of the original Duck, Duck, Goose game.",
-            "Instead of saying “Duck”, the Picker says a different rhyming word each time they tap a player’s head. Example: “Cat, Bat, Hat, Mat...”",
-            "To choose the Goose, the Picker says a word that does not rhyme with the other words. Example: “Fish!”",
-            "Continue the game following the original rules.",
-            "For each new round, suggest a different group of rhyming words using the examples below."
+            "Choose a word family from the list below, such as -at.",
+            "Instead of saying “Duck”, the Picker says a different rhyming word for each player, such as *cat*, *bat*, *hat* and *mat*.",
+            "To choose the Goose, the Picker says a word that does not rhyme, such as *fish*.",
+            "Continue with the original rules. Choose a new word family for each round."
           ],
           "tips": [
-            "Start with familiar words such as “cat, bat, hat” or “pig, wig, dig”.",
-            "Help children think of rhyming words by giving examples or clues.",
-            "Encourage children to say the rhyming words aloud together before starting the game.",
-            "Use a different group of rhyming words for each round to give children more opportunities to practise."
+            "Say the rhyming words together before you start.",
+            "Whisper a word to the Picker if they get stuck. Nobody has to do it alone."
           ],
           "objective": "Recognise and produce rhyming words.",
-          "wordFamilies": true
+          "easier": "You say the words while the Picker does the tapping.",
+          "harder": "The Picker thinks of the rhyming words without help."
         },
         {
           "id": "letter-of-the-day-duck-duck-goose",
@@ -166,21 +112,23 @@
           "skill": "beginning",
           "steps": [
             "Follow the rules of the original Duck, Duck, Goose game.",
-            "Choose a letter before starting the game. For example, the letter ‘b’.",
-            "Instead of saying “Duck”, the Picker says a different word beginning with the chosen letter sound each time they tap a player’s head. For example, “Ball, Baby, Banana, Boy, Basket...”",
-            "To choose the Goose, the Picker says “Goose!”.",
-            "Continue the game following the original rules.",
-            "For each new round, Reading Buddies can choose a different letter for the children to practise."
+            "Choose a letter sound, such as /b/.",
+            "Instead of saying “Duck”, the Picker says a different word that begins with the sound for each player, such as *ball*, *baby*, *banana* and *boy*.",
+            "To choose the Goose, the Picker says “Goose!”",
+            "Continue with the original rules. Choose a new sound for each round."
           ],
           "tips": [
-            "Start with familiar letters and sounds that the children have already learnt.",
-            "Practise saying a few words beginning with the chosen letter sound before starting the game.",
-            "If children have difficulty thinking of a word, provide clues or examples to help them.",
-            "Encourage children to say the words aloud together to reinforce their understanding of the letter sound."
+            "Say a few words that begin with the sound before you start.",
+            "Go by the sound, not the spelling. *City* begins with /s/."
           ],
-          "objective": "Recognise and practise words that begin with the same letter sound."
+          "objective": "Recognise and practise words that begin with the same letter sound.",
+          "easier": "The Picker says the sound, /b/, instead of a word.",
+          "harder": "To choose the Goose, the Picker says a word that begins with a different sound."
         }
-      ]
+      ],
+      "summary": "Children take turns to choose a ‘Goose’ and race back to a spot in the circle.",
+      "tags": [],
+      "status": "draft"
     },
     {
       "id": "what-time-is-it-mr-wolf",
@@ -199,8 +147,8 @@
         ],
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
-          "Set clear boundaries for the playing area to ensure children’s safety.",
-          "Remind children to run carefully and avoid pushing or pulling others."
+          "Point out where to start, where to stop and what to keep away from.",
+          "In a small room, take tiny steps and tiptoe home instead of running."
         ]
       },
       "variations": [
@@ -210,20 +158,20 @@
           "skill": "letters",
           "steps": [
             "Follow the rules of the original What Time Is It, Mr Wolf? game.",
-            "Instead of asking “What time is it, Mr Wolf?”, the children call out “What sound is it, Mr Wolf?”",
-            "Mr Wolf says a letter sound. For example, “/s/”.",
-            "The children must air-write the letter that makes the sound. For example, use your index finger to write ‘S’ in the air.",
-            "If the children answer correctly, Mr Wolf tells them how many steps to take forward. For example, “3 steps!”.",
-            "Repeat Steps 2 to 5 with different letter sounds until Mr Wolf shouts “Dinner time!”",
-            "Continue the game following the original rules."
+            "The children call out, “What sound is it, Mr Wolf?”",
+            "Mr Wolf says a letter sound, such as /s/.",
+            "The children say the sound and write the letter in the air with a finger.",
+            "Mr Wolf tells them how many steps to take, such as “3 steps!”",
+            "Repeat Steps 2 to 5 with different sounds until Mr Wolf shouts “Dinner time!” Then everyone goes back to the start."
           ],
           "tips": [
-            "Start with letter sounds that the children have already learnt.",
-            "If children have difficulty identifying the correct letter, repeat the sound and provide clues using familiar words. For example, “/s/ as in sun, soap and sit!”",
-            "If children require support in letter formation, have a Reading Buddy demonstrate how to form each letter correctly on a whiteboard or piece of paper. Encourage children to follow along by tracing the letter in the air with their fingers.",
-            "Encourage children to say the letter sound aloud as they practise writing it in the air."
+            "A Reading Buddy can be Mr Wolf first, so that the sounds are clear.",
+            "If children are unsure, repeat the sound and give words that begin with it: “/s/ as in *sun*, *soap* and *sit*.”",
+            "Write the letter in the air slowly for children to copy. Stand facing the same way as they do, so that it is not back to front."
           ],
-          "objective": "Recognise and identify letter sounds. Practise letter formation."
+          "objective": "Recognise and identify letter sounds. Practise letter formation.",
+          "easier": "Use only two or three sounds, and write each letter together.",
+          "harder": "Mr Wolf says a word, and children write the letter for its beginning sound."
         },
         {
           "id": "what-word-is-it-mr-wolf",
@@ -231,23 +179,25 @@
           "skill": "segmenting",
           "steps": [
             "Follow the rules of the original What Time Is It, Mr Wolf? game.",
-            "Instead of asking “What time is it, Mr Wolf?”, the children call out “What word is it, Mr Wolf?”",
-            "Mr Wolf says a simple word. For example, “Cat!”.",
-            "The children break the word into individual sounds and count the number of sounds they hear. For example, “/c/ /a/ /t/, cat! 3 sounds!”",
-            "The children take the same number of steps forward as the number of sounds in the word. For example, if the word has 3 sounds, they take 3 steps forward.",
-            "Repeat Steps 2 to 5 with different words until Mr Wolf shouts “Dinner time!”",
-            "Continue the game following the original rules."
+            "The children call out, “What word is it, Mr Wolf?”",
+            "Mr Wolf says a simple word, such as *cat*.",
+            "The children say each sound in the word and count the sounds: “/c/ /a/ /t/, 3 sounds!”",
+            "They take one step for each sound.",
+            "Repeat Steps 2 to 5 with different words until Mr Wolf shouts “Dinner time!” Then everyone goes back to the start."
           ],
           "tips": [
-            "Start with familiar three-letter words before introducing more challenging four-letter blends such as ‘f-r-o-g’, ‘c-r-a-b’, ‘s-t-o-p’ or blends with digraphs such as ‘r-ai-n’, ‘f-l-oa-t’.",
-            "Demonstrate how to break a word into individual sounds before starting the game. For example, “Cat” → “/c/ /a/ /t/” → 3 sounds.",
-            "Encourage children to clap once for each sound they hear to help them count.",
-            "If children have difficulty identifying the sounds, say the word slowly and help them break it into individual sounds.",
-            "Remind children to count the sounds they hear, not the number of letters in the word."
+            "Show how to break up one word before you start.",
+            "Clap or hold up a finger for each sound to help children count.",
+            "Count the sounds, not the letters. *Ship* has four letters but three sounds: /sh/ /i/ /p/."
           ],
-          "objective": "Segment words into individual sounds and count the number of sounds in a word."
+          "objective": "Segment words into individual sounds and count the number of sounds in a word.",
+          "easier": "Say the sounds first, and let children count them with you.",
+          "harder": "Use words with four sounds, such as *frog* and *stop*."
         }
-      ]
+      ],
+      "summary": "Children creep towards Mr Wolf, then run home when the wolf calls “Dinner time!”",
+      "tags": [],
+      "status": "draft"
     },
     {
       "id": "broken-telephone",
@@ -265,8 +215,9 @@
         ],
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
-          "Set clear boundaries for the playing area to ensure children’s safety.",
-          "Remind children to run carefully and avoid pushing or pulling others."
+          "Remind children to whisper gently and to cup a hand near the ear, not touch it.",
+          "If the message changes, laugh about it together. Nobody has to say who changed it.",
+          "With a big group, make two shorter lines so that children do not wait long."
         ]
       },
       "variations": [
@@ -276,19 +227,20 @@
           "skill": "letters",
           "steps": [
             "Follow the rules of the original Broken Telephone game.",
-            "Instead of whispering a sentence, the first player whispers a letter sound to the next player. For example, “/s/”.",
-            "Each player listens carefully and whispers the sound to the next player.",
-            "The last player says the sound aloud.",
-            "The last player then identifies the letter that makes the sound. For example, “s!”.",
-            "The first player reveals the original sound to check if it was passed along correctly.",
-            "Repeat the game with a different letter sound."
+            "The first player whispers a letter sound, such as /s/.",
+            "Each player listens and whispers the sound to the next player.",
+            "The last player says the sound aloud and names the letter, or writes it in the air.",
+            "The first player says the original sound to check.",
+            "Repeat with a different sound and a new first player."
           ],
           "tips": [
-            "Start with letter sounds that the children have already learnt.",
-            "Demonstrate how to pronounce each letter sound clearly before starting the game.",
-            "If children have difficulty identifying the letter, provide clues using familiar words. For example, “/s/ as in sun, soap and sit”.",
-            "Show the correct letter on a flashcard or whiteboard at the end of each round to reinforce learning."
-          ]
+            "Whisper the first sound yourself, so that it starts clearly.",
+            "If the last player is unsure of the letter, give words that begin with the sound: “/s/ as in *sun*, *soap* and *sit*.”",
+            "At the end of each round, everyone writes the letter in the air."
+          ],
+          "objective": "Listen carefully to a letter sound, say it clearly and identify its letter.",
+          "easier": "Tell the group the two sounds you might use, such as /s/ or /m/.",
+          "harder": "The last player says a word that begins with the sound."
         },
         {
           "id": "word-telephone",
@@ -296,23 +248,29 @@
           "skill": "blending",
           "steps": [
             "Follow the rules of the original Broken Telephone game.",
-            "Instead of whispering a sentence, the first player whispers the individual sounds of a simple word to the next player. For example, “/m/ /a/ /t/”.",
-            "Each player listens carefully and whispers the same sounds to the next player.",
-            "The last player blends the sounds together and says the word aloud. For example, “mat!”.",
-            "The first player reveals the original sounds to check if they were passed along correctly.",
-            "All children blend the sounds together aloud, saying “/m/, /a/, /t/, mat!”",
-            "Repeat the game with a different word."
+            "The first player whispers the sounds of a simple word, such as /m/ /a/ /t/.",
+            "Each player whispers the same sounds to the next player.",
+            "The last player blends the sounds and says the word aloud: “Mat!”",
+            "The first player says the original sounds to check.",
+            "Everyone blends the sounds together: “/m/ /a/ /t/, *mat*!”",
+            "Repeat with a different word."
           ],
           "tips": [
-            "Start with simple three-letter words that the children are familiar with.",
-            "Demonstrate how to blend individual sounds into a word before starting the game. For example, “/m/ /a/ /t/” → “mat”.",
-            "Encourage children to say each sound clearly and in the correct order.",
-            "If children have difficulty blending the sounds, repeat them slowly and gradually say them closer together.",
-            "For younger children, allow them to hear the sounds a second time if needed."
+            "Show how to blend one word before you start.",
+            "Encourage children to say each sound clearly and in order.",
+            "Let children hear the sounds a second time if they need to."
           ],
-          "objective": "Blend individual letter sounds to form simple words."
+          "objective": "Blend individual letter sounds to form simple words.",
+          "easier": "Play in groups of three or four, so that the sounds do not travel far.",
+          "harder": "Use words with four sounds, such as *crab*."
         }
-      ]
+      ],
+      "summary": "Children pass a whisper around the circle to see if it changes.",
+      "tags": [
+        "small-space",
+        "calm"
+      ],
+      "status": "draft"
     },
     {
       "id": "freeze-dance",
@@ -320,18 +278,16 @@
       "original": {
         "steps": [
           "Choose one Reading Buddy to be the ‘Leader’.",
-          "Play some music and ask the children to move, dance or walk around the playing area.",
-          "While the music is playing, the Leader shouts “Freeze!” at any time.",
-          "When the children hear “Freeze!”, they must stop moving immediately and stay as still as possible.",
-          "Anyone who moves after “Freeze!” is called is out for that round.",
-          "The Leader resumes the music, and the remaining children continue moving or dancing.",
-          "Repeat the game until only one child remains."
+          "Sing a song or clap a beat while the children dance or walk around. No music is needed.",
+          "At any time, the Leader calls out “Freeze!”",
+          "Everyone stops and stays as still as a statue.",
+          "Start the song again, and repeat. Everyone stays in the game."
         ],
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
-          "Set clear boundaries for the playing area to ensure children’s safety.",
-          "Remind children to move carefully and avoid pushing or pulling others.",
-          "Encourage children to have fun and be creative with their dance moves."
+          "Show children the edges of the playing area, and remind them to look out for others.",
+          "In a small space, children dance on the spot.",
+          "Give children something to look forward to: “Can you freeze like a tree?”"
         ]
       },
       "variations": [
@@ -340,49 +296,44 @@
           "title": "Phonics Sound Freeze",
           "skill": "beginning",
           "steps": [
-            "Choose one player to be the ‘Leader’.",
-            "The Leader writes a letter on a whiteboard or paper.",
-            "Children sound the letter out.",
-            "Ask the children to move, dance or walk around the playing area.",
-            "The Leader calls out the letter sound. For example, “/c/”.",
-            "When the children hear the sound, they must freeze immediately and stay still.",
-            "The Leader goes around asking each child to name a word that begins with the sound. For example, “/c/ as in cup, cat, corn, clip”.",
-            "Children must remain frozen until the Leader asks them for a word. Anyone who moves before their turn is out for that round.",
-            "Once everyone has had a turn, start a new round with a different letter sound."
+            "Choose a letter sound, such as /c/. Write the letter in the air together and say the sound.",
+            "The children move, dance or walk around.",
+            "The Leader calls out other sounds, then the chosen sound. When children hear /c/, they freeze.",
+            "The Leader goes to a few children, who each say a word that begins with the sound, such as *cup*, *cat* or *corn*.",
+            "Start again with a new sound, and visit different children."
           ],
           "tips": [
-            "Start with letter sounds that the children have already learnt.",
-            "Demonstrate one round before starting so children understand when to move and freeze.",
-            "If children have difficulty thinking of a word, provide clues or examples to help them.",
-            "Encourage children to say the letter sound and the word aloud to reinforce their learning.",
-            "Ensure there is enough space for children to move around safely. Remind them to avoid running, pushing or bumping into others."
+            "Ask only three or four children each time, so that nobody has to stay still for long.",
+            "If a child is stuck, give two choices: “Which begins with /c/, *cup* or *ball*?”",
+            "Say the sound and the word together to finish each round."
           ],
-          "objective": "Recognise letter sounds and identify words that begin with the same sound."
+          "objective": "Recognise letter sounds and identify words that begin with the same sound.",
+          "easier": "Friends can answer together.",
+          "harder": "Children may not repeat a word that someone has already said."
         },
         {
           "id": "ending-sound-freeze",
           "title": "Ending Sound Freeze",
           "skill": "ending",
           "steps": [
-            "Follow the rules of the Phonics Sound Freeze game.",
-            "Instead of asking for words that begin with the chosen sound, the Leader asks children to name words that have the sound at the end.",
-            {
-              "text": "For example:",
-              "examples": [
-                "Ending sound: The Leader says “/t/”. Children can respond with “cat”, “hat” or “sit”."
-              ]
-            },
-            "Continue the game with different sounds."
+            "Follow the rules of Phonics Sound Freeze.",
+            "The Leader chooses an ending sound, such as /t/.",
+            "While the children move, the Leader calls out words one at a time. When children hear a word that ends with /t/, such as *cat*, *hat* or *sit*, they freeze.",
+            "Everyone says the word together and listens for the last sound.",
+            "Start again with a new ending sound."
           ],
           "tips": [
-            "Start with simple three-letter words that children are familiar with.",
-            "Tell children whether they should listen for the middle or ending sound before each round.",
-            "If children have difficulty, say a word slowly and emphasise the target sound. For example, “/c/ /a/ /t/” to help children hear the ending /t/ sound.",
-            "Encourage children to say the word aloud and identify where they hear the sound."
+            "Remind children to listen for the last sound in the word.",
+            "If children find it difficult, say the word slowly and make the last sound clear: “/c/ /a/ /t/”."
           ],
-          "objective": "Identify sounds at the end of simple words."
+          "objective": "Identify sounds at the end of simple words.",
+          "easier": "Say two words, and children tell you which one ends with /t/.",
+          "harder": "Frozen children say their own word that ends with the sound."
         }
-      ]
+      ],
+      "summary": "Children move around, then freeze like statues.",
+      "tags": [],
+      "status": "draft"
     },
     {
       "id": "simon-says",
@@ -393,14 +344,14 @@
           "Simon gives instructions for the other players to follow. For example, “Simon says touch your nose!” or “Simon says jump three times!”.",
           "Players must only follow instructions that begin with “Simon says”.",
           "If Simon gives an instruction without saying “Simon says”, players must stay still and not follow the instruction.",
-          "Anyone who follows an instruction without hearing “Simon says” is out for that round.",
-          "Continue the game with different instructions until only one player remains."
+          "Anyone who follows an instruction without hearing “Simon says” does a silly wiggle and carries on. Everyone stays in the game.",
+          "Continue with different instructions, and let children take turns to be Simon."
         ],
         "tips": [
           "Demonstrate a few examples before starting so children understand when to follow instructions.",
           "Start with simple actions such as clapping, jumping or touching their heads.",
           "Gradually increase the speed of the instructions to make the game more challenging.",
-          "For a more inclusive game, allow children who make a mistake to continue playing instead of being eliminated."
+          "In a small space, use actions that children can do sitting down."
         ]
       },
       "variations": [
@@ -410,27 +361,25 @@
           "skill": "blending",
           "steps": [
             "Follow the rules of the original Simon Says game.",
-            "Instead of giving only action instructions, Simon combines an action with blending individual sounds into a word.",
-            "Children must perform the action and blend the sounds together only when the instruction begins with “Simon says”.",
+            "Simon gives an action, then the sounds of a word to blend.",
             {
               "text": "For example:",
               "examples": [
-                "“Simon says stand on one leg and blend /c/ /a/ /t/!” Children stand on one leg and say “Cat!”.",
-                "“Simon says close your eyes and blend /c/ /o/ /t/!” Children close their eyes and say “Cot!”.",
-                "“Jump two times and blend /v/ /e/ /t/!” Children must stay still and remain silent because the instruction does not begin with “Simon says”."
+                "“Simon says stand on one leg and blend /c/ /a/ /t/!” Children stand on one leg and say “Cat!”",
+                "“Simon says touch your nose and blend /d/ /o/ /t/!” Children touch their noses and say “Dot!”",
+                "“Jump two times and blend /v/ /e/ /t/!” Children stay still and silent, because Simon did not say so."
               ]
             },
-            "Anyone who performs the action or blends the sounds when “Simon says” was not mentioned is out for that round.",
-            "Continue the game with different actions and words."
+            "Continue with different actions and words. Everyone stays in the game."
           ],
           "tips": [
-            "Start with familiar three-letter words that children have already learnt.",
-            "Demonstrate how to blend individual sounds into a word before starting. For example, “/c/ /a/ /t/” → “cat”.",
-            "Say each sound clearly, with a short pause between sounds, to help children hear and blend them.",
-            "If children have difficulty blending the sounds, repeat them slowly and gradually say them closer together.",
-            "Encourage all children to say the blended word aloud together.",
-            "For a more inclusive game, allow children who make a mistake to continue participating so everyone has more opportunities to practise blending."
-          ]
+            "Say each sound clearly, with a short pause between the sounds.",
+            "Repeat the sounds closer together if children find it difficult.",
+            "Finish each turn by saying the word together."
+          ],
+          "objective": "Blend individual sounds to say simple words.",
+          "easier": "Give the sounds without an action.",
+          "harder": "Let a child be Simon, and whisper a word for them to use."
         },
         {
           "id": "segmenting-simon-says",
@@ -438,50 +387,50 @@
           "skill": "segmenting",
           "steps": [
             "Follow the rules of the original Simon Says game.",
-            "Instead of giving only action instructions, Simon combines an action with breaking a word into individual sounds.",
-            "Children must perform the action and segment the word only when the instruction begins with “Simon says”.",
+            "Simon gives an action, then a word to break into sounds.",
             {
               "text": "For example:",
               "examples": [
-                "“Simon says stand on one leg and break the word ‘cat’ into sounds!” Children stand on one leg and say “/c/ /a/ /t/!”.",
-                "“Simon says close your eyes and break the word ‘dog’ into sounds!” Children clap their hands and say “/d/ /o/ /g/!”.",
-                "“Jump two times and break the word ‘sun’ into sounds!” Children must stay still and remain silent because the instruction does not begin with “Simon says”."
+                "“Simon says stand on one leg and break up the word *cat*!” Children stand on one leg and say “/c/ /a/ /t/!”",
+                "“Simon says close your eyes and break up the word *dog*!” Children close their eyes and say “/d/ /o/ /g/!”",
+                "“Jump two times and break up the word *sun*!” Children stay still and silent, because Simon did not say so."
               ]
             },
-            "Anyone who performs the action or segments the word when “Simon says” was not mentioned is out for that round.",
-            "Continue the game with different actions and words."
+            "Continue with different actions and words. Everyone stays in the game."
           ],
           "tips": [
-            "Start with familiar three-letter words that children have already learnt.",
-            "Demonstrate how to break a word into individual sounds before starting. For example, “cat” → “/c/ /a/ /t/”.",
-            "Encourage children to tap their fingers or clap once for each sound to help them segment the word.",
-            "If children have difficulty segmenting, say the word slowly and guide them to identify each sound.",
-            "Remind children to focus on the sounds they hear, not the number of letters in the word.",
-            "For a more inclusive game, allow children who make a mistake to continue participating so everyone has more opportunities to practise segmenting."
+            "Show how to break up one word before you start.",
+            "Children can hold up a finger for each sound.",
+            "Listen for the sounds, not the number of letters."
           ],
-          "objective": "Segment simple words into individual sounds."
+          "objective": "Segment simple words into individual sounds.",
+          "easier": "Say the first sound, and let children finish the word.",
+          "harder": "Use words with four sounds, such as *flag*."
         }
-      ]
+      ],
+      "summary": "Children follow an instruction only when it begins with “Simon says”.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft"
     },
     {
       "id": "charades",
       "title": "Charades",
       "original": {
         "steps": [
-          "Divide the children into two teams.",
-          "Choose one player from the first team to act out a word or action.",
-          "The Reading Buddy secretly tells the player what to act out. For example, “Cat”, “Swimming” or “Eating”.",
-          "The player acts out the word without speaking or making any sounds.",
-          "The player’s teammates try to guess the word or action.",
-          "Once the team guesses correctly, the next team takes its turn.",
-          "Continue the game until everyone has had a chance to act."
+          "Choose one player to act. The others are guessers.",
+          "A Reading Buddy whispers something to act out, such as a cat, swimming or eating.",
+          "The player acts it out without speaking or making any sounds.",
+          "The others guess.",
+          "When someone guesses correctly, choose a new actor. Continue until everyone who wants a turn has had one."
         ],
         "tips": [
-          "Start with simple and familiar words or actions that children can easily act out.",
+          "Choose things that are easy to act out, such as animals and everyday actions.",
           "Demonstrate one round before starting so children understand how to play.",
-          "Encourage children to use facial expressions, gestures and body movements to give clues.",
-          "Allow children to work in pairs if they feel shy about acting alone.",
-          "Encourage everyone to participate and cheer for their teammates."
+          "Children who feel shy can act in pairs.",
+          "With a big group, play in two teams."
         ]
       },
       "variations": [
@@ -491,20 +440,18 @@
           "skill": "beginning",
           "steps": [
             "Follow the rules of the original Charades game.",
-            "The Reading Buddy secretly tells a player a word to act out. For example, “dinosaur”.",
-            "The player acts out the word without speaking or making any sounds.",
-            "The other children guess the word being acted out. For example, “Dinosaur!”.",
-            "Once the word is guessed correctly, the Reading Buddy asks, “What sound does ‘dinosaur’ begin with?”",
-            "Children identify and say the beginning sound aloud. For example, “/d/!”.",
-            "Repeat the game with different words."
+            "Whisper a word for the player to act out, such as *dinosaur*.",
+            "When someone guesses the word, ask, “What sound does *dinosaur* begin with?”",
+            "Everyone says the sound: “/d/!”",
+            "Repeat with different words."
           ],
           "tips": [
-            "Start with familiar words that children have already learnt.",
-            "Encourage children to say the word aloud before identifying its beginning sound.",
-            "If children have difficulty identifying the beginning sound, repeat the word slowly and emphasise the first sound.",
-            "Invite children to think of other words that begin with the same sound."
+            "Say the whole word together before you ask for the first sound.",
+            "Words that are easy to act: *fish*, *monkey*, *sleep*, *bus*, *tiger*, *run*, *dance*, *rabbit*."
           ],
-          "objective": "Identify the beginning sounds of words."
+          "objective": "Identify the beginning sounds of words.",
+          "easier": "Give two sounds to choose from: “Is it /d/ or /s/?”",
+          "harder": "Children think of another word that begins with the same sound."
         },
         {
           "id": "segmenting-charades",
@@ -512,23 +459,25 @@
           "skill": "segmenting",
           "steps": [
             "Follow the rules of the original Charades game.",
-            "The Reading Buddy secretly tells a player a simple word to act out. For example, “Cat”.",
-            "The player acts out the word without speaking or making any sounds.",
-            "The other children guess the word being acted out. For example, “Cat!”.",
-            "Once the word is guessed correctly, the Reading Buddy asks, “Can you break ‘cat’ into its sounds?”",
-            "Children say each sound aloud. For example, “/c/ /a/ /t/!”",
-            "Repeat the game with different words."
+            "Whisper a simple word for the player to act out, such as *cat*.",
+            "When someone guesses the word, ask, “Can you break *cat* into its sounds?”",
+            "Everyone says each sound: “/c/ /a/ /t/!”",
+            "Repeat with different words."
           ],
           "tips": [
-            "Start with familiar three-letter words that children have already learnt.",
-            "Demonstrate how to break a word into individual sounds before starting. For example, “cat” → “/c/ /a/ /t/”.",
-            "Encourage children to tap their fingers or clap once for each sound they hear.",
-            "If children have difficulty segmenting, say the word slowly and help them identify each sound.",
-            "Encourage everyone to say the sounds together so all children get to practise."
+            "Short words that are easy to act: *cat*, *dog*, *hop*, *run*, *sit*, *hug*, *pig*, *nap*.",
+            "Tap a finger for each sound."
           ],
-          "objective": "Break simple words into individual sounds (segmenting)."
+          "objective": "Break simple words into individual sounds (segmenting).",
+          "easier": "Say the sounds first, and let children repeat them.",
+          "harder": "Use words with four sounds, such as *frog*, *swim* or *jump*."
         }
-      ]
+      ],
+      "summary": "A child acts out a word without speaking, and the others guess it.",
+      "tags": [
+        "small-space"
+      ],
+      "status": "draft"
     },
     {
       "id": "action-challenge",
@@ -537,23 +486,21 @@
         "steps": [
           "Choose one Reading Buddy to be the ‘Leader’.",
           {
-            "text": "The Leader assigns a different action to each word. For example:",
+            "text": "The Leader gives each word an action. For example:",
             "examples": [
-              "Sun = Jump",
-              "Moon = Clap",
-              "Star = Spin"
+              "*Sun*: jump",
+              "*Moon*: clap",
+              "*Star*: spin"
             ]
           },
-          "Demonstrate each action and practise them with the children before starting the game.",
-          "The Leader calls out one of the words, and the children must perform the matching action. For example, when the Leader says “Sun!”, everyone jumps.",
-          "Continue calling out different words in a random order.",
-          "Gradually increase the speed to make the game more challenging!"
+          "Practise each action together.",
+          "The Leader calls out one of the words, and the children do its action.",
+          "Continue in a random order, and gradually speed up."
         ],
         "tips": [
-          "Start with two words and actions before introducing a third.",
-          "Choose simple actions that children can perform safely, such as clapping, jumping or touching their heads.",
-          "Repeat the words and actions a few times to help children remember them.",
-          "Encourage children to keep trying, even if they perform the wrong action."
+          "Start with two words before adding a third.",
+          "In a small space, use actions that children can do on the spot or sitting down.",
+          "Encourage children to keep trying, even if they do the wrong action."
         ]
       },
       "variations": [
@@ -564,25 +511,24 @@
           "steps": [
             "Follow the rules of the original Action Challenge game.",
             {
-              "text": "Instead of assigning actions to words, the Leader assigns a different action to each letter sound. For example:",
+              "text": "Give each letter sound an action. For example:",
               "examples": [
-                "/s/ = Put your palms together and move your hands from side to side like a slithering snake.",
-                "/m/ = Swing your arms from side to side like a playful monkey.",
-                "/r/ = Move your arms and legs in stiff movements like a robot."
+                "/s/: put your palms together and move them from side to side, like a snake",
+                "/m/: swing your arms, like a monkey",
+                "/r/: move stiffly, like a robot"
               ]
             },
-            "Demonstrate each sound and its matching action before starting the game.",
-            "The Leader calls out a letter sound, and the children must perform the matching action. For example, when the Leader says “/r/”, everyone pretends to be a robot.",
-            "Continue calling out different letter sounds in a random order.",
-            "Gradually increase the speed to make the game more challenging!"
+            "Practise each sound with its action.",
+            "The Leader calls out a sound, and the children do the action and say the sound.",
+            "Continue in a random order, and gradually speed up."
           ],
           "tips": [
-            "Start with two familiar letter sounds before introducing more sounds.",
-            "Invite children to suggest fun actions for different letter sounds. For example, /c/ for cat: pretend to scratch the air like a cat.",
-            "If children have difficulty remembering the actions, repeat the sounds and demonstrate the matching movements.",
-            "Encourage children to say the letter sound aloud while performing the action to reinforce their learning."
+            "Invite children to make up actions. For example, scratch the air like a *cat* for /c/.",
+            "If children forget, show the action again and carry on."
           ],
-          "objective": "Recognise and distinguish between different letter sounds."
+          "objective": "Recognise and distinguish between different letter sounds.",
+          "easier": "Use two sounds, and do the actions with the children.",
+          "harder": "Let a child be the Leader."
         },
         {
           "id": "beginning-sound-action-challenge",
@@ -591,29 +537,32 @@
           "steps": [
             "Follow the rules of the original Action Challenge game.",
             {
-              "text": "Assign a different action to each letter sound. For example:",
+              "text": "Give each letter sound an action. For example:",
               "examples": [
-                "/s/ = Put your palms together and move your hands from side to side like a slithering snake.",
-                "/m/ = Swing your arms from side to side like a playful monkey.",
-                "/r/ = Move your arms and legs in stiff movements like a robot."
+                "/s/: put your palms together and move them from side to side, like a snake",
+                "/m/: swing your arms, like a monkey",
+                "/r/: move stiffly, like a robot"
               ]
             },
-            "Demonstrate each letter sound and its matching action before starting the game.",
-            "Instead of calling out a letter sound, the Leader says a word. For example, “Sun!”.",
-            "Children must identify the beginning sound of the word and perform the matching action. For example, “Sun” begins with /s/, so everyone pretends to be a snake.",
-            "Continue calling out different words in a random order.",
-            "Gradually increase the speed to make the game more challenging!"
+            "Practise each sound with its action.",
+            "The Leader says a word, such as *sun*. Children listen for the beginning sound and do its action. *Sun* begins with /s/, so everyone is a snake.",
+            "Continue with different words in a random order, and gradually speed up."
           ],
           "tips": [
-            "Start with two familiar beginning sounds before introducing more sounds.",
-            "Practise identifying the beginning sounds of a few words before starting the game.",
-            "Invite children to suggest other words that begin with the same sounds.",
-            "If children have difficulty identifying the beginning sound, repeat the word slowly and emphasise the first sound. For example, “/sss/un” for “sun”.",
-            "Encourage children to say the beginning sound aloud while performing the matching action to reinforce their learning."
+            "Say the word slowly and make the first sound clear if children are unsure.",
+            "Children can suggest words for the group."
           ],
-          "objective": "Identify the beginning sounds of words and match them to the correct actions."
+          "objective": "Identify the beginning sounds of words and match them to the correct actions.",
+          "easier": "Use two sounds that are very different, such as /s/ and /m/.",
+          "harder": "Add a word that begins with none of the sounds. Children stay still."
         }
-      ]
+      ],
+      "summary": "Children match a word or sound to an action, faster and faster.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft"
     },
     {
       "id": "hot-potato",
@@ -621,16 +570,16 @@
       "original": {
         "steps": [
           "Ask the children and Reading Buddies to sit in a circle.",
-          "Give one child a soft ball or small object to represent the ‘Hot Potato’. If no materials are available, children can pretend to pass an imaginary potato.",
-          "Play some music while the children pass the Hot Potato around the circle as quickly as possible.",
-          "When the music stops, the child holding the Hot Potato is out for that round.",
-          "Continue playing the music and passing the Hot Potato until only one child remains."
+          "Use something soft that is already in the room as the ‘Hot Potato’, such as a rolled-up jacket. An imaginary potato works too.",
+          "Children pass it around quickly while everyone sings or claps. No music is needed.",
+          "A Reading Buddy looks away and calls out “Stop!”",
+          "The child holding the Hot Potato chooses an action for everyone to do, such as clapping three times.",
+          "Pass the Hot Potato again. Everyone stays in the game."
         ],
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
-          "Remind children to pass the Hot Potato gently instead of throwing it.",
-          "If music is unavailable, a Reading Buddy can call out “Stop!” at any time.",
-          "For a more inclusive game, allow children to continue playing instead of being eliminated."
+          "Remind children to pass it gently, not throw it.",
+          "With an imaginary potato, act as if it is too hot to hold."
         ]
       },
       "variations": [
@@ -640,20 +589,18 @@
           "skill": "blending",
           "steps": [
             "Follow the rules of the original Hot Potato game.",
-            "Instead of being eliminated when the music stops, the child holding the Hot Potato must blend individual sounds into a word.",
-            "The Reading Buddy says the individual sounds of a simple word. For example, “/p/ /i/ /g/”.",
-            "The child blends the sounds together and says the word aloud. For example, “Pig!”.",
-            "Encourage all children to repeat the sounds and blend them together aloud. For example, “/p/ /i/ /g/, pig!”",
-            "Continue the game with different words."
+            "When the potato stops, say the sounds of a simple word, such as /p/ /i/ /g/.",
+            "The child holding the potato blends the sounds and says the word: “Pig!”",
+            "Everyone repeats the sounds and the word together.",
+            "Continue with different words."
           ],
           "tips": [
-            "Start with familiar three-letter words that the children have already learnt.",
-            "Demonstrate how to blend individual sounds into a word before starting the game.",
-            "Say each sound clearly, with a short pause between sounds, to help children blend them.",
-            "If children have difficulty blending, repeat the sounds and gradually say them closer together.",
-            "Encourage children to help one another if someone has difficulty blending the sounds."
+            "Let the child ask a friend for help.",
+            "Repeat the sounds closer together if the child finds it difficult."
           ],
-          "objective": "Blend individual letter sounds to form simple words."
+          "objective": "Blend individual letter sounds to form simple words.",
+          "easier": "Everyone blends the word together.",
+          "harder": "The child says another word that rhymes with it."
         },
         {
           "id": "segmenting-hot-potato",
@@ -661,43 +608,46 @@
           "skill": "segmenting",
           "steps": [
             "Follow the rules of the original Hot Potato game.",
-            "Instead of being eliminated when the music stops, the child holding the Hot Potato must break a word into individual sounds.",
-            "The Reading Buddy says a simple word. For example, “Cat!”.",
-            "The child breaks the word into individual sounds and says them aloud. For example, “/c/ /a/ /t/!”",
-            "Encourage all children to repeat the sounds together. For example, “/c/ /a/ /t/, cat!”.",
-            "Continue the game with different words."
+            "When the potato stops, say a simple word, such as *cat*.",
+            "The child holding the potato says each sound: “/c/ /a/ /t/!”",
+            "Everyone repeats the sounds and the word together.",
+            "Continue with different words."
           ],
           "tips": [
-            "Start with familiar three-letter words that children have already learnt.",
-            "Demonstrate how to break a word into individual sounds before starting. For example, “cat” → “/c/ /a/ /t/”.",
-            "Encourage children to tap their fingers or clap once for each sound they hear.",
-            "If children have difficulty segmenting, say the word slowly and guide them to identify each sound.",
-            "Encourage everyone to say the sounds together so all children get to practise."
+            "Let the child ask a friend for help.",
+            "Tap a finger for each sound."
           ],
-          "objective": "Break simple words into individual sounds (segmenting)."
+          "objective": "Break simple words into individual sounds (segmenting).",
+          "easier": "The child says only the first sound.",
+          "harder": "Ask how many sounds are in the word."
         }
-      ]
+      ],
+      "summary": "Children pass a ‘hot potato’ quickly around the circle until someone calls “Stop!”",
+      "tags": [
+        "small-space"
+      ],
+      "status": "draft"
     },
     {
       "id": "blow-wind-blow",
       "title": "Blow, Wind, Blow",
       "original": {
         "steps": [
-          "Ask the children and Reading Buddies to sit in a circle on chairs. Choose one player to be the ‘Leader’, who stands in the middle of the circle without a chair.",
+          "Ask the children and Reading Buddies to sit in a circle. Choose one player to be the ‘Leader’, who stands in the middle.",
           "The Leader calls out “Blow, wind, blow!”",
           "The other players respond together, “Blow what?”",
           "The Leader names a characteristic that applies to some players. For example, “Blow everyone who is wearing blue!”",
-          "Everyone wearing blue must stand up and quickly find a different chair to sit on. The Leader also tries to find an empty chair.",
-          "Players who are not wearing blue remain seated.",
-          "The player left standing without a chair becomes the new Leader.",
+          "Everyone wearing blue stands up and finds a different place in the circle. The Leader also finds a place.",
+          "Players who are not wearing blue stay seated.",
+          "The player left without a place becomes the new Leader.",
           "Repeat the game with different characteristics."
         ],
         "tips": [
           "Demonstrate one round before starting so children understand how to play.",
-          "Start with simple and familiar characteristics, such as “wearing glasses”, “wearing white shoes” or “likes ice cream”.",
-          "Remind children to move carefully and avoid pushing or pulling others.",
-          "Encourage children to take turns being the Leader.",
-          "If chairs are unavailable, use floor markers to indicate each player’s spot, ensuring there is one fewer spot than the number of players."
+          "You do not need chairs. Children can sit on the floor, or leave their shoes or bags to mark their places.",
+          "Start with things that are easy to see, such as “wearing white socks”. Avoid anything about how a child’s body looks.",
+          "Remind children to walk, and to avoid pushing.",
+          "In a small space, children stand up, turn around and sit down instead of swapping places."
         ]
       },
       "variations": [
@@ -707,20 +657,19 @@
           "skill": "rhyming",
           "steps": [
             "Follow the rules of the original Blow, Wind, Blow game.",
-            "Instead of calling out a characteristic, the Leader calls out a word. For example, “The wind blows everyone who can think of a word that rhymes with ‘cat’!”",
-            "Children who can think of a rhyming word stand up and say their word aloud. For example, “Bat!”, “Hat!” or “Mat!”.",
-            "After saying their word, the children move to a different empty chair. The Leader also tries to find a chair.",
-            "The player left standing without a chair becomes the new Leader.",
-            "For each new round, suggest a different group of rhyming words using the examples below."
+            "The Leader calls out, “Blow everyone who can think of a word that rhymes with *cat*!”",
+            "Children who have a rhyming word stand up and say it aloud, such as *bat*, *hat* or *mat*.",
+            "They find a different place, and so does the Leader.",
+            "The player left without a place becomes the new Leader. Choose a new word family for each round."
           ],
           "tips": [
-            "Start with familiar rhyming words that children have already learnt.",
-            "Practise saying a few rhyming words together before starting the game.",
-            "If children have difficulty thinking of a rhyming word, provide clues or examples.",
-            "Encourage children to say the rhyming words aloud together to reinforce their learning."
+            "Practise a few rhyming words together before you start.",
+            "A child can use a word that someone else has said.",
+            "Made-up words are fine if they rhyme. *Zat* rhymes with *cat*."
           ],
           "objective": "Recognise and produce rhyming words.",
-          "wordFamilies": true
+          "easier": "You say a word. Children move if it rhymes with *cat*.",
+          "harder": "Nobody may repeat a word."
         },
         {
           "id": "beginning-sound-wind-blows",
@@ -728,22 +677,783 @@
           "skill": "beginning",
           "steps": [
             "Follow the rules of the original Blow, Wind, Blow game.",
-            "Instead of calling out a characteristic, the Leader calls out a letter sound. For example, “The wind blows everyone who can think of a word beginning with /s/!”",
-            "Children who can think of a word beginning with /s/ stand up and say their word aloud. For example, “Sun!”, “Sit!” or “Soap!”.",
-            "After saying their word, the children move to a different empty chair. The Leader also tries to find a chair.",
-            "The player left standing without a chair becomes the new Leader.",
-            "Repeat the game with different letter sounds."
+            "The Leader calls out, “Blow everyone who can think of a word that begins with /s/!”",
+            "Children who have a word stand up and say it aloud, such as *sun*, *sit* or *soap*.",
+            "They find a different place, and so does the Leader.",
+            "The player left without a place becomes the new Leader. Choose a new sound for each round."
           ],
           "tips": [
-            "Start with familiar letter sounds that the children have already learnt.",
-            "Demonstrate one round before starting so children understand how to play.",
-            "If children have difficulty thinking of a word, provide clues or examples to help them.",
-            "Encourage children to say their words aloud before moving to another chair.",
-            "Allow children to help one another so everyone has a chance to participate."
+            "Whisper the sound to the Leader if they need help.",
+            "Let children help one another, so that everyone can take part."
           ],
-          "objective": "Identify words that begin with the same letter sound."
+          "objective": "Identify words that begin with the same letter sound.",
+          "easier": "Children move if their own name begins with the sound.",
+          "harder": "Children say two words that begin with the sound."
+        }
+      ],
+      "summary": "Children swap places when the ‘wind’ blows for them.",
+      "tags": [],
+      "status": "draft"
+    },
+    {
+      "id": "i-spy",
+      "title": "I Spy",
+      "summary": "Give a sound clue for something in the room, and let children guess what it is.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "first-sound-i-spy",
+          "title": "First Sound I Spy",
+          "skill": "beginning",
+          "objective": "Identify the beginning sounds of words.",
+          "steps": [
+            "Look around and choose something that everyone can see, such as a *door*.",
+            "Say, “I spy with my little eye something that begins with /d/.”",
+            "Children look around and guess.",
+            "When someone guesses it, everyone says the sound and the word: “/d/, *door*!”",
+            "Let a child choose the next thing."
+          ],
+          "tips": [
+            "Say the sound, not the letter name.",
+            "If a guess begins with the right sound, celebrate it even if it is not your word.",
+            "Let children whisper their choice to you first, so that you can help with the sound."
+          ],
+          "easier": "Add a clue: “It begins with /d/, and we walk through it.”",
+          "harder": "Give the first and last sounds: “It begins with /p/ and ends with /n/.”"
+        },
+        {
+          "id": "secret-sounds-i-spy",
+          "title": "Secret Sounds I Spy",
+          "skill": "blending",
+          "objective": "Blend individual sounds to say simple words.",
+          "steps": [
+            "Choose something short that everyone can see, such as a *bag*.",
+            "Say, “I spy a /b/ /a/ /g/.”",
+            "Children blend the sounds, say the word and point to it.",
+            "Repeat with other things, such as a *pen*, a *cup*, a *book* or a *leg*."
+          ],
+          "tips": [
+            "Leave a short pause between the sounds.",
+            "If you cannot see enough short words, use parts of the body: *leg*, *chin*, *lip*, *neck*."
+          ],
+          "easier": "Point towards two things and ask which one it is.",
+          "harder": "Let a child say the sounds for the others."
+        }
+      ]
+    },
+    {
+      "id": "sound-hunt",
+      "title": "Sound Hunt",
+      "summary": "Children look around the room for things that begin or end with a sound.",
+      "tags": [
+        "one-or-two"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "first-sound-hunt",
+          "title": "First Sound Hunt",
+          "skill": "beginning",
+          "objective": "Identify words that begin with the same sound.",
+          "steps": [
+            "Choose a letter sound, such as /b/, and say it together.",
+            "Children walk around and stand next to something that begins with the sound, or point to it from their places.",
+            "Go around the group. Each child names what they found, such as *bag*, *book* or *box*.",
+            "Choose a new sound and hunt again."
+          ],
+          "tips": [
+            "Look around first, and choose a sound that you can find in the room.",
+            "Clothes and parts of the body count too."
+          ],
+          "easier": "Hunt together as one group.",
+          "harder": "Find three things before you count down to zero."
+        },
+        {
+          "id": "last-sound-hunt",
+          "title": "Last Sound Hunt",
+          "skill": "ending",
+          "objective": "Identify the sounds at the end of words.",
+          "steps": [
+            "Choose an ending sound, such as /k/, and say it together.",
+            "Children look for something that ends with the sound, such as a *book*, a *clock* or a *sock*.",
+            "Say each word slowly together and listen for the last sound.",
+            "Choose a new sound, such as /t/ or /p/, and hunt again."
+          ],
+          "tips": [
+            "Listen for the last sound, not the last letter. *Table* ends with the sound /l/.",
+            "Check a guess by saying the word slowly together."
+          ],
+          "easier": "Point to two things and ask which one ends with the sound.",
+          "harder": "Find something that begins and ends with the same sound."
+        }
+      ]
+    },
+    {
+      "id": "robot-talk",
+      "title": "Robot Talk",
+      "summary": "Speak like a robot, one sound at a time.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "understand-the-robot",
+          "title": "Understand the Robot",
+          "skill": "blending",
+          "objective": "Blend individual sounds to say simple words.",
+          "steps": [
+            "Tell the children that you are a robot who speaks one sound at a time.",
+            "In a robot voice, say the sounds of a word, such as /s/ /u/ /n/.",
+            "Children work out the word and say it in their normal voices.",
+            "Give the robot’s orders too: “Please /s/ /i/ /t/.” “Please /h/ /o/ /p/.”"
+          ],
+          "tips": [
+            "Keep each sound short and clear. Say /s/, not “suh”.",
+            "Use words that children can act out."
+          ],
+          "easier": "Let children choose from two words: “Did the robot say *sun* or *cup*?”",
+          "harder": "Say a whole sentence with one robot word: “I can see a /f/ /r/ /o/ /g/.”"
+        },
+        {
+          "id": "be-the-robot",
+          "title": "Be the Robot",
+          "skill": "segmenting",
+          "objective": "Break simple words into individual sounds.",
+          "steps": [
+            "Say a simple word in your normal voice, such as *map*.",
+            "Children repeat it in robot voices, one sound at a time: “/m/ /a/ /p/.”",
+            "Add a stiff robot movement for each sound.",
+            "Let a child choose the next word."
+          ],
+          "tips": [
+            "Do the first few words together.",
+            "Count the movements to check that no sound is missing."
+          ],
+          "easier": "Say the first sound, and let children finish.",
+          "harder": "Use words with four sounds, such as *hand* or *stop*."
+        }
+      ]
+    },
+    {
+      "id": "thumbs-up-thumbs-down",
+      "title": "Thumbs Up, Thumbs Down",
+      "summary": "Children listen to two words and show their answer with a thumb.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "do-they-rhyme",
+          "title": "Do They Rhyme?",
+          "skill": "rhyming",
+          "objective": "Recognise words that rhyme.",
+          "steps": [
+            "Say two words, such as *cat* and *hat*.",
+            "Children show thumbs up if the words rhyme and thumbs down if they do not.",
+            "Say the words again together and listen to the endings.",
+            "Repeat. Mix in words that do not rhyme, such as *dog* and *sun*."
+          ],
+          "tips": [
+            "Say, “Ready, show me!” so that everyone answers at the same time.",
+            "Children can keep their thumbs close to their chests if they are unsure."
+          ],
+          "easier": "Make the words that do not rhyme sound very different.",
+          "harder": "When the answer is thumbs down, children change one word to make a rhyme."
+        },
+        {
+          "id": "same-start",
+          "title": "Same Start?",
+          "skill": "beginning",
+          "objective": "Recognise words that begin with the same sound.",
+          "steps": [
+            "Say two words, such as *moon* and *milk*.",
+            "Children show thumbs up if the words begin with the same sound and thumbs down if they do not.",
+            "Ask, “What sound can you hear at the beginning?”",
+            "Repeat with different words."
+          ],
+          "tips": [
+            "Say the first sound of each word clearly.",
+            "Praise careful listening, whatever the answer."
+          ],
+          "easier": "Repeat the first sound of each word before children answer.",
+          "harder": "Say three words. All of them must begin with the same sound."
+        }
+      ]
+    },
+    {
+      "id": "odd-one-out",
+      "title": "Odd One Out",
+      "summary": "Children listen to three words and find the one that does not belong.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "rhyme-odd-one-out",
+          "title": "Rhyme Odd One Out",
+          "skill": "rhyming",
+          "objective": "Recognise words that rhyme, and words that do not.",
+          "steps": [
+            "Say three words, such as *pig*, *wig* and *sun*.",
+            "Ask, “Which one does not rhyme?”",
+            "Children hold up one, two or three fingers to show their answer.",
+            "Say the rhyming words together, then try three more."
+          ],
+          "tips": [
+            "Say the words twice, slowly, before children answer.",
+            "Change where the odd word comes each time."
+          ],
+          "easier": "Tell children the first two words rhyme. Does the third one?",
+          "harder": "Children add one more word that rhymes."
+        },
+        {
+          "id": "last-sound-odd-one-out",
+          "title": "Last Sound Odd One Out",
+          "skill": "ending",
+          "objective": "Identify the sounds at the end of words.",
+          "steps": [
+            "Say three words, such as *bus*, *kiss* and *map*.",
+            "Ask, “Which one ends with a different sound?”",
+            "Children hold up one, two or three fingers to show their answer.",
+            "Say the last sound of each word together, then try three more."
+          ],
+          "tips": [
+            "Use the word list below to choose two words with the same ending sound and one that is different."
+          ],
+          "easier": "Use only two words: “Do they end with the same sound?”",
+          "harder": "Children make up three words for the group."
+        }
+      ]
+    },
+    {
+      "id": "air-writing",
+      "title": "Mystery Air Writing",
+      "summary": "Write a giant letter in the air, and let children guess it.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "guess-the-letter",
+          "title": "Guess the Letter",
+          "skill": "letters",
+          "objective": "Recognise letters and say their sounds.",
+          "steps": [
+            "Turn your back to the children, so that they see the letter the right way round.",
+            "Write a large lower-case letter slowly in the air, such as *s*.",
+            "Children say the sound of the letter.",
+            "Everyone writes it in the air together and says the sound.",
+            "Let a child write the next letter."
+          ],
+          "tips": [
+            "Start with letters that look very different, such as *s*, *m* and *t*.",
+            "Check that you form the letter correctly, because children will copy you."
+          ],
+          "easier": "Tell children which two letters it might be.",
+          "harder": "Children say a word that begins with the sound."
+        },
+        {
+          "id": "spell-it-in-the-air",
+          "title": "Spell It in the Air",
+          "skill": "blending",
+          "objective": "Recognise letters and blend their sounds to read simple words.",
+          "steps": [
+            "With your back to the children, write the letters of a short word one at a time, such as *s*, *u* and *n*.",
+            "Children say each sound as you finish the letter.",
+            "Children blend the sounds and say the word: “Sun!”",
+            "Everyone writes the word in the air together."
+          ],
+          "tips": [
+            "Pause after each letter.",
+            "Say the sounds again from the start if children lose track."
+          ],
+          "easier": "Say each sound yourself, and let children blend them.",
+          "harder": "Write a word with a digraph, such as *ship*."
+        }
+      ]
+    },
+    {
+      "id": "sound-steps",
+      "title": "Sound Steps",
+      "summary": "Children jump, step or clap once for each sound in a word.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "jump-the-sounds",
+          "title": "Jump the Sounds",
+          "skill": "segmenting",
+          "objective": "Break simple words into individual sounds and count them.",
+          "steps": [
+            "Everyone stands with space around them.",
+            "Say a simple word, such as *sun*.",
+            "Children jump once for each sound as they say it: “/s/ /u/ /n/.”",
+            "Ask, “How many jumps?”",
+            "Repeat with different words and different movements, such as stamps or claps."
+          ],
+          "tips": [
+            "Do the first word together.",
+            "Count the sounds, not the letters. *Fish* has three sounds: /f/ /i/ /sh/.",
+            "If children need to be quiet, tap knees or use fingers."
+          ],
+          "easier": "Do the movements while you say the sounds.",
+          "harder": "Mix words with two, three and four sounds, such as *up*, *bed* and *frog*."
+        }
+      ]
+    },
+    {
+      "id": "change-one-sound",
+      "title": "Change One Sound",
+      "summary": "Turn one word into another by changing a single sound.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "swap-the-first-sound",
+          "title": "Swap the First Sound",
+          "skill": "blending",
+          "objective": "Blend a new beginning sound to make a new word.",
+          "steps": [
+            "Say a word together, such as *cat*.",
+            "Say, “Take away /c/ and put in /h/. What is the new word?”",
+            "Children say the new word: “Hat!”",
+            "Keep going from the new word: *hat*, *mat*, *sat*, *bat*.",
+            "See how many words you can make before you run out."
+          ],
+          "tips": [
+            "Hold up three fingers for the three sounds. Wiggle the one that changes.",
+            "Made-up words are fun. Ask, “Is that a real word?”"
+          ],
+          "easier": "Say the new sounds slowly, /h/ /a/ /t/, and let children blend them.",
+          "harder": "Change the last or middle sound: *cat*, *cap*, *cup*."
+        }
+      ]
+    },
+    {
+      "id": "stand-up-sit-down",
+      "title": "Stand Up, Sit Down",
+      "summary": "Children stand when they hear the target sound and sit when they do not.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "stand-for-the-last-sound",
+          "title": "Stand for the Last Sound",
+          "skill": "ending",
+          "objective": "Identify the sounds at the end of words.",
+          "steps": [
+            "Choose an ending sound, such as /p/.",
+            "Say words one at a time. Children stand if the word ends with /p/, such as *cup*, *map* or *top*, and sit if it does not.",
+            "Say each word again together and listen for the last sound.",
+            "Choose a new sound after five or six words."
+          ],
+          "tips": [
+            "Everyone can also raise a hand instead of standing.",
+            "Say the word at normal speed first, then slowly."
+          ],
+          "easier": "Use words that end with sounds that are very different, such as *cup* and *bus*.",
+          "harder": "Use words that begin with the target sound, to catch children out: *pen* begins with /p/ but does not end with it."
+        },
+        {
+          "id": "stand-for-the-first-sound",
+          "title": "Stand for the First Sound",
+          "skill": "beginning",
+          "objective": "Identify the beginning sounds of words.",
+          "steps": [
+            "Choose a beginning sound, such as /m/.",
+            "Say words one at a time. Children stand if the word begins with /m/, such as *moon*, *milk* or *mat*, and sit if it does not.",
+            "Choose a new sound after five or six words."
+          ],
+          "tips": [
+            "Pause before you say each word, to build suspense.",
+            "Let a child call out the words."
+          ],
+          "easier": "Show the shape of your mouth as you say the first sound.",
+          "harder": "Tell a short silly story. Children stand each time they hear a word that begins with the sound."
+        }
+      ]
+    },
+    {
+      "id": "silly-shopping",
+      "title": "Silly Shopping",
+      "summary": "Build a silly shopping list in which everything begins with the same sound.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "fill-the-trolley",
+          "title": "Fill the Trolley",
+          "skill": "beginning",
+          "objective": "Think of words that begin with the same sound.",
+          "steps": [
+            "Choose a letter sound, such as /s/.",
+            "Say, “I went to the shop and bought a *sock*.”",
+            "The next player repeats it and adds something that begins with the same sound: “I went to the shop and bought a *sock* and a *snake*.”",
+            "Continue around the group. The sillier the list, the better.",
+            "Start a new list with a new sound."
+          ],
+          "tips": [
+            "Children can act out each thing to help everyone remember.",
+            "Help one another with the list. It is not a memory test."
+          ],
+          "easier": "Children add one thing without repeating the whole list.",
+          "harder": "Add a describing word with the same sound, such as a *silly sock*."
+        }
+      ]
+    },
+    {
+      "id": "catch-the-sound",
+      "title": "Catch the Sound",
+      "summary": "Children listen for a sound in the story you have just read.",
+      "tags": [
+        "one-or-two",
+        "small-space",
+        "calm"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "catch-it-in-the-story",
+          "title": "Catch It in the Story",
+          "skill": "beginning",
+          "objective": "Recognise a sound in the words of a story.",
+          "steps": [
+            "After reading, choose a sound that comes up often in today’s storybook, such as the first sound in a character’s name.",
+            "Say the sound together.",
+            "Read one page again slowly.",
+            "Children ‘catch’ the sound with their hands each time they hear a word that begins with it.",
+            "Say the words you caught together."
+          ],
+          "tips": [
+            "Read the whole story for enjoyment first. Play this only afterwards.",
+            "One page is enough."
+          ],
+          "easier": "Read one sentence at a time, and pause after it.",
+          "harder": "Half the group catches one sound, and the other half catches another."
+        }
+      ]
+    },
+    {
+      "id": "shh-or-choo-choo",
+      "title": "Shh or Choo-Choo?",
+      "summary": "Children do a different action for each two-letter sound.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft",
+      "new": true,
+      "variations": [
+        {
+          "id": "sh-ch-or-th",
+          "title": "Sh, Ch or Th?",
+          "skill": "digraphs",
+          "objective": "Recognise the sounds of the digraphs *sh*, *ch* and *th*.",
+          "steps": [
+            {
+              "text": "Give each digraph an action:",
+              "examples": [
+                "*sh*: put a finger on your lips",
+                "*ch*: move your arms like a train",
+                "*th*: point to your teeth"
+              ]
+            },
+            "Explain that a digraph is two letters that make one sound. Practise each sound with its action.",
+            "Say a word, such as *ship*. Children do the action for the digraph they hear, and say the sound.",
+            "Continue with different words, such as *chin*, *thin*, *shop*, *chop* and *thumb*."
+          ],
+          "tips": [
+            "Start with two digraphs, *sh* and *ch*, before you add *th*.",
+            "Say the words clearly and face the children, so that they can see your mouth."
+          ],
+          "easier": "Say only the sound, not the whole word.",
+          "harder": "Use words with the digraph at the end, such as *fish*, *lunch* and *bath*."
         }
       ]
     }
-  ]
+  ],
+  "tags": [
+    {
+      "id": "one-or-two",
+      "title": "One or two children"
+    },
+    {
+      "id": "small-space",
+      "title": "A small space"
+    },
+    {
+      "id": "calm",
+      "title": "A calm moment"
+    }
+  ],
+  "wordLists": {
+    "letters": [
+      {
+        "label": "/s/",
+        "words": "*sun*, *sock*, *soap*, *sit*"
+      },
+      {
+        "label": "/m/",
+        "words": "*moon*, *milk*, *mat*, *mouse*"
+      },
+      {
+        "label": "/t/",
+        "words": "*tap*, *ten*, *toy*, *tiger*"
+      },
+      {
+        "label": "/b/",
+        "words": "*ball*, *bus*, *bed*, *banana*"
+      },
+      {
+        "label": "/p/",
+        "words": "*pen*, *pig*, *pot*, *park*"
+      },
+      {
+        "label": "/d/",
+        "words": "*dog*, *door*, *duck*, *dance*"
+      },
+      {
+        "label": "/f/",
+        "words": "*fish*, *fan*, *foot*, *five*"
+      },
+      {
+        "label": "/h/",
+        "words": "*hat*, *hen*, *hand*, *house*"
+      },
+      {
+        "label": "/r/",
+        "words": "*rain*, *red*, *run*, *rice*"
+      },
+      {
+        "label": "/l/",
+        "words": "*leg*, *lion*, *lamp*, *leaf*"
+      },
+      {
+        "label": "/n/",
+        "words": "*nose*, *net*, *nine*, *nut*"
+      },
+      {
+        "label": "/c/",
+        "words": "*cat*, *cup*, *car*, *cake*"
+      }
+    ],
+    "beginning": [
+      {
+        "label": "/s/",
+        "words": "*sun*, *sock*, *soap*, *sit*"
+      },
+      {
+        "label": "/m/",
+        "words": "*moon*, *milk*, *mat*, *mouse*"
+      },
+      {
+        "label": "/t/",
+        "words": "*tap*, *ten*, *toy*, *tiger*"
+      },
+      {
+        "label": "/b/",
+        "words": "*ball*, *bus*, *bed*, *banana*"
+      },
+      {
+        "label": "/p/",
+        "words": "*pen*, *pig*, *pot*, *park*"
+      },
+      {
+        "label": "/d/",
+        "words": "*dog*, *door*, *duck*, *dance*"
+      },
+      {
+        "label": "/f/",
+        "words": "*fish*, *fan*, *foot*, *five*"
+      },
+      {
+        "label": "/h/",
+        "words": "*hat*, *hen*, *hand*, *house*"
+      },
+      {
+        "label": "/r/",
+        "words": "*rain*, *red*, *run*, *rice*"
+      },
+      {
+        "label": "/l/",
+        "words": "*leg*, *lion*, *lamp*, *leaf*"
+      },
+      {
+        "label": "/n/",
+        "words": "*nose*, *net*, *nine*, *nut*"
+      },
+      {
+        "label": "/c/",
+        "words": "*cat*, *cup*, *car*, *cake*"
+      }
+    ],
+    "ending": [
+      {
+        "label": "/t/",
+        "words": "*cat*, *hat*, *sit*, *foot*"
+      },
+      {
+        "label": "/p/",
+        "words": "*cup*, *map*, *top*, *sleep*"
+      },
+      {
+        "label": "/n/",
+        "words": "*sun*, *pen*, *ten*, *rain*"
+      },
+      {
+        "label": "/g/",
+        "words": "*dog*, *bag*, *pig*, *mug*"
+      },
+      {
+        "label": "/m/",
+        "words": "*jam*, *drum*, *swim*, *team*"
+      },
+      {
+        "label": "/d/",
+        "words": "*bed*, *red*, *sad*, *road*"
+      },
+      {
+        "label": "/s/",
+        "words": "*bus*, *kiss*, *dress*, *gas*"
+      },
+      {
+        "label": "/k/",
+        "words": "*book*, *duck*, *milk*, *sock*"
+      },
+      {
+        "label": "/b/",
+        "words": "*crab*, *web*, *tub*, *cub*"
+      }
+    ],
+    "digraphs": [
+      {
+        "label": "*sh*",
+        "words": "*ship*, *shop*, *shoe*, *fish*, *brush*"
+      },
+      {
+        "label": "*ch*",
+        "words": "*chin*, *chop*, *cheese*, *lunch*, *beach*"
+      },
+      {
+        "label": "*th*",
+        "words": "*thin*, *thumb*, *think*, *bath*, *tooth*"
+      }
+    ],
+    "rhyming": [
+      {
+        "label": "-at",
+        "words": "*cat*, *bat*, *mat*, *hat*, *rat*, *pat*, *sat*"
+      },
+      {
+        "label": "-an",
+        "words": "*can*, *pan*, *man*, *fan*, *ran*, *van*"
+      },
+      {
+        "label": "-ap",
+        "words": "*cap*, *nap*, *map*, *gap*, *tap*, *lap*"
+      },
+      {
+        "label": "-en",
+        "words": "*hen*, *pen*, *ten*, *men*, *den*"
+      },
+      {
+        "label": "-et",
+        "words": "*net*, *wet*, *pet*, *jet*, *vet*, *let*, *met*, *set*"
+      },
+      {
+        "label": "-ig",
+        "words": "*pig*, *wig*, *dig*, *fig*, *big*, *jig*"
+      },
+      {
+        "label": "-ip",
+        "words": "*rip*, *lip*, *zip*, *sip*, *tip*, *dip*"
+      },
+      {
+        "label": "-ot",
+        "words": "*pot*, *hot*, *lot*, *not*, *dot*, *got*"
+      },
+      {
+        "label": "-og",
+        "words": "*dog*, *log*, *fog*, *jog*, *hog*"
+      },
+      {
+        "label": "-ut",
+        "words": "*cut*, *hut*, *nut*, *rut*, *gut*"
+      },
+      {
+        "label": "-ug",
+        "words": "*bug*, *hug*, *jug*, *mug*, *rug*, *tug*"
+      }
+    ],
+    "blending": [
+      {
+        "label": "Three sounds",
+        "words": "*cat* /c/ /a/ /t/, *sun* /s/ /u/ /n/, *pig* /p/ /i/ /g/, *bed* /b/ /e/ /d/, *hop* /h/ /o/ /p/, *map* /m/ /a/ /p/"
+      },
+      {
+        "label": "Three sounds, with two letters that work together",
+        "words": "*ship* /sh/ /i/ /p/, *chin* /ch/ /i/ /n/, *fish* /f/ /i/ /sh/, *rain* /r/ /ai/ /n/"
+      },
+      {
+        "label": "Four sounds",
+        "words": "*frog* /f/ /r/ /o/ /g/, *crab* /c/ /r/ /a/ /b/, *stop* /s/ /t/ /o/ /p/, *flag* /f/ /l/ /a/ /g/, *hand* /h/ /a/ /n/ /d/, *float* /f/ /l/ /oa/ /t/"
+      }
+    ],
+    "segmenting": [
+      {
+        "label": "Three sounds",
+        "words": "*cat* /c/ /a/ /t/, *sun* /s/ /u/ /n/, *pig* /p/ /i/ /g/, *bed* /b/ /e/ /d/, *hop* /h/ /o/ /p/, *map* /m/ /a/ /p/"
+      },
+      {
+        "label": "Three sounds, with two letters that work together",
+        "words": "*ship* /sh/ /i/ /p/, *chin* /ch/ /i/ /n/, *fish* /f/ /i/ /sh/, *rain* /r/ /ai/ /n/"
+      },
+      {
+        "label": "Four sounds",
+        "words": "*frog* /f/ /r/ /o/ /g/, *crab* /c/ /r/ /a/ /b/, *stop* /s/ /t/ /o/ /p/, *flag* /f/ /l/ /a/ /g/, *hand* /h/ /a/ /n/ /d/, *float* /f/ /l/ /oa/ /t/"
+      }
+    ]
+  }
 }

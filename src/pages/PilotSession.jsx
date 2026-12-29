@@ -5,6 +5,7 @@ import { useHub } from '@/components/hub/HubProvider';
 import Markdown from '@/components/hub/Markdown';
 import PageNotFound from '@/lib/PageNotFound';
 import { CARD, PAGE, PageHeader, PlaceholderNote } from '@/components/hub/common';
+import Rich from '@/components/hub/Rich';
 
 const textLink = 'inline-flex items-center gap-2 min-h-11 text-primary font-medium underline underline-offset-4';
 
@@ -76,7 +77,7 @@ export default function PilotSession() {
               {s.placeholder && <PlaceholderNote>{s.placeholder}</PlaceholderNote>}
               {s.link && (
                 <Link to={s.link.to} className={textLink}>
-                  {s.link.label}
+                  <Rich>{s.link.label}</Rich>
                 </Link>
               )}
               <p className="mt-3 pt-4 border-t border-border flex gap-2.5">

@@ -547,7 +547,7 @@
         "What are the steps for teaching a new sound?",
         "teach phonics alphabet"
       ],
-      "answer": "**Try this:** Show the letter, model its sound, invite the child to repeat it and connect it to a familiar word. Then look for objects nearby that begin with the same sound.\n\n**You can say:** “This is s. Its sound is /sss/, like the start of sock. Can you hear /sss/ in sock?”\n\n**Remember:** A few sounds at a time is plenty. Come back to them often.",
+      "answer": "**Try this:** Show the letter, model its sound, invite the child to repeat it and connect it to a familiar word. Then look for objects nearby that begin with the same sound.\n\n**You can say:** “This is *s*. Its sound is /sss/, like the start of *sock*. Can you hear /sss/ in *sock*?”\n\n**Remember:** A few sounds at a time is plenty. Come back to them often.",
       "links": [
         {
           "to": "/learning/module-3/lesson-3-5",
@@ -571,7 +571,7 @@
         "forgot sound from last week",
         "forgets everything by next week"
       ],
-      "answer": "**Try this:** Begin each activity with a quick revision of a few familiar sounds. Use flashcards, a whiteboard or a short game, and connect each sound to the same familiar word.\n\n**You can say:** “Let's wake up our sounds. What sound does this one make? It's at the start of hat.”\n\n**Remember:** Forgetting is normal. Quick, regular revision helps children to recall sounds without having to stop and think.",
+      "answer": "**Try this:** Begin each activity with a quick revision of a few familiar sounds. Use flashcards, a whiteboard or a short game, and connect each sound to the same familiar word.\n\n**You can say:** “Let's wake up our sounds. What sound does this one make? It's at the start of *hat*.”\n\n**Remember:** Forgetting is normal. Quick, regular revision helps children to recall sounds without having to stop and think.",
       "links": [
         {
           "to": "/learning/module-3/lesson-3-6",
@@ -622,7 +622,7 @@
         "The child says muh or tuh",
         "pronounce sounds accurately correctly pronunciation"
       ],
-      "answer": "**Try this:** Hold sounds that can be stretched, such as /m/ and /s/. Keep sounds such as /t/ and /p/ short and light. Check yourself with the recordings in the Sound Library.\n\n**You can say:** “Listen: /mmm/. Now you try, with nothing on the end.”\n\n**Remember:** “muh-a-tuh” does not blend into mat, but /m/ /a/ /t/ does.",
+      "answer": "**Try this:** Hold sounds that can be stretched, such as /m/ and /s/. Keep sounds such as /t/ and /p/ short and light. Check yourself with the recordings in the Sound Library.\n\n**You can say:** “Listen: /mmm/. Now you try, with nothing on the end.”\n\n**Remember:** “muh-a-tuh” does not blend into *mat*, but /m/ /a/ /t/ does.",
       "links": [
         {
           "to": "/learning/module-2/lesson-2-4",
@@ -642,21 +642,21 @@
     {
       "id": "b-and-d",
       "topic": "letters",
-      "question": "How do I help a child who mixes up b and d?",
+      "question": "How do I help a child who mixes up *b* and *d*?",
       "alsoAsked": [
         "confuses similar letters",
         "reverses letters b d p q",
         "confuses p and q"
       ],
-      "answer": "**Try this:** Place the two letters side by side. Compare their shapes, say each sound, then practise one letter at a time.\n\n**You can say:** “Look at where the round part is. This one is /b/, as in bat. This one is /d/, as in dog.”\n\n**Remember:** Many children mix these letters up. Stay relaxed and revisit them often.",
+      "answer": "**Try this:** Place the two letters side by side. Compare their shapes, say each sound, then practise one letter at a time.\n\n**You can say:** “Look at where the round part is. This one is /b/, as in *bat*. This one is /d/, as in *dog*.”\n\n**Remember:** Many children mix these letters up. Stay relaxed and revisit them often.",
       "links": [
         {
           "to": "/sounds/b",
-          "label": "b in the Sound Library"
+          "label": "*b* in the Sound Library"
         },
         {
           "to": "/sounds/d",
-          "label": "d in the Sound Library"
+          "label": "*d* in the Sound Library"
         }
       ],
       "source": "Nine-module curriculum",
@@ -675,7 +675,7 @@
         "pencil grip tripod holding a pencil",
         "writes letters the wrong way writing"
       ],
-      "answer": "**Try this:** Check the tripod grip: the pencil rests between the thumb and first two fingers. Model the letter, say its sound as you write and add a short story. Children who are not ready for a pencil can trace letters with a toy car, in the air or in sand.\n\n**You can say:** “For d, start with the round part, then go up and down. Here comes a donut beside the door.”\n\n**Remember:** Correct gently and early. Practise a letter soon after the child has learnt its sound.",
+      "answer": "**Try this:** Check the tripod grip: the pencil rests between the thumb and first two fingers. Model the letter, say its sound as you write and add a short story. Children who are not ready for a pencil can trace letters with a toy car, in the air or in sand.\n\n**You can say:** “For *d*, start with the round part, then go up and down. Here comes a donut beside the door.”\n\n**Remember:** Correct gently and early. Practise a letter soon after the child has learnt its sound.",
       "links": [
         {
           "to": "/scenarios#letter-formation",
@@ -713,7 +713,7 @@
         "letter sound groups",
         "which sounds first"
       ],
-      "answer": "The single-letter sounds are taught in four groups:\n\n- **Group 1:** s, a, t, i, p, n\n- **Group 2:** c/k, e, h, r, m, d\n- **Group 3:** g, o, u, l, f, b\n- **Group 4:** j, z, w, v, y, x\n\nChildren can start blending simple words as soon as they know their first sounds. They do not need to know every letter first.",
+      "answer": "The single-letter sounds are taught in four groups:\n\n- **Group 1:** *s*, *a*, *t*, *i*, *p*, *n*\n- **Group 2:** *c*/*k*, *e*, *h*, *r*, *m*, *d*\n- **Group 3:** *g*, *o*, *u*, *l*, *f*, *b*\n- **Group 4:** *j*, *z*, *w*, *v*, *y*, *x*\n\nChildren can start blending simple words as soon as they know their first sounds. They do not need to know every letter first.",
       "links": [
         {
           "to": "/learning/module-3",
@@ -733,7 +733,7 @@
         "What is blending?",
         "sounding out words"
       ],
-      "answer": "**Try this:** Start with two-sound words such as at and it. Point to each letter from left to right, stretch the sounds, then slide them together. Move on to three-sound words such as sat.\n\n**You can say:** “Say the sounds… now slide them together.”\n\n**Remember:** Model it first, then do it together, then let the child try.",
+      "answer": "**Try this:** Start with two-sound words such as *at* and *it*. Point to each letter from left to right, stretch the sounds, then slide them together. Move on to three-sound words such as *sat*.\n\n**You can say:** “Say the sounds… now slide them together.”\n\n**Remember:** Model it first, then do it together, then let the child try.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-4",
@@ -831,7 +831,7 @@
         "The child leaves off the start of the word",
         "says at instead of cat"
       ],
-      "answer": "**Try this:** Blend the first two sounds, hold them, then add the last one.\n\n**You can say:** “/k/ /a/, ca… now add /t/. cat!”\n\n**Remember:** Smaller steps leave the child with less to remember.",
+      "answer": "**Try this:** Blend the first two sounds, hold them, then add the last one.\n\n**You can say:** “/k/ /a/, ca… now add /t/. *cat*!”\n\n**Remember:** Smaller steps leave the child with less to remember.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-6",
@@ -853,7 +853,7 @@
         "sound boxes elkonin finger tapping",
         "help with spelling words"
       ],
-      "answer": "**Try this:** Segmenting is the reverse of blending: start with a spoken word and break it into sounds. Use one finger, one counter, one sound box or one ball toss for each sound.\n\n**You can say:** “cat. Tap the sounds with me: /k/ /a/ /t/. How many did you hear?”\n\n**Remember:** Count sounds, not letters. Use only letters that the child has learnt.",
+      "answer": "**Try this:** Segmenting is the reverse of blending: start with a spoken word and break it into sounds. Use one finger, one counter, one sound box or one ball toss for each sound.\n\n**You can say:** “*cat*. Tap the sounds with me: /k/ /a/ /t/. How many did you hear?”\n\n**Remember:** Count sounds, not letters. Use only letters that the child has learnt.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-5",
@@ -891,7 +891,7 @@
     {
       "id": "tricky-words",
       "topic": "blending",
-      "question": "How do I teach tricky words such as “the” and “said”?",
+      "question": "How do I teach tricky words such as *the* and *said*?",
       "alsoAsked": [
         "What are sight words?",
         "words that cannot be sounded out",
@@ -930,7 +930,7 @@
         "trigraph",
         "what is a trigraph"
       ],
-      "answer": "- In a **consonant blend**, each letter keeps its own sound. In **stop**, you can hear both /s/ and /t/.\n- A **digraph** is two letters representing one sound, such as sh in **ship**.\n- A **trigraph** is three letters representing one sound, such as igh in **night**.\n\nTo check, say the word slowly and count what you hear.",
+      "answer": "- In a **consonant blend**, each letter keeps its own sound. In *stop*, you can hear both /s/ and /t/.\n- A **digraph** is two letters representing one sound, such as *sh* in *ship*.\n- A **trigraph** is three letters representing one sound, such as *igh* in *night*.\n\nTo check, say the word slowly and count what you hear.",
       "links": [
         {
           "to": "/learning/module-6/lesson-6-1",
@@ -964,7 +964,7 @@
         "reads clap as cap",
         "reads slip as sip"
       ],
-      "answer": "**Try this:** Start from a word the child can read, then add one consonant: fog, then frog. Point to the letter that was missed.\n\n**You can say:** “You read most of the sounds. Look here: /f/ /r/. Now let's blend it together.”\n\n**Remember:** The child can usually blend already. The new part is two consonants side by side.",
+      "answer": "**Try this:** Start from a word the child can read, then add one consonant: *fog*, then *frog*. Point to the letter that was missed.\n\n**You can say:** “You read most of the sounds. Look here: /f/ /r/. Now let's blend it together.”\n\n**Remember:** The child can usually blend already. The new part is two consonants side by side.",
       "links": [
         {
           "to": "/learning/module-5/lesson-5-7",
@@ -1016,7 +1016,7 @@
     {
       "id": "magic-e",
       "topic": "patterns",
-      "question": "How do I explain Magic e?",
+      "question": "How do I explain Magic *e*?",
       "alsoAsked": [
         "silent e rule",
         "reads cape as cap",
@@ -1024,15 +1024,15 @@
         "pronounces the e in hope",
         "applies magic e to have"
       ],
-      "answer": "**Try this:** Show a pair of words, such as cap and cape. Read both, then cover and uncover the final e to compare them.\n\n**You can say:** “We don't hear this e, but it changes the vowel. cap… cape.”\n\n**Remember:** There are exceptions, such as have and give. Praise a child who tries the rule on them.",
+      "answer": "**Try this:** Show a pair of words, such as *cap* and *cape*. Read both, then cover and uncover the final *e* to compare them.\n\n**You can say:** “We don't hear this *e*, but it changes the vowel. *cap*… *cape*.”\n\n**Remember:** There are exceptions, such as *have* and *give*. Praise a child who tries the rule on them.",
       "links": [
         {
           "to": "/sounds/magic-e",
-          "label": "Magic e in the Sound Library"
+          "label": "Magic *e* in the Sound Library"
         },
         {
           "to": "/learning/module-7/lesson-7-6",
-          "label": "Magic e"
+          "label": "Magic *e*"
         }
       ],
       "source": "Nine-module curriculum",
@@ -1054,7 +1054,7 @@
         "double f l s z ending spelling rule puff",
         "spells bell as bel"
       ],
-      "answer": "**Try this:** Explain that f, l, s and z are often doubled after a short vowel in one-syllable words, as in puff, bell, miss and buzz. Help the child to work it out with questions.\n\n**You can say:** “Is it one syllable? What is the last sound? Is there a short vowel just before it?”\n\n**Remember:** It is a common convention with exceptions, such as bus and yes.",
+      "answer": "**Try this:** Explain that *f*, *l*, *s* and *z* are often doubled after a short vowel in one-syllable words, as in *puff*, *bell*, *miss* and *buzz*. Help the child to work it out with questions.\n\n**You can say:** “Is it one syllable? What is the last sound? Is there a short vowel just before it?”\n\n**Remember:** It is a common convention with exceptions, such as *bus* and *yes*.",
       "links": [
         {
           "to": "/sounds/floss",
@@ -1075,22 +1075,22 @@
     {
       "id": "ck-rule",
       "topic": "patterns",
-      "question": "When do we use ck instead of k?",
+      "question": "When do we use *ck* instead of *k*?",
       "alsoAsked": [
         "ck spelling rule",
         "k or ck at the end of a word",
         "spells duck as duk",
         "spells back as bak"
       ],
-      "answer": "**ck** commonly spells the /k/ sound immediately after a short vowel at the end of a one-syllable word, as in **duck** and **sock**. In **milk**, the /k/ comes after l, so ck is not used.\n\n**You can say:** “Is there a short vowel just before the /k/?”",
+      "answer": "*ck* commonly spells the /k/ sound immediately after a short vowel at the end of a one-syllable word, as in *duck* and *sock*. In *milk*, the /k/ comes after *l*, so *ck* is not used.\n\n**You can say:** “Is there a short vowel just before the /k/?”",
       "links": [
         {
           "to": "/sounds/ck",
-          "label": "ck in the Sound Library"
+          "label": "*ck* in the Sound Library"
         },
         {
           "to": "/learning/module-7/lesson-7-4",
-          "label": "The ck spelling rule"
+          "label": "The *ck* spelling rule"
         }
       ],
       "source": "Nine-module curriculum",
@@ -1117,7 +1117,7 @@
         "reads gym with the wrong y sound",
         "four sounds of y"
       ],
-      "answer": "**Try this:** Recognise what the child got right, then prompt another sound for the same letters.\n\n**You can say:** “You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”\n\n**Remember:** Trying another sound is what flexible readers do.",
+      "answer": "**Try this:** Recognise what the child got right, then prompt another sound for the same letters.\n\n**You can say:** “You've recognised the letters *ow*. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”\n\n**Remember:** Trying another sound is what flexible readers do.",
       "links": [
         {
           "to": "/learning/module-8/lesson-8-9",
@@ -1153,7 +1153,7 @@
         "spells boy as boi",
         "oi or oy"
       ],
-      "answer": "English often spells one sound in several ways, such as ai in **rain** and ay in **play**. Some spellings have a usual place: ai and oi are often found within words, while ay and oy are often found at the end.\n\n**You can say:** “You heard the sound correctly. At the end of a word, it is often spelt ay.”",
+      "answer": "English often spells one sound in several ways, such as *ai* in *rain* and *ay* in *play*. Some spellings have a usual place: *ai* and *oi* are often found within words, while *ay* and *oy* are often found at the end.\n\n**You can say:** “You heard the sound correctly. At the end of a word, it is often spelt *ay*.”",
       "links": [
         {
           "to": "/sounds?show=alternative-spellings",
@@ -1344,7 +1344,7 @@
         "use letter sounds in storytelling",
         "link phonics to stories books"
       ],
-      "answer": "**Try this:** Choose one or two words with a sound that most of the children are learning. Before or after the story, point to the letter and say the word. During the story, children can raise a hand when they hear the sound.\n\n**You can say:** “We learnt sh today. Can you find a word with sh on this page?”\n\n**Remember:** Keep the joy of the story first. Avoid stopping at an exciting moment.",
+      "answer": "**Try this:** Choose one or two words with a sound that most of the children are learning. Before or after the story, point to the letter and say the word. During the story, children can raise a hand when they hear the sound.\n\n**You can say:** “We learnt *sh* today. Can you find a word with *sh* on this page?”\n\n**Remember:** Keep the joy of the story first. Avoid stopping at an exciting moment.",
       "links": [
         {
           "to": "/learning/module-9/lesson-9-5",
@@ -1679,7 +1679,7 @@
         "mixed ability group",
         "one child is ahead of the others bored needs challenge"
       ],
-      "answer": "**Try this:** Group children who are at a similar level, with no more than two or three children to each volunteer for Power Up. Give a confident reader longer words, or ask them to find a pattern in a storybook.\n\n**You can say:** “You find words with sh on this page while we practise this one together.”\n\n**Remember:** The guide recommends one volunteer to one or two children where possible.",
+      "answer": "**Try this:** Group children who are at a similar level, with no more than two or three children to each volunteer for Power Up. Give a confident reader longer words, or ask them to find a pattern in a storybook.\n\n**You can say:** “You find words with *sh* on this page while we practise this one together.”\n\n**Remember:** The guide recommends one volunteer to one or two children where possible.",
       "links": [
         {
           "to": "/learning/module-9/lesson-9-4",
@@ -2214,6 +2214,10 @@
       "answer": "Play lets children explore the theme of a story through hands-on activities.\n\nTo keep it meaningful, connect the activity to the characters, events or ideas in the book, and talk about them while the children work.\n\n**You can say:**“Why do you think the bear needed a new house? What will yours have?”",
       "links": [
         {
+          "to": "/learning/play-1",
+          "label": "Play Module 1: Playing Into the Story"
+        },
+        {
           "to": "/play",
           "label": "Tuning In Activities"
         }
@@ -2224,6 +2228,54 @@
         "PLY010",
         "ACT009"
       ],
+      "status": "draft"
+    },
+    {
+      "id": "why-tuning-in",
+      "topic": "play",
+      "question": "Why does Tuning In matter?",
+      "alsoAsked": [
+        "what is tuning in",
+        "why play before the story",
+        "can I skip tuning in",
+        "purpose of the warm up"
+      ],
+      "answer": "Tuning In gets children’s attention and gets them thinking about the topic of the book before the story starts. It also helps them to settle and feel welcome.\n\nIt can be a poem, song, game or conversation. Always finish by linking it to the story.\n\n**You can say:** “Those monkeys were cheeky! There are monkeys in this story too. What do you think they will do?”",
+      "links": [
+        {
+          "to": "/learning/play-1/why-tuning-in-matters",
+          "label": "Learn why Tuning In matters"
+        },
+        {
+          "to": "/play",
+          "label": "Choose a Tuning In activity"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "lead-tuning-in",
+      "topic": "play",
+      "question": "How do I lead a Tuning In activity?",
+      "alsoAsked": [
+        "how do I link a game to the story",
+        "how do I run the warm up",
+        "steps for tuning in",
+        "how to do tuning in"
+      ],
+      "answer": "1. **Prepare:** read the storybook and try the activity yourself.\n2. **Explain:** give one short instruction at a time and show what to do.\n3. **Engage:** join in, ask questions and welcome ideas.\n4. **Check:** look around and help anyone who needs it.\n5. **Reinforce:** bring the energy down, show the cover and say what the activity and the story have in common.\n\nTuning In takes about 5 minutes.",
+      "links": [
+        {
+          "to": "/learning/play-1/lead-it-in-five-steps",
+          "label": "Lead it in five steps"
+        },
+        {
+          "to": "/scenarios#playing-into-the-story",
+          "label": "Practise: Playing Into the Story"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
       "status": "draft"
     },
     {
@@ -2453,7 +2505,7 @@
         "uppercase only lowercase",
         "big letters and small letters"
       ],
-      "answer": "**Try this:** Match each capital letter to its small letter, a few pairs at a time. Say the same sound for both.\n\n**You can say:** “Big M and small m. They both say /m/.”",
+      "answer": "**Try this:** Match each capital letter to its small letter, a few pairs at a time. Say the same sound for both.\n\n**You can say:** “Big *M* and small *m*. They both say /m/.”",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2480,14 +2532,14 @@
     {
       "id": "c-and-k",
       "topic": "letters",
-      "question": "Why do c and k have the same sound?",
+      "question": "Why do *c* and *k* have the same sound?",
       "alsoAsked": [
         "difference between c and k",
         "explain c and k",
         "cat and kit",
         "c in cat and city"
       ],
-      "answer": "Both letters can spell the sound /k/, as in **cat** and **kit**. Teach them as two spellings of one sound.\n\n**You can say:** “These letters look different, but they make the same sound here.”\n\n**Remember:** The letter c can also make another sound, as in **city**. If a child notices, say that they are right and return to the pattern you are practising.",
+      "answer": "Both letters can spell the sound /k/, as in *cat* and *kit*. Teach them as two spellings of one sound.\n\n**You can say:** “These letters look different, but they make the same sound here.”\n\n**Remember:** The letter *c* can also make another sound, as in *city*. If a child notices, say that they are right and return to the pattern you are practising.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2499,12 +2551,12 @@
     {
       "id": "sound-of-x",
       "topic": "letters",
-      "question": "What sound does x make?",
+      "question": "What sound does *x* make?",
       "alsoAsked": [
         "pronounce x box",
         "sound of x"
       ],
-      "answer": "In words such as **box**, x usually stands for two sounds said together: /k/ and /s/. Listen for them at the end of the word.",
+      "answer": "In words such as *box*, *x* usually stands for two sounds said together: /k/ and /s/. Listen for them at the end of the word.",
       "links": [
         {
           "to": "/sounds?show=letters",
@@ -2528,7 +2580,7 @@
         "confuses short vowels",
         "mixes up a e i o u"
       ],
-      "answer": "**Try this:** Compare two vowels at a time. Listen to both recordings in the Sound Library, then read a pair of words that differ only in the vowel, such as pin and pen.\n\n**You can say:** “Look at the middle letter. Is it /i/ or /e/? Let's blend it again.”\n\n**Remember:** Short vowels sound alike to many children. Keep to one pair until it is secure.",
+      "answer": "**Try this:** Compare two vowels at a time. Listen to both recordings in the Sound Library, then read a pair of words that differ only in the vowel, such as *pin* and *pen*.\n\n**You can say:** “Look at the middle letter. Is it /i/ or /e/? Let's blend it again.”\n\n**Remember:** Short vowels sound alike to many children. Keep to one pair until it is secure.",
       "links": [
         {
           "to": "/sounds?show=letters",
@@ -2547,7 +2599,7 @@
     {
       "id": "f-v-s-z",
       "topic": "letters",
-      "question": "How do I help a child who mixes up f and v, or s and z?",
+      "question": "How do I help a child who mixes up *f* and *v*, or *s* and *z*?",
       "alsoAsked": [
         "confuses f and v",
         "confuses s and z",
@@ -2678,7 +2730,7 @@
         "sounds correct but blending wrong",
         "sounds it out and says another word"
       ],
-      "answer": "**Try this:** Praise the sounds, then model joining them again with fewer gaps. Use a shorter word if the child needs it.\n\n**You can say:** “Your sounds were right. Listen as I join them: sssaaat, sat. Now you.”",
+      "answer": "**Try this:** Praise the sounds, then model joining them again with fewer gaps. Use a shorter word if the child needs it.\n\n**You can say:** “Your sounds were right. Listen as I join them: sssaaat, *sat*. Now you.”",
       "links": [
         {
           "to": "/scenarios#blending",
@@ -2700,7 +2752,7 @@
         "reads cat but cannot segment",
         "cannot split the word"
       ],
-      "answer": "**Try this:** Use counters or sound boxes. Say the word slowly and move one counter for each sound.\n\n**You can say:** “Say cat slowly. Push one counter for each sound you hear.”\n\n**Remember:** Reading a word and breaking it up are different skills, so this needs its own practice.",
+      "answer": "**Try this:** Use counters or sound boxes. Say the word slowly and move one counter for each sound.\n\n**You can say:** “Say *cat* slowly. Push one counter for each sound you hear.”\n\n**Remember:** Reading a word and breaking it up are different skills, so this needs its own practice.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-5",
@@ -2759,7 +2811,7 @@
         "how do I know the child has mastered it",
         "does completing the activity mean mastery"
       ],
-      "answer": "**Try this:** Use new words with the same pattern. If the child can read sat, try pat or sit.\n\n**You can say:** “You know this one well. Let's try one you haven't seen.”\n\n**Remember:** A child has learnt a skill when they can use it without help, on different words and on different days.",
+      "answer": "**Try this:** Use new words with the same pattern. If the child can read *sat*, try *pat* or *sit*.\n\n**You can say:** “You know this one well. Let's try one you haven't seen.”\n\n**Remember:** A child has learnt a skill when they can use it without help, on different words and on different days.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2799,7 +2851,7 @@
         "four letter words",
         "child reads easily give harder words activity too easy"
       ],
-      "answer": "**Try this:** Build from a word the child can read by adding one sound: lip to slip, or pan to pant.\n\n**You can say:** “You can read lip. Now I'm adding /s/ at the front. What does it say?”\n\n**Remember:** For a child who finds the work easy, use more words with patterns they have learnt before you move to new ones.",
+      "answer": "**Try this:** Build from a word the child can read by adding one sound: *lip* to *slip*, or *pan* to *pant*.\n\n**You can say:** “You can read *lip*. Now I'm adding /s/ at the front. What does it say?”\n\n**Remember:** For a child who finds the work easy, use more words with patterns they have learnt before you move to new ones.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2817,7 +2869,7 @@
         "do volunteers need to memorise every rule",
         "do children need to memorise rules"
       ],
-      "answer": "Start with clear examples and add a short explanation. For instance, compare cap and cape before you name Magic e.\n\nNeither you nor the children need to memorise every rule. Practise the common patterns, accept that English has exceptions, and use the Sound Library when you prepare.",
+      "answer": "Start with clear examples and add a short explanation. For instance, compare *cap* and *cape* before you name Magic *e*.\n\nNeither you nor the children need to memorise every rule. Practise the common patterns, accept that English has exceptions, and use the Sound Library when you prepare.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2839,7 +2891,7 @@
         "list of consonant blends",
         "teach a blend as one sound"
       ],
-      "answer": "- **L-blends:** bl, cl, fl, gl, pl, sl, as in flag and slip\n- **R-blends:** br, cr, dr, fr, gr, pr, tr, as in frog and trip\n- **S-blends:** sk, sm, sn, sp, st, sw, as in stop and swim\n- **End-blends:** two consonants at the end of a word, such as nd in hand and mp in lamp\n\nEach letter keeps its own sound, so do not teach a blend as one new sound.",
+      "answer": "- **L-blends:** *bl*, *cl*, *fl*, *gl*, *pl*, *sl*, as in *flag* and *slip*\n- **R-blends:** *br*, *cr*, *dr*, *fr*, *gr*, *pr*, *tr*, as in *frog* and *trip*\n- **S-blends:** *sk*, *sm*, *sn*, *sp*, *st*, *sw*, as in *stop* and *swim*\n- **End-blends:** two consonants at the end of a word, such as *nd* in *hand* and *mp* in *lamp*\n\nEach letter keeps its own sound, so do not teach a blend as one new sound.",
       "links": [
         {
           "to": "/learning/module-5/lesson-5-2",
@@ -2859,12 +2911,12 @@
     {
       "id": "count-sounds",
       "topic": "patterns",
-      "question": "How many sounds are in a word such as rain?",
+      "question": "How many sounds are in a word such as *rain*?",
       "alsoAsked": [
         "how many sounds in rain",
         "count the sounds in ship"
       ],
-      "answer": "Count what you hear, not the letters. **Rain** has three sounds: /r/ /ai/ /n/. The letters ai work together to make one sound.\n\n**Try this:** Put up one finger for each sound as you say the word slowly.",
+      "answer": "Count what you hear, not the letters. *Rain* has three sounds: /r/ /ai/ /n/. The letters *ai* work together to make one sound.\n\n**Try this:** Put up one finger for each sound as you say the word slowly.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2875,7 +2927,7 @@
     {
       "id": "misses-vowel-digraph",
       "topic": "patterns",
-      "question": "What if a child reads boat as bot, or rain as ran?",
+      "question": "What if a child reads *boat* as “bot”, or *rain* as “ran”?",
       "alsoAsked": [
         "reads boat as bot",
         "reads rain as ran",
@@ -2885,7 +2937,7 @@
         "does not notice the two vowels",
         "recognises the digraph but cannot read the word"
       ],
-      "answer": "The child is reading only one of the two vowels.\n\n**Try this:** Underline or point to the pair of letters, say its sound, then blend the whole word.\n\n**You can say:** “These two letters work together. oa says /oa/. Now blend it: b, oa, t.”\n\n**Remember:** Praise the sounds that were right. Only the pair is new.",
+      "answer": "The child is reading only one of the two vowels.\n\n**Try this:** Underline or point to the pair of letters, say its sound, then blend the whole word.\n\n**You can say:** “These two letters work together. *oa* says /oa/. Now blend it: *b*, *oa*, *t*.”\n\n**Remember:** Praise the sounds that were right. Only the pair is new.",
       "links": [
         {
           "to": "/learning/module-6/lesson-6-6",
@@ -2906,14 +2958,14 @@
     {
       "id": "misses-letter-group",
       "topic": "patterns",
-      "question": "What if a child sounds out ph, ng or igh letter by letter?",
+      "question": "What if a child sounds out *ph*, *ng* or *igh* letter by letter?",
       "alsoAsked": [
         "reads phone as pone",
         "reads ring as rin",
         "reads night as nit",
         "reads ng separately in sing"
       ],
-      "answer": "**Try this:** Group the letters with a finger or a box and say their one sound: ph is /f/ in phone, ng is one sound in ring, and igh is the long i in night. Then blend the word.\n\n**You can say:** “Three letters, one sound. Let's say it together, then read the word.”",
+      "answer": "**Try this:** Group the letters with a finger or a box and say their one sound: *ph* is /f/ in *phone*, *ng* is one sound in *ring*, and *igh* is the long *i* in *night*. Then blend the word.\n\n**You can say:** “Three letters, one sound. Let's say it together, then read the word.”",
       "links": [
         {
           "to": "/sounds",
@@ -2934,12 +2986,12 @@
     {
       "id": "ch-and-sh",
       "topic": "patterns",
-      "question": "How do I help a child who mixes up ch and sh?",
+      "question": "How do I help a child who mixes up *ch* and *sh*?",
       "alsoAsked": [
         "reads chip as ship",
         "confuses ch and sh"
       ],
-      "answer": "**Try this:** Compare chip and ship. Listen to both sounds in the Sound Library, then sort word cards into two groups.\n\n**You can say:** “sh is long and quiet: shhh. ch is short: ch, ch, ch, like a train.”",
+      "answer": "**Try this:** Compare *chip* and *ship*. Listen to both sounds in the Sound Library, then sort word cards into two groups.\n\n**You can say:** “*sh* is long and quiet: shhh. *ch* is short: *ch*, *ch*, *ch*, like a train.”",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2951,12 +3003,12 @@
     {
       "id": "ea-exceptions",
       "topic": "patterns",
-      "question": "Does ea always make the long e sound?",
+      "question": "Does *ea* always make the long *e* sound?",
       "alsoAsked": [
         "is ea always long e",
         "bread head ea"
       ],
-      "answer": "No. In the target words, such as **leaf**, **seat** and **team**, it does. In **bread** it sounds different.\n\nKeep practice to words with the long e sound. If a child finds an exception, praise them for noticing and return to the pattern.",
+      "answer": "No. In the target words, such as *leaf*, *seat* and *team*, it does. In *bread* it sounds different.\n\nKeep practice to words with the long *e* sound. If a child finds an exception, praise them for noticing and return to the pattern.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2972,7 +3024,7 @@
         "doubled consonants two sounds",
         "ll in bell ss in miss"
       ],
-      "answer": "Usually not. In **bell** and **miss**, the double letter makes one sound, so say it once.",
+      "answer": "Usually not. In *bell* and *miss*, the double letter makes one sound, so say it once.",
       "links": [],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
@@ -2983,16 +3035,16 @@
     {
       "id": "er-ir-ur",
       "topic": "patterns",
-      "question": "How does a child know whether to use er, ir or ur?",
+      "question": "How does a child know whether to use *er*, *ir* or *ur*?",
       "alsoAsked": [
         "her bird turn spelling",
         "cannot choose er ir ur"
       ],
-      "answer": "The sound alone will not tell them, because er, ir and ur can all spell the same sound, as in **her**, **bird** and **turn**.\n\n**Try this:** Let children see the words often. Sort word cards by spelling, and read them in sentences.\n\n**Remember:** Reading them comes first. Choosing the right spelling takes longer.",
+      "answer": "The sound alone will not tell them, because *er*, *ir* and *ur* can all spell the same sound, as in *her*, *bird* and *turn*.\n\n**Try this:** Let children see the words often. Sort word cards by spelling, and read them in sentences.\n\n**Remember:** Reading them comes first. Choosing the right spelling takes longer.",
       "links": [
         {
           "to": "/learning/module-8/lesson-8-4",
-          "label": "er, ir and ur"
+          "label": "*er*, *ir* and *ur*"
         }
       ],
       "source": "kidsREAD Master Knowledge Base",
@@ -3005,15 +3057,15 @@
     {
       "id": "or-al-au-aw",
       "topic": "patterns",
-      "question": "How do I teach or, al, au and aw?",
+      "question": "How do I teach *or*, *al*, *au* and *aw*?",
       "alsoAsked": [
         "fork walk haul saw"
       ],
-      "answer": "**Try this:** Show one word for each spelling: **fork**, **walk**, **haul** and **saw**. Listen to the recordings first, then sort words by spelling. Explain that these are different ways to write a similar sound.",
+      "answer": "**Try this:** Show one word for each spelling: *fork*, *walk*, *haul* and *saw*. Listen to the recordings first, then sort words by spelling. Explain that these are different ways to write a similar sound.",
       "links": [
         {
           "to": "/learning/module-8/lesson-8-5",
-          "label": "or, al, au and aw"
+          "label": "*or*, *al*, *au* and *aw*"
         }
       ],
       "source": "kidsREAD Master Knowledge Base",
@@ -3046,11 +3098,11 @@
         "short versus long vowels",
         "cap cape hop hope"
       ],
-      "answer": "Compare pairs of words: **cap** and **cape**, **hop** and **hope**. The first word has a short vowel. In the second, the final e is silent and the vowel says its name.",
+      "answer": "Compare pairs of words: *cap* and *cape*, *hop* and *hope*. The first word has a short vowel. In the second, the final *e* is silent and the vowel says its name.",
       "links": [
         {
           "to": "/learning/module-7/lesson-7-6",
-          "label": "Magic e"
+          "label": "Magic *e*"
         }
       ],
       "source": "kidsREAD Master Knowledge Base",
@@ -3979,9 +4031,15 @@
         "freeze dance charades action challenge blow wind blow",
         "which game practises blending",
         "which game practises segmenting",
-        "which game practises rhyming"
+        "which game practises rhyming",
+        "games with no preparation",
+        "games for one child",
+        "quiet phonics games",
+        "how do I play i spy",
+        "robot talk game",
+        "games for a small room"
       ],
-      "answer": "The Power Up Games Bank is for 2027 pilot clubs. It has nine games:\n\n- Duck, Duck, Goose\n- What Time Is It, Mr Wolf?\n- Broken Telephone\n- Freeze Dance\n- Simon Says\n- Charades\n- Action Challenge\n- Hot Potato\n- Blow, Wind, Blow\n\nEach one has the original instructions, two Power Up variations and tips for Reading Buddies. You can choose a game by the skill you want to practise, such as blending, segmenting or rhyming.",
+      "answer": "The Power Up Games Bank is for 2027 pilot clubs. It has 21 quick games that need no preparation, including:\n\n- **Familiar games:** Duck, Duck, Goose, Simon Says, Charades and Hot Potato\n- **For one or two children, or a calm moment:** I Spy, Robot Talk, Odd One Out and Mystery Air Writing\n- **For children who want to move:** Sound Steps, Sound Hunt and Freeze Dance\n\nEach one has instructions, tips, words you can use, and ways to make it easier or harder. You can choose by skill, such as blending or rhyming, or by what suits your group.",
       "links": [
         {
           "to": "/pilot/games",
@@ -4000,7 +4058,7 @@
         "decodable books",
         "choose a decodable book"
       ],
-      "answer": "A decodable reader is a book with words chosen to practise the letter sounds that children are learning. Pilot clubs use them in Power Up.\n\n**Try this:** Choose a reader that suits the sounds the children have learnt. Show the cover, sound out one simple word from the book, then use “I say it, we say it, you say it”.\n\n**You can say:** “Let's say each sound. /s/ /a/ /t/. Now let's blend them together: sat!”\n\n**Remember:** Children do not need to finish the whole book. Go back to a simpler word if a child struggles.",
+      "answer": "A decodable reader is a book with words chosen to practise the letter sounds that children are learning. Pilot clubs use them in Power Up.\n\n**Try this:** Choose a reader that suits the sounds the children have learnt. Show the cover, sound out one simple word from the book, then use “I say it, we say it, you say it”.\n\n**You can say:** “Let's say each sound. /s/ /a/ /t/. Now let's blend them together: *sat*!”\n\n**Remember:** Children do not need to finish the whole book. Go back to a simpler word if a child struggles.",
       "links": [
         {
           "to": "/pilot/session-2",

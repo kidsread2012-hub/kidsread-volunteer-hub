@@ -6,9 +6,11 @@ import { Button } from '@/components/ui/button';
 import ConversationHistory from '@/components/coach/ConversationHistory';
 import DraftNote from '@/components/hub/DraftNote';
 import { useHub } from '@/components/hub/HubProvider';
-import { partName } from '@/components/hub/SoundCard';
+import { partName, spellingName } from '@/components/hub/SoundCard';
 import { findAnswer } from '@/lib/coach';
 import { addCoachMessage, addCoachSession, getCoachConversation } from '@/services';
+import Rich from '@/components/hub/Rich';
+import { plainText } from '@/lib/rich';
 
 const noAnswer = (related) =>
   `I don’t have a prepared answer for that yet, and I would rather say so than guess. Try asking in different words${related.length ? ', or choose a question below' : ''}. You can also ask your club coordinator.\n\n**If this is about a child’s safety or wellbeing**, contact the kidsREAD team at [kidsread@nlb.gov.sg](mailto:kidsread@nlb.gov.sg) as soon as you can.`;
@@ -16,17 +18,17 @@ const noAnswer = (related) =>
 /** Builds a Coach answer from a Sound Library entry. */
 function soundAnswer({ entry, part }, guidance) {
   const tip = guidance[entry.guidanceId];
-  const text = (value) => value.replaceAll('{spelling}', entry.title);
+  const text = (value) => value.replaceAll('{spelling}', spellingName(entry));
   const words = part.words.map((w) => w.word).join(', ');
   return {
     content: [
-      `**${part.label ? partName(entry, part) : entry.title}:** ${text(tip.explanation)}`,
+      `**${part.label ? partName(entry, part) : spellingName(entry)}:** ${text(tip.explanation)}`,
       `**Try this:** ${text(tip.guide)}`,
       `**Look out for:** ${text(tip.mistake)}`,
-      `**Example words:** ${words}`,
+      `**Example words:** *${words}*`,
     ].join('\n\n'),
     links: [
-      { to: `/sounds/${entry.id}`, label: `Listen to ${entry.title} in the Sound Library` },
+      { to: `/sounds/${entry.id}`, label: `Listen to ${spellingName(entry)} in the Sound Library` },
       ...(entry.lesson ? [{ to: `/learning/${entry.lesson.moduleId}/${entry.lesson.screenId}`, label: 'Revisit the lesson' }] : []),
     ],
     source: 'Sound Library',
@@ -84,7 +86,7 @@ export default function CoachChat() {
   const ask = (text) => {
     const question = text.trim();
     if (!question) return;
-    const found = findAnswer(question, { coach, entries: Object.values(entries) });
+    const found = findAnswer(plainText(question), { coach, entries: Object.values(entries) });
     const related = found.related.map((a) => a.id);
     const reply = {
       team: () => ({ role: 'assistant', content: coach.safeguarding.response, team: true }),
@@ -100,7 +102,7 @@ export default function CoachChat() {
     if (found.type === 'team') return;
     let id = sessionId;
     if (!id) {
-      const title = context ? `Coaching for ${context.child_name || 'child'}` : question;
+      const title = context ? `Coaching for ${context.child_name || 'child'}` : plainText(question);
       id = addCoachSession({ title, type: context ? 'assessment_coaching' : 'coach', context }).id;
       setSessionId(id);
       if (context) messages.filter((m) => !m.team && m.role === 'assistant').forEach((m) => addCoachMessage(id, m));
@@ -155,7 +157,7 @@ export default function CoachChat() {
               {m.role === 'user' ? (
                 <p className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-md bg-primary text-primary-foreground px-4 py-3 whitespace-pre-wrap break-words">
                   <span className="sr-only">You asked: </span>
-                  {m.content}
+                  <Rich>{m.content}</Rich>
                 </p>
               ) : (
                 <Answer message={m} coach={coach} onAsk={ask} />
@@ -228,7 +230,7 @@ function Welcome({ coach, onAsk }) {
                       onClick={() => onAsk(a.question)}
                       className="w-full min-h-11 px-3 py-2 rounded-lg text-left text-primary hover:bg-secondary"
                     >
-                      {a.question}
+                      <Rich>{a.question}</Rich>
                     </button>
                   </li>
                 ))}
@@ -271,7 +273,7 @@ function Answer({ message: { content, links, source, related, team }, coach, onA
           {links.map((link) => (
             <li key={link.to}>
               <Link to={link.to} className="inline-flex items-center min-h-11 text-primary font-medium underline underline-offset-4">
-                {link.label}
+                <Rich>{link.label}</Rich>
               </Link>
             </li>
           ))}
@@ -289,7 +291,7 @@ function Answer({ message: { content, links, source, related, team }, coach, onA
                   onClick={() => onAsk(q.question)}
                   className="min-h-11 py-1.5 text-left text-primary underline underline-offset-4"
                 >
-                  {q.question}
+                  <Rich>{q.question}</Rich>
                 </button>
               </li>
             ))}

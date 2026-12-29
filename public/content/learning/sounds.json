@@ -944,7 +944,7 @@
           "id": "vc",
           "spelling": "",
           "patterns": [],
-          "label": "example word: at",
+          "label": "example word: *at*",
           "recordingId": "word-at",
           "wordIds": [
             "word-at",
@@ -980,7 +980,7 @@
           "id": "cvc",
           "spelling": "",
           "patterns": [],
-          "label": "example word: sat",
+          "label": "example word: *sat*",
           "recordingId": "word-sat",
           "wordIds": [
             "word-sat",
@@ -2446,7 +2446,7 @@
           "patterns": [
             "ea"
           ],
-          "label": "long e sound",
+          "label": "long *e* sound",
           "recordingId": "sound-ee",
           "wordIds": [
             "word-leaf",
@@ -2514,7 +2514,7 @@
           "patterns": [
             "igh"
           ],
-          "label": "long i sound",
+          "label": "long *i* sound",
           "recordingId": "sound-ie",
           "wordIds": [
             "word-night",
@@ -2653,7 +2653,7 @@
           "patterns": [
             "a_e"
           ],
-          "label": "long a sound",
+          "label": "long *a* sound",
           "recordingId": "sound-ai",
           "wordIds": [
             "word-cape"
@@ -2665,7 +2665,7 @@
           "patterns": [
             "i_e"
           ],
-          "label": "long i sound",
+          "label": "long *i* sound",
           "recordingId": "sound-ie",
           "wordIds": [
             "word-kite"
@@ -2677,7 +2677,7 @@
           "patterns": [
             "o_e"
           ],
-          "label": "long o sound",
+          "label": "long *o* sound",
           "recordingId": "sound-oa",
           "wordIds": [
             "word-hope"
@@ -2689,7 +2689,7 @@
           "patterns": [
             "u_e"
           ],
-          "label": "long u sound",
+          "label": "long *u* sound",
           "recordingId": "sound-yoo",
           "wordIds": [
             "word-cube"
@@ -2722,7 +2722,7 @@
             "ai",
             "ay"
           ],
-          "label": "long a sound",
+          "label": "long *a* sound",
           "recordingId": "sound-ai",
           "wordIds": [
             "word-rain",
@@ -2895,7 +2895,7 @@
           "patterns": [
             "ew"
           ],
-          "label": "long oo sound",
+          "label": "long *oo* sound",
           "recordingId": "sound-oo-long",
           "wordIds": [
             "word-grew",
@@ -2941,7 +2941,7 @@
           "patterns": [
             "ow"
           ],
-          "label": "as in snow",
+          "label": "as in *snow*",
           "recordingId": "sound-oa",
           "wordIds": [
             "word-snow",
@@ -2955,7 +2955,7 @@
           "patterns": [
             "ow"
           ],
-          "label": "as in cow",
+          "label": "as in *cow*",
           "recordingId": "sound-ow-cow",
           "wordIds": [
             "word-cow",
@@ -3001,7 +3001,7 @@
           "patterns": [
             "y"
           ],
-          "label": "long e sound",
+          "label": "long *e* sound",
           "recordingId": "sound-ee",
           "wordIds": [
             "word-happy",
@@ -3014,7 +3014,7 @@
           "patterns": [
             "y"
           ],
-          "label": "long i sound",
+          "label": "long *i* sound",
           "recordingId": "sound-ie",
           "wordIds": [
             "word-my",
@@ -3027,7 +3027,7 @@
           "patterns": [
             "y"
           ],
-          "label": "short i sound",
+          "label": "short *i* sound",
           "recordingId": "sound-i",
           "wordIds": [
             "word-gym",

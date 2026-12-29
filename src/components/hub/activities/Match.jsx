@@ -3,6 +3,8 @@ import { Check, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Feedback } from '../common';
 import { shuffle } from './shuffle';
+import Rich from '@/components/hub/Rich';
+import { plainText } from '@/lib/rich';
 
 /** Match each item to its partner by choosing from a list. */
 export default function Match({ activity: { instruction, pairs } }) {
@@ -14,14 +16,14 @@ export default function Match({ activity: { instruction, pairs } }) {
 
   return (
     <div>
-      <p className="mb-4">{instruction}</p>
+      <p className="mb-4"><Rich>{instruction}</Rich></p>
       <ul className="space-y-3">
         {pairs.map((p) => {
           const ok = answers[p.left] === p.right;
           return (
             <li key={p.left}>
               <label className="grid sm:grid-cols-2 gap-2 sm:gap-4 sm:items-center rounded-xl border border-border p-3">
-                <span className="font-medium">{p.left}</span>
+                <span className="font-medium"><Rich>{p.left}</Rich></span>
                 <span className="min-w-0">
                   <select
                     className="w-full min-h-11 rounded-lg border border-input bg-card px-3"
@@ -33,7 +35,7 @@ export default function Match({ activity: { instruction, pairs } }) {
                   >
                     <option value="" disabled>Choose a match</option>
                     {choices.map((c) => (
-                      <option key={c}>{c}</option>
+                      <option key={c} value={c}>{plainText(c)}</option>
                     ))}
                   </select>
                   {checked && (

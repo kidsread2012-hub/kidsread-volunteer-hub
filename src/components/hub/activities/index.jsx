@@ -13,6 +13,7 @@ import Match from './Match';
 import Question from './Question';
 import SoundCount from './SoundCount';
 import WordSort from './WordSort';
+import Rich from '@/components/hub/Rich';
 
 function Questions({ activity }) {
   const { questions } = useHub();
@@ -47,7 +48,7 @@ export default function Activity({ id }) {
   if (!Component) return <PlaceholderNote>This activity has not been added yet</PlaceholderNote>;
   return (
     <section>
-      <h3 className="text-lg mb-4">{activity.title}</h3>
+      <h3 className="text-lg mb-4"><Rich>{activity.title}</Rich></h3>
       <Component activity={activity} />
     </section>
   );
