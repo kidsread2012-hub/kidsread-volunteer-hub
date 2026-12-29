@@ -73,7 +73,7 @@ export default function PlayActivities() {
         <h2 className="text-lg font-semibold">Your collection of {bank.length} ready-to-use activities</h2>
         <p className="mt-1">
           Pick any activity here to use as your Tuning In. You do not need a particular storybook, so choose one that suits
-          your story and your children. Tuning In takes about 5 minutes.
+          your story and your children.
         </p>
         <p className="mt-3">
           New to Tuning In?{' '}

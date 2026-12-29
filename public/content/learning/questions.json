@@ -2616,9 +2616,9 @@
     },
     "play-1-check-3": {
       "type": "scenario",
-      "situation": "You have 5 minutes, a small room and a group that is already very excited.",
+      "situation": "You have a small room and a group that is already very excited.",
       "question": "What would you choose?",
-      "explanation": "Suit the activity to the children, the space and the time. A song that ends softly lets everyone join in, then settles them for the story.",
+      "explanation": "Suit the activity to the children and the space. A song that ends softly lets everyone join in, then settles them for the story.",
       "options": [
         {
           "text": "A song with small actions that ends softly, on a topic from the story",
