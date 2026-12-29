@@ -13,6 +13,7 @@ import ModulePlayer from '@/pages/ModulePlayer';
 import CourseComplete from '@/pages/CourseComplete';
 import SoundLibrary from '@/pages/SoundLibrary';
 import VideoLibrary from '@/pages/VideoLibrary';
+import PlayActivities from '@/pages/PlayActivities';
 import MyProgress from '@/pages/MyProgress';
 import Scenarios from '@/pages/Scenarios';
 import SoundDetail from '@/pages/SoundDetail';
@@ -45,6 +46,7 @@ const AuthenticatedApp = () => {
           <Route path="/sounds" element={<SoundLibrary />} />
           <Route path="/sounds/:entryId" element={<SoundDetail />} />
           <Route path="/scenarios" element={<Scenarios />} />
+          <Route path="/play" element={<PlayActivities />} />
           <Route path="/coach" element={<Coach />} />
           <Route path="/videos" element={<VideoLibrary />} />
           <Route path="/progress" element={<MyProgress />} />

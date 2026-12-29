@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BarChart3, BookOpen, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PlaySquare, Volume2 } from 'lucide-react';
+import { BarChart3, BookOpen, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2 } from 'lucide-react';
 import { getAssessments } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
 import { useHub } from '@/components/hub/HubProvider';
@@ -16,10 +16,11 @@ const SECTIONS = [
 ];
 
 export default function Home() {
-  const { course, components } = useHub();
+  const { course, components, modules } = useHub();
   // Read, Play and Power Up have a focus. The section before them does not.
   const assessments = getAssessments().length;
   const tools = [
+    { to: '/play', icon: Shapes, title: 'Play Activities', text: 'Songs, games and conversation starters to use before the story.' },
     { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
     { to: '/resources', icon: Library, title: 'Resources', text: 'Guides, links and activity materials.' },
     { to: '/coach', icon: MessageCircle, title: 'Coach', text: 'Ask questions about reading and kidsREAD sessions.' },
@@ -61,7 +62,7 @@ export default function Home() {
               <ComponentIcon component={c} />
               <span>
                 <span className="block text-lg font-bold">{c.title}</span>
-                <span className="text-muted-foreground">{c.description}</span>
+                <span className="text-muted-foreground">{modules.find((m) => m.component.id === c.id).description}</span>
               </span>
             </Link>
           </li>
