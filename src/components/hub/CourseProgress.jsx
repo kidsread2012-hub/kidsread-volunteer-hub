@@ -8,21 +8,27 @@ import { CARD, ProgressBar } from './common';
 
 /** Overall progress with a button that returns to the last visited screen. */
 export default function CourseProgress() {
-  const { modules, progress } = useHub();
-  const completed = modules.filter((m) => getModuleState(m, progress).status === 'completed').length;
+  const { components, modules, progress } = useHub();
   const resume = getResumePoint(modules, progress);
   const started = progress.activeModuleId !== null;
 
   return (
     <section aria-label="Course progress" className={`${CARD} p-5 md:p-6`}>
-      <ProgressBar value={completed} max={modules.length} label="Modules completed" />
+      <h2 className="text-lg mb-4">Modules completed</h2>
+      <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4">
+        {components.map((c) => {
+          const list = modules.filter((m) => m.component.id === c.id);
+          const completed = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
+          return list.length > 0 && <ProgressBar key={c.id} value={completed} max={list.length} label={c.title} />;
+        })}
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-4 mt-5">
         {resume && (
           <>
             <p>
               <span className="block text-sm text-muted-foreground">{started ? 'Pick up where you left off' : 'Your first step'}</span>
               <span className="font-semibold">
-                Module {resume.module.number}: {resume.screen.title}
+                {resume.module.label}: {resume.screen.title}
               </span>
             </p>
             <Button asChild className="h-11 px-5">

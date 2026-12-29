@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Captions, Clock, Eye, FileText, Play, Video } from 'lucide-react';
+import { Captions, Clock, ExternalLink, Eye, FileText, Play, Video } from 'lucide-react';
 import { CARD, PlaceholderNote } from './common';
 
 function youtubeUrl({ id, start, end }) {
@@ -9,6 +9,12 @@ function youtubeUrl({ id, start, end }) {
   return `https://www.youtube-nocookie.com/embed/${id}?${params}`;
 }
 
+const watchUrl = ({ type, id, start }) =>
+  ({
+    youtube: `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ''}`,
+    drive: `https://drive.google.com/file/d/${id}/view`,
+  })[type];
+
 // Nothing loads or plays until the learner asks for it.
 function Player({ video }) {
   const [loaded, setLoaded] = useState(false);
@@ -17,6 +23,9 @@ function Player({ video }) {
 
   if (loaded && source.type === 'youtube') {
     return <iframe src={youtubeUrl(source)} title={title} className={frame} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen />;
+  }
+  if (loaded && source.type === 'drive') {
+    return <iframe src={`https://drive.google.com/file/d/${source.id}/preview`} title={title} className={frame} allow="fullscreen" allowFullScreen />;
   }
   if (loaded) {
     return (
@@ -64,7 +73,7 @@ export default function VideoPlayerCard({ video }) {
   const { source, title, description, duration, captions, transcript, keyPoints } = video;
   const captionText = captions
     ? 'English captions are included.'
-    : source?.type === 'youtube'
+    : source && source.type !== 'file'
       ? 'Use the player’s CC button where captions are available. Approved captions are to be supplied.'
       : 'To be supplied.';
 
@@ -80,6 +89,17 @@ export default function VideoPlayerCard({ video }) {
           {duration || 'Duration to be confirmed'}
         </p>
         <p className="mt-3">{description}</p>
+        {source && watchUrl(source) && (
+          <a
+            href={watchUrl(source)}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Open in a new tab: ${title}`}
+            className="mt-1 inline-flex items-center gap-1.5 min-h-11 text-primary font-medium underline underline-offset-4"
+          >
+            Open in a new tab <ExternalLink className="w-4 h-4" aria-hidden="true" />
+          </a>
+        )}
         <dl className="mt-4 space-y-3 text-sm">
           <Detail icon={Eye} title="Key points to look out for">
             {keyPoints.length ? (

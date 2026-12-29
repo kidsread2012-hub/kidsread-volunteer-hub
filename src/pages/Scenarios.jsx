@@ -2,13 +2,14 @@ import React, { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { ChevronDown } from 'lucide-react';
 import { useHub } from '@/components/hub/HubProvider';
+import ComponentHeading from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
 import Rehearsal from '@/components/hub/Rehearsal';
 import Question from '@/components/hub/activities/Question';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
 export default function Scenarios() {
-  const { practice } = useHub();
+  const { components, practice } = useHub();
   const { hash } = useLocation();
   const [open, setOpen] = useState(hash.slice(1));
 
@@ -31,8 +32,7 @@ export default function Scenarios() {
       </div>
       {practice.segments.map((segment) => (
         <section key={segment.id} className="mb-10">
-          <h2 className="text-xl">{segment.title}</h2>
-          <p className="text-muted-foreground mb-4">{segment.description}</p>
+          <ComponentHeading component={{ ...components.find((c) => c.id === segment.component), description: segment.description }} />
           <ul className="space-y-3">
             {practice.scenarios.filter((s) => s.segment === segment.id).map((s) => (
               <li key={s.id} id={s.id} className={`${CARD} scroll-mt-20`}>

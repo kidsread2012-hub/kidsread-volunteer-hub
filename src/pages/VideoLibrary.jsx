@@ -2,30 +2,36 @@ import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useHub } from '@/components/hub/HubProvider';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
-import { PAGE, PageHeader } from '@/components/hub/common';
+import ComponentHeading from '@/components/hub/ComponentHeading';
+import { PAGE, PageHeader, PlaceholderNote } from '@/components/hub/common';
 
 export default function VideoLibrary() {
-  const { modules, videos } = useHub();
+  const { components, modules, videos } = useHub();
   const { hash } = useLocation();
 
   useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
   }, [hash]);
 
-  const groups = [
-    ...modules.map((m) => ({ title: `Module ${m.number}: ${m.title}`, list: videos.filter((v) => v.moduleId === m.id) })),
-    { title: 'More videos', list: videos.filter((v) => !v.moduleId) },
-  ];
+  // Videos without a module are extra phonics demonstrations.
+  const groupsFor = (component) => [
+    ...modules
+      .filter((m) => m.component.id === component.id)
+      .map((m) => ({ title: `${m.label}: ${m.title}`, list: videos.filter((v) => v.moduleId === m.id) })),
+    ...(component.id === 'power-up' ? [{ title: 'More Power Up videos', list: videos.filter((v) => !v.moduleId) }] : []),
+  ].filter((g) => g.list.length);
   return (
     <div className={PAGE}>
       <PageHeader title="Video Library">
-        Watch and replay demonstrations at your own pace. Videos load only when you ask for them, and some are hosted on YouTube.
+        Watch and replay demonstrations at your own pace. Videos load only when you ask for them, and some are hosted on YouTube or Google Drive.
       </PageHeader>
-      {groups.map(
-        ({ title, list }) =>
-          list.length > 0 && (
+      {components.map((component) => (
+        <section key={component.id} className="mb-14">
+          <ComponentHeading component={component} />
+          {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
+          {groupsFor(component).map(({ title, list }) => (
             <section key={title} className="mb-10">
-              <h2 className="text-xl mb-4">{title}</h2>
+              <h3 className="text-xl font-semibold mb-4">{title}</h3>
               <div className="grid md:grid-cols-2 gap-5 items-start">
                 {list.map((video) => (
                   <div key={video.id} id={video.id} className="scroll-mt-20">
@@ -34,8 +40,9 @@ export default function VideoLibrary() {
                 ))}
               </div>
             </section>
-          )
-      )}
+          ))}
+        </section>
+      ))}
     </div>
   );
 }

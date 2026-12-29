@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Bookmark, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import { useHub } from '@/components/hub/HubProvider';
 import SoundCard from '@/components/hub/SoundCard';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
@@ -20,7 +21,7 @@ function Cards({ entries }) {
 }
 
 export default function SoundLibrary() {
-  const { library, entries, savedSounds } = useHub();
+  const { components, library, entries, savedSounds } = useHub();
   // Kept in the address, so going back from a card keeps the search.
   const [params, setParams] = useSearchParams();
   const query = params.get('q') ?? '';
@@ -49,6 +50,9 @@ export default function SoundLibrary() {
 
   return (
     <div className={PAGE}>
+      <div className="mb-3">
+        <ComponentBadge component={components.find((c) => c.id === 'power-up')} />
+      </div>
       <PageHeader title="Sound Library">
         <b className="text-foreground">Not sure how to pronounce a sound or explain a spelling pattern?</b>
         <br />

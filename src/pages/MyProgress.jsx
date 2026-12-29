@@ -3,27 +3,40 @@ import { Link } from 'react-router-dom';
 import { getModuleState } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
 import { useHub } from '@/components/hub/HubProvider';
-import { CARD, PAGE, PageHeader, StatusLabel } from '@/components/hub/common';
+import ComponentHeading from '@/components/hub/ComponentHeading';
+import { CARD, PAGE, PageHeader, PlaceholderNote, StatusLabel } from '@/components/hub/common';
 
 const formatDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
 export default function MyProgress() {
-  const { modules, progress } = useHub();
+  const { components, modules, progress } = useHub();
   return (
     <div className={PAGE}>
       <PageHeader title="My Progress">
         Your progress is saved only in this browser, on this device. No personal details are collected.
       </PageHeader>
       <CourseProgress />
-      <h2 className="text-xl mt-10 mb-4">Module by module</h2>
-      <ul className={`${CARD} divide-y divide-border`}>
-        {modules.map((m) => {
+      {components.map((component) => (
+        <ComponentModules key={component.id} component={component} modules={modules} progress={progress} />
+      ))}
+    </div>
+  );
+}
+
+function ComponentModules({ component, modules, progress }) {
+  const list = modules.filter((m) => m.component.id === component.id);
+  return (
+    <section className="mt-10">
+      <ComponentHeading component={component} />
+      {!list.length && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
+      <ul className={list.length ? `${CARD} divide-y divide-border` : undefined}>
+        {list.map((m) => {
           const s = getModuleState(m, progress);
           return (
             <li key={m.id} className="p-5 grid sm:grid-cols-[minmax(0,1fr)_auto] gap-x-6 gap-y-2">
               <div>
                 <Link to={`/learning/${m.id}`} className="font-semibold text-primary underline-offset-4 hover:underline">
-                  Module {m.number}: {m.title}
+                  {m.label}: {m.title}
                 </Link>
                 <p className="text-sm text-muted-foreground">
                   {s.done} of {s.total} screens · {s.checksDone} of {s.checksTotal} knowledge checks
@@ -37,6 +50,6 @@ export default function MyProgress() {
           );
         })}
       </ul>
-    </div>
+    </section>
   );
 }

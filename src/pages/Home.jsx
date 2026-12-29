@@ -4,10 +4,11 @@ import { BarChart3, BookOpen, ChevronRight, ClipboardCheck, Library, MessageCirc
 import { getAssessments } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
 import { useHub } from '@/components/hub/HubProvider';
+import { ComponentIcon } from '@/components/hub/ComponentHeading';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
-  { to: '/learning', icon: BookOpen, title: 'My Learning', text: 'Work through the nine modules at your own pace.', tone: 'bg-teal-100 text-teal-900' },
+  { to: '/learning', icon: BookOpen, title: 'My Learning', text: 'Work through the Read and Power Up modules at your own pace.', tone: 'bg-teal-100 text-teal-900' },
   { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-blue-100 text-blue-900' },
   { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-emerald-100 text-emerald-900' },
   { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
@@ -33,7 +34,7 @@ function OpenBook() {
 }
 
 export default function Home() {
-  const { course } = useHub();
+  const { course, components } = useHub();
   const assessments = getAssessments().length;
   const tools = [
     { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
@@ -62,6 +63,21 @@ export default function Home() {
       <div className="mt-6">
         <CourseProgress />
       </div>
+
+      <h2 className="text-xl mt-10 mb-4">Learn by curriculum area</h2>
+      <ul className="grid md:grid-cols-3 gap-4">
+        {components.map((c) => (
+          <li key={c.id}>
+            <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col items-start hover:border-primary`}>
+              <ComponentIcon component={c} />
+              <span className="mt-4 text-xl font-bold">{c.title}</span>
+              <span className="font-medium">{c.focus}</span>
+              <span className="mt-1 text-muted-foreground">{c.description}</span>
+              {c.placeholder && <span className="mt-3 text-sm font-medium">Content to be supplied</span>}
+            </Link>
+          </li>
+        ))}
+      </ul>
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
       <ul className="grid sm:grid-cols-2 gap-4">

@@ -9,6 +9,7 @@ Start with `README.md` for structure, settings and deployment.
 
 ## Key Rules
 
+- Modules are grouped as Read (storytelling), Play (placeholder) and Power Up (phonics).
 - Learning Hub content lives in `public/content/learning/*.json` and is loaded by
   `src/components/hub/HubProvider.jsx`. Keep text there, not in components.
 - Never generate pronunciation with text-to-speech. Use recordings in `audio.json`.

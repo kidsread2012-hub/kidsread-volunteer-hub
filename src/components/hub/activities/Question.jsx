@@ -23,7 +23,7 @@ function ReviewLink({ review }) {
     <p className="mt-1">
       Revisit{' '}
       <Link to={`/learning/${module.id}/${screen.id}`} className="font-medium underline underline-offset-4">
-        Module {module.number}, {screen.title}
+        {module.label}, {screen.title}
       </Link>
     </p>
   );
