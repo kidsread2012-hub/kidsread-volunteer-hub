@@ -1209,7 +1209,7 @@
         "practise reading aloud preparation checklist",
         "should I read the story beforehand"
       ],
-      "answer": "Before the session:\n\n- Read the whole story, so that you know the characters and the ending.\n- Practise it aloud at least once, trying a voice for each character.\n- Decide where to pause.\n- Plan one or two questions and a line that children can join in with.\n- Check how you will hold the book so that everyone can see.",
+      "answer": "Before the day of the session:\n\n- Read the whole story, so that you know the characters and the ending.\n- Practise it aloud at least once, trying a voice for each character.\n- Decide where to pause.\n- Plan one or two questions and a line that children can join in with.\n- Check how you will hold the book so that everyone can see.",
       "links": [
         {
           "to": "/videos#read-reading-aloud-techniques",
@@ -2264,11 +2264,11 @@
         "steps for tuning in",
         "how to do tuning in"
       ],
-      "answer": "1. **Prepare:** read the storybook and try the activity yourself.\n2. **Explain:** give one short instruction at a time and show what to do.\n3. **Engage:** join in, ask questions and welcome ideas.\n4. **Check:** look around and help anyone who needs it.\n5. **Reinforce:** bring the energy down, show the cover and say what the activity and the story have in common.\n\nTuning In takes about 5 minutes.",
+      "answer": "**Before the day of the session**\n\n- Read the book from cover to cover.\n- Choose a Tuning In activity that suits the book.\n- Try it out loud.\n\n**During the session**\n\n1. **Invite everyone in:** greet the children and show them what to do.\n2. **Play it together:** join in, ask questions and welcome ideas.\n3. **Link it to the story:** show the cover and say what the activity and the book have in common.\n\nTake your time, and follow what the children say.",
       "links": [
         {
-          "to": "/learning/play-1/lead-it-in-five-steps",
-          "label": "Lead it in five steps"
+          "to": "/learning/play-1/lead-tuning-in",
+          "label": "Prepare and lead a Tuning In"
         },
         {
           "to": "/scenarios#playing-into-the-story",
@@ -3412,7 +3412,7 @@
         "short notice",
         "no time to prep"
       ],
-      "answer": "Put these four first:\n\n1. Know the story.\n2. Know the objective of the session.\n3. Check how the target sounds are pronounced.\n4. Read the activity instructions.",
+      "answer": "Put these four first:\n\n1. Read the whole story before the day of the session.\n2. Know the objective of the session.\n3. Check how the target sounds are pronounced.\n4. Read the activity instructions.",
       "links": [
         {
           "to": "/sounds",
