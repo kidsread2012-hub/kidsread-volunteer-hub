@@ -44,7 +44,7 @@ export function ProgressBar({ value, max, label }) {
     <div>
       <p className="flex justify-between gap-4 text-sm font-medium mb-2">
         <span>{label}</span>
-        <span className="text-muted-foreground">
+        <span className="text-muted-foreground shrink-0">
           {value} of {max}
         </span>
       </p>

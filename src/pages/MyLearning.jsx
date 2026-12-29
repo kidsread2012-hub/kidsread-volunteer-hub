@@ -10,7 +10,7 @@ export default function MyLearning() {
   return (
     <div className={PAGE}>
       <PageHeader title="My Learning">
-        Start with the welcome module, then follow the kidsREAD curriculum: Read, Play, Power Up. Every module is open to every volunteer, in any
+        Get started with the training slides and welcome lessons, then follow the kidsREAD curriculum: Read, Play, Power Up. Every module is open to every volunteer, in any
         order.
       </PageHeader>
       <CourseProgress />

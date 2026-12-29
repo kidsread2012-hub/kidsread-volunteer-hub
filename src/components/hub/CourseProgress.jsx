@@ -15,7 +15,7 @@ export default function CourseProgress() {
   return (
     <section aria-label="Course progress" className={`${CARD} p-5 md:p-6`}>
       <h2 className="text-lg mb-4">Modules completed</h2>
-      <div className="grid sm:grid-cols-3 gap-x-8 gap-y-4">
+      <div className="grid sm:grid-cols-3 items-end gap-x-8 gap-y-4">
         {components.map((c) => {
           const list = modules.filter((m) => m.component.id === c.id);
           const completed = list.filter((m) => getModuleState(m, progress).status === 'completed').length;

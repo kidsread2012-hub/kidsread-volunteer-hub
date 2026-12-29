@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Clock, Star } from 'lucide-react';
+import { ArrowRight, Clock } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { useHub } from './HubProvider';
-import { componentStyle } from './ComponentHeading';
+import { ComponentIcon, componentStyle } from './ComponentHeading';
 import { CARD, StatusLabel } from './common';
 
 export default function ModuleTile({ module }) {
@@ -13,13 +13,17 @@ export default function ModuleTile({ module }) {
   return (
     <li className={`${CARD} p-5 flex flex-col`}>
       <div className="flex items-center justify-between gap-3">
-        <span className={`w-11 h-11 rounded-xl flex items-center justify-center text-lg font-bold ${componentStyle(module.component.id)}`} aria-hidden="true">
-          {module.number ?? <Star className="w-5 h-5" />}
-        </span>
+        {module.number ? (
+          <span className={`w-11 h-11 rounded-xl flex items-center justify-center text-lg font-bold ${componentStyle(module.component.id)}`} aria-hidden="true">
+            {module.number}
+          </span>
+        ) : (
+          <ComponentIcon component={module.component} />
+        )}
         <StatusLabel status={state.status} />
       </div>
-      <p className="text-sm text-muted-foreground mt-4">{module.label}</p>
-      <h4 className="text-lg font-semibold">{module.title}</h4>
+      {module.number && <p className="text-sm text-muted-foreground mt-4">{module.label}</p>}
+      <h4 className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</h4>
       <p className="text-muted-foreground mt-1 flex-1">{module.description}</p>
       <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-4">
         <Clock className="w-4 h-4" aria-hidden="true" />

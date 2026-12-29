@@ -2,10 +2,9 @@
   "version": 2,
   "components": [
     {
-      "id": "start",
-      "title": "Start Here",
-      "focus": "Welcome to kidsREAD",
-      "description": "Meet the programme, its curriculum and your role as a volunteer."
+      "id": "getting-started",
+      "title": "Getting Started with kidsREAD",
+      "description": "Click through the training slides, then try the short welcome lessons and quiz."
     },
     {
       "id": "read",
@@ -54,8 +53,8 @@
   },
   "tracks": [
     {
-      "id": "welcome",
-      "component": "start"
+      "id": "getting-started",
+      "component": "getting-started"
     },
     {
       "id": "read",
@@ -84,11 +83,345 @@
   ],
   "modules": [
     {
+      "id": "training-slides",
+      "title": "kidsREAD Volunteer Training",
+      "description": "See the full training slides: the programme, volunteer registration, the Code of Conduct, session structure and behaviour management.",
+      "minutes": 15,
+      "track": "getting-started",
+      "required": true,
+      "screens": [
+        {
+          "id": "slides",
+          "type": "slides",
+          "title": "Training slides",
+          "body": "Click through the slides, or choose a section to go straight to it.",
+          "slides": [
+            {
+              "image": "/slides/training/01.webp",
+              "title": "kidsREAD Volunteer Training",
+              "section": "Introduction",
+              "text": "An NLB initiative."
+            },
+            {
+              "image": "/slides/training/03.webp",
+              "title": "Introduction to kidsREAD"
+            },
+            {
+              "image": "/slides/training/04.webp",
+              "title": "Objectives of kidsREAD",
+              "text": "kidsREAD is a nationwide reading programme initiated by NLB since 2004, that aims to:\n\n- Promote the love of reading and cultivate good reading habits among young Singaporeans, specifically children from the less privileged families.\n- Leverage the strengths of various partners to create a reading programme for all children between the ages of 4 and 8 in Singapore.\n- Help enhance the quality of life of the children and their families.\n- Provide an avenue for children from various races to interact from an early age.",
+              "links": [
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=sJhaoRPn32s"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/05.webp",
+              "title": "Eligibility Criteria for kidsREAD Participants",
+              "text": "- Between 4 and 8 years of age\n- Singaporeans or Singaporean PR\n- Gross monthly household income not exceeding $7,500 OR per capita income not exceeding $1,875"
+            },
+            {
+              "image": "/slides/training/06.webp",
+              "title": "What is kidsREAD@Home?",
+              "text": "- In 2024, NLB expanded the kidsREAD programme by launching **kidsREAD@Home**.\n- kidsREAD@Home aims to provide children from rental flats with greater accessibility to kidsREAD sessions by volunteers who conduct kidsREAD sessions at the children’s homes."
+            },
+            {
+              "image": "/slides/training/07.webp",
+              "title": "The kidsREAD Volunteer",
+              "text": "- **You model it:** Children see an adult choosing books, listening, wondering and enjoying a story.\n- **You make space:** You notice answers, questions and attempts. You give children room to participate.\n- **You build trust:** You can help a child feel that reading time is a place where they belong.\n- **You bring it to life:** Your energy, voice and enthusiasm can turn a book into an experience worth remembering.\n\n**What does a volunteer change?**\n\n- A routine: “This is our reading time.”\n- A relationship: “Someone is here for me.”\n- A memory: “Books can be fun.”"
+            },
+            {
+              "image": "/slides/training/08.webp",
+              "title": "You are not “just reading a book”.",
+              "text": "The goal is not to be the “perfect storyteller”. **The goal is to help children feel connected to reading.**\n\n**Just the task**\n\n- Finish the story\n- Ask for the “right” answer\n- Move on quickly\n- Keep everyone on the same pace\n\n**Create the experience**\n\n- **Notice:** Who is joining in?\n- **Invite:** What could we try together?\n- **Encourage:** What can I affirm?\n- **Connect:** How can this book feel relevant?"
+            },
+            {
+              "image": "/slides/training/09.webp",
+              "title": "The role is a commitment",
+              "text": "- Age criteria: 15 years old and above for kidsREAD, and 18 years old and above for kidsREAD@Home.\n- Willing to engage children between the ages of 4 to 8.\n- Good command of the English language.\n- Willing to commit for at least 6 months.\n\n**What does it mean to volunteer with kidsREAD?** As you watch the video, think about:\n\n- What does the volunteer notice?\n- How does the volunteer create connection?\n- What might the child remember?",
+              "links": [
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=20y-rLJguVA"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/10.webp",
+              "title": "Volunteer Registration",
+              "section": "Volunteer registration"
+            },
+            {
+              "image": "/slides/training/11.webp",
+              "title": "Sign up for an NLB Volunteer Account!",
+              "text": "Mandatory for all.\n\n- **Track your volunteering hours!** 1 kidsREAD session = 3 volunteering hours credited.\n- **Earn rewards!** Accumulate volunteering hours to unlock various reward tiers and enjoy exciting perks: Bronze (51–75 hours), Silver (76–100 hours), Gold (101–150 hours) and Platinum (151 hours and above).\n\n**“But… how do I sign up?”** It’s easy! Scan the QR code or visit the link below. Then, fill up the form.\n\nGot any questions? Reach out to the kidsREAD team (kidsread@nlb.gov.sg) and we will be happy to assist!",
+              "links": [
+                {
+                  "label": "Sign up for an NLB Volunteer Account",
+                  "url": "https://go.gov.sg/nlbvolunteerkidsread"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/12.webp",
+              "title": "Volunteering Hours",
+              "text": "- 1 session of kidsREAD/kidsREAD@Home = 3 hours (includes preparation time)\n- kidsREAD volunteering hours will be credited into your account on a **quarterly basis**.\n\n**Important:** Please ensure that you are at the correct registration page. The header should say “Corporate Giving at National Library Board with kidsREAD”."
+            },
+            {
+              "image": "/slides/training/13.webp",
+              "title": "Examples of Volunteer Rewards",
+              "text": "- **Rewards tours (Bronze and above):** Invitations to exclusive tours for Bronze-tier and above volunteers.\n- **Rewards card (Bronze and above):** Rewards card entitles Bronze-tier and above volunteers to enjoy exclusive discounts at merchants within NLB.\n- **Volunteers’ appreciation event (Silver and above):** Annual Volunteers’ Appreciation Event (VAE) for Silver Tier and above volunteers."
+            },
+            {
+              "image": "/slides/training/14.webp",
+              "title": "Code of Conduct for Volunteers",
+              "section": "Code of Conduct"
+            },
+            {
+              "image": "/slides/training/15.webp",
+              "title": "Your Role as a Volunteer",
+              "text": "- You are allocated to either a kidsREAD or kidsREAD@Home club.\n- Serve as a positive role model for the children.\n- Tasked with reading aloud a story to the children and conducting the book related activities during the session.\n- Guide the children in the activities and share fascinating information with them on the books."
+            },
+            {
+              "image": "/slides/training/16.webp",
+              "title": "Attendance and Punctuality",
+              "text": "- Commitment to attend sessions regularly for at least 6 months.\n- Please be punctual for sessions.\n- Inform your club coordinator in advance if you are unable to make it for sessions or if you have to leave early. This is so that they can make the necessary arrangements."
+            },
+            {
+              "image": "/slides/training/17.webp",
+              "title": "Dress Code",
+              "text": "Dress appropriately and comfortably for sessions. As a general guideline, you can wear:\n\n- Plain T-shirt/shirt/polo tee/blouse without offensive messages or images\n- Full length jeans/pants\n- Comfortable covered shoes, including sneakers or school shoes\n- School uniform (if you are coming after school)"
+            },
+            {
+              "image": "/slides/training/18.webp",
+              "title": "Communication and Interaction with Others",
+              "text": "- Use friendly, respectful language\n- Be mindful of your tone and gestures\n- Avoid harsh words or vulgarities\n- Exercise discretion in attitude and language used when communicating to the children. E.g., commenting on children’s bodies in an inappropriate manner, talking about a child’s sexuality, teasing about gender stereotypes/orientation.\n- Steer clear of hurtful and insensitive comments about people or groups\n- Share knowledge in a respectful manner, while being mindful that the experience of others may be different from yours\n- Be sensitive to different cultures, religions and backgrounds"
+            },
+            {
+              "image": "/slides/training/19.webp",
+              "title": "Maintain a personal boundary when interacting with the children and other volunteers.",
+              "text": "- Avoid unnecessary physical contact with the children and fellow volunteers.\n- Avoid being alone in an enclosed room or secluded space with a child.\n- Exercise discretion in deciding what is appropriate physical contact (e.g. hugging, kissing the cheek or head, versus patting on the head).\n- Remember that the onus is on the volunteer (not the child) to distance himself/herself from any potentially inappropriate behaviour."
+            },
+            {
+              "image": "/slides/training/20.webp",
+              "title": "Respect and uphold the dignity of every child when managing and disciplining them",
+              "text": "- Manage the child in a considerate manner.\n- Always act in the child’s best interests.\n- There should not be criticism, ridicule or teasing, hostility, verbal abuse, rejection or the imposition of social isolation with the intention to belittle or discredit the child.\n- No bullying or harm done to or by the children."
+            },
+            {
+              "image": "/slides/training/21.webp",
+              "title": "Ensure the physical and emotional safety and security of the children at all times",
+              "text": "Safety first."
+            },
+            {
+              "image": "/slides/training/22.webp",
+              "title": "Maintain a professional relationship with the parents and stakeholders (e.g. teachers, principals, community organisation staff, etc)",
+              "text": "- Do not solicit for funds from them.\n- Do not write to them to promote any specific cause."
+            },
+            {
+              "image": "/slides/training/23.webp",
+              "title": "The interest and welfare of the volunteer is important to us",
+              "text": "- When aggressive behaviour is displayed by the children and directed at the volunteer or another child, the volunteer could assess the situation and determine if it is of serious safety concern.\n- If so, assistance should be sought immediately from your club coordinator and fellow volunteers."
+            },
+            {
+              "image": "/slides/training/24.webp",
+              "title": "The interest and welfare of the volunteer is important to us",
+              "text": "The volunteer is advised not to reciprocate the aggressive behaviour, whether in word or action, unless circumstances require the volunteer to:\n\n- Defend himself/herself because of personal safety concerns\n- Intervene to protect another colleague/child from potential harm\n- Use reasonable physical restraint to prevent the child from injuring himself/herself\n\nIf reciprocal force is necessary to restrain the child/children, the volunteer needs to be mindful that it is:\n\n- Proportionate to the threat\n- No greater than reasonably necessary\n- For the minimum time required to stop the aggressive behaviour"
+            },
+            {
+              "image": "/slides/training/25.webp",
+              "title": "Confidentiality",
+              "text": "- Always protect the confidentiality of the children. Any confidential information and data collected from the children and their families should be for official purposes only and should not be disclosed (e.g., personal identification, family details, health or personal records).\n- Privileged information shared by NLB or learnt during volunteering must be kept confidential.\n- Photos taken during volunteering must not be shared on your social media or with others without NLB’s approval.\n- Do not disclose confidential information to the media or to individuals not employed with NLB."
+            },
+            {
+              "image": "/slides/training/26.webp",
+              "title": "Media Engagement",
+              "text": "- All media queries and requests pertaining to NLB and our programmes, including your volunteering experiences, must be referred to NLB for our follow-up.\n- Please do not accept any interview requests, or write to the media in your capacity as an NLB volunteer."
+            },
+            {
+              "image": "/slides/training/27.webp",
+              "title": "Harassment, aggression and abuse",
+              "text": "- NLB adopts a zero-tolerance policy towards harassment, abuse, and aggression.\n- We believe that our volunteers and staff deserve a safe environment that is free from any form of violence, harassment, intimidation, or aggression.\n- If you ever feel that this right has been compromised, please inform the NLB kidsREAD Team immediately. We will take the necessary actions to support you."
+            },
+            {
+              "image": "/slides/training/28.webp",
+              "title": "Termination Policy",
+              "text": "Any violation of the Code of Conduct can be considered as misconduct. In such situations, NLB reserves the right to terminate any volunteer without prior notice if he/she:\n\n- Breaches any of the code of conduct set out in NLB’s Volunteer Handbook.\n- Is found to have harassed or abused others whom he/she came in contact during the voluntary service at NLB.\n- Conducts himself/herself such that the staff in charge considers the termination warranted."
+            },
+            {
+              "image": "/slides/training/29.webp",
+              "title": "kidsREAD Structure & Resources",
+              "section": "Structure and resources"
+            },
+            {
+              "image": "/slides/training/30.webp",
+              "title": "kidsREAD Overview",
+              "text": "1. **NLB:** Each club has a designated kidsREAD librarian IC.\n2. **kidsREAD / kidsREAD@Home Club:** Set up by organisations or community groups.\n3. **Club Coordinator:** Primary contact between NLB, volunteers and the organisation. Manages club operations, coordinates attendance, sessions and logistics, contacts parents and supports volunteers.\n\n**About each club**\n\n- **Curriculum:** Junior (4–6 years) is a 3-year curriculum: Junior 1, 2 and 3. Senior (7–8 years) is a 2-year curriculum: Senior 1 and 2.\n- **Children:** Minimum of 8 children per club.\n- **Recommended volunteer to child ratio:** 1 volunteer to 5 children in kidsREAD clubs, and 2 volunteers to 1 family for kidsREAD@Home."
+            },
+            {
+              "image": "/slides/training/31.webp",
+              "title": "Session Structure",
+              "text": "- **kidsREAD:** Once a week, 1 hour per session.\n- **kidsREAD@Home:** Once a month, 30 minutes per session. The frequency may be adjusted depending on the arrangements that volunteers have made with families. Duration may vary between 30 mins to 1 hour depending on the time needed for children to warm up and do the various activities.\n\n**Parts of a session**\n\n1. **Tuning In / Warm Up (5 minutes):** Getting into the session with songs, games, etc. as a lead-in to story time.\n2. **Story Telling (15 minutes):** Volunteer reads to the children.\n3. **kidsREAD Activities (25 minutes):** Book-related activities (Science, Technology, Engineering, Art, Mathematics) to reinforce the story.\n4. **Independent / Guided Reading (15 minutes):** Children get to select a book to read independently or with volunteers and friends. This segment is not conducted for kidsREAD@Home sessions."
+            },
+            {
+              "image": "/slides/training/32.webp",
+              "title": "1. Tuning In / Warm Up (5 mins)",
+              "text": "- Poems, songs, games and discussion for Tuning In time.\n- Get the children’s attention and get them thinking about the topic of the book before starting the story time.\n- Lead volunteer takes the lead while the rest support."
+            },
+            {
+              "image": "/slides/training/33.webp",
+              "title": "2. Storytelling",
+              "text": "kidsREAD: 15 mins. kidsREAD@Home: 10 mins.\n\n- Curriculum books will be provided to each club.\n- Volunteer storyteller makes story come alive.\n- Questions to engage the children and get them thinking about the story.\n- Involve the children in the repetitive phrases and participation.",
+              "links": [
+                {
+                  "label": "Full list of curriculum books",
+                  "url": "https://go.gov.sg/krbooklist26"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/34.webp",
+              "title": "3. kidsREAD Activities",
+              "text": "kidsREAD: 25 mins. kidsREAD@Home: 15 mins.\n\n- Activities are related to the curriculum storybooks\n- Spark creativity and imagination\n- Connect and engage with the children\n- Be clear and provide guidance"
+            },
+            {
+              "image": "/slides/training/35.webp",
+              "title": "Volunteer Resource Guidebook (VRG)",
+              "text": "Contains information and helping points for volunteers to conduct each session. For each storybook, the following is provided:\n\n- Synopsis\n- Note to Volunteers\n- Tuning In\n- Storytelling Tips\n- Instructions for activities\n- Quick look at the activity",
+              "links": [
+                {
+                  "label": "Junior 3 guidebook",
+                  "url": "https://go.gov.sg/krj3"
+                },
+                {
+                  "label": "Senior 2 guidebook",
+                  "url": "https://go.gov.sg/krs2"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/36.webp",
+              "title": "Volunteer Resource Guidebook (VRG): Volunteer Annex",
+              "text": "- Placed at the last few pages of the VRG.\n- Contains some activity materials such as memory game/charade cards, craft die-cuts, etc."
+            },
+            {
+              "image": "/slides/training/37.webp",
+              "title": "Activity Book (for the children)",
+              "text": "- Most activities can be found in the Activity Book but there will be some that requires the volunteer to refer to the Volunteer Resource Guidebook and/or the Activity Annex.\n- Each activity will include instructions on where you will need to refer to."
+            },
+            {
+              "image": "/slides/training/38.webp",
+              "title": "Conducting the Activities",
+              "text": "- Each curriculum storybook title will have 2-3 activities.\n- Volunteers may decide 1 activity to conduct.\n- Refer to the Volunteer Resource Guidebook for tips."
+            },
+            {
+              "image": "/slides/training/39.webp",
+              "title": "Conducting the Activities - Tips",
+              "text": "1. **Prepare:** Know the activity and theme. Prepare materials / craft work.\n2. **Explain:** Connect the activity to the story / theme. Explain instructions and key words.\n3. **Engage:** Ask questions and give examples. Invite children to share ideas.\n4. **Check:** Check understanding as they work. Review answers together.\n5. **Reinforce:** Recap what was learnt. Use follow-up questions to reinforce questions."
+            },
+            {
+              "image": "/slides/training/40.webp",
+              "title": "4. Independent Reading (15 mins)",
+              "text": "This segment is not conducted for kidsREAD@Home sessions.\n\n- **Offer a variety of books** with engaging themes and topics.\n- **Let children choose** what they want to read to build interest and ownership.\n- **Read with them, not just to them.** Encourage children to participate.\n- **Explore the pictures together.** Talk about what they see, think and notice.\n\nEach kidsREAD club will receive one set of Independent Reading storybooks (30-40 titles)."
+            },
+            {
+              "image": "/slides/training/41.webp",
+              "title": "Classroom & Behavioural Management Tips",
+              "section": "Behaviour management",
+              "links": [
+                {
+                  "label": "Download the resources",
+                  "url": "https://go.gov.sg/krvolguideline"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/42.webp",
+              "title": "Classroom & Behaviour Management",
+              "text": "A simple approach for kidsREAD Volunteers to **create a safe, predictable space where children can participate and learn.**\n\n1. **Connect:** Know the child. Notice needs, feelings and strengths.\n2. **Structure:** Set routines and simple expectations. Keep the session predictable.\n3. **Engage:** Keep children involved. Give clear guidance and choices.\n4. **Respond:** Stay calm and positive. Use teaching, not punishment."
+            },
+            {
+              "image": "/slides/training/43.webp",
+              "title": "Start strong: make the session predictable",
+              "text": "Children do better when they know what is happening and what is expected.\n\n- **Show the order:** Share the sequence of activities and timings at the start. E.g. write it down / draw it out / show visual cards.\n- **Set and recap 4–5 simple rules:** For example: Watching eyes, Listening ears, Hands to self, Raise your hand, Indoor voice.\n- **Use the same and simple cues:** Pick simple attention signals such as “One silent clap” or “Eyes on me”.\n- **Use routines:** Keep seating, transitions and activity flow consistent. Use a timer or countdown when helpful.\n\nThe photo shows an example of a visual schedule and classroom rules at a kidsREAD Club."
+            },
+            {
+              "image": "/slides/training/44.webp",
+              "title": "Keep children engaged and on track",
+              "text": "Clear instructions, active participation and timely transitions reduce many disruptions.\n\n- **Be clear:** Give short, simple instructions. Demonstrate first when useful. Explain difficult words and give examples.\n- **Be active:** Ask questions and invite responses. Encourage participation in repeated phrases and activities. Observe and support children who need help.\n- **Keep it moving:** Use a timer or countdown for transitions. Number children or use turn-taking cues. Pre-empt transitions before they happen.\n- **Use choices:** Offer two acceptable choices rather than an open-ended “Do you want to…?” E.g. “Would you like me to help or would you like to try it yourself first?”\n- **Praise the behaviour you want to see:** Use specific praises, for e.g.: “Great job listening quietly.” “I noticed you waited for your turn patiently, well done!”"
+            },
+            {
+              "image": "/slides/training/45.webp",
+              "title": "Communicate for co-operation",
+              "text": "Children respond better when adults are calm, clear, respectful and consistent.\n\n**Use positive language** to focus on what you want the child to do, not only what to stop.\n\n- Instead of “Calm down now”, say “How can I help you?”\n- Instead of “Stop crying”, say “I can see this is hard for you.”\n- Instead of “You are okay”, say “Are you okay?”\n- Instead of “Be quiet”, say “Please use a soft voice.”\n- Instead of “Don’t hit”, say “Gentle hands please.”\n- Instead of “Stop shouting”, say “Let’s take a deep breath together. Tell me what happened.”\n- Instead of “Don’t cry”, say “It’s okay to feel sad.”\n- Instead of “That’s enough”, say “I’m here for you.”\n\n**Be mindful of your body language**\n\n- Use confident posture and calm hand gestures.\n- Use firm facial expressions and appropriate eye contact.\n- Give your full attention when a child is speaking.\n- Notice non-verbal cues and listen without judgement."
+            },
+            {
+              "image": "/slides/training/46.webp",
+              "title": "Look beneath the behaviour",
+              "text": "When behaviour is challenging, be a **“stress detective”**! Behaviour may signal a need, feeling or skill gap.\n\nThe picture shows an iceberg. Above the water: “The behaviour we see.” Below the water: “What’s happening under here?”"
+            },
+            {
+              "image": "/slides/training/47.webp",
+              "title": "Look beneath the behaviour",
+              "text": "**Pause** before labelling the child. **Think:** “What might be some stressor / unmet need / skill gap?”\n\n- Find the stressor → reduce it\n- Find the unmet need → meet it\n- Find the skill gap → teach it\n\n**When we react to the behaviour, it increases.** Above the water: aggression, disrespectful, shouting, biting, anger.\n\n**When we proactively support what is “below the surface”, the behaviour decreases.** Below the water: trauma, hunger, fear, stress at home, lacking self-regulation, anxiety, shame, low self-esteem."
+            },
+            {
+              "image": "/slides/training/48.webp",
+              "title": "When challenging behaviour happens:",
+              "text": "1. **Pause:** Regulate yourself first. Use a calm, confident tone and body language.\n2. **Connect:** Acknowledge the child’s feelings or need. E.g. when a child spills too much glue on his craftwork and is frustrated, he bangs the table loudly and repeatedly. “I can see you’re upset.”\n3. **Redirect:** State the expected behaviour and offer a simple choice. E.g. “Gentle hands, please. Do you want my help or do you want to try it again?”\n4. **Follow through:** Use a natural/logical consequence when needed. Keep it calm, brief and consistent.\n\n**NEVER use hitting, humiliation or shaming.** Use positive discipline, repair the situation where possible, and help the child return to the activity when ready."
+            },
+            {
+              "image": "/slides/training/49.webp",
+              "title": "Visit Our Website!",
+              "section": "Find out more",
+              "text": "- Learn more about kidsREAD’s milestones\n- Hear impact stories from our clubs, volunteers and kidsREAD alumni\n\nScroll to the bottom of the page.",
+              "links": [
+                {
+                  "label": "Visit the kidsREAD website",
+                  "url": "https://go.gov.sg/nlb-kidsread"
+                },
+                {
+                  "label": "Stories of kidsREAD’s Impact",
+                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Stories-of-kidsREADS-Impact"
+                },
+                {
+                  "label": "Milestones and Other News",
+                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Milestones-and-Other-News"
+                },
+                {
+                  "label": "Watch the video linked on this slide",
+                  "url": "https://www.youtube.com/watch?v=xRRuQxfesdo"
+                }
+              ]
+            },
+            {
+              "image": "/slides/training/50.webp",
+              "title": "Thank you",
+              "text": "- For club-related queries, please approach your club coordinator.\n- For general kidsREAD programme enquiries/suggestions, you may submit the form below or contact us at **kidsread@nlb.gov.sg**.",
+              "links": [
+                {
+                  "label": "Submit an enquiry or suggestion",
+                  "url": "https://go.gov.sg/krvolenf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Finish the slides",
+          "body": "You have reached the end of the training slides. You can come back to them at any time."
+        }
+      ]
+    },
+    {
       "id": "module-1",
       "title": "Welcome to kidsREAD",
       "description": "Learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys.",
-      "minutes": 20,
-      "track": "welcome",
+      "minutes": 5,
+      "track": "getting-started",
       "required": true,
       "screens": [
         {
@@ -121,329 +454,6 @@
           "body": "The enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
           "activityIds": [
             "components"
-          ]
-        },
-        {
-          "id": "slides-welcome",
-          "type": "slides",
-          "title": "Volunteer training slides",
-          "body": "Click through the kidsREAD volunteer training slides, or choose a section to go straight to it.",
-          "slides": [
-            {
-              "image": "/slides/welcome/01.webp",
-              "title": "kidsREAD Volunteer Training",
-              "section": "Introduction",
-              "text": "An NLB initiative."
-            },
-            {
-              "image": "/slides/welcome/02.webp",
-              "title": "Agenda",
-              "text": "- Introduction to kidsREAD & Volunteer Matters\n- Basic Reading Aloud & Storytelling Workshop\n- kidsREAD@Home Briefing (for kidsREAD@Home volunteers only)"
-            },
-            {
-              "image": "/slides/welcome/03.webp",
-              "title": "Introduction to kidsREAD"
-            },
-            {
-              "image": "/slides/welcome/04.webp",
-              "title": "Objectives of kidsREAD",
-              "text": "kidsREAD is a nationwide reading programme initiated by NLB since 2004, that aims to:\n\n- Promote the love of reading and cultivate good reading habits among young Singaporeans, specifically children from the less privileged families.\n- Leverage the strengths of various partners to create a reading programme for all children between the ages of 4 and 8 in Singapore.\n- Help enhance the quality of life of the children and their families.\n- Provide an avenue for children from various races to interact from an early age.",
-              "links": [
-                {
-                  "label": "Watch the video linked on this slide",
-                  "url": "https://www.youtube.com/watch?v=sJhaoRPn32s"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/05.webp",
-              "title": "Eligibility Criteria for kidsREAD Participants",
-              "text": "- Between 4 and 8 years of age\n- Singaporeans or Singaporean PR\n- Gross monthly household income not exceeding $7,500 OR per capita income not exceeding $1,875"
-            },
-            {
-              "image": "/slides/welcome/06.webp",
-              "title": "What is kidsREAD@Home?",
-              "text": "- In 2024, NLB expanded the kidsREAD programme by launching **kidsREAD@Home**.\n- kidsREAD@Home aims to provide children from rental flats with greater accessibility to kidsREAD sessions by volunteers who conduct kidsREAD sessions at the children’s homes."
-            },
-            {
-              "image": "/slides/welcome/07.webp",
-              "title": "The kidsREAD Volunteer",
-              "text": "- **You model it:** Children see an adult choosing books, listening, wondering and enjoying a story.\n- **You make space:** You notice answers, questions and attempts. You give children room to participate.\n- **You build trust:** You can help a child feel that reading time is a place where they belong.\n- **You model it:** Your energy, voice and enthusiasm can turn a book into an experience worth remembering.\n\n**What does a volunteer change?**\n\n- A routine: “This is our reading time.”\n- A relationship: “Someone is here for me.”\n- A memory: “Books can be fun.”"
-            },
-            {
-              "image": "/slides/welcome/08.webp",
-              "title": "You are not “just reading a book”.",
-              "text": "The goal is not to be the “perfect storyteller”. **The goal is to help children feel connected to reading.**\n\n**Just the task**\n\n- Finish the story\n- Ask for the “right” answer\n- Move on quickly\n- Keep everyone on the same pace\n\n**Create the experience**\n\n- **Notice:** Who is joining in?\n- **Invite:** What could we try together?\n- **Encourage:** What can I affirm?\n- **Connect:** How can this book feel relevant?"
-            },
-            {
-              "image": "/slides/welcome/09.webp",
-              "title": "The role is a commitment",
-              "text": "- Age criteria: 15 years old and above for kidsREAD, and 18 years old and above for kidsREAD@Home.\n- Willing to engage children between the ages of 4 to 8.\n- Good command of the English language.\n- Willing to commit for at least 6 months.\n\n**What does it mean to volunteer with kidsREAD?** As you watch the video, think about:\n\n- What does the volunteer notice?\n- How does the volunteer create connection?\n- What might the child remember?",
-              "links": [
-                {
-                  "label": "Watch the video linked on this slide",
-                  "url": "https://www.youtube.com/watch?v=20y-rLJguVA"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/10.webp",
-              "title": "Volunteer Registration",
-              "section": "Volunteer registration"
-            },
-            {
-              "image": "/slides/welcome/11.webp",
-              "title": "Sign up for an NLB Volunteer Account!",
-              "text": "Mandatory for all.\n\n- **Track your volunteering hours!** 1 kidsREAD session = 3 volunteering hours credited.\n- **Earn rewards!** Accumulate volunteering hours to unlock various reward tiers and enjoy exciting perks: Bronze (51–75 hours), Silver (76–100 hours), Gold (101–150 hours) and Platinum (151 hours and above).\n\n**“But… how do I sign up?”** It’s easy! Scan the QR code or visit the link below. Then, fill up the form.\n\nGot any questions? Reach out to the kidsREAD team (kidsread@nlb.gov.sg) and we will be happy to assist!",
-              "links": [
-                {
-                  "label": "Sign up for an NLB Volunteer Account",
-                  "url": "https://go.gov.sg/nlbvolunteerkidsread"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/12.webp",
-              "title": "Volunteering Hours",
-              "text": "- 1 session of kidsREAD/kidsREAD@Home = 3 hours (includes preparation time)\n- kidsREAD volunteering hours will be credited into your account on a **quarterly basis**.\n\n**Important:** Please ensure that you are at the correct registration page. The header should say “Corporate Giving at National Library Board with kidsREAD”."
-            },
-            {
-              "image": "/slides/welcome/13.webp",
-              "title": "Examples of Volunteer Rewards",
-              "text": "- **Rewards tours (Bronze and above):** Invitations to exclusive tours for Bronze-tier and above volunteers.\n- **Rewards card (Bronze and above):** Rewards card entitles Bronze-tier and above volunteers to enjoy exclusive discounts at merchants within NLB.\n- **Volunteers’ appreciation event (Silver and above):** Annual Volunteers’ Appreciation Event (VAE) for Silver Tier and above volunteers."
-            },
-            {
-              "image": "/slides/welcome/14.webp",
-              "title": "Code of Conduct for Volunteers",
-              "section": "Code of Conduct"
-            },
-            {
-              "image": "/slides/welcome/15.webp",
-              "title": "Your Role as a Volunteer",
-              "text": "- You are allocated to either a kidsREAD or kidsREAD@Home club.\n- Serve as a positive role model for the children.\n- Tasked with reading aloud a story to the children and conducting the book related activities during the session.\n- Guide the children in the activities and share fascinating information with them on the books."
-            },
-            {
-              "image": "/slides/welcome/16.webp",
-              "title": "Attendance and Punctuality",
-              "text": "- Commitment to attend sessions regularly for at least 6 months.\n- Please be punctual for sessions.\n- Inform your club coordinator in advance if you are unable to make it for sessions or if you have to leave early. This is so that they can make the necessary arrangements."
-            },
-            {
-              "image": "/slides/welcome/17.webp",
-              "title": "Dress Code",
-              "text": "Dress appropriately and comfortably for sessions. As a general guideline, you can wear:\n\n- Plain T-shirt/shirt/polo tee/blouse without offensive messages or images\n- Full length jeans/pants\n- Comfortable covered shoes, including sneakers or school shoes\n- School uniform (if you are coming after school)"
-            },
-            {
-              "image": "/slides/welcome/18.webp",
-              "title": "Communication and Interaction with Others",
-              "text": "- Use friendly, respectful language\n- Be mindful of your tone and gestures\n- Avoid harsh words or vulgarities\n- Exercise discretion in attitude and language used when communicating to the children. E.g., commenting on children’s bodies in an inappropriate manner, talking about a child’s sexuality, teasing about gender stereotypes/orientation.\n- Steer clear of hurtful and insensitive comments about people or groups\n- Share knowledge in a respectful manner, while being mindful that the experience of others may be different from yours\n- Be sensitive to different cultures, religions and backgrounds"
-            },
-            {
-              "image": "/slides/welcome/19.webp",
-              "title": "Maintain a personal boundary when interacting with the children and other volunteers.",
-              "text": "- Avoid unnecessary physical contact with the children and fellow volunteers.\n- Avoid being alone in an enclosed room or secluded space with a child.\n- Exercise discretion in deciding what is appropriate physical contact (e.g. hugging, kissing the cheek or head, versus patting on the head).\n- Remember that the onus is on the volunteer (not the child) to distance himself/herself from any potentially inappropriate behaviour."
-            },
-            {
-              "image": "/slides/welcome/20.webp",
-              "title": "Respect and uphold the dignity of every child when managing and disciplining them",
-              "text": "- Manage the child in a considerate manner.\n- Always act in the child’s best interests.\n- There should not be criticism, ridicule or teasing, hostility, verbal abuse, rejection or the imposition of social isolation with the intention to belittle or discredit the child.\n- No bullying or harm done to or by the children."
-            },
-            {
-              "image": "/slides/welcome/21.webp",
-              "title": "Ensure the physical and emotional safety and security of the children at all times",
-              "text": "Safety first."
-            },
-            {
-              "image": "/slides/welcome/22.webp",
-              "title": "Maintain a professional relationship with the parents and stakeholders (e.g. teachers, principals, community organisation staff, etc)",
-              "text": "- Do not solicit for funds from them.\n- Do not write to them to promote any specific cause."
-            },
-            {
-              "image": "/slides/welcome/23.webp",
-              "title": "The interest and welfare of the volunteer is important to us",
-              "text": "- When aggressive behaviour is displayed by the children and directed at the volunteer or another child, the volunteer could assess the situation and determine if it is of serious safety concern.\n- If so, assistance should be sought immediately from your club coordinator and fellow volunteers."
-            },
-            {
-              "image": "/slides/welcome/24.webp",
-              "title": "The interest and welfare of the volunteer is important to us",
-              "text": "The volunteer is advised not to reciprocate the aggressive behaviour, whether in word or action, unless circumstances require the volunteer to:\n\n- Defend himself/herself because of personal safety concerns\n- Intervene to protect another colleague/child from potential harm\n- Use reasonable physical restraint to prevent the child from injuring himself/herself\n\nIf reciprocal force is necessary to restrain the child/children, the volunteer needs to be mindful that it is:\n\n- Proportionate to the threat\n- No greater than reasonably necessary\n- For the minimum time required to stop the aggressive behaviour"
-            },
-            {
-              "image": "/slides/welcome/25.webp",
-              "title": "Confidentiality",
-              "text": "- Always protect the confidentiality of the children. Any confidential information and data collected from the children and their families should be for official purposes only and should not be disclosed (e.g., personal identification, family details, health or personal records).\n- Privileged information shared by NLB or learnt during volunteering must be kept confidential.\n- Photos taken during volunteering must not be shared on your social media or with others without NLB’s approval.\n- Do not disclose confidential information to the media or to individuals not employed with NLB."
-            },
-            {
-              "image": "/slides/welcome/26.webp",
-              "title": "Media Engagement",
-              "text": "- All media queries and requests pertaining to NLB and our programmes, including your volunteering experiences, must be referred to NLB for our follow-up.\n- Please do not accept any interview requests, or write to the media in your capacity as an NLB volunteer."
-            },
-            {
-              "image": "/slides/welcome/27.webp",
-              "title": "Harassment, aggression and abuse",
-              "text": "- NLB adopts a zero-tolerance policy towards harassment, abuse, and aggression.\n- We believe that our volunteers and staff deserve a safe environment that is free from any form of violence, harassment, intimidation, or aggression.\n- If you ever feel that this right has been compromised, please inform the NLB kidsREAD Team immediately. We will take the necessary actions to support you."
-            },
-            {
-              "image": "/slides/welcome/28.webp",
-              "title": "Termination Policy",
-              "text": "Any violation of the Code of Conduct can be considered as misconduct. In such situations, NLB reserves the right to terminate any volunteer without prior notice if he/she:\n\n- Breaches any of the code of conduct set out in NLB’s Volunteer Handbook.\n- Is found to have harassed or abused others whom he/she came in contact during the voluntary service at NLB.\n- Conducts himself/herself such that the staff in charge considers the termination warranted."
-            },
-            {
-              "image": "/slides/welcome/29.webp",
-              "title": "kidsREAD Structure & Resources",
-              "section": "Structure and resources"
-            },
-            {
-              "image": "/slides/welcome/30.webp",
-              "title": "kidsREAD Overview",
-              "text": "1. **NLB:** Each club has a designated kidsREAD librarian IC.\n2. **kidsREAD / kidsREAD@Home Club:** Set up by organisations or community groups.\n3. **Club Coordinator:** Primary contact between NLB, volunteers and the organisation. Manages club operations, coordinates attendance, sessions and logistics, contacts parents and supports volunteers.\n\n**About each club**\n\n- **Curriculum:** Junior (4–6 years) is a 3-year curriculum: Junior 1, 2 and 3. Senior (7–8 years) is a 2-year curriculum: Senior 1 and 2.\n- **Children:** Minimum of 8 children per club.\n- **Recommended volunteer to child ratio:** 1 volunteer to 5 children in kidsREAD clubs, and 2 volunteers to 1 family for kidsREAD@Home."
-            },
-            {
-              "image": "/slides/welcome/31.webp",
-              "title": "Session Structure",
-              "text": "- **kidsREAD:** Once a week, 1 hour per session.\n- **kidsREAD@Home:** Once a month, 30 minutes per session. The frequency may be adjusted depending on the arrangements that volunteers have made with families. Duration may vary between 30 mins to 1 hour depending on the time needed for children to warm up and do the various activities.\n\n**Parts of a session**\n\n1. **Tuning In / Warm Up (5 minutes):** Getting into the session with songs, games, etc. as a lead-in to story time.\n2. **Story Telling (15 minutes):** Volunteer reads to the children.\n3. **kidsREAD Activities (25 minutes):** Book-related activities (Science, Technology, Engineering, Art, Mathematics) to reinforce the story.\n4. **Independent / Guided Reading (15 minutes):** Children get to select a book to read independently or with volunteers and friends. This segment is not conducted for kidsREAD@Home sessions."
-            },
-            {
-              "image": "/slides/welcome/32.webp",
-              "title": "1. Tuning In / Warm Up (5 mins)",
-              "text": "- Poems, songs, games and discussion for Tuning In time.\n- Get the children’s attention and get them thinking about the topic of the book before starting the story time.\n- Lead volunteer takes the lead while the rest support."
-            },
-            {
-              "image": "/slides/welcome/33.webp",
-              "title": "2. Storytelling",
-              "text": "kidsREAD: 15 mins. kidsREAD@Home: 10 mins.\n\n- Curriculum books will be provided to each club.\n- Volunteer storyteller makes story come alive.\n- Questions to engage the children and get them thinking about the story.\n- Involve the children in the repetitive phrases and participation.",
-              "links": [
-                {
-                  "label": "Full list of curriculum books",
-                  "url": "https://go.gov.sg/krbooklist26"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/34.webp",
-              "title": "3. kidsREAD Activities",
-              "text": "kidsREAD: 25 mins. kidsREAD@Home: 15 mins.\n\n- Activities are related to the curriculum storybooks\n- Spark creativity and imagination\n- Connect and engage with the children\n- Be clear and provide guidance"
-            },
-            {
-              "image": "/slides/welcome/35.webp",
-              "title": "Volunteer Resource Guidebook (VRG)",
-              "text": "Contains information and helping points for volunteers to conduct each session. For each storybook, the following is provided:\n\n- Synopsis\n- Note to Volunteers\n- Tuning In\n- Storytelling Tips\n- Instructions for activities\n- Quick look at the activity",
-              "links": [
-                {
-                  "label": "Junior 3 guidebook",
-                  "url": "https://go.gov.sg/krj3"
-                },
-                {
-                  "label": "Senior 2 guidebook",
-                  "url": "https://go.gov.sg/krs2"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/36.webp",
-              "title": "Volunteer Resource Guidebook (VRG): Volunteer Annex",
-              "text": "- Placed at the last few pages of the VRG.\n- Contains some activity materials such as memory game/charade cards, craft die-cuts, etc."
-            },
-            {
-              "image": "/slides/welcome/37.webp",
-              "title": "Activity Book (for the children)",
-              "text": "- Most activities can be found in the Activity Book but there will be some that requires the volunteer to refer to the Volunteer Resource Guidebook and/or the Activity Annex.\n- Each activity will include instructions on where you will need to refer to."
-            },
-            {
-              "image": "/slides/welcome/38.webp",
-              "title": "Conducting the Activities",
-              "text": "- Each curriculum storybook title will have 2-3 activities.\n- Volunteers may decide 1 activity to conduct.\n- Refer to the Volunteer Resource Guidebook for tips."
-            },
-            {
-              "image": "/slides/welcome/39.webp",
-              "title": "Conducting the Activities - Tips",
-              "text": "1. **Prepare:** Know the activity and theme. Prepare materials / craft work.\n2. **Explain:** Connect the activity to the story / theme. Explain instructions and key words.\n3. **Engage:** Ask questions and give examples. Invite children to share ideas.\n4. **Check:** Check understanding as they work. Review answers together.\n5. **Reinforce:** Recap what was learnt. Use follow-up questions to reinforce questions."
-            },
-            {
-              "image": "/slides/welcome/40.webp",
-              "title": "4. Independent Reading (15 mins)",
-              "text": "This segment is not conducted for kidsREAD@Home sessions.\n\n- **Offer a variety of books** with engaging themes and topics.\n- **Let children choose** what they want to read to build interest and ownership.\n- **Read with them, not just to them.** Encourage children to participate.\n- **Explore the pictures together.** Talk about what they see, think and notice.\n\nEach kidsREAD club will receive one set of Independent Reading storybooks (30-40 titles)."
-            },
-            {
-              "image": "/slides/welcome/41.webp",
-              "title": "Classroom & Behavioural Management Tips",
-              "section": "Behaviour management",
-              "links": [
-                {
-                  "label": "Download the resources",
-                  "url": "https://go.gov.sg/krvolguideline"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/42.webp",
-              "title": "Classroom & Behaviour Management",
-              "text": "A simple approach for kidsREAD Volunteers to **create a safe, predictable space where children can participate and learn.**\n\n- **Connect:** Know the child. Notice needs, feelings and strengths.\n- **Structure:** Set routines and simple expectations. Keep the session predictable.\n- **Engage:** Keep children involved. Give clear guidance and choices.\n- **Respond:** Stay calm and positive. Use teaching, not punishment."
-            },
-            {
-              "image": "/slides/welcome/43.webp",
-              "title": "Start strong: make the session predictable",
-              "text": "Children do better when they know what is happening and what is expected.\n\n- **Show the order:** Share the sequence of activities and timings at the start. E.g. write it down / draw it out / show visual cards.\n- **Set and recap 4–5 simple rules:** For example: Watching eyes, Listening ears, Hands to self, Raise your hand, Indoor voice.\n- **Use the same and simple cues:** Pick simple attention signals such as “One silent clap” or “Eyes on me”.\n- **Use routines:** Keep seating, transitions and activity flow consistent. Use a timer or countdown when helpful.\n\nThe photo shows an example of a visual schedule and classroom rules at a kidsREAD Club."
-            },
-            {
-              "image": "/slides/welcome/44.webp",
-              "title": "Keep children engaged and on track",
-              "text": "Clear instructions, active participation and timely transitions reduce many disruptions.\n\n- **Be clear:** Give short, simple instructions. Demonstrate first when useful. Explain difficult words and give examples.\n- **Be active:** Ask questions and invite responses. Encourage participation in repeated phrases and activities. Observe and support children who need help.\n- **Keep it moving:** Use a timer or countdown for transitions. Number children or use turn-taking cues. Pre-empt transitions before they happen.\n- **Use choices:** Offer two acceptable choices rather than an open-ended “Do you want to…?” E.g. “Would you like me to help or would you like to try it yourself first?”\n- **Praise the behaviour you want to see:** Use specific praises, for e.g.: “Great job listening quietly.” “I noticed you waited for your turn patiently, well done!”"
-            },
-            {
-              "image": "/slides/welcome/45.webp",
-              "title": "Communicate for co-operation",
-              "text": "Children respond better when adults are calm, clear, respectful and consistent.\n\n**Use positive language** to focus on what you want the child to do, not only what to stop.\n\n- Instead of “Calm down now”, say “How can I help you?”\n- Instead of “Stop crying”, say “I can see this is hard for you.”\n- Instead of “You are okay”, say “Are you okay?”\n- Instead of “Be quiet”, say “Please use a soft voice.”\n- Instead of “Don’t hit”, say “Gentle hands please.”\n- Instead of “Stop shouting”, say “Let’s take a deep breath together. Tell me what happened.”\n- Instead of “Don’t cry”, say “It’s okay to feel sad.”\n- Instead of “That’s enough”, say “I’m here for you.”\n\n**Be mindful of your body language**\n\n- Use confident posture and calm hand gestures.\n- Use firm facial expressions and appropriate eye contact.\n- Give your full attention when a child is speaking.\n- Notice non-verbal cues and listen without judgement."
-            },
-            {
-              "image": "/slides/welcome/46.webp",
-              "title": "Look beneath the behaviour",
-              "text": "When behaviour is challenging, be a **“stress detective”**! Behaviour may signal a need, feeling or skill gap.\n\nThe picture shows an iceberg. Above the water: “The behaviour we see.” Below the water: “What’s happening under here?”"
-            },
-            {
-              "image": "/slides/welcome/47.webp",
-              "title": "Look beneath the behaviour",
-              "text": "**Pause** before labelling the child. **Think:** “What might be some stressor / unmet need / skill gap?”\n\n- Find the stressor → reduce it\n- Find the unmet need → meet it\n- Find the skill gap → teach it\n\n**When we react to the behaviour, it increases.** Above the water: aggression, disrespectful, shouting, biting, anger.\n\n**When we proactively support what is “below the surface”, the behaviour decreases.** Below the water: trauma, hunger, fear, stress at home, lacking self-regulation, anxiety, shame, low self-esteem."
-            },
-            {
-              "image": "/slides/welcome/48.webp",
-              "title": "When challenging behaviour happens:",
-              "text": "1. **Pause:** Regulate yourself first. Use a calm, confident tone and body language.\n2. **Connect:** Acknowledge the child’s feelings or need. E.g. when a child spills too much glue on his craftwork and is frustrated, he bangs the table loudly and repeatedly. “I can see you’re upset.”\n3. **Redirect:** State the expected behaviour and offer a simple choice. E.g. “Gentle hands, please. Do you want my help or do you want to try it again?”\n4. **Follow through:** Use a natural/logical consequence when needed. Keep it calm, brief and consistent.\n\n**NEVER use hitting, humiliation or shaming.** Use positive discipline, repair the situation where possible, and help the child return to the activity when ready."
-            },
-            {
-              "image": "/slides/welcome/49.webp",
-              "title": "Visit Our Website!",
-              "section": "Find out more",
-              "text": "- Learn more about kidsREAD’s milestones\n- Hear impact stories from our clubs, volunteers and kidsREAD alumni\n\nScroll to the bottom of the page.",
-              "links": [
-                {
-                  "label": "Visit the kidsREAD website",
-                  "url": "https://go.gov.sg/nlb-kidsread"
-                },
-                {
-                  "label": "Stories of kidsREAD’s Impact",
-                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Stories-of-kidsREADS-Impact"
-                },
-                {
-                  "label": "Milestones and Other News",
-                  "url": "https://www.nlb.gov.sg/main/partner-us/volunteer-with-us/KidsRead-Volunteer/Milestones-and-Other-News"
-                },
-                {
-                  "label": "Watch the video linked on this slide",
-                  "url": "https://www.youtube.com/watch?v=xRRuQxfesdo"
-                }
-              ]
-            },
-            {
-              "image": "/slides/welcome/50.webp",
-              "title": "Thank you",
-              "text": "- For club-related queries, please approach your club coordinator.\n- For general kidsREAD programme enquiries/suggestions, you may submit the form below or contact us at **kidsread@nlb.gov.sg**.",
-              "links": [
-                {
-                  "label": "Submit an enquiry or suggestion",
-                  "url": "https://go.gov.sg/krvolenf"
-                }
-              ]
-            }
           ]
         },
         {

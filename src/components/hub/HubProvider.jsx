@@ -43,11 +43,11 @@ const linkScreen = (screen, words) =>
     : screen;
 
 // Every module belongs to a part of the training through its track. The label
-// always names it, because Read and Power Up both have a module 1. The welcome
-// module comes before them and has no number.
+// always names it, because Read and Power Up both have a module 1. The modules
+// that come before them have no number.
 const linkModule = (module, words, tracks, components) => {
   const component = components.find((c) => c.id === tracks.find((t) => t.id === module.track).component);
-  const label = module.number ? `${component.title} Module ${module.number}` : component.title;
+  const label = module.number ? `${component.title} Module ${module.number}` : module.title;
   return {
     ...module,
     component,
