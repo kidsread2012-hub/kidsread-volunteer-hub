@@ -265,11 +265,11 @@ function Player({ module, screen }) {
         <ArrowLeft className="w-4 h-4" aria-hidden="true" /> All modules
       </Link>
       <div className="mt-2 mb-6">
-        <ComponentBadge component={module.component} />
+        {module.title !== module.component.title && <ComponentBadge component={module.component} />}
         <h1 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
           {module.heading}
         </h1>
-        <ProgressBar value={done.length} max={module.screens.length} label="Screens completed" />
+        <ProgressBar value={module.screens.filter((s) => done.includes(s.id)).length} max={module.screens.length} label="Screens completed" />
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
         <nav aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>

@@ -40,7 +40,7 @@ export default function ComponentHeading({ component }) {
         <h2 className="text-2xl font-bold">
           {[component.title, component.focus].filter(Boolean).join(': ')}
         </h2>
-        <p className="text-muted-foreground">{component.description}</p>
+        {component.description && <p className="text-muted-foreground">{component.description}</p>}
       </div>
     </div>
   );
