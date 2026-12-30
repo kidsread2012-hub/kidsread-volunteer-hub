@@ -468,8 +468,8 @@
           "left": "Word 8",
           "recordingId": "first-word-j",
           "right": "*j*",
-          "why": "This word starts with the sound for *j*.",
-          "hint": "Play the word again and say it aloud. Which sound do you say first?"
+          "why": "This word starts with the sound for *j*. If you thought of *gem*, you heard the right sound. But children learn the hard sound for *g* first, as in *goat*. So here, /g/ is always the hard sound, and the sound at the start of *gem* matches *j*.",
+          "hint": "Play the word again. Go by the sound you hear, not how the word might be spelt. The sound for *g* is the hard sound in *goat*. Is that what you hear?"
         }
       ]
     },
