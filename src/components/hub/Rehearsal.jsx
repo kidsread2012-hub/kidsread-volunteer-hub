@@ -82,7 +82,7 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
               className="mt-3 w-full rounded-xl border border-input bg-background px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-ring"
             />
             <p id={`${field}-note`} className="mt-1 text-sm text-muted-foreground">
-              Writing is optional. You can also say it aloud. Your words stay on this page and are not saved.
+              Say it aloud or type it, then compare with the example.
             </p>
             {!shown && (
               <div className="flex flex-wrap gap-3 mt-4">
