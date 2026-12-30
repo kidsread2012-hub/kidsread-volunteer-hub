@@ -511,15 +511,15 @@
       "cards": [
         {
           "title": "Knows the sounds but cannot blend them",
-          "text": "Model bringing the sounds closer together, then do it together. Try a two-sound word first."
+          "text": "Try a two-sound word first. Model stretching the first sound into the next, then go a little faster each time: “aaaat”, “aat”, *at*. Then do it together."
         },
         {
           "title": "Forgets the first sound before the last",
-          "text": "Blend the first two sounds, then add the last one: “ca… *cat*”."
+          "text": "Join the first two sounds into one chunk, then add the last one: “ca”, “ca-t”, *cat*."
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Model pure sounds, without an added “uh”, and blend again."
+          "text": "Model pure sounds, without an added “uh”. If the first sound cannot be stretched, say it once and go straight into the vowel: “caaaat”, “caat”, *cat*."
         },
         {
           "title": "Guesses instead of decoding",
@@ -2389,6 +2389,338 @@
         "play-situation-watching",
         "play-situation-too-lively",
         "play-situation-silence"
+      ]
+    },
+    "blend-faster-stretch": {
+      "type": "speed-up",
+      "title": "Try it aloud: stretch, then go faster",
+      "instruction": "Say what you see. Keep your voice going from one sound to the next, and go a little faster each time.",
+      "items": [
+        {
+          "word": "sat",
+          "lines": [
+            "ssssaaaat",
+            "ssaat",
+            "sat"
+          ],
+          "tip": "Hold /s/, then slide into /a/. Finish with a crisp /t/."
+        },
+        {
+          "word": "man",
+          "lines": [
+            "mmmmaaaan",
+            "mmaan",
+            "man"
+          ],
+          "tip": "Hold /m/, then slide into /a/ and on to /n/."
+        },
+        {
+          "word": "fig",
+          "lines": [
+            "ffffiiiig",
+            "ffiig",
+            "fig"
+          ],
+          "tip": "Hold /f/, then slide into /i/. Finish with a crisp /g/."
+        },
+        {
+          "word": "at",
+          "lines": [
+            "aaaat",
+            "aat",
+            "at"
+          ],
+          "tip": "A vowel can be stretched too, so two-sound words are a good place to start."
+        }
+      ]
+    },
+    "blend-faster-short": {
+      "type": "speed-up",
+      "title": "Try it aloud: short first sound, stretched vowel",
+      "instruction": "Say the first sound once and go straight into the vowel. Stretch the vowel, and go a little faster each time.",
+      "items": [
+        {
+          "word": "cat",
+          "lines": [
+            "caaaat",
+            "caat",
+            "cat"
+          ],
+          "tip": "Say /k/ once, short and crisp. The stretching starts at /a/."
+        },
+        {
+          "word": "pin",
+          "lines": [
+            "piiiin",
+            "piin",
+            "pin"
+          ],
+          "tip": "Say /p/ with a small puff of air and no “uh”. Then stretch /i/."
+        },
+        {
+          "word": "dig",
+          "lines": [
+            "diiiig",
+            "diig",
+            "dig"
+          ],
+          "tip": "Say /d/ once, then stretch /i/. Finish with a crisp /g/."
+        },
+        {
+          "word": "bat",
+          "lines": [
+            "baaaat",
+            "baat",
+            "bat"
+          ],
+          "tip": "Say /b/ with a quick pop of the lips and no “uh”. Then stretch /a/."
+        },
+        {
+          "word": "hat",
+          "lines": [
+            "haaaat",
+            "haat",
+            "hat"
+          ],
+          "tip": "Say /h/ as a short breath, then stretch /a/."
+        }
+      ]
+    },
+    "blend-faster-clusters": {
+      "type": "speed-up",
+      "title": "Try it aloud: words with a consonant blend",
+      "instruction": "Stretch the sounds that can be stretched, and keep the others crisp.",
+      "items": [
+        {
+          "word": "stop",
+          "lines": [
+            "sssstop",
+            "sstop",
+            "stop"
+          ],
+          "tip": "Hold /s/, then keep /t/ short and crisp."
+        },
+        {
+          "word": "frog",
+          "lines": [
+            "ffffrrrrog",
+            "ffrrog",
+            "frog"
+          ],
+          "tip": "Both /f/ and /r/ can be stretched, so slide through them."
+        },
+        {
+          "word": "clap",
+          "lines": [
+            "cllllaaaap",
+            "cllaap",
+            "clap"
+          ],
+          "tip": "Say /k/ once, then hold /l/ and slide into /a/."
+        }
+      ]
+    },
+    "sort-stretch": {
+      "type": "word-sort",
+      "title": "Stretch it or keep it short?",
+      "instruction": "Say the first sound of each word. Can you hold it, or does it stop?",
+      "categories": [
+        {
+          "id": "stretch",
+          "label": "Stretch the first sound"
+        },
+        {
+          "id": "short",
+          "label": "Keep the first sound short"
+        }
+      ],
+      "words": [
+        {
+          "text": "sun",
+          "category": "stretch"
+        },
+        {
+          "text": "map",
+          "category": "stretch"
+        },
+        {
+          "text": "fan",
+          "category": "stretch"
+        },
+        {
+          "text": "net",
+          "category": "stretch"
+        },
+        {
+          "text": "lip",
+          "category": "stretch"
+        },
+        {
+          "text": "cat",
+          "category": "short"
+        },
+        {
+          "text": "top",
+          "category": "short"
+        },
+        {
+          "text": "bed",
+          "category": "short"
+        },
+        {
+          "text": "pig",
+          "category": "short"
+        },
+        {
+          "text": "jam",
+          "category": "short"
+        }
+      ]
+    },
+    "stretch-guide": {
+      "type": "flip-cards",
+      "title": "What to do with a sound that cannot be stretched",
+      "cards": [
+        {
+          "title": "At the start of a word",
+          "text": "Say it once, short and crisp. Go straight into the vowel and stretch that instead: “caaaat”, “caat”, *cat*."
+        },
+        {
+          "title": "At the end of a word",
+          "text": "Keep it crisp there too. In *sat*, stretch /s/ and /a/, then finish with a quick /t/."
+        },
+        {
+          "title": "In a consonant blend",
+          "text": "Stretch what you can and keep the rest crisp. In *stop*, hold /s/, then keep /t/ crisp: “sssstop”. In *clap*, say /k/ once, then hold /l/: “cllllaaaap”."
+        },
+        {
+          "title": "When the child still cannot hear the word",
+          "text": "Join the first two sounds into one chunk, then add the last sound: “ca”, “ca-t”, *cat*."
+        },
+        {
+          "title": "What to avoid",
+          "text": "Do not add “uh”, as in “cuh-a-tuh”, and do not repeat the sound, as in “c-c-c-cat”. Both put extra sounds in the word."
+        }
+      ]
+    },
+    "blend-four-ways": {
+      "type": "speed-up",
+      "noun": "way",
+      "title": "Try all four ways aloud",
+      "instruction": "Say each line aloud. The first way uses *sat*, because /s/ can be held. The other three use *cat*, so that you can compare them.",
+      "items": [
+        {
+          "word": "sat",
+          "label": "Way 1: Stretch the first sound",
+          "lines": [
+            "ssssaaaat",
+            "ssaat",
+            "sat"
+          ],
+          "tip": "Hold /s/ and slide."
+        },
+        {
+          "word": "cat",
+          "label": "Way 2: Say the first sound once, stretch the vowel",
+          "lines": [
+            "caaaat",
+            "caat",
+            "cat"
+          ],
+          "tip": "Say /k/ once, with no “uh”."
+        },
+        {
+          "word": "cat",
+          "label": "Way 3: Join the first two sounds, then add the last",
+          "lines": [
+            "ca",
+            "ca-t",
+            "cat"
+          ],
+          "tip": "Say “ca” as one piece, then add a crisp /t/."
+        },
+        {
+          "word": "cat",
+          "label": "Way 4: Start with the ending, then add the first sound",
+          "lines": [
+            "aaaat",
+            "at",
+            "cat"
+          ],
+          "tip": "Blend the ending first, then put /k/ in front. Finish by pointing from left to right as you read the whole word."
+        }
+      ]
+    },
+    "match-blending-way": {
+      "type": "match",
+      "title": "Which way would you try first?",
+      "instruction": "Match each situation to a good first choice. If it does not work with a real child, try another way.",
+      "pairs": [
+        {
+          "left": "The first sound can be held, as in *sun*.",
+          "right": "Stretch the first sound"
+        },
+        {
+          "left": "The first sound cannot be held, as in *pig*.",
+          "right": "Say it once and stretch the vowel"
+        },
+        {
+          "left": "The child reads *cup* as “up”, because the first sound gets lost.",
+          "right": "Join the first two sounds, then add the last"
+        },
+        {
+          "left": "Three sounds are too many at once, but the child can read *at*.",
+          "right": "Start with the ending, then add the first sound"
+        }
+      ]
+    },
+    "word-families": {
+      "type": "word-family",
+      "title": "Build a word family",
+      "instruction": "Say the ending, then choose a first letter. Say its sound before you read the whole word.",
+      "families": [
+        {
+          "ending": "at",
+          "starts": [
+            "c",
+            "s",
+            "m",
+            "h",
+            "b",
+            "r"
+          ]
+        },
+        {
+          "ending": "in",
+          "starts": [
+            "p",
+            "b",
+            "f",
+            "w",
+            "t"
+          ]
+        },
+        {
+          "ending": "og",
+          "starts": [
+            "d",
+            "l",
+            "f",
+            "j",
+            "h"
+          ]
+        },
+        {
+          "ending": "an",
+          "starts": [
+            "m",
+            "f",
+            "p",
+            "r",
+            "v",
+            "c"
+          ]
+        }
       ]
     }
   }

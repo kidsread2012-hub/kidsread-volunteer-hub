@@ -733,7 +733,7 @@
         "What is blending?",
         "sounding out words"
       ],
-      "answer": "**Try this:** Start with two-sound words such as *at* and *it*. Point to each letter from left to right, stretch the sounds, then slide them together. Move on to three-sound words such as *sat*.\n\n**You can say:** “Say the sounds… now slide them together.”\n\n**Remember:** Model it first, then do it together, then let the child try.",
+      "answer": "**Try this:** Stretch the first sound, slide into the next, then say it faster and faster until the word pops out.\n\n1. Start with a word whose first sound can be held, such as *sat*.\n2. Point from left to right and say “ssssaaaat” without stopping.\n3. Say it faster: “ssaat”. Faster again: *sat*!\n\n**If the first sound cannot be stretched**, as in *cat*, say it once, short and crisp, and stretch the vowel: “caaaat”, “caat”, *cat*.\n\n**Remember:** Model it first, then do it together, then let the child try. Two-sound words, such as *at*, are a gentle place to begin.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-4",
@@ -742,6 +742,14 @@
         {
           "to": "/scenarios#blending",
           "label": "Practise: Blending"
+        },
+        {
+          "to": "/scenarios#blending-short-sounds",
+          "label": "Practise: When the first sound cannot be stretched"
+        },
+        {
+          "to": "/learning/module-4/four-ways-to-blend",
+          "label": "Four ways to blend a word"
         }
       ],
       "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
@@ -749,6 +757,56 @@
       "refs": [
         "BL001"
       ]
+    },
+    {
+      "id": "ways-to-blend",
+      "topic": "blending",
+      "question": "What are the different ways to blend a word?",
+      "alsoAsked": [
+        "other ways to teach blending",
+        "which way of blending should I use",
+        "one way of blending is not working"
+      ],
+      "answer": "There are four good ways. If one does not work for a child, try another.\n\n1. **Stretch the first sound:** “ssssaaaat”, “ssaat”, *sat*. Use it when the first sound can be held.\n2. **Say the first sound once, stretch the vowel:** “caaaat”, “caat”, *cat*. Use it when the first sound cannot be held.\n3. **Join the first two sounds, then add the last:** “ca”, “ca-t”, *cat*. Use it when a child loses the first sound.\n4. **Start with the ending, then add the first sound:** “aaaat”, “at”, *cat*. Use it when three sounds are too many at once.\n\n**Remember:** Finish by pointing from left to right and reading the whole word.",
+      "links": [
+        {
+          "to": "/learning/module-4/four-ways-to-blend",
+          "label": "Four ways to blend a word"
+        },
+        {
+          "to": "/scenarios#blending-problems",
+          "label": "Practise: When a child gets stuck"
+        }
+      ],
+      "source": "Written for this hub; Nine-module curriculum",
+      "status": "draft",
+      "refs": []
+    },
+    {
+      "id": "blend-with-rhyme",
+      "topic": "blending",
+      "question": "How do I use rhyme to teach blending?",
+      "alsoAsked": [
+        "word families",
+        "rhyming words to teach reading",
+        "teach cat sat mat hat",
+        "use rhyming to blend",
+        "at cat rhyme"
+      ],
+      "answer": "Use a word the child can already read, such as *at*, and change only the first sound.\n\n1. Read the ending together: “aaaat”, *at*.\n2. Add a first sound: “/k/… at… *cat*!”\n3. Swap the first letter: *sat*, *mat*, *hat*.\n4. Ask what sounds the same, then try a new ending, such as *in* or *og*.\n\n**Watch for guessing.** Point to the first letter and ask for its sound before the child says the word.",
+      "links": [
+        {
+          "to": "/learning/module-4/blending-with-rhyme",
+          "label": "Using rhyme to teach blending"
+        },
+        {
+          "to": "/scenarios#blending-rhyme-practice",
+          "label": "Practise: Using rhyme"
+        }
+      ],
+      "source": "Written for this hub; Nine-module curriculum",
+      "status": "draft",
+      "refs": []
     },
     {
       "id": "cannot-blend",
@@ -761,7 +819,7 @@
         "stuck on blending",
         "knows the sounds in sat but cannot read it"
       ],
-      "answer": "**Try this:** Go back to a two-sound word. Model bringing the sounds closer together without stopping between them. Try arm blending or a toy car: move across the letters, a little faster each time.\n\n**You can say:** “You know all the sounds. Listen as I bring them together: aaat, at. Your turn.”\n\n**Remember:** The child already has the hard part, the sounds. Joining them takes practice.",
+      "answer": "**Try this:** Close the gaps between the sounds. Stretch the first sound into the next, then go a little faster each time. Arm blending or a toy car can help the child to feel it.\n\n**You can say:** “You know all the sounds. Listen: ssssaaaat… ssaat… *sat*! Your turn.”\n\n**If it is still hard,** join the first two sounds into a chunk, then add the last: “sa”, “sa-t”, *sat*. Or go back to a two-sound word, such as *at*.\n\n**Remember:** The child already has the hard part, the sounds. Joining them takes practice.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-6",
@@ -770,6 +828,14 @@
         {
           "to": "/scenarios#blending",
           "label": "Practise: Blending"
+        },
+        {
+          "to": "/scenarios#blending-problems",
+          "label": "Practise: When a child gets stuck"
+        },
+        {
+          "to": "/learning/module-4/four-ways-to-blend",
+          "label": "Four ways to blend a word"
         }
       ],
       "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
@@ -786,7 +852,7 @@
         "toy car blending",
         "arm blending how to"
       ],
-      "answer": "Both help a child to feel sounds joining together.\n\n- **Arm blending:** tap one sound on the shoulder, one on the elbow and one on the wrist. Then sweep a hand down the arm and say the whole word.\n- **Drive-through blending:** drive a toy car across the letters, saying each sound. Drive a little faster each time, until the sounds become the word.",
+      "answer": "Both help a child to feel sounds joining together.\n\n- **Arm blending:** say the sounds as you slide a hand from shoulder to wrist without stopping. Slide a little faster each time, until the sounds become the word.\n- **Drive-through blending:** drive a toy car across the letters, stretching the sounds as it moves. Drive a little faster each time.\n\nIf the first sound cannot be stretched, say it once, then stretch the vowel as you move.",
       "links": [
         {
           "to": "/videos#arm-blending",
@@ -831,11 +897,15 @@
         "The child leaves off the start of the word",
         "says at instead of cat"
       ],
-      "answer": "**Try this:** Blend the first two sounds, hold them, then add the last one.\n\n**You can say:** “/k/ /a/, ca… now add /t/. *cat*!”\n\n**Remember:** Smaller steps leave the child with less to remember.",
+      "answer": "**Try this:** Join the first two sounds into one chunk, then add the last one.\n\n**You can say:** “Let’s say ‘ca’. Now add /t/: ca-t… *cat*!”\n\n**Remember:** Smaller steps leave the child with less to remember.",
       "links": [
         {
           "to": "/learning/module-4/lesson-4-6",
           "label": "Addressing common blending difficulties"
+        },
+        {
+          "to": "/scenarios#blending-problems",
+          "label": "Practise: When a child gets stuck"
         }
       ],
       "source": "Nine-module curriculum",
@@ -2625,13 +2695,26 @@
       "question": "Which sounds can I stretch and which do I keep short?",
       "alsoAsked": [
         "should I stretch every sound",
-        "stop sounds continuous sounds"
+        "stop sounds continuous sounds",
+        "what if the first sound cannot be stretched",
+        "how do I blend words that start with b or t",
+        "consonants that cannot be dragged",
+        "how to blend cat",
+        "blending words that start with k"
       ],
-      "answer": "- **Stretch** sounds that can go on, such as /s/, /m/, /f/ and /n/.\n- **Keep short** sounds that stop, such as /t/, /p/, /b/ and /d/. Say them lightly, without adding “uh”.\n\nStarting with stretchy sounds makes blending easier to hear.",
+      "answer": "- **Stretch:** /s/, /m/, /f/, /n/, /l/, /r/, /v/, /z/ and all the vowels.\n- **Keep short:** /b/, /d/, /g/, /j/, /k/, /p/, /t/ and /ch/. Keep /h/, /w/ and /y/ short too.\n\n**When a word begins with a short sound,** say it once, without adding “uh”, and stretch the vowel instead: “caaaat”, “caat”, *cat*.\n\nStart children on words that begin with a sound you can stretch, because the blending is easier to hear.",
       "links": [
         {
           "to": "/learning/module-2/lesson-2-4",
           "label": "Pronouncing sounds accurately"
+        },
+        {
+          "to": "/learning/module-4/sounds-that-cannot-be-stretched",
+          "label": "Sounds that cannot be stretched"
+        },
+        {
+          "to": "/scenarios#blending-short-sounds",
+          "label": "Practise: When the first sound cannot be stretched"
         }
       ],
       "source": "kidsREAD Master Knowledge Base",

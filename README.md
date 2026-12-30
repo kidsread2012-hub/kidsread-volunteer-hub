@@ -32,14 +32,14 @@ host without rebuilding. On Vercel, push the change to GitHub.
 | File in `public/content/learning/` | Holds |
 | ---------------------------------- | ----- |
 | `modules.json`    | Read, Play and Power Up, course text, modules and their screens |
-| `activities.json` | Interactive activities |
+| `activities.json` | Interactive activities. `speed-up` shows a word to say aloud in `lines`, one at a time. `word-family` keeps an `ending` and changes the first letter |
 | `questions.json`  | Knowledge check questions, answers and feedback |
 | `sounds.json`     | Sound Library levels, categories, groups and entries |
 | `words.json`      | Example words, how each splits into sounds, and its recording |
 | `guidance.json`   | Volunteer tips. `{spelling}` is replaced by the sound's title |
 | `audio.json`      | Every recording. `url: null` means it is still to come |
 | `videos.json`     | Video details. `source: null` shows a labelled placeholder |
-| `scenarios.json`  | Scenario questions and step-by-step rehearsals |
+| `scenarios.json`  | Scenario questions and step-by-step rehearsals. Optional `intro` text and `activityIds` come first. A question of type `order` lists its `items` in the right order |
 | `play.json`       | Tuning In activities, and links to the Volunteer Resource Guidebooks |
 | `pilot.json`     | The 2027 pilot clubs page: book schedule and session plans |
 | `games.json`     | The Power Up Games Bank for pilot clubs: quick games with no preparation, and the words to use in them |

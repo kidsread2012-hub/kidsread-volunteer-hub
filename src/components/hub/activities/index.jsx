@@ -12,6 +12,8 @@ import MagicE from './MagicE';
 import Match from './Match';
 import Question from './Question';
 import SoundCount from './SoundCount';
+import SpeedUp from './SpeedUp';
+import WordFamily from './WordFamily';
 import WordSort from './WordSort';
 import Rich from '@/components/hub/Rich';
 
@@ -38,6 +40,8 @@ const TYPES = {
   match: Match,
   questions: Questions,
   'sound-count': SoundCount,
+  'speed-up': SpeedUp,
+  'word-family': WordFamily,
   'word-sort': WordSort,
 };
 

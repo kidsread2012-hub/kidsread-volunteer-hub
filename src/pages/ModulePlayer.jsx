@@ -150,6 +150,11 @@ function Screen({ module, screen }) {
   );
   return (
     <>
+      {module.status !== 'draft' && (
+        <div className="mb-5 empty:hidden">
+          <DraftNote items={[screen]}>Some wording here is new, waiting for review by the kidsREAD team</DraftNote>
+        </div>
+      )}
       {screen.type !== 'summary' && screen.body && <Markdown>{screen.body}</Markdown>}
       {screen.type === 'objectives' && (
         <>

@@ -256,7 +256,7 @@
             "Repeat with a different word."
           ],
           "tips": [
-            "Show how to blend one word before you start.",
+            "Show how to blend one word before you start: “mmmmaaaat”, “mmaat”, *mat*!",
             "Encourage children to say each sound clearly and in order.",
             "Let children hear the sounds a second time if they need to."
           ],
@@ -374,7 +374,7 @@
           ],
           "tips": [
             "Say each sound clearly, with a short pause between the sounds.",
-            "Repeat the sounds closer together if children find it difficult.",
+            "If children cannot hear the word, stretch the sounds together and go faster each time: “caaaat”, “caat”, *cat*!",
             "Finish each turn by saying the word together."
           ],
           "objective": "Blend individual sounds to say simple words.",
@@ -596,7 +596,7 @@
           ],
           "tips": [
             "Let the child ask a friend for help.",
-            "Repeat the sounds closer together if the child finds it difficult."
+            "If children cannot hear the word, stretch the sounds together and go faster each time: “piiiig”, “piig”, *pig*!"
           ],
           "objective": "Blend individual letter sounds to form simple words.",
           "easier": "Everyone blends the word together.",
@@ -740,7 +740,8 @@
           ],
           "tips": [
             "Leave a short pause between the sounds.",
-            "If you cannot see enough short words, use parts of the body: *leg*, *chin*, *lip*, *neck*."
+            "If you cannot see enough short words, use parts of the body: *leg*, *chin*, *lip*, *neck*.",
+            "If children cannot hear the word, stretch the sounds together and go faster each time: “baaaag”, “baag”, *bag*!"
           ],
           "easier": "Point towards two things and ask which one it is.",
           "harder": "Let a child say the sounds for the others."
@@ -820,7 +821,8 @@
           ],
           "tips": [
             "Keep each sound short and clear. Say /s/, not “suh”.",
-            "Use words that children can act out."
+            "Use words that children can act out.",
+            "If children cannot hear the word, make the robot speed up: “ssssuuuun”, “ssuun”, *sun*!"
           ],
           "easier": "Let children choose from two words: “Did the robot say *sun* or *cup*?”",
           "harder": "Say a whole sentence with one robot word: “I can see a /f/ /r/ /o/ /g/.”"
@@ -988,7 +990,8 @@
           ],
           "tips": [
             "Pause after each letter.",
-            "Say the sounds again from the start if children lose track."
+            "Say the sounds again from the start if children lose track.",
+            "If children cannot hear the word, stretch the sounds together and go faster each time: “ssssuuuun”, “ssuun”, *sun*!"
           ],
           "easier": "Say each sound yourself, and let children blend them.",
           "harder": "Write a word with a digraph, such as *ship*."
@@ -1056,7 +1059,7 @@
             "Hold up three fingers for the three sounds. Wiggle the one that changes.",
             "Made-up words are fun. Ask, “Is that a real word?”"
           ],
-          "easier": "Say the new sounds slowly, /h/ /a/ /t/, and let children blend them.",
+          "easier": "Say the new word slowly, “haaaat”, and get faster until children hear it.",
           "harder": "Change the last or middle sound: *cat*, *cap*, *cup*."
         }
       ]

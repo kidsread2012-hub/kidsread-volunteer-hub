@@ -20,7 +20,7 @@ export default function Visual({ visual }) {
         </div>
       )}
       {visual.type === 'steps' && (
-        <ol className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <ol className={`grid gap-3 sm:grid-cols-2 ${visual.steps.length === 4 ? '' : 'lg:grid-cols-3'}`}>
           {visual.steps.map((step, i) => (
             <li key={step.title} className="rounded-xl bg-card border border-border p-4">
               <span className="w-8 h-8 rounded-full bg-accent text-accent-foreground font-bold flex items-center justify-center" aria-hidden="true">
