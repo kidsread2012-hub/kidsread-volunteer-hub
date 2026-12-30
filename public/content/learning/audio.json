@@ -463,12 +463,64 @@
     {
       "id": "word-am",
       "label": "The word am",
-      "url": null
+      "url": "/audio/words/am.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/am-slow.mp3",
+          "cues": [
+            0.03,
+            0.98
+          ],
+          "end": 1.68
+        },
+        {
+          "url": "/audio/words/am-faster.mp3",
+          "cues": [
+            0.03,
+            0.53
+          ],
+          "end": 0.95
+        },
+        {
+          "url": "/audio/words/am.mp3",
+          "cues": [
+            0.03,
+            0.24
+          ],
+          "end": 0.49
+        }
+      ]
     },
     {
       "id": "word-an",
       "label": "The word an",
-      "url": null
+      "url": "/audio/words/an.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/an-slow.mp3",
+          "cues": [
+            0.03,
+            0.98
+          ],
+          "end": 1.68
+        },
+        {
+          "url": "/audio/words/an-faster.mp3",
+          "cues": [
+            0.03,
+            0.53
+          ],
+          "end": 0.95
+        },
+        {
+          "url": "/audio/words/an.mp3",
+          "cues": [
+            0.03,
+            0.24
+          ],
+          "end": 0.49
+        }
+      ]
     },
     {
       "id": "word-ant",
@@ -478,7 +530,33 @@
     {
       "id": "word-at",
       "label": "The word at",
-      "url": null
+      "url": "/audio/words/at.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/at-slow.mp3",
+          "cues": [
+            0.03,
+            1.055
+          ],
+          "end": 1.185
+        },
+        {
+          "url": "/audio/words/at-faster.mp3",
+          "cues": [
+            0.03,
+            0.605
+          ],
+          "end": 0.735
+        },
+        {
+          "url": "/audio/words/at.mp3",
+          "cues": [
+            0.03,
+            0.315
+          ],
+          "end": 0.445
+        }
+      ]
     },
     {
       "id": "word-back",
@@ -863,7 +941,33 @@
     {
       "id": "word-in",
       "label": "The word in",
-      "url": null
+      "url": "/audio/words/in.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/in-slow.mp3",
+          "cues": [
+            0.03,
+            0.98
+          ],
+          "end": 1.68
+        },
+        {
+          "url": "/audio/words/in-faster.mp3",
+          "cues": [
+            0.03,
+            0.53
+          ],
+          "end": 0.95
+        },
+        {
+          "url": "/audio/words/in.mp3",
+          "cues": [
+            0.03,
+            0.24
+          ],
+          "end": 0.49
+        }
+      ]
     },
     {
       "id": "word-ink",
@@ -873,7 +977,33 @@
     {
       "id": "word-it",
       "label": "The word it",
-      "url": null
+      "url": "/audio/words/it.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/it-slow.mp3",
+          "cues": [
+            0.03,
+            1.055
+          ],
+          "end": 1.185
+        },
+        {
+          "url": "/audio/words/it-faster.mp3",
+          "cues": [
+            0.03,
+            0.605
+          ],
+          "end": 0.735
+        },
+        {
+          "url": "/audio/words/it.mp3",
+          "cues": [
+            0.03,
+            0.315
+          ],
+          "end": 0.445
+        }
+      ]
     },
     {
       "id": "word-jam",
@@ -1268,7 +1398,33 @@
     {
       "id": "word-up",
       "label": "The word up",
-      "url": null
+      "url": "/audio/words/up.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/up-slow.mp3",
+          "cues": [
+            0.03,
+            1.055
+          ],
+          "end": 1.185
+        },
+        {
+          "url": "/audio/words/up-faster.mp3",
+          "cues": [
+            0.03,
+            0.605
+          ],
+          "end": 0.735
+        },
+        {
+          "url": "/audio/words/up.mp3",
+          "cues": [
+            0.03,
+            0.315
+          ],
+          "end": 0.445
+        }
+      ]
     },
     {
       "id": "word-van",

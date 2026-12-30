@@ -107,7 +107,7 @@ function Summary({ module, screen }) {
           <div className="flex flex-wrap gap-3">
             {next && (
               <Button asChild className="h-11 px-5">
-                <Link to={`/learning/${next.id}`}>
+                <Link to={`/learning/${next.id}`} data-up={`/learning#${next.component.id}`} data-up-label={`${next.component.title} modules`}>
                   Go to {next.label} <ArrowRight aria-hidden="true" />
                 </Link>
               </Button>

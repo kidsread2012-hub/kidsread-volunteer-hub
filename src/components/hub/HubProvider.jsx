@@ -101,6 +101,8 @@ async function loadContent() {
     audio: Object.fromEntries(files.audio.recordings.map((r) => [r.id, r.url])),
     // The same recordings without the example word at the end, for activities where the word would give the answer away.
     soundOnly: Object.fromEntries(files.audio.recordings.map((r) => [r.id, r.soundOnlyUrl])),
+    // Words joined from the letter recordings, at three speeds, with the time each letter starts.
+    blends: Object.fromEntries(files.audio.recordings.map((r) => [r.id, r.blend])),
     guidance: byId(files.guidance.guidance),
     videos: files.videos.videos,
     activities: Object.fromEntries(

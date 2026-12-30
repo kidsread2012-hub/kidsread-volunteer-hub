@@ -57,7 +57,7 @@ function returnTo({ top, open }) {
 /**
  * Wraps the pages. When a link on one page opens another, a bar offers the way back to the
  * first page by name, at the same spot. Moving between the screens of a module
- * (inside data-steps) keeps the link. From Home, it goes to the page's section. Choosing a page from the menu clears it.
+ * (inside data-steps) keeps the link. Going on to the next module goes up a level instead (data-up). From Home, it goes to the page's section. Choosing a page from the menu clears it.
  */
 export default function WayBack({ children }) {
   const location = useLocation();
@@ -74,8 +74,9 @@ export default function WayBack({ children }) {
   useEffect(() => {
     const note = ({ target }) => {
       const kind = target.closest('[data-steps]') ? 'step' : target.closest('#main') ? 'page' : 'menu';
+      const { up, upLabel } = target.closest('[data-up]')?.dataset ?? {};
       const open = allDetails().flatMap((d, i) => (d.open ? [i] : []));
-      click.current = { kind, label: pageName(), top: window.scrollY, open, index: window.history.state?.idx };
+      click.current = { kind, up: up && { path: up, label: upLabel }, label: pageName(), top: window.scrollY, open, index: window.history.state?.idx };
     };
     document.addEventListener('click', note, true);
     return () => document.removeEventListener('click', note, true);
@@ -86,15 +87,15 @@ export default function WayBack({ children }) {
     last.current = location;
     if (from.key !== location.key && type !== 'POP') {
       const samePage = from.pathname === location.pathname;
-      const { kind, ...spot } = click.current ?? { kind: 'menu' };
+      const { kind, up, ...spot } = click.current ?? { kind: 'menu' };
       const entry =
         type === 'REPLACE' || samePage || kind === 'step'
           ? trail.current[from.key]
-          : kind === 'page'
+          : up ?? (kind === 'page'
             ? from.pathname === '/'
               ? sectionOf(location)
               : { ...spot, path: createPath(from) }
-            : undefined;
+            : undefined);
       if (entry) {
         trail.current[location.key] = entry;
         save(trail.current);

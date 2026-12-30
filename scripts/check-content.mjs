@@ -130,7 +130,7 @@ for (const w of words) {
   }
 }
 for (const r of recordings) {
-  for (const url of [r.url, r.soundOnlyUrl]) check(!url?.startsWith('/') || existsSync(`public${url}`), `audio.json: file not found: ${url}`);
+  for (const url of [r.url, r.soundOnlyUrl, ...(r.blend ?? []).map((b) => b.url)]) check(!url?.startsWith('/') || existsSync(`public${url}`), `audio.json: file not found: ${url}`);
 }
 
 const ACTIVITIES = ['flip-cards', 'match', 'word-sort', 'questions', 'flashcards', 'listen-pick', 'blending', 'build-word',
