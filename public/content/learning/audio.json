@@ -581,7 +581,39 @@
     {
       "id": "word-belt",
       "label": "The word belt",
-      "url": null
+      "url": "/audio/words/belt.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/belt-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.82,
+            1.215
+          ],
+          "end": 1.375
+        },
+        {
+          "url": "/audio/words/belt-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.49,
+            0.755
+          ],
+          "end": 0.915
+        },
+        {
+          "url": "/audio/words/belt.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.25,
+            0.395
+          ],
+          "end": 0.555
+        }
+      ]
     },
     {
       "id": "word-bird",
@@ -591,7 +623,39 @@
     {
       "id": "word-black",
       "label": "The word black",
-      "url": null
+      "url": "/audio/words/black.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/black-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.41,
+            1.23
+          ],
+          "end": 1.4
+        },
+        {
+          "url": "/audio/words/black-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.27,
+            0.76
+          ],
+          "end": 0.93
+        },
+        {
+          "url": "/audio/words/black.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.14,
+            0.39
+          ],
+          "end": 0.56
+        }
+      ]
     },
     {
       "id": "word-blue",
@@ -626,7 +690,39 @@
     {
       "id": "word-brim",
       "label": "The word brim",
-      "url": null
+      "url": "/audio/words/brim.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/brim-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.41,
+            1.16
+          ],
+          "end": 1.66
+        },
+        {
+          "url": "/audio/words/brim-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.27,
+            0.69
+          ],
+          "end": 1.05
+        },
+        {
+          "url": "/audio/words/brim.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.14,
+            0.32
+          ],
+          "end": 0.55
+        }
+      ]
     },
     {
       "id": "word-brown",
@@ -661,7 +757,36 @@
     {
       "id": "word-cat",
       "label": "The word cat",
-      "url": null
+      "url": "/audio/words/cat.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/cat-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.91
+          ],
+          "end": 1.07
+        },
+        {
+          "url": "/audio/words/cat-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.58
+          ],
+          "end": 0.74
+        },
+        {
+          "url": "/audio/words/cat.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.34
+          ],
+          "end": 0.5
+        }
+      ]
     },
     {
       "id": "word-chew",
@@ -681,12 +806,76 @@
     {
       "id": "word-clap",
       "label": "The word clap",
-      "url": null
+      "url": "/audio/words/clap.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/clap-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.43,
+            1.25
+          ],
+          "end": 1.4
+        },
+        {
+          "url": "/audio/words/clap-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.29,
+            0.78
+          ],
+          "end": 0.93
+        },
+        {
+          "url": "/audio/words/clap.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.16,
+            0.41
+          ],
+          "end": 0.56
+        }
+      ]
     },
     {
       "id": "word-cliff",
       "label": "The word cliff",
-      "url": null
+      "url": "/audio/words/cliff.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/cliff-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.43,
+            1.18
+          ],
+          "end": 1.6
+        },
+        {
+          "url": "/audio/words/cliff-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.29,
+            0.71
+          ],
+          "end": 1.07
+        },
+        {
+          "url": "/audio/words/cliff.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.16,
+            0.34
+          ],
+          "end": 0.57
+        }
+      ]
     },
     {
       "id": "word-coat",
@@ -711,7 +900,39 @@
     {
       "id": "word-crab",
       "label": "The word crab",
-      "url": null
+      "url": "/audio/words/crab.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/crab-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.43,
+            1.28
+          ],
+          "end": 1.355
+        },
+        {
+          "url": "/audio/words/crab-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.29,
+            0.81
+          ],
+          "end": 0.885
+        },
+        {
+          "url": "/audio/words/crab.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.16,
+            0.44
+          ],
+          "end": 0.515
+        }
+      ]
     },
     {
       "id": "word-cub",
@@ -731,7 +952,36 @@
     {
       "id": "word-cup",
       "label": "The word cup",
-      "url": null
+      "url": "/audio/words/cup.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/cup-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.91
+          ],
+          "end": 1.06
+        },
+        {
+          "url": "/audio/words/cup-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.58
+          ],
+          "end": 0.73
+        },
+        {
+          "url": "/audio/words/cup.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.34
+          ],
+          "end": 0.49
+        }
+      ]
     },
     {
       "id": "word-day",
@@ -741,12 +991,73 @@
     {
       "id": "word-desk",
       "label": "The word desk",
-      "url": null
+      "url": "/audio/words/desk.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/desk-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.82,
+            1.215
+          ],
+          "end": 1.385
+        },
+        {
+          "url": "/audio/words/desk-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.49,
+            0.755
+          ],
+          "end": 0.925
+        },
+        {
+          "url": "/audio/words/desk.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.25,
+            0.395
+          ],
+          "end": 0.565
+        }
+      ]
     },
     {
       "id": "word-dog",
       "label": "The word dog",
-      "url": null
+      "url": "/audio/words/dog.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/dog-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.92
+          ],
+          "end": 1.005
+        },
+        {
+          "url": "/audio/words/dog-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.59
+          ],
+          "end": 0.675
+        },
+        {
+          "url": "/audio/words/dog.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.35
+          ],
+          "end": 0.435
+        }
+      ]
     },
     {
       "id": "word-draw",
@@ -761,7 +1072,39 @@
     {
       "id": "word-drum",
       "label": "The word drum",
-      "url": null
+      "url": "/audio/words/drum.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/drum-slow.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.41,
+            1.16
+          ],
+          "end": 1.66
+        },
+        {
+          "url": "/audio/words/drum-faster.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.27,
+            0.69
+          ],
+          "end": 1.05
+        },
+        {
+          "url": "/audio/words/drum.mp3",
+          "cues": [
+            0.03,
+            0.07,
+            0.14,
+            0.32
+          ],
+          "end": 0.55
+        }
+      ]
     },
     {
       "id": "word-duck",
@@ -806,12 +1149,73 @@
     {
       "id": "word-fizz",
       "label": "The word fizz",
-      "url": null
+      "url": "/audio/words/fizz.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/fizz-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2
+          ],
+          "end": 1.7
+        },
+        {
+          "url": "/audio/words/fizz-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7
+          ],
+          "end": 1.06
+        },
+        {
+          "url": "/audio/words/fizz.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31
+          ],
+          "end": 0.54
+        }
+      ]
     },
     {
       "id": "word-flag",
       "label": "The word flag",
-      "url": null
+      "url": "/audio/words/flag.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/flag-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.79,
+            1.64
+          ],
+          "end": 1.725
+        },
+        {
+          "url": "/audio/words/flag-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            1.0
+          ],
+          "end": 1.085
+        },
+        {
+          "url": "/audio/words/flag.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.48
+          ],
+          "end": 0.565
+        }
+      ]
     },
     {
       "id": "word-flew",
@@ -841,7 +1245,39 @@
     {
       "id": "word-frog",
       "label": "The word frog",
-      "url": null
+      "url": "/audio/words/frog.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/frog-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.79,
+            1.64
+          ],
+          "end": 1.725
+        },
+        {
+          "url": "/audio/words/frog-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            1.0
+          ],
+          "end": 1.085
+        },
+        {
+          "url": "/audio/words/frog.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.48
+          ],
+          "end": 0.565
+        }
+      ]
     },
     {
       "id": "word-funny",
@@ -856,7 +1292,39 @@
     {
       "id": "word-glad",
       "label": "The word glad",
-      "url": null
+      "url": "/audio/words/glad.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/glad-slow.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.42,
+            1.27
+          ],
+          "end": 1.35
+        },
+        {
+          "url": "/audio/words/glad-faster.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.28,
+            0.8
+          ],
+          "end": 0.88
+        },
+        {
+          "url": "/audio/words/glad.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.15,
+            0.43
+          ],
+          "end": 0.51
+        }
+      ]
     },
     {
       "id": "word-goat",
@@ -876,7 +1344,39 @@
     {
       "id": "word-grin",
       "label": "The word grin",
-      "url": null
+      "url": "/audio/words/grin.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/grin-slow.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.42,
+            1.17
+          ],
+          "end": 1.67
+        },
+        {
+          "url": "/audio/words/grin-faster.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.28,
+            0.7
+          ],
+          "end": 1.06
+        },
+        {
+          "url": "/audio/words/grin.mp3",
+          "cues": [
+            0.03,
+            0.08,
+            0.15,
+            0.33
+          ],
+          "end": 0.56
+        }
+      ]
     },
     {
       "id": "word-grow",
@@ -891,7 +1391,39 @@
     {
       "id": "word-hand",
       "label": "The word hand",
-      "url": null
+      "url": "/audio/words/hand.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/hand-slow.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.9,
+            1.295
+          ],
+          "end": 1.375
+        },
+        {
+          "url": "/audio/words/hand-faster.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.57,
+            0.835
+          ],
+          "end": 0.915
+        },
+        {
+          "url": "/audio/words/hand.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.535
+        }
+      ]
     },
     {
       "id": "word-happy",
@@ -911,12 +1443,73 @@
     {
       "id": "word-help",
       "label": "The word help",
-      "url": null
+      "url": "/audio/words/help.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/help-slow.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.9,
+            1.295
+          ],
+          "end": 1.445
+        },
+        {
+          "url": "/audio/words/help-faster.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.57,
+            0.835
+          ],
+          "end": 0.985
+        },
+        {
+          "url": "/audio/words/help.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.605
+        }
+      ]
     },
     {
       "id": "word-hen",
       "label": "The word hen",
-      "url": null
+      "url": "/audio/words/hen.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/hen-slow.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.9
+          ],
+          "end": 1.4
+        },
+        {
+          "url": "/audio/words/hen-faster.mp3",
+          "cues": [
+            0.03,
+            0.15,
+            0.57
+          ],
+          "end": 0.93
+        },
+        {
+          "url": "/audio/words/hen.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31
+          ],
+          "end": 0.54
+        }
+      ]
     },
     {
       "id": "word-her",
@@ -1028,7 +1621,39 @@
     {
       "id": "word-lamp",
       "label": "The word lamp",
-      "url": null
+      "url": "/audio/words/lamp.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/lamp-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2,
+            1.595
+          ],
+          "end": 1.745
+        },
+        {
+          "url": "/audio/words/lamp-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7,
+            0.965
+          ],
+          "end": 1.115
+        },
+        {
+          "url": "/audio/words/lamp.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.605
+        }
+      ]
     },
     {
       "id": "word-leaf",
@@ -1043,7 +1668,39 @@
     {
       "id": "word-lift",
       "label": "The word lift",
-      "url": null
+      "url": "/audio/words/lift.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/lift-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2,
+            1.595
+          ],
+          "end": 1.755
+        },
+        {
+          "url": "/audio/words/lift-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7,
+            0.965
+          ],
+          "end": 1.125
+        },
+        {
+          "url": "/audio/words/lift.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.615
+        }
+      ]
     },
     {
       "id": "word-light",
@@ -1063,12 +1720,73 @@
     {
       "id": "word-milk",
       "label": "The word milk",
-      "url": null
+      "url": "/audio/words/milk.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/milk-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2,
+            1.595
+          ],
+          "end": 1.765
+        },
+        {
+          "url": "/audio/words/milk-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7,
+            0.965
+          ],
+          "end": 1.135
+        },
+        {
+          "url": "/audio/words/milk.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.625
+        }
+      ]
     },
     {
       "id": "word-miss",
       "label": "The word miss",
-      "url": null
+      "url": "/audio/words/miss.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/miss-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2
+          ],
+          "end": 1.64
+        },
+        {
+          "url": "/audio/words/miss-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7
+          ],
+          "end": 1.06
+        },
+        {
+          "url": "/audio/words/miss.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31
+          ],
+          "end": 0.54
+        }
+      ]
     },
     {
       "id": "word-moon",
@@ -1088,12 +1806,73 @@
     {
       "id": "word-neck",
       "label": "The word neck",
-      "url": null
+      "url": "/audio/words/neck.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/neck-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.27
+          ],
+          "end": 1.44
+        },
+        {
+          "url": "/audio/words/neck-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.77
+          ],
+          "end": 0.94
+        },
+        {
+          "url": "/audio/words/neck.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.38
+          ],
+          "end": 0.55
+        }
+      ]
     },
     {
       "id": "word-nest",
       "label": "The word nest",
-      "url": null
+      "url": "/audio/words/nest.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/nest-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.2,
+            1.595
+          ],
+          "end": 1.755
+        },
+        {
+          "url": "/audio/words/nest-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.7,
+            0.965
+          ],
+          "end": 1.125
+        },
+        {
+          "url": "/audio/words/nest.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.31,
+            0.455
+          ],
+          "end": 0.615
+        }
+      ]
     },
     {
       "id": "word-net",
@@ -1148,7 +1927,36 @@
     {
       "id": "word-pick",
       "label": "The word pick",
-      "url": null
+      "url": "/audio/words/pick.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/pick-slow.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.905
+          ],
+          "end": 1.075
+        },
+        {
+          "url": "/audio/words/pick-faster.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.575
+          ],
+          "end": 0.745
+        },
+        {
+          "url": "/audio/words/pick.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.335
+          ],
+          "end": 0.505
+        }
+      ]
     },
     {
       "id": "word-pie",
@@ -1158,7 +1966,36 @@
     {
       "id": "word-pin",
       "label": "The word pin",
-      "url": null
+      "url": "/audio/words/pin.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/pin-slow.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.835
+          ],
+          "end": 1.335
+        },
+        {
+          "url": "/audio/words/pin-faster.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.505
+          ],
+          "end": 0.865
+        },
+        {
+          "url": "/audio/words/pin.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.265
+          ],
+          "end": 0.495
+        }
+      ]
     },
     {
       "id": "word-play",
@@ -1168,12 +2005,76 @@
     {
       "id": "word-plug",
       "label": "The word plug",
-      "url": null
+      "url": "/audio/words/plug.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/plug-slow.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.425,
+            1.275
+          ],
+          "end": 1.36
+        },
+        {
+          "url": "/audio/words/plug-faster.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.285,
+            0.805
+          ],
+          "end": 0.89
+        },
+        {
+          "url": "/audio/words/plug.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.155,
+            0.435
+          ],
+          "end": 0.52
+        }
+      ]
     },
     {
       "id": "word-press",
       "label": "The word press",
-      "url": null
+      "url": "/audio/words/press.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/press-slow.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.425,
+            1.175
+          ],
+          "end": 1.615
+        },
+        {
+          "url": "/audio/words/press-faster.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.285,
+            0.705
+          ],
+          "end": 1.065
+        },
+        {
+          "url": "/audio/words/press.mp3",
+          "cues": [
+            0.03,
+            0.085,
+            0.155,
+            0.335
+          ],
+          "end": 0.565
+        }
+      ]
     },
     {
       "id": "word-puff",
@@ -1213,7 +2114,36 @@
     {
       "id": "word-sat",
       "label": "The word sat",
-      "url": null
+      "url": "/audio/words/sat.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/sat-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            1.27
+          ],
+          "end": 1.43
+        },
+        {
+          "url": "/audio/words/sat-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.77
+          ],
+          "end": 0.93
+        },
+        {
+          "url": "/audio/words/sat.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.38
+          ],
+          "end": 0.54
+        }
+      ]
     },
     {
       "id": "word-saw",
@@ -1223,7 +2153,39 @@
     {
       "id": "word-scan",
       "label": "The word scan",
-      "url": null
+      "url": "/audio/words/scan.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/scan-slow.mp3",
+          "cues": [
+            0.03,
+            0.505,
+            0.527,
+            1.277
+          ],
+          "end": 1.777
+        },
+        {
+          "url": "/audio/words/scan-faster.mp3",
+          "cues": [
+            0.03,
+            0.335,
+            0.357,
+            0.777
+          ],
+          "end": 1.137
+        },
+        {
+          "url": "/audio/words/scan.mp3",
+          "cues": [
+            0.03,
+            0.185,
+            0.207,
+            0.387
+          ],
+          "end": 0.617
+        }
+      ]
     },
     {
       "id": "word-seat",
@@ -1268,22 +2230,150 @@
     {
       "id": "word-skip",
       "label": "The word skip",
-      "url": null
+      "url": "/audio/words/skip.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/skip-slow.mp3",
+          "cues": [
+            0.03,
+            0.505,
+            0.527,
+            1.347
+          ],
+          "end": 1.497
+        },
+        {
+          "url": "/audio/words/skip-faster.mp3",
+          "cues": [
+            0.03,
+            0.335,
+            0.357,
+            0.847
+          ],
+          "end": 0.997
+        },
+        {
+          "url": "/audio/words/skip.mp3",
+          "cues": [
+            0.03,
+            0.185,
+            0.207,
+            0.457
+          ],
+          "end": 0.607
+        }
+      ]
     },
     {
       "id": "word-slip",
       "label": "The word slip",
-      "url": null
+      "url": "/audio/words/slip.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/slip-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.79,
+            1.61
+          ],
+          "end": 1.76
+        },
+        {
+          "url": "/audio/words/slip-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            0.97
+          ],
+          "end": 1.12
+        },
+        {
+          "url": "/audio/words/slip.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.45
+          ],
+          "end": 0.6
+        }
+      ]
     },
     {
       "id": "word-smell",
       "label": "The word smell",
-      "url": null
+      "url": "/audio/words/smell.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/smell-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.79,
+            1.54
+          ],
+          "end": 2.04
+        },
+        {
+          "url": "/audio/words/smell-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            0.9
+          ],
+          "end": 1.26
+        },
+        {
+          "url": "/audio/words/smell.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.38
+          ],
+          "end": 0.61
+        }
+      ]
     },
     {
       "id": "word-snap",
       "label": "The word snap",
-      "url": null
+      "url": "/audio/words/snap.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/snap-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.79,
+            1.61
+          ],
+          "end": 1.76
+        },
+        {
+          "url": "/audio/words/snap-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            0.97
+          ],
+          "end": 1.12
+        },
+        {
+          "url": "/audio/words/snap.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.45
+          ],
+          "end": 0.6
+        }
+      ]
     },
     {
       "id": "word-snow",
@@ -1303,7 +2393,39 @@
     {
       "id": "word-spin",
       "label": "The word spin",
-      "url": null
+      "url": "/audio/words/spin.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/spin-slow.mp3",
+          "cues": [
+            0.03,
+            0.505,
+            0.527,
+            1.277
+          ],
+          "end": 1.777
+        },
+        {
+          "url": "/audio/words/spin-faster.mp3",
+          "cues": [
+            0.03,
+            0.335,
+            0.357,
+            0.777
+          ],
+          "end": 1.137
+        },
+        {
+          "url": "/audio/words/spin.mp3",
+          "cues": [
+            0.03,
+            0.185,
+            0.207,
+            0.387
+          ],
+          "end": 0.617
+        }
+      ]
     },
     {
       "id": "word-stay",
@@ -1313,7 +2435,39 @@
     {
       "id": "word-stop",
       "label": "The word stop",
-      "url": null
+      "url": "/audio/words/stop.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/stop-slow.mp3",
+          "cues": [
+            0.03,
+            0.505,
+            0.527,
+            1.347
+          ],
+          "end": 1.497
+        },
+        {
+          "url": "/audio/words/stop-faster.mp3",
+          "cues": [
+            0.03,
+            0.335,
+            0.357,
+            0.847
+          ],
+          "end": 0.997
+        },
+        {
+          "url": "/audio/words/stop.mp3",
+          "cues": [
+            0.03,
+            0.185,
+            0.207,
+            0.457
+          ],
+          "end": 0.607
+        }
+      ]
     },
     {
       "id": "word-sun",
@@ -1323,7 +2477,39 @@
     {
       "id": "word-swim",
       "label": "The word swim",
-      "url": null
+      "url": "/audio/words/swim.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/swim-slow.mp3",
+          "cues": [
+            0.03,
+            0.45,
+            0.7,
+            1.45
+          ],
+          "end": 1.95
+        },
+        {
+          "url": "/audio/words/swim-faster.mp3",
+          "cues": [
+            0.03,
+            0.28,
+            0.48,
+            0.9
+          ],
+          "end": 1.26
+        },
+        {
+          "url": "/audio/words/swim.mp3",
+          "cues": [
+            0.03,
+            0.13,
+            0.2,
+            0.38
+          ],
+          "end": 0.61
+        }
+      ]
     },
     {
       "id": "word-tail",
@@ -1348,7 +2534,39 @@
     {
       "id": "word-tent",
       "label": "The word tent",
-      "url": null
+      "url": "/audio/words/tent.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/tent-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.84,
+            1.235
+          ],
+          "end": 1.395
+        },
+        {
+          "url": "/audio/words/tent-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.51,
+            0.775
+          ],
+          "end": 0.935
+        },
+        {
+          "url": "/audio/words/tent.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.27,
+            0.415
+          ],
+          "end": 0.575
+        }
+      ]
     },
     {
       "id": "word-that",
@@ -1383,7 +2601,39 @@
     {
       "id": "word-trip",
       "label": "The word trip",
-      "url": null
+      "url": "/audio/words/trip.mp3",
+      "blend": [
+        {
+          "url": "/audio/words/trip-slow.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.43,
+            1.25
+          ],
+          "end": 1.4
+        },
+        {
+          "url": "/audio/words/trip-faster.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.29,
+            0.78
+          ],
+          "end": 0.93
+        },
+        {
+          "url": "/audio/words/trip.mp3",
+          "cues": [
+            0.03,
+            0.09,
+            0.16,
+            0.41
+          ],
+          "end": 0.56
+        }
+      ]
     },
     {
       "id": "word-turn",
