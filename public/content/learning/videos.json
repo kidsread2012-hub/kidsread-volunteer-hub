@@ -219,6 +219,65 @@
       "keyPoints": []
     },
     {
+      "id": "stage-pre-reading",
+      "moduleId": "module-2",
+      "title": "Pre-reading: pretending to read",
+      "description": "A young child “reads” a book in their own way. Goes with Lesson 1.5.",
+      "source": {
+        "type": "youtube",
+        "id": "rXItZWNLroo",
+        "start": 0,
+        "end": 19
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "What the child already knows about books",
+        "How much the child enjoys it"
+      ]
+    },
+    {
+      "id": "stage-beginning",
+      "moduleId": "module-2",
+      "title": "Beginning to read: ready for a first book?",
+      "description": "Signs that a child may be ready for a decodable book. Goes with Lesson 1.5.",
+      "source": {
+        "type": "youtube",
+        "id": "en6UDmxeTKQ",
+        "start": 10,
+        "end": 30
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "What a child can do before starting decodable books"
+      ]
+    },
+    {
+      "id": "stage-fluent",
+      "moduleId": "module-2",
+      "title": "Becoming fluent: reading a simple story",
+      "description": "A child reads a storybook aloud. Goes with Lesson 1.5.",
+      "source": {
+        "type": "youtube",
+        "id": "2SizRMVkRp0",
+        "start": 60,
+        "end": 80
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "The speed and flow of the reading",
+        "How often the child stops to sound out a word"
+      ]
+    },
+    {
       "id": "letter-sounds-group-1",
       "moduleId": "module-3",
       "title": "Letter Sounds: Group 1",
@@ -279,6 +338,78 @@
       "keyPoints": []
     },
     {
+      "id": "jolly-phonics-sounds",
+      "moduleId": "module-3",
+      "title": "Optional: letter sounds in Jolly Phonics",
+      "description": "How Jolly Phonics uses stories, songs and actions to teach letter sounds. Goes with Lesson 2.5.",
+      "source": {
+        "type": "youtube",
+        "id": "9q3kXJ-56r8",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "An action for each sound"
+      ]
+    },
+    {
+      "id": "holding-a-pencil",
+      "moduleId": "module-3",
+      "title": "How to hold a pencil",
+      "description": "A video for children that shows how to hold a pencil. Goes with Lesson 2.8.",
+      "source": {
+        "type": "youtube",
+        "id": "RclxBdiuvOM",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Where the thumb and first two fingers go"
+      ]
+    },
+    {
+      "id": "pencil-grip-song",
+      "moduleId": "module-3",
+      "title": "A pencil grip song",
+      "description": "A short song to help children remember how to hold a pencil. Goes with Lesson 2.8.",
+      "source": {
+        "type": "youtube",
+        "id": "ukYbDpSV0h0",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "pencil-grip-tricks",
+      "moduleId": "module-3",
+      "title": "Pencil grip tricks",
+      "description": "Simple tricks for a child who finds the grip difficult. Goes with Lesson 2.8.",
+      "source": {
+        "type": "youtube",
+        "id": "o-e1fd60Lhg",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
       "id": "blending-two",
       "moduleId": "module-4",
       "title": "Blending Two-Letter Words",
@@ -289,6 +420,25 @@
       "captions": null,
       "transcript": null,
       "keyPoints": []
+    },
+    {
+      "id": "young-child-blending",
+      "moduleId": "module-4",
+      "title": "A young child segments and blends",
+      "description": "See a young child say the sounds and join them together. Goes with Lesson 3.1.",
+      "source": {
+        "type": "youtube",
+        "id": "C2Mqg_ABP-U",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "Each sound said on its own, then joined into a word"
+      ]
     },
     {
       "id": "blending-three",
@@ -303,22 +453,107 @@
       "keyPoints": []
     },
     {
-      "id": "segmenting",
+      "id": "auditory-blending",
       "moduleId": "module-4",
-      "title": "Segmenting Words into Individual Sounds",
-      "description": "Goes with Lesson 3.8.",
-      "source": null,
+      "title": "Auditory blending",
+      "description": "Children listen to the sounds and work out the word. Goes with Lesson 3.8.",
+      "source": {
+        "type": "youtube",
+        "id": "zdzR9LrUsks",
+        "start": 39,
+        "end": 60
+      },
       "duration": null,
       "thumbnail": null,
       "captions": null,
       "transcript": null,
-      "keyPoints": []
+      "keyPoints": [
+        "The volunteer or teacher says the sounds, and children say the word"
+      ]
+    },
+    {
+      "id": "arm-blending",
+      "moduleId": "module-4",
+      "title": "Arm blending",
+      "description": "Blend a word by touching the arm for each sound, then sliding down. Goes with Lesson 3.8.",
+      "source": {
+        "type": "youtube",
+        "id": "PUbSngVC92Y",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "One touch for each sound",
+        "One smooth slide for the whole word"
+      ]
+    },
+    {
+      "id": "drive-through-blending",
+      "moduleId": "module-4",
+      "title": "Drive-through blending",
+      "description": "Practise blending with a toy car. Goes with Lesson 3.8.",
+      "source": {
+        "type": "youtube",
+        "id": "0cHVWMPuBYY",
+        "start": 0,
+        "end": 23
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "The car moves along as each sound is said",
+        "The sounds join as the car drives through"
+      ]
+    },
+    {
+      "id": "segmenting",
+      "moduleId": "module-4",
+      "title": "Segmenting Words into Individual Sounds",
+      "description": "A short example of breaking a word into its sounds. Goes with Lesson 3.9.",
+      "source": {
+        "type": "youtube",
+        "id": "FpNNBdkcIxI",
+        "start": 6,
+        "end": 20
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "One movement for each sound"
+      ]
+    },
+    {
+      "id": "segmenting-playdough",
+      "moduleId": "module-4",
+      "title": "Segmenting with playdough",
+      "description": "Use one piece of playdough for each sound in a word. Goes with Lesson 3.9.",
+      "source": {
+        "type": "youtube",
+        "id": "_YfoId0xkPE",
+        "start": 104,
+        "end": 118
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "One piece for each sound, not each letter"
+      ]
     },
     {
       "id": "struggles-to-blend",
       "moduleId": "module-4",
       "title": "Supporting a Child Who Struggles to Blend",
-      "description": "Goes with Lesson 3.9.",
+      "description": "Goes with Lesson 3.10.",
       "source": null,
       "duration": null,
       "thumbnail": null,
@@ -498,13 +733,20 @@
       "id": "magic-e",
       "moduleId": "module-7",
       "title": "Exploring Magic *e*",
-      "description": "Goes with Lesson 6.6.",
-      "source": null,
+      "description": "A short video from Nessy about how Magic *e* changes a vowel. Goes with Lesson 6.6.",
+      "source": {
+        "type": "youtube",
+        "id": "c3oA4wfUBak",
+        "start": 9,
+        "end": null
+      },
       "duration": null,
       "thumbnail": null,
       "captions": null,
       "transcript": null,
-      "keyPoints": []
+      "keyPoints": [
+        "What happens to the vowel when *e* is added"
+      ]
     },
     {
       "id": "alt-ai-ay",
@@ -654,7 +896,7 @@
       "id": "in-action-junior",
       "moduleId": "module-9",
       "title": "Power Up in Action: Junior",
-      "description": "Goes with Lesson 8.6.",
+      "description": "Goes with Lesson 8.7.",
       "source": null,
       "duration": null,
       "thumbnail": null,
@@ -666,7 +908,7 @@
       "id": "in-action-senior",
       "moduleId": "module-9",
       "title": "Power Up in Action: Senior",
-      "description": "Goes with Lesson 8.6.",
+      "description": "Goes with Lesson 8.7.",
       "source": null,
       "duration": null,
       "thumbnail": null,
@@ -684,57 +926,6 @@
         "id": "v_w93Ig4E3o",
         "start": null,
         "end": null
-      },
-      "duration": null,
-      "thumbnail": null,
-      "captions": null,
-      "transcript": null,
-      "keyPoints": []
-    },
-    {
-      "id": "auditory-blending",
-      "moduleId": null,
-      "title": "Auditory blending demonstration",
-      "description": "Listen for the word when the sounds are spoken separately.",
-      "source": {
-        "type": "youtube",
-        "id": "zdzR9LrUsks",
-        "start": 39,
-        "end": 60
-      },
-      "duration": null,
-      "thumbnail": null,
-      "captions": null,
-      "transcript": null,
-      "keyPoints": []
-    },
-    {
-      "id": "arm-blending",
-      "moduleId": null,
-      "title": "Arm blending",
-      "description": "A reading idea: blending words and sounds on the arm.",
-      "source": {
-        "type": "youtube",
-        "id": "PUbSngVC92Y",
-        "start": null,
-        "end": null
-      },
-      "duration": null,
-      "thumbnail": null,
-      "captions": null,
-      "transcript": null,
-      "keyPoints": []
-    },
-    {
-      "id": "drive-through-blending",
-      "moduleId": null,
-      "title": "Drive-through blending",
-      "description": "Practising early decoding skills with a toy car.",
-      "source": {
-        "type": "youtube",
-        "id": "0cHVWMPuBYY",
-        "start": 0,
-        "end": 23
       },
       "duration": null,
       "thumbnail": null,

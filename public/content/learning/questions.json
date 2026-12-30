@@ -2731,6 +2731,46 @@
           "correct": false
         }
       ]
+    },
+    "m3-recall-slow": {
+      "type": "scenario",
+      "situation": "A child sounds out *map* very slowly. By the time they reach /p/, they have forgotten the first sound.",
+      "question": "What would help most over the next few sessions?",
+      "explanation": "Quick recall leaves room in the child's mind to blend. Short, regular practice builds it.",
+      "options": [
+        {
+          "text": "Short, playful revision of the letter sounds each time you meet",
+          "correct": true
+        },
+        {
+          "text": "Longer words, so that the child has more practice",
+          "correct": false
+        },
+        {
+          "text": "Asking the child to learn *map* by heart",
+          "correct": false
+        }
+      ]
+    },
+    "m9-tricky-said": {
+      "type": "scenario",
+      "situation": "A child reads *said* as /s/ /ai/ /d/, then looks puzzled.",
+      "question": "What would you say?",
+      "explanation": "The child used the sounds correctly. Naming the tricky part explains why it did not work, and keeps the child confident.",
+      "options": [
+        {
+          "text": "“Good sounding out! This is a tricky word. The middle doesn't make its usual sound. It says *said*.”",
+          "correct": true
+        },
+        {
+          "text": "“Try again. Every word can be sounded out if you work hard enough.”",
+          "correct": false
+        },
+        {
+          "text": "“Write it ten times so that you remember.”",
+          "correct": false
+        }
+      ]
     }
   }
 }

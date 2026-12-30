@@ -574,6 +574,10 @@
       "answer": "**Try this:** Begin each activity with a quick revision of a few familiar sounds. Use flashcards, a whiteboard or a short game, and connect each sound to the same familiar word.\n\n**You can say:** “Let's wake up our sounds. What sound does this one make? It's at the start of *hat*.”\n\n**Remember:** Forgetting is normal. Quick, regular revision helps children to recall sounds without having to stop and think.",
       "links": [
         {
+          "to": "/learning/module-3/quick-recall",
+          "label": "Why quick recall matters"
+        },
+        {
           "to": "/learning/module-3/lesson-3-6",
           "label": "Addressing common difficulties"
         },
@@ -677,6 +681,10 @@
       ],
       "answer": "**Try this:** Check the tripod grip: the pencil rests between the thumb and first two fingers. Model the letter, say its sound as you write and add a short story. Children who are not ready for a pencil can trace letters with a toy car, in the air or in sand.\n\n**You can say:** “For *d*, start with the round part, then go up and down. Here comes a donut beside the door.”\n\n**Remember:** Correct gently and early. Practise a letter soon after the child has learnt its sound.",
       "links": [
+        {
+          "to": "/learning/module-3/forming-letters",
+          "label": "Helping children write letters"
+        },
         {
           "to": "/scenarios#letter-formation",
           "label": "Practise: Letter Formation"
@@ -855,6 +863,10 @@
       "answer": "Both help a child to feel sounds joining together.\n\n- **Arm blending:** say the sounds as you slide a hand from shoulder to wrist without stopping. Slide a little faster each time, until the sounds become the word.\n- **Drive-through blending:** drive a toy car across the letters, stretching the sounds as it moves. Drive a little faster each time.\n\nIf the first sound cannot be stretched, say it once, then stretch the vowel as you move.",
       "links": [
         {
+          "to": "/learning/module-4/active-blending",
+          "label": "Hear it, feel it, drive it"
+        },
+        {
           "to": "/videos#arm-blending",
           "label": "Watch: Arm blending"
         },
@@ -970,6 +982,10 @@
       "answer": "**Try this:** Explain that some words do not follow the usual sounds, so we remember them. Introduce a few at a time, point out the tricky part, and use flashcards or a word hunt in a storybook.\n\n**You can say:** “This is a tricky word. It doesn't follow the usual sounds, so we learn to spot it. Everyone has to learn these.”\n\n**Remember:** Meeting the word often, in different places, helps it to stick.",
       "links": [
         {
+          "to": "/learning/module-9/tricky-words",
+          "label": "Tricky words in stories"
+        },
+        {
           "to": "/scenarios#tricky-words",
           "label": "Practise: Tricky Words"
         }
@@ -985,7 +1001,12 @@
         "made-up words zem bix"
       ],
       "answer": "Made-up words such as “zem” or “bix” show whether a child is really blending, because they cannot be remembered or guessed. Use them only once the child is growing in confidence, and tell the child that the words are silly ones.",
-      "links": [],
+      "links": [
+        {
+          "to": "/learning/module-4/active-blending",
+          "label": "Hear it, feel it, drive it"
+        }
+      ],
       "source": "Earlier kidsREAD training modules",
       "status": "draft"
     },
@@ -1103,6 +1124,10 @@
         {
           "to": "/learning/module-7/lesson-7-6",
           "label": "Magic *e*"
+        },
+        {
+          "to": "/videos#magic-e",
+          "label": "Watch: Magic *e*"
         }
       ],
       "source": "Nine-module curriculum",
