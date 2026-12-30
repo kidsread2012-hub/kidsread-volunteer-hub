@@ -8,6 +8,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Layout from '@/components/Layout';
 import HubProvider from '@/components/hub/HubProvider';
 import Home from '@/pages/Home';
+import HomeLighter from '@/pages/HomeLighter';
 import MyLearning from '@/pages/MyLearning';
 import ModulePlayer from '@/pages/ModulePlayer';
 import CourseComplete from '@/pages/CourseComplete';
@@ -43,6 +44,8 @@ const AuthenticatedApp = () => {
       <Route element={<Layout />}>
         <Route element={<HubProvider />}>
           <Route path="/" element={<Home />} />
+          {/* Preview only: the lighter home page, to compare with the new layout. Remove the one that is not chosen. */}
+          <Route path="/home-lighter" element={<HomeLighter />} />
           <Route path="/learning" element={<MyLearning />} />
           <Route path="/learning/complete" element={<CourseComplete />} />
           <Route path="/learning/:moduleId/:screenId?" element={<ModulePlayer />} />
