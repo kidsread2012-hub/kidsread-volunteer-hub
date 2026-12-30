@@ -8,8 +8,6 @@ import ScrollToTop from './components/ScrollToTop';
 import Layout from '@/components/Layout';
 import HubProvider from '@/components/hub/HubProvider';
 import Home from '@/pages/Home';
-import HomeLighter from '@/pages/HomeLighter';
-import ModuleSectionsPowerUp from '@/components/hub/ModuleSectionsPowerUp';
 import MyLearning from '@/pages/MyLearning';
 import ModulePlayer from '@/pages/ModulePlayer';
 import CourseComplete from '@/pages/CourseComplete';
@@ -45,9 +43,6 @@ const AuthenticatedApp = () => {
       <Route element={<Layout />}>
         <Route element={<HubProvider />}>
           <Route path="/" element={<Home />} />
-          {/* Preview only: other home pages to compare. Keep the chosen one at "/" and remove the rest. */}
-          <Route path="/home-power-up" element={<Home Sections={ModuleSectionsPowerUp} />} />
-          <Route path="/home-lighter" element={<HomeLighter />} />
           <Route path="/learning" element={<MyLearning />} />
           <Route path="/learning/complete" element={<CourseComplete />} />
           <Route path="/learning/:moduleId/:screenId?" element={<ModulePlayer />} />
