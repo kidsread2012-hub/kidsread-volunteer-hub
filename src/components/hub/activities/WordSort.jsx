@@ -9,7 +9,29 @@ import { plainText } from '@/lib/rich';
 
 const BANK = 'bank';
 // Example words go in italics. Longer items, such as something a volunteer says, go in quotation marks.
-const quote = (item) => (/^[a-z]+$/i.test(item) ? `*${item}*` : `“${item}”`);
+// An item that already carries its own marks is left as it is.
+const quote = (item) => (/^[a-z]+$/i.test(item) ? `*${item}*` : /^[“*/]/.test(item) ? item : `“${item}”`);
+
+const ReasonList = ({ items }) => (
+  <ul className="mt-2 space-y-2">
+    {items.map(({ name, text }) => (
+      <li key={name}>
+        <span className="font-semibold"><Rich>{name}</Rich></span>
+        <br />
+        <Rich>{text}</Rich>
+      </li>
+    ))}
+  </ul>
+);
+
+/** Why the words belong where they are, for each category or for each word. */
+export function SortReasons({ activity: { categories, words } }) {
+  const reasons = [
+    ...categories.map((c) => ({ name: c.label, text: c.why })),
+    ...words.map((w) => ({ name: quote(w.word), text: w.why })),
+  ];
+  return <ReasonList items={reasons.filter((r) => r.text)} />;
+}
 
 /**
  * Sort words into categories. Drag with a mouse or finger, or select a word and
@@ -25,6 +47,7 @@ export default function WordSort({ activity, onSolved }) {
 
   const answer = Object.fromEntries(words.map((w) => [w.word, w.category]));
   const wrong = categories.flatMap((c) => places[c.id].filter((w) => answer[w] !== c.id));
+  const hints = words.filter((w) => wrong.includes(w.word) && w.hint);
   const solved = checked && !places[BANK].length && !wrong.length;
 
   const move = (word, to, at) => {
@@ -130,10 +153,22 @@ export default function WordSort({ activity, onSolved }) {
         </Button>
       </div>
       <div aria-live="polite">
-        {solved && <Feedback correct title="Every word is in the right place" />}
+        {solved && (
+          <Feedback correct title="Everything is in the right place">
+            <SortReasons activity={activity} />
+          </Feedback>
+        )}
         {checked && wrong.length > 0 && (
           <Feedback title="Nearly there">
-            <p>Look again at: <em>{plainText(wrong.join(', '))}</em>. Move each one, then check again.</p>
+            {hints.length ? (
+              <ReasonList items={hints.map((w) => ({ name: quote(w.word), text: w.hint }))} />
+            ) : (
+              <>
+                <p>Look again at <Rich>{wrong.map(quote).join(', ')}</Rich>.</p>
+                {activity.hint && <p className="mt-2"><Rich>{activity.hint}</Rich></p>}
+              </>
+            )}
+            <p className="mt-2">Move each one, then check again.</p>
           </Feedback>
         )}
       </div>

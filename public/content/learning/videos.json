@@ -210,13 +210,21 @@
       "id": "pronounce-accurately",
       "moduleId": "module-2",
       "title": "How to Pronounce Letter Sounds Accurately",
-      "description": "Correct sound pronunciation, common pronunciation errors and how these affect blending.",
-      "source": null,
+      "description": "A guide to all 42 letter sounds in British English, from Jolly Phonics. Goes with Lesson 1.4.",
+      "source": {
+        "type": "youtube",
+        "id": "v_w93Ig4E3o",
+        "start": null,
+        "end": null
+      },
       "duration": null,
       "thumbnail": null,
       "captions": null,
       "transcript": null,
-      "keyPoints": []
+      "keyPoints": [
+        "How each sound is said. Copy it aloud",
+        "Whether you add an “uh” when you copy a sound"
+      ]
     },
     {
       "id": "stage-pre-reading",
@@ -910,23 +918,6 @@
       "title": "Power Up in Action: Senior",
       "description": "Goes with Lesson 8.7.",
       "source": null,
-      "duration": null,
-      "thumbnail": null,
-      "captions": null,
-      "transcript": null,
-      "keyPoints": []
-    },
-    {
-      "id": "letter-sounds-guide",
-      "moduleId": null,
-      "title": "Letter sounds pronunciation guide",
-      "description": "A clear, British-English guide to all 42 letter sounds.",
-      "source": {
-        "type": "youtube",
-        "id": "v_w93Ig4E3o",
-        "start": null,
-        "end": null
-      },
       "duration": null,
       "thumbnail": null,
       "captions": null,

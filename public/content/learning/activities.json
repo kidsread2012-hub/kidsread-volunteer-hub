@@ -25,15 +25,21 @@
       "pairs": [
         {
           "left": "Read",
-          "right": "Discover the joy of stories"
+          "right": "Discover the joy of stories",
+          "why": "In Read, you read a story aloud together. Children listen, look and talk about it, and find out that books are enjoyable.",
+          "hint": "This is the part where you open a storybook. What do you want children to feel about it?"
         },
         {
           "left": "Play",
-          "right": "Explore story themes through hands-on activities"
+          "right": "Explore story themes through hands-on activities",
+          "why": "In Play, children sing, make and pretend. This brings the story to life and gives them more to talk about.",
+          "hint": "This is the part where children move, make and pretend. What are those activities about?"
         },
         {
           "left": "Power Up",
-          "right": "Build reading confidence through bite-sized activities"
+          "right": "Build reading confidence through bite-sized activities",
+          "why": "In Power Up, children practise letter sounds and reading words a little at a time, so each small success builds confidence.",
+          "hint": "This is the part where children practise reading words themselves."
         }
       ]
     },
@@ -44,11 +50,13 @@
       "categories": [
         {
           "id": "j",
-          "label": "Junior (ages 4–6)"
+          "label": "Junior (ages 4–6)",
+          "why": "Juniors start with the sound of each letter. They then learn to blend consonants, and that two letters can make one sound. These are the building blocks for reading simple words."
         },
         {
           "id": "s",
-          "label": "Senior (ages 7–8)"
+          "label": "Senior (ages 7–8)",
+          "why": "Seniors go over the basics first. They then learn that one sound can be spelt in different ways, and meet more advanced patterns, so that they can read longer and less familiar words."
         }
       ],
       "words": [
@@ -76,7 +84,8 @@
           "text": "Foundational consolidation",
           "category": "s"
         }
-      ]
+      ],
+      "hint": "Junior children learn the letter sounds and common patterns first. Seniors revise these, then learn less common ones."
     },
     "terms": {
       "type": "flip-cards",
@@ -84,39 +93,48 @@
       "cards": [
         {
           "title": "Phoneme",
-          "text": "An individual sound in a spoken word."
+          "text": "One sound in a spoken word. It is something you **hear**.",
+          "example": "*Cat* has three phonemes: /k/ /a/ /t/. *Ship* also has three: /sh/ /i/ /p/."
         },
         {
           "title": "Grapheme",
-          "text": "A letter or group of letters representing a sound."
+          "text": "The letter or letters we **write** for one sound. A phoneme is the sound you hear, and a grapheme is how it looks on the page.",
+          "example": "The sound /k/ can be written with the grapheme *c* in *cat*, *k* in *kit* or *ck* in *duck*."
         },
         {
           "title": "Blending",
-          "text": "Combining individual sounds to read a word."
+          "text": "Joining the sounds together to **read** a word.",
+          "example": "The child sees *sat*, says /s/ /a/ /t/, then joins the sounds: “ssssaaaat… *sat*!”"
         },
         {
           "title": "Segmenting",
-          "text": "Breaking a spoken word into individual sounds."
+          "text": "Splitting a word you hear into its separate sounds, so that you can **spell** it. It is the opposite of blending.",
+          "example": "The child hears “dog” and breaks it into /d/ /o/ /g/. This helps them to spell the word."
         },
         {
           "title": "Decoding",
-          "text": "Applying knowledge of sounds and spelling patterns to read words."
+          "text": "Working out a written word by saying the sound for each letter or group of letters, then blending them.",
+          "example": "A child who has never seen the word *chip* knows that *ch* makes one sound. They say /ch/ /i/ /p/ and read *chip*."
         },
         {
           "title": "Consonant",
-          "text": "A consonant letter or sound, depending on context."
+          "text": "Any letter that is not *a*, *e*, *i*, *o* or *u*. When you say a consonant sound, your lips, tongue or teeth block some of the air.",
+          "example": "In *map*, the letters *m* and *p* are consonants. The letter *y* can be either: it is a consonant in *yes*."
         },
         {
           "title": "Vowel",
-          "text": "A vowel letter or sound, depending on context."
+          "text": "The letters *a*, *e*, *i*, *o* and *u*. When you say a vowel sound, your mouth stays open and the air flows freely.",
+          "example": "In *map*, the letter *a* is a vowel. The letter *y* can also make a vowel sound, as in *my*."
         },
         {
           "title": "Digraph",
-          "text": "Two letters representing one sound."
+          "text": "**Two** letters that work together to make one sound.",
+          "example": "*sh* in *ship*, *ch* in *chin* and *ai* in *rain*. *Ship* has four letters but only three sounds."
         },
         {
           "title": "Trigraph",
-          "text": "Three letters representing one sound."
+          "text": "**Three** letters that work together to make one sound.",
+          "example": "*igh* in *night* and *tch* in *catch*. *Night* has five letters but only three sounds: /n/ /igh/ /t/."
         }
       ]
     },
@@ -127,31 +145,45 @@
       "pairs": [
         {
           "left": "Phoneme",
-          "right": "An individual sound in a spoken word."
+          "right": "One sound that you hear in a word.",
+          "why": "A phoneme is something you hear. *ship* has three: /sh/ /i/ /p/.",
+          "hint": "Think of “phone”. Is this something you hear or something you see?"
         },
         {
           "left": "Grapheme",
-          "right": "A letter or group of letters representing a sound."
+          "right": "The letter or letters we write for one sound.",
+          "why": "A grapheme is something you see. In *ship*, the letters *sh* are one grapheme, because they spell one sound.",
+          "hint": "This is about what you see on the page, not what you hear."
         },
         {
           "left": "Blending",
-          "right": "Combining individual sounds to read a word."
+          "right": "Joining sounds together to read a word.",
+          "why": "When you blend, you join /k/ /a/ /t/ to read *cat*. Children do this to read.",
+          "hint": "Does this one put sounds together or take them apart?"
         },
         {
           "left": "Segmenting",
-          "right": "Breaking a spoken word into individual sounds."
+          "right": "Splitting a word you hear into its sounds, to spell it.",
+          "why": "When you segment, you hear *cat* and split it into /k/ /a/ /t/. Children do this to spell. It is the opposite of blending.",
+          "hint": "Does this one put sounds together or take them apart?"
         },
         {
           "left": "Decoding",
-          "right": "Applying knowledge of sounds and spelling patterns to read words."
+          "right": "Working out a written word from its letters and sounds.",
+          "why": "Decoding is the whole job of working out a word: look at the letters, say the sounds, then blend them. Blending is one part of it.",
+          "hint": "This is what a child does with a word they have never seen before."
         },
         {
           "left": "Digraph",
-          "right": "Two letters representing one sound."
+          "right": "Two letters that make one sound.",
+          "why": "“Di” means two. In *ship*, the two letters *sh* make one sound.",
+          "hint": "The start of this word tells you how many letters there are."
         },
         {
           "left": "Trigraph",
-          "right": "Three letters representing one sound."
+          "right": "Three letters that make one sound.",
+          "why": "“Tri” means three, as in *triangle*. In *night*, the three letters *igh* make one sound.",
+          "hint": "The start of this word tells you how many letters there are. Think of *triangle*."
         }
       ]
     },
@@ -162,11 +194,13 @@
       "categories": [
         {
           "id": "n",
-          "label": "Letter name"
+          "label": "Letter name",
+          "why": "These are what we call the letters when we say the alphabet. They cannot be joined together to sound out a word: “em”, “ay”, “tee” does not sound like *mat*."
         },
         {
           "id": "s",
-          "label": "Letter sound"
+          "label": "Letter sound",
+          "why": "These are what the letters say in a word. They can be joined together to sound out the word: /m/ /a/ /t/, *mat*. This is why we use letter sounds when we blend."
         }
       ],
       "words": [
@@ -194,11 +228,12 @@
           "text": "/t/",
           "category": "s"
         }
-      ]
+      ],
+      "hint": "Say it aloud. Is it what you say in the alphabet song, or what you hear when you read a word?"
     },
     "m2-listen": {
       "type": "questions",
-      "title": "Which recording is the pure sound?",
+      "title": "Which recording has no added “uh”?",
       "questionIds": [
         "m2-pure-m",
         "m2-pure-t"
@@ -354,7 +389,7 @@
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Model the pure sound again, without the extra “uh”, and invite the child to copy you."
+          "text": "Say the sound again without the “uh”, and invite the child to copy you."
         }
       ]
     },
@@ -365,35 +400,51 @@
       "pairs": [
         {
           "left": "s",
-          "right": "sun"
+          "right": "sun",
+          "why": "Say it slowly: *sun* starts with /s/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "p",
-          "right": "pan"
+          "right": "pan",
+          "why": "Say it slowly: *pan* starts with /p/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "h",
-          "right": "hat"
+          "right": "hat",
+          "why": "Say it slowly: *hat* starts with /h/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "m",
-          "right": "mat"
+          "right": "mat",
+          "why": "Say it slowly: *mat* starts with /m/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "g",
-          "right": "goat"
+          "right": "goat",
+          "why": "Say it slowly: *goat* starts with /g/. It is the sound in *goat*, not the one at the start of *giraffe*.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "u",
-          "right": "umbrella"
+          "right": "umbrella",
+          "why": "Say it slowly: *umbrella* starts with /u/. It is the short sound, as in *up*, not the letter name.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "j",
-          "right": "jam"
+          "right": "jam",
+          "why": "Say it slowly: *jam* starts with /j/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         },
         {
           "left": "w",
-          "right": "web"
+          "right": "web",
+          "why": "Say it slowly: *web* starts with /w/.",
+          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
         }
       ]
     },
@@ -519,7 +570,7 @@
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Model pure sounds, without an added “uh”. If the first sound cannot be stretched, say it once and go straight into the vowel: “caaaat”, “caat”, *cat*."
+          "text": "Say each sound clearly, without adding “uh”. If the first sound cannot be stretched, say it once and go straight into the vowel: “caaaat”, “caat”, *cat*."
         },
         {
           "title": "Guesses instead of decoding",
@@ -560,19 +611,23 @@
       "categories": [
         {
           "id": "l",
-          "label": "L-blend"
+          "label": "L-blend",
+          "why": "The second letter of the blend is *l*: *fl* in *flag* and *pl* in *plug*."
         },
         {
           "id": "r",
-          "label": "R-blend"
+          "label": "R-blend",
+          "why": "The second letter of the blend is *r*: *cr* in *crab* and *tr* in *trip*."
         },
         {
           "id": "s",
-          "label": "S-blend"
+          "label": "S-blend",
+          "why": "The blend starts with *s*: *sn* in *snap* and *sw* in *swim*."
         },
         {
           "id": "e",
-          "label": "End-blend"
+          "label": "End-blend",
+          "why": "The blend comes at the end of the word: *mp* in *lamp* and *lk* in *milk*."
         }
       ],
       "words": [
@@ -608,7 +663,8 @@
           "wordId": "word-milk",
           "category": "e"
         }
-      ]
+      ],
+      "hint": "Look for two consonants side by side. Are they at the start or the end? If they are at the start, which letter do you see: *l*, *r* or *s*?"
     },
     "m5-revise-sounds": {
       "type": "listen-pick",
@@ -812,19 +868,23 @@
       "words": [
         {
           "wordId": "word-slip",
-          "from": "lip"
+          "from": "lip",
+          "why": "Adding *s* to *lip* makes *slip*. You can still hear both /s/ and /l/."
         },
         {
           "wordId": "word-stop",
-          "from": "top"
+          "from": "top",
+          "why": "Adding *s* to *top* makes *stop*. You can still hear both /s/ and /t/."
         },
         {
           "wordId": "word-frog",
-          "from": "fog"
+          "from": "fog",
+          "why": "Adding *r* to *fog* makes *frog*. You can still hear both /f/ and /r/."
         },
         {
           "wordId": "word-pant",
-          "from": "pan"
+          "from": "pan",
+          "why": "Adding *t* to *pan* makes *pant*. You can still hear both /n/ and /t/."
         }
       ]
     },
@@ -836,24 +896,25 @@
         {
           "wordId": "word-clap",
           "pattern": "cl",
-          "note": "You can hear both /k/ and /l/."
+          "note": "You can hear both /k/ and /l/ at the start, so *cl* is a blend. Each letter keeps its own sound."
         },
         {
           "wordId": "word-drum",
           "pattern": "dr",
-          "note": "You can hear both /d/ and /r/."
+          "note": "You can hear both /d/ and /r/ at the start, so *dr* is a blend. Each letter keeps its own sound."
         },
         {
           "wordId": "word-spin",
           "pattern": "sp",
-          "note": "You can hear both /s/ and /p/."
+          "note": "You can hear both /s/ and /p/ at the start, so *sp* is a blend. Each letter keeps its own sound."
         },
         {
           "wordId": "word-nest",
           "pattern": "st",
-          "note": "You can hear both /s/ and /t/ at the end."
+          "note": "You can hear both /s/ and /t/ at the end, so *st* is a blend. A blend can come at the end of a word too."
         }
-      ]
+      ],
+      "hint": "Look for two consonants side by side. Say the word slowly and listen for both."
     },
     "m5-count": {
       "type": "sound-count",
@@ -889,11 +950,13 @@
       "categories": [
         {
           "id": "b",
-          "label": "Consonant blend (two sounds)"
+          "label": "Consonant blend (two sounds)",
+          "why": "You can hear both sounds: /s/ /t/ in *stop*, /f/ /l/ in *flag* and /k/ /r/ in *crab*. Each letter keeps its own sound."
         },
         {
           "id": "d",
-          "label": "Digraph (one sound)"
+          "label": "Digraph (one sound)",
+          "why": "The two letters make one new sound: *sh* in *ship*, *ch* in *chop* and *th* in *thin*. If you say the letters one by one, you do not get the word."
         }
       ],
       "words": [
@@ -921,7 +984,8 @@
           "wordId": "word-thin",
           "category": "d"
         }
-      ]
+      ],
+      "hint": "Say the start of the word slowly. Can you hear two sounds, or only one?"
     },
     "flash-digraphs-1": {
       "type": "flashcards",
@@ -1261,29 +1325,30 @@
         {
           "wordId": "word-boat",
           "pattern": "oa",
-          "note": "*oa* represents one sound."
+          "note": "*o* and *a* work together to make one sound. *boat* has four letters but only three sounds."
         },
         {
           "wordId": "word-ring",
           "pattern": "ng",
-          "note": "*ng* represents one sound."
+          "note": "*n* and *g* work together to make one sound at the end. *ring* has four letters but only three sounds."
         },
         {
           "wordId": "word-seed",
           "pattern": "ee",
-          "note": "*ee* represents one sound."
+          "note": "The two *e*s work together to make one long sound. *seed* has four letters but only three sounds."
         },
         {
           "wordId": "word-coin",
           "pattern": "oi",
-          "note": "*oi* represents one sound."
+          "note": "*o* and *i* work together to make one sound. *coin* has four letters but only three sounds."
         },
         {
           "wordId": "word-fern",
           "pattern": "er",
-          "note": "*er* represents one sound."
+          "note": "*e* and *r* work together to make one sound. *fern* has four letters but only three sounds."
         }
-      ]
+      ],
+      "hint": "Say the word slowly. Which two letters make only one sound?"
     },
     "m6-count": {
       "type": "sound-count",
@@ -1420,19 +1485,24 @@
       "title": "Build words with *ck*",
       "words": [
         {
-          "wordId": "word-duck"
+          "wordId": "word-duck",
+          "why": "The /k/ sound comes straight after a short vowel, so it is spelt *ck*."
         },
         {
-          "wordId": "word-back"
+          "wordId": "word-back",
+          "why": "The /k/ sound comes straight after a short vowel, so it is spelt *ck*."
         },
         {
-          "wordId": "word-pick"
+          "wordId": "word-pick",
+          "why": "The /k/ sound comes straight after a short vowel, so it is spelt *ck*."
         },
         {
-          "wordId": "word-sock"
+          "wordId": "word-sock",
+          "why": "The /k/ sound comes straight after a short vowel, so it is spelt *ck*."
         },
         {
-          "wordId": "word-neck"
+          "wordId": "word-neck",
+          "why": "The /k/ sound comes straight after a short vowel, so it is spelt *ck*."
         }
       ]
     },
@@ -1451,19 +1521,23 @@
       "categories": [
         {
           "id": "ff",
-          "label": "ff"
+          "label": "ff",
+          "why": "*puff* and *cliff* are short words with a short vowel before /f/, so the *f* is doubled."
         },
         {
           "id": "ll",
-          "label": "ll"
+          "label": "ll",
+          "why": "*bell* and *hill* have a short vowel before /l/, so the *l* is doubled."
         },
         {
           "id": "ss",
-          "label": "ss"
+          "label": "ss",
+          "why": "*miss* and *dress* have a short vowel before /s/, so the *s* is doubled."
         },
         {
           "id": "zz",
-          "label": "zz"
+          "label": "zz",
+          "why": "*buzz* and *fizz* have a short vowel before /z/, so the *z* is doubled. In all four groups, the two letters make one sound."
         }
       ],
       "words": [
@@ -1499,7 +1573,8 @@
           "wordId": "word-fizz",
           "category": "zz"
         }
-      ]
+      ],
+      "hint": "Look at the last two letters of the word."
     },
     "magic-e": {
       "type": "magic-e",
@@ -1566,34 +1641,35 @@
         {
           "wordId": "word-meat",
           "pattern": "ea",
-          "note": "*ea* represents the long *e* sound."
+          "note": "*e* and *a* work together to make the long *e* sound, the same as *ee* in *feet*."
         },
         {
           "wordId": "word-photo",
           "pattern": "ph",
-          "note": "*ph* represents the /f/ sound."
+          "note": "*p* and *h* work together to make the /f/ sound, the same as *f* in *fan*."
         },
         {
           "wordId": "word-light",
           "pattern": "igh",
-          "note": "*igh* represents the long *i* sound."
+          "note": "Three letters work together to make the long *i* sound, the same as *ie* in *pie*."
         },
         {
           "wordId": "word-back",
           "pattern": "ck",
-          "note": "*ck* represents the /k/ sound."
+          "note": "*c* and *k* make one /k/ sound. We use *ck* because it comes straight after a short vowel."
         },
         {
           "wordId": "word-dress",
           "pattern": "ss",
-          "note": "*ss* represents one consonant sound."
+          "note": "The *s* is doubled after a short vowel, but you only hear one /s/ sound."
         },
         {
           "wordId": "word-kite",
           "pattern": "i_e",
-          "note": "The final *e* changes the sound of *i*."
+          "note": "The final *e* is silent. It changes the *i* from the short sound in *kit* to the long sound in *kite*."
         }
-      ]
+      ],
+      "hint": "Say the word slowly. Which letters work together to make one sound? One of these words has a silent letter at the end."
     },
     "m7-match": {
       "type": "match",
@@ -1602,23 +1678,33 @@
       "pairs": [
         {
           "left": "*ea*, as in *leaf*",
-          "right": "Long *e* sound"
+          "right": "Long *e* sound",
+          "why": "In *leaf*, *ea* makes the same sound as *ee* in *feet*.",
+          "hint": "Say *leaf* slowly. Which vowel sound do you hear in the middle?"
         },
         {
           "left": "*ph*, as in *phone*",
-          "right": "/f/ sound"
+          "right": "/f/ sound",
+          "why": "In *phone*, *p* and *h* work together to make the same sound as *f* in *fan*.",
+          "hint": "Say *phone* slowly and listen to the first sound."
         },
         {
           "left": "*igh*, as in *night*",
-          "right": "Long *i* sound"
+          "right": "Long *i* sound",
+          "why": "In *night*, three letters make one sound. It is the same sound as *ie* in *pie*.",
+          "hint": "Say *night* slowly. Which vowel sound do you hear in the middle?"
         },
         {
           "left": "*ck*, as in *duck*",
-          "right": "/k/ sound"
+          "right": "/k/ sound",
+          "why": "In *duck*, *c* and *k* make one sound. We use *ck* because the sound comes straight after a short vowel.",
+          "hint": "Say *duck* slowly and listen to the last sound."
         },
         {
           "left": "*zz*, as in *buzz*",
-          "right": "/z/ sound"
+          "right": "/z/ sound",
+          "why": "In *buzz*, the two letters make one sound. The *z* is doubled because it comes after a short vowel.",
+          "hint": "Say *buzz* slowly and listen to the last sound."
         }
       ]
     },
@@ -1637,11 +1723,13 @@
       "categories": [
         {
           "id": "s",
-          "label": "Short vowel"
+          "label": "Short vowel",
+          "why": "There is no *e* at the end, so the vowel keeps its short sound: /a/ in *cap*, /o/ in *hop* and /u/ in *cub*."
         },
         {
           "id": "l",
-          "label": "Long vowel"
+          "label": "Long vowel",
+          "why": "The final *e* is silent, but it changes the vowel to its long sound. *cap* becomes *cape*, *hop* becomes *hope* and *cub* becomes *cube*."
         }
       ],
       "words": [
@@ -1669,7 +1757,8 @@
           "wordId": "word-cube",
           "category": "l"
         }
-      ]
+      ],
+      "hint": "Say the word slowly and listen to the vowel. Does it say its letter name?"
     },
     "m7-unfamiliar": {
       "type": "blending",
@@ -1704,11 +1793,13 @@
       "categories": [
         {
           "id": "ai",
-          "label": "ai"
+          "label": "ai",
+          "why": "In *rain*, *train* and *tail*, the sound is in the middle of the word. This is where *ai* is often used."
         },
         {
           "id": "ay",
-          "label": "ay"
+          "label": "ay",
+          "why": "In *day*, *play* and *stay*, the sound is at the end of the word. This is where *ay* is often used."
         }
       ],
       "words": [
@@ -1736,7 +1827,8 @@
           "wordId": "word-stay",
           "category": "ay"
         }
-      ]
+      ],
+      "hint": "Look at where the sound comes in the word: in the middle or at the end?"
     },
     "sort-oi-oy": {
       "type": "word-sort",
@@ -1745,11 +1837,13 @@
       "categories": [
         {
           "id": "oi",
-          "label": "oi"
+          "label": "oi",
+          "why": "In *coin*, *boil* and *soil*, the sound is in the middle of the word. This is where *oi* is often used."
         },
         {
           "id": "oy",
-          "label": "oy"
+          "label": "oy",
+          "why": "In *boy*, *toy* and *joy*, the sound is at the end of the word. This is where *oy* is often used."
         }
       ],
       "words": [
@@ -1777,7 +1871,8 @@
           "wordId": "word-joy",
           "category": "oy"
         }
-      ]
+      ],
+      "hint": "Look at where the sound comes in the word: in the middle or at the end?"
     },
     "sort-er-ir-ur": {
       "type": "word-sort",
@@ -1786,15 +1881,18 @@
       "categories": [
         {
           "id": "er",
-          "label": "er"
+          "label": "er",
+          "why": "*her* and *fern* spell the sound with *er*."
         },
         {
           "id": "ir",
-          "label": "ir"
+          "label": "ir",
+          "why": "*bird* and *girl* spell the same sound with *ir*."
         },
         {
           "id": "ur",
-          "label": "ur"
+          "label": "ur",
+          "why": "*turn* and *burn* spell the same sound with *ur*. You cannot hear which spelling to use, so children learn these words by seeing them often."
         }
       ],
       "words": [
@@ -1822,7 +1920,8 @@
           "wordId": "word-burn",
           "category": "ur"
         }
-      ]
+      ],
+      "hint": "All of these words have the same vowel sound, so look at the letters instead of listening."
     },
     "sort-or-al-au-aw": {
       "type": "word-sort",
@@ -1831,19 +1930,23 @@
       "categories": [
         {
           "id": "or",
-          "label": "or"
+          "label": "or",
+          "why": "*fork* and *short* spell the sound with *or*."
         },
         {
           "id": "al",
-          "label": "al"
+          "label": "al",
+          "why": "*walk* and *talk* spell it with *al*. You do not hear a separate /l/."
         },
         {
           "id": "au",
-          "label": "au"
+          "label": "au",
+          "why": "*haul* and *Paul* spell it with *au*, in the middle of the word."
         },
         {
           "id": "aw",
-          "label": "aw"
+          "label": "aw",
+          "why": "*saw* and *draw* spell it with *aw*, at the end of the word."
         }
       ],
       "words": [
@@ -1879,7 +1982,8 @@
           "wordId": "word-draw",
           "category": "aw"
         }
-      ]
+      ],
+      "hint": "All of these words have the same vowel sound, so look at the letters instead of listening."
     },
     "sort-ew": {
       "type": "word-sort",
@@ -1888,11 +1992,13 @@
       "categories": [
         {
           "id": "oo",
-          "label": "Long *oo* sound"
+          "label": "Long *oo* sound",
+          "why": "In *grew*, *flew* and *chew*, *ew* sounds like *oo* in *moon*."
         },
         {
           "id": "yoo",
-          "label": "/yoo/ sound"
+          "label": "/yoo/ sound",
+          "why": "In *few* and *pew*, you can hear a small “y” sound first, as in *you*."
         }
       ],
       "words": [
@@ -1916,7 +2022,8 @@
           "wordId": "word-pew",
           "category": "yoo"
         }
-      ]
+      ],
+      "hint": "Say the word slowly. Is there a small “y” sound before the vowel, as in *you*?"
     },
     "sort-ow": {
       "type": "word-sort",
@@ -1925,11 +2032,13 @@
       "categories": [
         {
           "id": "snow",
-          "label": "As in *snow*"
+          "label": "As in *snow*",
+          "why": "In *grow* and *show*, *ow* makes the long *o* sound, as in *snow*."
         },
         {
           "id": "cow",
-          "label": "As in *cow*"
+          "label": "As in *cow*",
+          "why": "In *now* and *brown*, *ow* makes the sound in *cow*. The spelling does not tell you which sound to use, so children try both and choose the one that makes a real word."
         }
       ],
       "words": [
@@ -1949,7 +2058,8 @@
           "wordId": "word-brown",
           "category": "cow"
         }
-      ]
+      ],
+      "hint": "Try both sounds. Which one makes a word you know?"
     },
     "sort-y": {
       "type": "word-sort",
@@ -1958,19 +2068,23 @@
       "categories": [
         {
           "id": "c",
-          "label": "Consonant sound"
+          "label": "Consonant sound",
+          "why": "In *yes* and *yellow*, *y* is at the start of the word and makes the sound /y/."
         },
         {
           "id": "e",
-          "label": "Long *e* sound"
+          "label": "Long *e* sound",
+          "why": "In *happy* and *funny*, *y* is at the end of a word with two beats. It makes the long *e* sound, as in *feet*."
         },
         {
           "id": "i",
-          "label": "Long *i* sound"
+          "label": "Long *i* sound",
+          "why": "In *my* and *fly*, *y* is at the end of a short word and is the only vowel sound. It makes the long *i* sound, as in *pie*."
         },
         {
           "id": "s",
-          "label": "Short *i* sound"
+          "label": "Short *i* sound",
+          "why": "In *gym* and *myth*, *y* is in the middle of the word. It makes the short *i* sound, as in *pin*."
         }
       ],
       "words": [
@@ -2006,7 +2120,8 @@
           "wordId": "word-myth",
           "category": "s"
         }
-      ]
+      ],
+      "hint": "Look at where *y* comes in the word, then say the word slowly."
     },
     "flash-ai-ay": {
       "type": "flashcards",
@@ -2064,19 +2179,27 @@
       "pairs": [
         {
           "left": "*ai*, as in *rain*",
-          "right": "*ay*, as in *play*"
+          "right": "*ay*, as in *play*",
+          "why": "*rain* and *play* have the same vowel sound. *ai* is often in the middle of a word and *ay* is often at the end.",
+          "hint": "Say *rain* slowly, then say the example words on the list. Which one has the same vowel sound?"
         },
         {
           "left": "*oi*, as in *coin*",
-          "right": "*oy*, as in *toy*"
+          "right": "*oy*, as in *toy*",
+          "why": "*coin* and *toy* have the same vowel sound. *oi* is often in the middle of a word and *oy* is often at the end.",
+          "hint": "Say *coin* slowly, then say the example words on the list. Which one has the same vowel sound?"
         },
         {
           "left": "*er*, as in *her*",
-          "right": "*ur*, as in *turn*"
+          "right": "*ur*, as in *turn*",
+          "why": "*her* and *turn* have the same vowel sound. *ir*, as in *bird*, is another way to spell it.",
+          "hint": "Say *her* slowly, then say the example words on the list. Which one has the same vowel sound?"
         },
         {
           "left": "*or*, as in *fork*",
-          "right": "*aw*, as in *saw*"
+          "right": "*aw*, as in *saw*",
+          "why": "*fork* and *saw* have the same vowel sound. *al*, as in *walk*, and *au*, as in *haul*, can spell it too.",
+          "hint": "Say *fork* slowly, then say the example words on the list. Which one has the same vowel sound?"
         }
       ]
     },
@@ -2097,21 +2220,30 @@
       "words": [
         {
           "text": "*snow* and *grow*",
-          "category": "same"
+          "category": "same",
+          "why": "Both have the long *o* sound.",
+          "hint": "Say both words slowly. Do they rhyme?"
         },
         {
           "text": "*cow* and *now*",
-          "category": "same"
+          "category": "same",
+          "why": "Both have the *ow* sound that you say when something hurts.",
+          "hint": "Say both words slowly. Do they rhyme?"
         },
         {
           "text": "*snow* and *cow*",
-          "category": "diff"
+          "category": "diff",
+          "why": "*ow* makes the long *o* sound in *snow*, but not in *cow*. The two words look alike and do not rhyme.",
+          "hint": "Say both words slowly. Do they rhyme?"
         },
         {
           "text": "*yes* and *happy*",
-          "category": "diff"
+          "category": "diff",
+          "why": "*y* makes the sound /y/ at the start of *yes*, and the long *e* sound at the end of *happy*.",
+          "hint": "Listen to the start of *yes* and the end of *happy*."
         }
-      ]
+      ],
+      "hint": "Say both words slowly, one after the other. Do the matching letters sound the same?"
     },
     "m8-unfamiliar": {
       "type": "blending",
@@ -2230,25 +2362,36 @@
       "words": [
         {
           "text": "“Let's look at the sounds again.”",
-          "category": "y"
+          "category": "y",
+          "why": "It shows the child where to look and offers to work it out together.",
+          "hint": "Does this tell the child what to do next?"
         },
         {
           "text": "“That was easy. Try harder.”",
-          "category": "n"
+          "category": "n",
+          "why": "It makes the child feel foolish for finding the word hard, and gives no help with reading it.",
+          "hint": "Imagine you had tried your best. How would this make you feel?"
         },
         {
           "text": "“Take your time.”",
-          "category": "y"
+          "category": "y",
+          "why": "Children often need a few quiet seconds to work out a word. This takes the pressure off.",
+          "hint": "Would this make the child feel hurried or calm?"
         },
         {
           "text": "“Your friend knows this one.”",
-          "category": "n"
+          "category": "n",
+          "why": "Comparing children can make a child feel ashamed and less willing to try.",
+          "hint": "Who is this about: the child or someone else?"
         },
         {
           "text": "“What sounds do you recognise?”",
-          "category": "y"
+          "category": "y",
+          "why": "It starts with what the child already knows, so they can take the next step themselves.",
+          "hint": "Does this start with what the child can do or cannot do?"
         }
-      ]
+      ],
+      "hint": "Imagine you are the child. Would this help you to try again?"
     },
     "m9-match": {
       "type": "match",
@@ -2257,19 +2400,27 @@
       "pairs": [
         {
           "left": "Cannot blend three sounds yet",
-          "right": "Return to two-sound words and blend together"
+          "right": "Return to two-sound words and blend together",
+          "why": "Two sounds are easier to hold on to than three. Once the child can blend *at*, adding one more sound to make *cat* is a small step.",
+          "hint": "Would it help to make the task a little smaller?"
         },
         {
           "left": "Leaves out a consonant in a blend",
-          "right": "Build from a familiar word, such as *lip* to *slip*"
+          "right": "Build from a familiar word, such as *lip* to *slip*",
+          "why": "The child can already read *lip*. Adding /s/ in front makes the extra sound easy to notice.",
+          "hint": "Which strategy adds one sound to a word that the child already knows?"
         },
         {
           "left": "Says *sh* as two separate sounds",
-          "right": "Point to both letters and say one sound"
+          "right": "Point to both letters and say one sound",
+          "why": "The child knows each letter, but not that the two belong together. Pointing to both at once shows that they make one sound.",
+          "hint": "The child is treating two letters as two sounds. Which strategy shows that they go together?"
         },
         {
           "left": "Is nervous about reading aloud",
-          "right": "Read together first and praise effort"
+          "right": "Read together first and praise effort",
+          "why": "When you read together, your voice supports the child, so nobody hears them struggle alone. Praise for trying makes the next try easier.",
+          "hint": "This child needs confidence more than phonics help."
         }
       ]
     },
@@ -2345,15 +2496,21 @@
       "pairs": [
         {
           "left": "“This boy’s pet fish has a surprise for him. What could it be?”",
-          "right": "Guess the pet"
+          "right": "Guess the pet",
+          "why": "Children have been guessing which animal is a pet. Now they can guess about the boy’s fish.",
+          "hint": "Which activity was about animals?"
         },
         {
           "left": "“You named so many ingredients. Can anyone make soup from a stone?”",
-          "right": "Soups we have tasted"
+          "right": "Soups we have tasted",
+          "why": "Children have been naming what goes into soup. A stone is a funny surprise after that.",
+          "hint": "Which activity was about food?"
         },
         {
           "left": "“You saw big clouds. This story is about a very little one.”",
-          "right": "Look at the clouds"
+          "right": "Look at the clouds",
+          "why": "Children have been looking at big clouds. They are ready to meet a small one in the story.",
+          "hint": "Which activity was about the sky?"
         }
       ]
     },
@@ -2527,11 +2684,13 @@
       "categories": [
         {
           "id": "stretch",
-          "label": "Stretch the first sound"
+          "label": "Stretch the first sound",
+          "why": "You can keep /s/, /m/, /f/, /n/ and /l/ going for as long as you have breath. Hold the sound and slide into the vowel: “sssuuun”, *sun*."
         },
         {
           "id": "short",
-          "label": "Keep the first sound short"
+          "label": "Keep the first sound short",
+          "why": "/k/, /t/, /b/, /p/ and /j/ stop as soon as you say them. If you try to hold them, you add an “uh”. Say the sound once, then stretch the vowel: “caaaat”, *cat*."
         }
       ],
       "words": [
@@ -2575,7 +2734,8 @@
           "text": "jam",
           "category": "short"
         }
-      ]
+      ],
+      "hint": "Try to hold the first sound for three seconds. Can you keep it going without adding “uh”?"
     },
     "stretch-guide": {
       "type": "flip-cards",
@@ -2658,19 +2818,27 @@
       "pairs": [
         {
           "left": "The first sound can be held, as in *sun*.",
-          "right": "Stretch the first sound"
+          "right": "Stretch the first sound",
+          "why": "/s/ can keep going, so there is no gap between it and the vowel. The child can hear the word forming: “sssuuun”.",
+          "hint": "This sound can keep going. How can you use that?"
         },
         {
           "left": "The first sound cannot be held, as in *pig*.",
-          "right": "Say it once and stretch the vowel"
+          "right": "Say it once and stretch the vowel",
+          "why": "/p/ stops at once. Stretching the vowel fills the gap instead: “piiiig”.",
+          "hint": "You cannot hold the first sound. What can you hold instead?"
         },
         {
           "left": "The child reads *cup* as “up”, because the first sound gets lost.",
-          "right": "Join the first two sounds, then add the last"
+          "right": "Join the first two sounds, then add the last",
+          "why": "By the time the child reaches /p/, /k/ has been forgotten. Saying “cu” as one piece keeps it in the word: “cu-p”, *cup*.",
+          "hint": "The first sound needs something to hold on to."
         },
         {
           "left": "Three sounds are too many at once, but the child can read *at*.",
-          "right": "Start with the ending, then add the first sound"
+          "right": "Start with the ending, then add the first sound",
+          "why": "*at* is one piece that the child already knows, so there is only one new sound to add: “at”, *cat*.",
+          "hint": "Which way uses the part that the child can already read?"
         }
       ]
     },
@@ -2752,19 +2920,27 @@
       "pairs": [
         {
           "left": "“Otto needs a new home. Watch how I make mine first.”",
-          "right": "Explain"
+          "right": "Explain",
+          "why": "The volunteer links the activity to the story, then shows children what to do before they begin.",
+          "hint": "Have the children started yet?"
         },
         {
           "left": "“What would you add to make Otto happy?”",
-          "right": "Engage"
+          "right": "Engage",
+          "why": "An open question gets the child thinking about the story while they work. There is no wrong answer.",
+          "hint": "The volunteer is asking for the child’s own idea."
         },
         {
           "left": "“I’ll hold the plate still while you stick that on.”",
-          "right": "Check"
+          "right": "Check",
+          "why": "The volunteer notices who needs a hand and helps just enough, so that the child still does the work.",
+          "hint": "The volunteer has noticed that a child needs help."
         },
         {
           "left": "“Let’s share our fish bowls. What did we find out today?”",
-          "right": "Reinforce"
+          "right": "Reinforce",
+          "why": "Sharing at the end brings everyone back to the story and helps them to remember it.",
+          "hint": "Is this at the start, in the middle or at the end?"
         }
       ]
     },
@@ -2795,15 +2971,21 @@
       "pairs": [
         {
           "left": "Mei holds the book, turns the pages and tells the story from the pictures.",
-          "right": "Pre-reading"
+          "right": "Pre-reading",
+          "why": "Mei knows how a book works and that pictures tell a story. She is not reading the words yet, so she is at the pre-reading stage.",
+          "hint": "Look at what Mei uses to tell the story. Is she reading any words?"
         },
         {
           "left": "Arun sounds out /p/ /i/ /n/, then says *pin*.",
-          "right": "Beginning to read"
+          "right": "Beginning to read",
+          "why": "Arun knows the letter sounds and can join them to read a short word. He still needs to sound it out first, so he is beginning to read.",
+          "hint": "Arun can read the word, but look at what he has to do first."
         },
         {
           "left": "Sara reads a short story smoothly and tells you why the bear was sad.",
-          "right": "Becoming fluent"
+          "right": "Becoming fluent",
+          "why": "Sara does not stop to sound out each word, so she can think about what the story means. She is becoming fluent.",
+          "hint": "Think about how smoothly Sara reads, and what she tells you about the bear."
         }
       ]
     },
@@ -2821,19 +3003,27 @@
       "pairs": [
         {
           "left": "A child is new to blending and knows only a few letters.",
-          "right": "Blend by listening"
+          "right": "Blend by listening",
+          "why": "The child only has to listen and say the word, so they can practise blending before they know many letters.",
+          "hint": "This child cannot read many letters yet. Which way does not need any?"
         },
         {
           "left": "A child likes to move, and stops between the sounds.",
-          "right": "Arm blending"
+          "right": "Arm blending",
+          "why": "The child touches the arm for each sound, then sweeps along it. One smooth movement helps the voice to join up too.",
+          "hint": "Which way uses the child’s own body?"
         },
         {
           "left": "A child brings a toy car to every session.",
-          "right": "Drive-through blending"
+          "right": "Drive-through blending",
+          "why": "The car drives along the letters without stopping, so the sounds join up. The child practises with something they love.",
+          "hint": "Which way uses something this child already enjoys?"
         },
         {
           "left": "A confident child may be remembering words, not reading them.",
-          "right": "Silly words"
+          "right": "Silly words",
+          "why": "The child cannot have seen a made-up word such as *vip* before, so they have to use the sounds to read it.",
+          "hint": "You want words that the child cannot have remembered."
         }
       ]
     },
@@ -2843,6 +3033,351 @@
       "questionIds": [
         "m9-tricky-said"
       ]
+    },
+    "m2-names-quiz": {
+      "type": "word-sort",
+      "title": "Letter name or letter sound?",
+      "instruction": "Decide whether each one is the name of a letter or its sound.",
+      "categories": [
+        {
+          "id": "n",
+          "label": "Letter name",
+          "why": "These are what we call the letters when we say the alphabet. “eff”, “ell” and “dee” do not help a child to sound out a word."
+        },
+        {
+          "id": "s",
+          "label": "Letter sound",
+          "why": "These are what you hear when the letters are in a word: /f/ in *fan*, /l/ in *leg* and /d/ in *dog*."
+        }
+      ],
+      "words": [
+        {
+          "text": "“eff”",
+          "category": "n"
+        },
+        {
+          "text": "“ell”",
+          "category": "n"
+        },
+        {
+          "text": "“dee”",
+          "category": "n"
+        },
+        {
+          "text": "/f/",
+          "category": "s"
+        },
+        {
+          "text": "/l/",
+          "category": "s"
+        },
+        {
+          "text": "/d/",
+          "category": "s"
+        }
+      ],
+      "hint": "Say it aloud. Is it what you say in the alphabet song, or what you hear when you read a word?"
+    },
+    "m5-sort-quiz": {
+      "type": "word-sort",
+      "title": "Sort by blend category",
+      "instruction": "Look for the consonant blend in each word, then place the word.",
+      "categories": [
+        {
+          "id": "l",
+          "label": "L-blend",
+          "why": "The second letter of the blend is *l*: *cl* in *clap* and *gl* in *glad*."
+        },
+        {
+          "id": "r",
+          "label": "R-blend",
+          "why": "The second letter of the blend is *r*: *fr* in *frog* and *dr* in *drum*."
+        },
+        {
+          "id": "s",
+          "label": "S-blend",
+          "why": "The blend starts with *s*: *st* in *stop* and *sp* in *spin*."
+        },
+        {
+          "id": "e",
+          "label": "End-blend",
+          "why": "The blend comes at the end of the word: *nt* in *tent* and *nd* in *hand*."
+        }
+      ],
+      "words": [
+        {
+          "text": "clap",
+          "category": "l"
+        },
+        {
+          "text": "glad",
+          "category": "l"
+        },
+        {
+          "text": "frog",
+          "category": "r"
+        },
+        {
+          "text": "drum",
+          "category": "r"
+        },
+        {
+          "text": "stop",
+          "category": "s"
+        },
+        {
+          "text": "spin",
+          "category": "s"
+        },
+        {
+          "text": "tent",
+          "category": "e"
+        },
+        {
+          "text": "hand",
+          "category": "e"
+        }
+      ],
+      "hint": "Look for two consonants side by side. Are they at the start or the end? If they are at the start, which letter do you see: *l*, *r* or *s*?"
+    },
+    "m6-sort-quiz": {
+      "type": "word-sort",
+      "title": "Consonant blend or digraph?",
+      "instruction": "Look at the first two letters of each word. Do they make two sounds or one?",
+      "categories": [
+        {
+          "id": "b",
+          "label": "Consonant blend (two sounds)",
+          "why": "You can hear both sounds: /t/ /r/ in *trip*, /p/ /l/ in *plug* and /s/ /w/ in *swim*. Each letter keeps its own sound."
+        },
+        {
+          "id": "d",
+          "label": "Digraph (one sound)",
+          "why": "The two letters stand for one new sound: *sh* in *shop*, *ch* in *chip* and *th* in *that*. If you say the letters one by one, you do not get the word."
+        }
+      ],
+      "words": [
+        {
+          "text": "trip",
+          "category": "b"
+        },
+        {
+          "text": "plug",
+          "category": "b"
+        },
+        {
+          "text": "swim",
+          "category": "b"
+        },
+        {
+          "text": "shop",
+          "category": "d"
+        },
+        {
+          "text": "chip",
+          "category": "d"
+        },
+        {
+          "text": "that",
+          "category": "d"
+        }
+      ],
+      "hint": "Say the start of the word slowly. Can you hear two sounds, or only one?"
+    },
+    "sort-floss-quiz": {
+      "type": "word-sort",
+      "title": "Sort by doubled letters",
+      "instruction": "Place each word under its spelling.",
+      "categories": [
+        {
+          "id": "ff",
+          "label": "ff",
+          "why": "*cuff* and *sniff* have a short vowel before /f/, so the *f* is doubled."
+        },
+        {
+          "id": "ll",
+          "label": "ll",
+          "why": "*doll* and *spell* have a short vowel before /l/, so the *l* is doubled."
+        },
+        {
+          "id": "ss",
+          "label": "ss",
+          "why": "*kiss* and *mess* have a short vowel before /s/, so the *s* is doubled."
+        },
+        {
+          "id": "zz",
+          "label": "zz",
+          "why": "*jazz* and *fuzz* have a short vowel before /z/, so the *z* is doubled. In all four groups, the two letters stand for one sound."
+        }
+      ],
+      "words": [
+        {
+          "text": "cuff",
+          "category": "ff"
+        },
+        {
+          "text": "sniff",
+          "category": "ff"
+        },
+        {
+          "text": "doll",
+          "category": "ll"
+        },
+        {
+          "text": "spell",
+          "category": "ll"
+        },
+        {
+          "text": "kiss",
+          "category": "ss"
+        },
+        {
+          "text": "mess",
+          "category": "ss"
+        },
+        {
+          "text": "jazz",
+          "category": "zz"
+        },
+        {
+          "text": "fuzz",
+          "category": "zz"
+        }
+      ],
+      "hint": "Look at the last two letters of the word."
+    },
+    "sort-er-ir-ur-quiz": {
+      "type": "word-sort",
+      "title": "Sort *er*, *ir* and *ur*",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "er",
+          "label": "er",
+          "why": "*term* and *verb* spell the sound with *er*."
+        },
+        {
+          "id": "ir",
+          "label": "ir",
+          "why": "*shirt* and *first* spell the same sound with *ir*."
+        },
+        {
+          "id": "ur",
+          "label": "ur",
+          "why": "*hurt* and *curl* spell the same sound with *ur*. You cannot hear which spelling to use, so children learn these words by seeing them often."
+        }
+      ],
+      "words": [
+        {
+          "text": "term",
+          "category": "er"
+        },
+        {
+          "text": "verb",
+          "category": "er"
+        },
+        {
+          "text": "shirt",
+          "category": "ir"
+        },
+        {
+          "text": "first",
+          "category": "ir"
+        },
+        {
+          "text": "hurt",
+          "category": "ur"
+        },
+        {
+          "text": "curl",
+          "category": "ur"
+        }
+      ],
+      "hint": "All of these words have the same vowel sound, so look at the letters instead of listening."
+    },
+    "sort-ow-quiz": {
+      "type": "word-sort",
+      "title": "Sort the two sounds of *ow*",
+      "instruction": "Read each word aloud, then sort it by pronunciation.",
+      "categories": [
+        {
+          "id": "snow",
+          "label": "As in *snow*",
+          "why": "In *blow* and *slow*, *ow* has the long *o* sound, as in *snow*."
+        },
+        {
+          "id": "cow",
+          "label": "As in *cow*",
+          "why": "In *down* and *town*, *ow* has the sound in *cow*. The spelling does not tell you which sound to use, so children try both and choose the one that gives a real word."
+        }
+      ],
+      "words": [
+        {
+          "text": "blow",
+          "category": "snow"
+        },
+        {
+          "text": "slow",
+          "category": "snow"
+        },
+        {
+          "text": "down",
+          "category": "cow"
+        },
+        {
+          "text": "town",
+          "category": "cow"
+        }
+      ],
+      "hint": "Try both sounds. Which one makes a word you know?"
+    },
+    "m9-effective-quiz": {
+      "type": "word-sort",
+      "title": "Identify effective responses",
+      "instruction": "Would each response help a child who has made a mistake?",
+      "categories": [
+        {
+          "id": "y",
+          "label": "Helpful"
+        },
+        {
+          "id": "n",
+          "label": "Less helpful"
+        }
+      ],
+      "words": [
+        {
+          "text": "“Let’s try the first sound together.”",
+          "category": "y",
+          "why": "It gives the child a small first step and shows that you are there to help.",
+          "hint": "Does this give the child somewhere to start?"
+        },
+        {
+          "text": "“You should know this by now.”",
+          "category": "n",
+          "why": "Forgetting is normal. This makes the child feel that they have let you down, and gives no help.",
+          "hint": "Imagine you had forgotten something. How would this make you feel?"
+        },
+        {
+          "text": "“You read the start correctly. What comes next?”",
+          "category": "y",
+          "why": "It says what went well, then points to the part that needs another look.",
+          "hint": "Does this start with what the child can do or cannot do?"
+        },
+        {
+          "text": "“Never mind, I’ll read it for you.”",
+          "category": "n",
+          "why": "It sounds kind, but the child loses the chance to work out the word. Offer a little help first.",
+          "hint": "Who does the reading in this one?"
+        },
+        {
+          "text": "“Have another look. I’ll wait.”",
+          "category": "y",
+          "why": "It shows that you believe the child can do it, and there is no hurry.",
+          "hint": "Would this make the child feel hurried or calm?"
+        }
+      ],
+      "hint": "Imagine you are the child. Would this help you to try again?"
     }
   }
 }

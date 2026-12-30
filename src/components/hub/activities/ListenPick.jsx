@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { useHub } from '../HubProvider';
 import { RecordingButton } from '../useRecording';
 import { Feedback, PlaceholderNote } from '../common';
+import Rich from '@/components/hub/Rich';
 import { shuffle } from './shuffle';
 
 /** Listen to a recording and choose its spelling. Rounds are drawn at random. */
@@ -26,6 +27,7 @@ export default function ListenPick({ activity }) {
     return <PlaceholderNote>This listening activity will open when the recordings for these sounds are added</PlaceholderNote>;
   }
   const solved = picked === round.target;
+  const words = picked?.words.slice(0, 2).map((w) => `*${w.word}*`).join(' and ');
 
   return (
     <div className="text-center">
@@ -54,7 +56,13 @@ export default function ListenPick({ activity }) {
       <div aria-live="polite" className="text-left">
         {picked && (
           <Feedback correct={solved} title={solved ? `Yes, that is *${round.target.spelling}*` : 'Not quite yet'}>
-            {!solved && <p>Play the sound again, then choose another spelling.</p>}
+            <p>
+              <Rich>
+                {solved
+                  ? `You can hear this sound in ${words}.`
+                  : `*${picked.spelling}* makes the sound in ${words}. Play the recording again and listen for the difference, then choose another spelling.`}
+              </Rich>
+            </p>
           </Feedback>
         )}
       </div>

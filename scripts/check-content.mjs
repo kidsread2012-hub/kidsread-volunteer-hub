@@ -134,6 +134,10 @@ const ACTIVITIES = ['flip-cards', 'match', 'word-sort', 'questions', 'flashcards
 for (const [id, a] of Object.entries(activities)) {
   const at = `activity ${id}`;
   check(ACTIVITIES.includes(a.type), `${at}: unknown type "${a.type}"`);
+  // Every answer that is marked right or wrong says why, and gives a hint until then.
+  if (a.type === 'match') check(a.pairs?.every((p) => p.why && p.hint), `${at}: a pair has no "why" or "hint"`);
+  if (a.type === 'highlight') check(a.hint && a.words?.every((w) => w.note), `${at}: a word has no note, or the hint is missing`);
+  if (a.type === 'word-sort') check(a.hint && (a.categories?.every((c) => c.why) || a.words?.every((w) => w.why && w.hint)), `${at}: a "why" or "hint" is missing`);
   if (a.type === 'speed-up') check(a.items?.every((x) => x.lines?.length > 1), `${at}: a word has no steps`);
   if (a.type === 'word-family') check(a.families?.every((x) => x.ending && x.starts?.length), `${at}: a family is incomplete`);
   for (const x of a.entryIds ?? []) link('entry', x, at);

@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Feedback, Stepper } from '../common';
 import { RecordingButton } from '../useRecording';
+import Rich from '@/components/hub/Rich';
+import { explainSounds } from './SoundBoxes';
 import { shuffle } from './shuffle';
 
 export default function BuildWord({ activity }) {
@@ -16,7 +18,7 @@ export default function BuildWord({ activity }) {
 
 const TILE = 'flex-1 min-w-0 max-w-20 h-16 rounded-xl border-2 font-literacy text-3xl font-bold';
 
-function Builder({ item: { word, graphemes, from, recordingId } }) {
+function Builder({ item: { word, graphemes, from, why, recordingId } }) {
   const [tiles] = useState(() => shuffle(graphemes.map((g, i) => ({ g, i }))));
   const [placed, setPlaced] = useState([]);
   const full = placed.length === graphemes.length;
@@ -70,7 +72,13 @@ function Builder({ item: { word, graphemes, from, recordingId } }) {
       <div aria-live="polite" className="mt-5 text-left">
         {full && (
           <Feedback correct={correct} title={correct ? `You built *${word}*` : 'Not quite yet'}>
-            {!correct && <p>Say the word slowly. Select a tile in a box to take it out, then try again.</p>}
+            <p>
+              <Rich>
+                {correct
+                  ? `Each box holds one sound. ${explainSounds(graphemes)} ${why ?? ''}`
+                  : 'Say the word slowly. Which sound do you hear first, and which one comes next? Select a tile in a box to take it out, then try again.'}
+              </Rich>
+            </p>
           </Feedback>
         )}
       </div>

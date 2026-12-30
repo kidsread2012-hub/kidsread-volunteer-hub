@@ -1,4 +1,4 @@
-import React, { useEffect, useId, useRef, useState } from 'react';
+import React, { useId, useLayoutEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Eye, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Rich from '@/components/hub/Rich';
@@ -19,8 +19,18 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
   const finished = index === steps.length;
   const shown = seen.includes(index);
 
-  useEffect(() => {
-    if (moved.current) top.current?.focus();
+  // Steps differ in length, so the page can end up far from the new step. Left to
+  // itself, the browser puts the focused line in the middle of the screen, which
+  // shows the end of the section. Bring the start of the step to the top instead,
+  // and leave the page alone if the start is already in the upper part of the screen.
+  useLayoutEffect(() => {
+    if (!moved.current) return;
+    const line = top.current;
+    line.focus({ preventScroll: true });
+    const { top: y } = line.getBoundingClientRect();
+    if (y < parseFloat(getComputedStyle(line).scrollMarginTop) || y > window.innerHeight / 3) {
+      line.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
   }, [index]);
 
   const go = (next) => {
@@ -43,7 +53,7 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
       <h4 className="text-lg">Rehearse: <Rich>{goal}</Rich></h4>
       <p className="mt-2"><Rich>{setting}</Rich></p>
       <div className="mt-5 rounded-xl border border-border p-4 sm:p-5">
-        <p ref={top} tabIndex={-1} className="font-semibold text-primary outline-none">
+        <p ref={top} tabIndex={-1} className="font-semibold text-primary outline-none scroll-mt-20">
           {finished ? 'Rehearsal complete' : `Step ${index + 1} of ${steps.length}`}
         </p>
         {finished ? (
@@ -72,7 +82,7 @@ export default function Rehearsal({ rehearsal: { goal, setting, steps } }) {
               className="mt-3 w-full rounded-xl border border-input bg-background px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-ring"
             />
             <p id={`${field}-note`} className="mt-1 text-sm text-muted-foreground">
-              Writing is optional. You can also say it aloud. Your words stay on this page and are not saved.
+              Say it aloud or type it, then compare with the example.
             </p>
             {!shown && (
               <div className="flex flex-wrap gap-3 mt-4">
