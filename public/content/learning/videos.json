@@ -337,13 +337,17 @@
       "id": "letter-recall",
       "moduleId": "module-3",
       "title": "Supporting Children's Letter-Sound Recall",
-      "description": "Goes with Lesson 2.5.",
+      "description": "A volunteer revises the sounds in Group 1 (*s*, *a*, *t*, *i*, *p*, *n*) with a small group, using letter cards and a balloon that gets bigger as they go. Goes with Lesson 2.5.",
       "source": null,
-      "duration": null,
+      "duration": "3:11",
       "thumbnail": null,
       "captions": null,
       "transcript": null,
-      "keyPoints": []
+      "keyPoints": [
+        "One card is shown at a time, so children have one letter to think about.",
+        "At about 1:32, the cards for *s* and *t* are held up together. This gives children two to choose from.",
+        "The balloon turns revision into a game."
+      ]
     },
     {
       "id": "jolly-phonics-sounds",
