@@ -2335,7 +2335,7 @@
       "type": "scenario",
       "situation": "You're about to read to a group of restless 5-year-olds for the first time. What would you do to settle them before you start?",
       "question": "What would you do?",
-      "explanation": "A prop and a guessing question give restless children something to focus on. Lowering your voice, rather than competing with their noise, makes them quieten down to hear you. Wait for quiet before you begin.",
+      "explanation": "Restless children need something to look at and wonder about. A book held up with a question gives them both, and a low, calm voice makes them quieten down to hear you. If you raise your voice, the noise usually rises with it. If you start reading over the noise, the children at the back miss the beginning and stay lost.\n\n**Try it:** Hold the cover close to you as if it were a secret. “I can see something with very big teeth on here. What do you think it is?” Then wait, smile and look around the group until it is quiet.",
       "options": [
         {
           "text": "Hold up the book, ask a guessing question about the cover, and wait quietly with a calm, low voice until they settle.",
@@ -2355,7 +2355,7 @@
       "type": "scenario",
       "situation": "You're reading a story with a big scary bear and a tiny mouse. How would you use the C.A.P Technique and the 3Ps to bring them to life?",
       "question": "What would you do?",
-      "explanation": "Distinct voices and expressions (Characterisation and Animation) help children tell the characters apart, and the 3Ps (clear pronunciation, well-timed pauses and good projection) build suspense so everyone can follow. Small, consistent shifts are enough; there's no need to overdo it.",
+      "explanation": "Two different voices tell children who is speaking, so they can follow the story without you explaining it. Your face and hands show how each character feels, and a pause before something happens makes them lean in. One even voice for everyone is clear, but the characters blur together. A very loud, frightening bear can upset younger children and is hard to keep up for a whole book.\n\n**Try it:** Bear, low and slow: “Who… is in… my cave?” Pause and look around. Mouse, high and quick: “Only me! Only little me!” Choose voices you can still remember on the last page.",
       "options": [
         {
           "text": "Give the bear a deep, slow voice and the mouse a high, quick one, match your expressions and gestures to the action, and pause at suspenseful moments.",
@@ -2375,7 +2375,7 @@
       "type": "scenario",
       "situation": "You've been given a new storybook to read at tomorrow's session but you haven't read it yet. What would you do to prepare?",
       "question": "What would you do?",
-      "explanation": "Knowing the plot, characters and feelings lets you read with confidence. Practising aloud helps you decide on voices and where to pause, and planning questions makes the session interactive. The preparation checklist helps you cover everything.",
+      "explanation": "If you know the story, you can look up at the children instead of down at the words. You will also know where the surprise is, which names are hard to say and which page is worth a question. Reading it for the first time in front of the group means you may give the wrong character the wrong voice, or meet a sad or frightening page without warning.\n\n**Try it:** Read it once to yourself for the story. Read it again aloud, holding the book so that others could see the pictures. Then put a sticky note on two pages: one where you will pause, and one where you will ask a question.",
       "options": [
         {
           "text": "Read the whole story beforehand, practise it aloud with character voices and pauses, and plan a question or two to ask.",
@@ -2395,7 +2395,7 @@
       "type": "scenario",
       "situation": "You're halfway through a story and the children seem to be losing focus. What kind of question could you ask to bring them back in?",
       "question": "What would you do?",
-      "explanation": "A prediction or 'find it' question pulls children back into the story by getting them thinking and looking. Adjust based on their response: build on eager answers, or ask a more specific question about the pictures if they're still distracted.",
+      "explanation": "Children drift when they have been listening for a while with nothing to do. A quick question gives them a job: to guess, to look or to point. Telling them to be quiet may stop the noise, but it does not bring back their interest. Reading faster makes the story harder to follow.\n\n**Try it:** For a group that is talking, ask for a guess: “Oh no, the door is opening! Who do you think it is?” For a group that is tired, ask for something they can do without speaking: “Point to the bird when you see it.” One question is enough, then carry on with the story.",
       "options": [
         {
           "text": "Ask a 'during reading' question, like 'What do you think happens next?' or 'Can you find the hidden bird?'",
@@ -2479,7 +2479,7 @@
       "type": "scenario",
       "situation": "A child in your group keeps calling out and interrupting while you're reading. Which approach is most positive and constructive?",
       "question": "What would you do?",
-      "explanation": "Positive redirection acknowledges the child's enthusiasm while guiding them towards taking turns. It keeps the mood warm and doesn't discourage them from joining in, which a sharp 'stop interrupting' can do.",
+      "explanation": "A child who calls out is often excited about the story, and you want to keep that. This reply notices the excitement first, then says clearly what to do next. A sharp “stop” tells the child what is wrong but not what to do instead, and it can make quieter children afraid to speak. If you ignore it, the others soon learn that shouting works.\n\n**Try it:** Give the child a way to wait. “Hold that idea! I’ll ask you when we turn the page.” Then remember to ask. If it keeps happening, sit the child near you and give them a job, such as turning the pages.",
       "options": [
         {
           "text": "Say: 'I love your excitement, but let's take turns talking so everyone can share.'",
@@ -2497,20 +2497,20 @@
     },
     "read-6-check": {
       "type": "scenario",
-      "situation": "You're preparing to read Little Red Riding Hood for your first session. How would you use the C.A.P Technique and engagement questions together?",
-      "question": "What would you do?",
-      "explanation": "Your first session brings all the skills together: the C.A.P Technique and the 3Ps make the characters come alive, and questions before, during and after reading keep children engaged and thinking about the story.",
+      "situation": "You are preparing to read *Little Red Riding Hood* for your first session. You want the children to talk about the story, not only listen to it.",
+      "question": "Which questions would you plan to ask?",
+      "explanation": "These three questions each do a different job. The first gets children guessing before you open the book. The second makes them think about what may happen while the story is going on. The third asks for their own opinion at the end. All of them have more than one good answer, so every child can try. Questions about colours and trees have only one answer and keep stopping the story. “Did you like it?” usually gets a “yes” and nothing more.\n\n**Try it:** Write each question on a sticky note and put it on the page where you will ask it. After you ask, count to five in your head before you say anything else.",
       "options": [
         {
-          "text": "Give the Wolf and Red Riding Hood distinct voices, pause for suspense, and ask questions before, during and after reading.",
+          "text": "Before: “Look at the cover. Where do you think she is going?” During: “Should she tell the Wolf where Grandmother lives?” After: “What would you have said to the Wolf?”",
           "correct": true
         },
         {
-          "text": "Focus on reading every word perfectly, and save all questions for the end so the story isn't interrupted.",
+          "text": "On every page: “What colour is her hood? How many trees can you see? What is in the basket?”",
           "correct": false
         },
         {
-          "text": "Use lots of voices and sound effects, but skip the questions to leave more time for the story.",
+          "text": "One at the very end: “Did you like the story?”",
           "correct": false
         }
       ]
@@ -2519,7 +2519,7 @@
       "type": "scenario",
       "situation": "Everyone is singing with actions except one child, who stands at the side and watches.",
       "question": "What would you do?",
-      "explanation": "Watching is a way of taking part. A small, easy role lets the child join in when they are ready, without everyone looking at them.",
+      "explanation": "Watching is a way of taking part, and some children need to see what happens before they join in. A small, easy role brings them closer without everyone looking at them. Stopping the song puts them on the spot. Ignoring them for the whole session tells them that nobody minds whether they join in.\n\n**Try it:** Keep singing, smile and hold out the picture: “Could you hold this up for us?” If they shake their head, say, “That’s fine, you can watch,” and leave the space open. Offer again with the next song.",
       "options": [
         {
           "text": "Smile, keep a space open and let the child watch first. Offer a small way to join in, such as holding the picture.",
@@ -2539,7 +2539,7 @@
       "type": "scenario",
       "situation": "The children love the animal game. They are now jumping around and shouting over you.",
       "question": "What would you do?",
-      "explanation": "A calmer version of the same game brings the energy down and keeps the fun. It also leads naturally into listening.",
+      "explanation": "The children are enjoying themselves, so you do not need to end the fun, only to bring the energy down. A quieter version of the same game does this while they are still playing. Threatening to stop all games punishes them for joining in. Reading over the noise means that they miss the start of the story.\n\n**Try it:** Give your signal, then lower your voice: “The animals are getting sleepy. Can you curl up like a cat? Now breathe very slowly.” When it is quiet, hold up the cover and whisper, “I wonder who is asleep in this story?” Agree on the signal before the game begins next time.",
       "options": [
         {
           "text": "Use the signal you agreed, then move to something quieter, such as acting like a sleeping animal, before you show the book.",
@@ -2559,7 +2559,7 @@
       "type": "scenario",
       "situation": "You ask, “What kinds of soup have you tasted?” Nobody answers.",
       "question": "What would you do?",
-      "explanation": "Your example shows children what kind of answer you are looking for. A choice is easier to answer than an open question.",
+      "explanation": "Silence does not always mean that children are bored. They may be thinking, shy or unsure what kind of answer you want. Your own answer shows them, and a choice is easier than an open question. Moving on takes away their chance to think. Waiting on one child puts them under pressure.\n\n**Try it:** Count to five in your head first. Then say, “I love fish soup, because my grandmother makes it. Hands up if you like soup with noodles!” Once hands are up, ask one of those children to tell you more: “What else is in yours?”",
       "options": [
         {
           "text": "Share your own answer first, then offer a choice: “I love fish soup. Do you like soup with noodles or without?”",
@@ -2638,7 +2638,7 @@
       "type": "scenario",
       "situation": "The children are colouring quietly. They are happy, but nobody has mentioned the story since you closed the book.",
       "question": "What would you do?",
-      "explanation": "A question about the story turns colouring into a conversation, and children can keep working as they talk.",
+      "explanation": "A quiet, busy group looks successful, but the activity is there to help children think about the book. A question brings the story back while they carry on colouring. If you leave them, it is only colouring. If you stop and read again, you take away something they are enjoying.\n\n**Try it:** Sit down with them and start with what is on the paper: “Tell me about this part. Who is that? What happened to them next?” Then ask something with no right answer: “What would you have done?” Two or three questions, spread out, are enough.",
       "options": [
         {
           "text": "Sit with them and ask, “Which part of the story are you colouring? What happened next?”",
@@ -2658,7 +2658,7 @@
       "type": "scenario",
       "situation": "Everyone is making a fish bowl. One child has drawn a spaceship around the fish instead.",
       "question": "What would you do?",
-      "explanation": "The child is using their own ideas. A question shows interest and brings the idea back to the story.",
+      "explanation": "The child has taken the story somewhere new, which shows that they are thinking about it. Your question invites them to explain, and brings in the fish and the pool from the book. Making it match the sample teaches them that their ideas do not count. If you say nothing, you miss a good conversation.\n\n**Try it:** “Your fish is in space! How did it get there? What does it eat?” Ask if they would like to tell the group. Next time, show two different samples, or none, so that children can see there is more than one way to do it.",
       "options": [
         {
           "text": "Say, “Your fish is in space! How did it get there from the pool?”",

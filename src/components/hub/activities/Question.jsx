@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Circle, CircleDot } from 'lucide-react';
 import { useHub } from '../HubProvider';
 import { RecordingButton } from '../useRecording';
-import { Feedback, PlaceholderNote } from '../common';
+import { Explanation, Feedback, PlaceholderNote } from '../common';
 import PutInOrder from './PutInOrder';
 import WordSort from './WordSort';
 import { shuffle } from './shuffle';
@@ -105,10 +105,10 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
         <div aria-live="polite" className="mt-4">
           {picked && (
             <Feedback correct={solved} title={solved ? 'That’s right' : 'Not quite yet'}>
-              <p><Rich>{picked.feedback ?? question.explanation}</Rich></p>
+              <Explanation>{picked.feedback ?? question.explanation}</Explanation>
               {!solved && (
                 <>
-                  <p className="mt-1">Choose another answer whenever you are ready.</p>
+                  <p className="mt-2">Choose another answer whenever you are ready.</p>
                   <ReviewLink review={review} />
                 </>
               )}
