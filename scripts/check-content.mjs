@@ -111,6 +111,7 @@ for (const c of categories) link('level', c.level, `category ${c.id}`);
 for (const g of groups) link('category', g.category, `group ${g.id}`);
 for (const v of videos) {
   if (v.moduleId) link('module', v.moduleId, `video ${v.id}`);
+  for (const url of [v.thumbnail, v.source?.url]) if (url?.startsWith('/')) check(existsSync(`public${url}`), `video ${v.id}: file not found: ${url}`);
   if (v.source) check(['file', 'youtube', 'drive'].includes(v.source.type), `video ${v.id}: unknown source "${v.source.type}"`);
 }
 

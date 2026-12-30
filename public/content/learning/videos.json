@@ -338,9 +338,12 @@
       "moduleId": "module-3",
       "title": "Supporting Children's Letter-Sound Recall",
       "description": "A volunteer turns letter-sound revision into a game. The children say the sounds on the Group 1 letter cards (*s*, *a*, *t*, *i*, *p*, *n*) while a balloon gets bigger and bigger. Goes with Lesson 2.5.",
-      "source": null,
+      "source": {
+        "type": "file",
+        "url": "/videos/letter-sound-recall.mp4"
+      },
       "duration": "3:11",
-      "thumbnail": null,
+      "thumbnail": "/videos/letter-sound-recall.jpg",
       "captions": null,
       "transcript": null,
       "keyPoints": [
