@@ -6,7 +6,7 @@ import { useHub } from './HubProvider';
 import { ComponentIcon, componentStyle } from './ComponentHeading';
 import { CARD, StatusLabel } from './common';
 
-export default function ModuleTile({ module }) {
+export default function ModuleTile({ module, heading: Heading }) {
   const { progress } = useHub();
   const state = getModuleState(module, progress);
   const onlyModule = module.title === module.component.title;
@@ -25,7 +25,7 @@ export default function ModuleTile({ module }) {
       </div>
       {module.number && <p className="text-sm text-muted-foreground mt-4">{module.label}</p>}
       {/* Getting Started is a section with one module, so its title is already in the heading above. */}
-      {!onlyModule && <h4 className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</h4>}
+      {!onlyModule && <Heading className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</Heading>}
       <p className={`text-muted-foreground flex-1 ${onlyModule ? 'mt-4' : 'mt-1'}`}>{module.description}</p>
       <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-4">
         <Clock className="w-4 h-4" aria-hidden="true" />

@@ -3,22 +3,31 @@ import { Outlet, NavLink } from 'react-router-dom';
 import { BarChart3, BookOpen, CalendarDays, ClipboardCheck, Home, Library, Menu, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2, X } from 'lucide-react';
 import AccessibilityControl from '@/components/AccessibilityControl';
 
-const NAV_ITEMS = [
-  { to: '/', label: 'Home', icon: Home, end: true },
-  { to: '/learning', label: 'My Learning', icon: BookOpen },
-  { to: '/sounds', label: 'Sound Library', icon: Volume2 },
-  { to: '/videos', label: 'Video Library', icon: PlaySquare },
-  { to: '/progress', label: 'My Progress', icon: BarChart3 },
+const HOME = { to: '/', label: 'Home', icon: Home, end: true };
+const MODULES = { to: '/learning', label: 'Training Modules', icon: BookOpen };
+const SOUNDS = { to: '/sounds', label: 'Sound Library', icon: Volume2 };
+const VIDEOS = { to: '/videos', label: 'Video Library', icon: PlaySquare };
+const PROGRESS = { to: '/progress', label: 'My Progress', icon: BarChart3 };
+
+// Training is what volunteers work through. The rest is there to look things up or use in a session.
+const MENU = [
+  { items: [HOME] },
+  { title: 'Training', items: [MODULES, { to: '/scenarios', label: 'Scenario Practice', icon: MessagesSquare }, PROGRESS] },
+  {
+    title: 'Reference and tools',
+    items: [
+      SOUNDS,
+      VIDEOS,
+      { to: '/play', label: 'Tuning In Activities', icon: Shapes },
+      { to: '/pilot', label: '2027 Pilot Clubs', icon: CalendarDays },
+      { to: '/resources', label: 'Resources', icon: Library },
+      { to: '/coach', label: 'Coach', icon: MessageCircle },
+      { to: '/assessment', label: 'Assessment', icon: ClipboardCheck },
+    ],
+  },
 ];
 
-const TOOL_ITEMS = [
-  { to: '/pilot', label: '2027 Pilot Clubs', icon: CalendarDays },
-  { to: '/play', label: 'Tuning In Activities', icon: Shapes },
-  { to: '/scenarios', label: 'Scenario Practice', icon: MessagesSquare },
-  { to: '/resources', label: 'Resources', icon: Library },
-  { to: '/coach', label: 'Coach', icon: MessageCircle },
-  { to: '/assessment', label: 'Assessment', icon: ClipboardCheck },
-];
+const BOTTOM_ITEMS = [HOME, MODULES, SOUNDS, VIDEOS, PROGRESS];
 
 function MenuLinks({ items, onNavigate }) {
   return items.map((item) => (
@@ -42,13 +51,12 @@ function MenuLinks({ items, onNavigate }) {
 }
 
 function FullMenu({ onNavigate }) {
-  return (
-    <>
-      <MenuLinks items={NAV_ITEMS} onNavigate={onNavigate} />
-      <p className="px-4 pt-5 pb-1 text-sm text-sidebar-foreground/75">More volunteer tools</p>
-      <MenuLinks items={TOOL_ITEMS} onNavigate={onNavigate} />
-    </>
-  );
+  return MENU.map(({ title, items }) => (
+    <React.Fragment key={title ?? 'home'}>
+      {title && <p className="px-4 pt-5 pb-1 text-sm font-semibold text-sidebar-foreground/75">{title}</p>}
+      <MenuLinks items={items} onNavigate={onNavigate} />
+    </React.Fragment>
+  ));
 }
 
 export default function Layout() {
@@ -72,7 +80,7 @@ export default function Layout() {
             </div>
             <div>
               <p className="text-lg font-bold leading-tight text-sidebar-foreground">kidsREAD</p>
-              <p className="text-sm text-sidebar-foreground/75">Volunteer Learning Hub</p>
+              <p className="text-sm text-sidebar-foreground/75">Volunteer Hub</p>
             </div>
           </div>
         </div>
@@ -91,7 +99,7 @@ export default function Layout() {
           <div className="w-8 h-8 rounded-lg bg-sidebar-primary flex items-center justify-center">
             <BookOpen className="w-4 h-4 text-sidebar-primary-foreground" />
           </div>
-          <span className="font-bold text-base">kidsREAD <span className="font-medium">Learning Hub</span></span>
+          <span className="font-bold text-sm min-[360px]:text-base">kidsREAD <span className="font-medium">Volunteer Hub</span></span>
         </div>
         <button onClick={() => setMobileOpen(!mobileOpen)} className="p-2 rounded-lg hover:bg-sidebar-accent" aria-label="Menu" aria-expanded={mobileOpen}>
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -117,7 +125,7 @@ export default function Layout() {
 
       {/* Mobile Bottom Nav */}
       <nav aria-label="Main sections" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-card border-t border-border flex items-center justify-around px-2 py-2">
-        {NAV_ITEMS.map((item) => (
+        {BOTTOM_ITEMS.map((item) => (
           <NavLink
             key={item.to}
             to={item.to}

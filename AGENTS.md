@@ -2,7 +2,7 @@
 
 ## Project Context
 
-kidsREAD Volunteer Learning Hub: a React + Vite site with no backend, login or
+kidsREAD Volunteer Hub: a React + Vite site with no backend, login or
 outside services. Keep changes focused on the user's request.
 
 Start with `README.md` for structure, settings and deployment.

@@ -2722,6 +2722,71 @@
           ]
         }
       ]
+    },
+    "play-activities-why": {
+      "type": "flip-cards",
+      "title": "What the activities do",
+      "cards": [
+        {
+          "title": "They bring the story back",
+          "text": "Children remember the characters and events when they draw them, build them or act them out."
+        },
+        {
+          "title": "They deepen interest",
+          "text": "A story about a fish can lead to finding out how real fish live. Children discover that books lead to more to explore."
+        },
+        {
+          "title": "They get children sharing",
+          "text": "Children talk about what they are making, ask questions and listen to one another’s ideas."
+        },
+        {
+          "title": "They let children create",
+          "text": "There is room for each child’s own ideas, so every fish bowl can look different."
+        }
+      ]
+    },
+    "play-activity-steps": {
+      "type": "match",
+      "title": "Match the step to the words",
+      "instruction": "Which step is the volunteer doing?",
+      "pairs": [
+        {
+          "left": "“Otto needs a new home. Watch how I make mine first.”",
+          "right": "Explain"
+        },
+        {
+          "left": "“What would you add to make Otto happy?”",
+          "right": "Engage"
+        },
+        {
+          "left": "“I’ll hold the plate still while you stick that on.”",
+          "right": "Check"
+        },
+        {
+          "left": "“Let’s share our fish bowls. What did we find out today?”",
+          "right": "Reinforce"
+        }
+      ]
+    },
+    "play-activity-situations": {
+      "type": "questions",
+      "title": "What would you do?",
+      "questionIds": [
+        "play-activity-no-link",
+        "play-activity-not-like-sample"
+      ]
+    },
+    "play-activity-checklist": {
+      "type": "checklist",
+      "title": "Am I ready to lead the activity?",
+      "instruction": "Use this list before each session. Your ticks are not saved.",
+      "items": [
+        "I have read the whole storybook and the activity instructions.",
+        "I have tried the activity myself and have a sample to show.",
+        "There are enough materials for every child.",
+        "I know how I will connect the activity to the story.",
+        "I have two or three questions to ask while children work."
+      ]
     }
   }
 }

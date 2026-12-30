@@ -191,6 +191,22 @@
       ]
     },
     {
+      "id": "play-leading-an-activity",
+      "moduleId": "play-2",
+      "title": "Good example: leading an activity after the story",
+      "description": "See how a volunteer connects an activity to the book and keeps children talking about it as they work.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": [
+        "How the volunteer links the activity to the story",
+        "Showing each step, then letting children do it",
+        "Questions that bring children back to the book"
+      ]
+    },
+    {
       "id": "pronounce-accurately",
       "moduleId": "module-2",
       "title": "How to Pronounce Letter Sounds Accurately",
