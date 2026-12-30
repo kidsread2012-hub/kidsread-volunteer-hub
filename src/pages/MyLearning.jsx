@@ -57,9 +57,15 @@ export default function MyLearning() {
   );
 }
 
+/** "58 minutes", or "2 hours" to the nearest half hour once it is long. */
+function totalTime(list) {
+  const minutes = list.reduce((sum, m) => sum + (m.minutes ?? 0), 0);
+  return minutes < 90 ? `${minutes} minutes` : `${Math.round(minutes / 30) / 2} hours`;
+}
+
 function sectionNote(list, progress) {
   const done = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
-  return `${list.length} ${list.length === 1 ? 'module' : 'modules'}${done ? ` · ${done} completed` : ''}`;
+  return `${list.length} ${list.length === 1 ? 'module' : 'modules'} · about ${totalTime(list)}${done ? ` · ${done} completed` : ''}`;
 }
 
 function PlayCollection() {

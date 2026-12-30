@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Target } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, CheckCircle2, Clock, RotateCcw, Target } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { getLastScreen, getModuleState, isCourseComplete, markModule } from '@/services';
 import { stopAll } from '@/lib/letterAudioManager';
@@ -294,9 +294,12 @@ function Player({ module, screen }) {
       <SectionLink to="/learning">All modules</SectionLink>
       <div className="mt-2 mb-6">
         {module.title !== module.component.title && <ComponentBadge component={module.component} />}
-        <h1 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
+        <h1 className="text-2xl md:text-3xl font-bold mt-3">
           {module.heading}
         </h1>
+        <p className="flex items-center gap-1.5 text-muted-foreground mt-1 mb-4">
+          <Clock className="w-4 h-4" aria-hidden="true" /> About {module.minutes} minutes
+        </p>
         <ProgressBar value={module.screens.filter((s) => done.includes(s.id)).length} max={module.screens.length} label="Screens completed" />
         <div className="mt-4 empty:hidden">
           <DraftNote items={[module]}>This module is a draft, waiting for review by the kidsREAD team</DraftNote>
