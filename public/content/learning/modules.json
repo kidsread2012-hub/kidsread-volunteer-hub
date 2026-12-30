@@ -27,7 +27,7 @@
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
-      "help": "Learn to help a child read words",
+      "help": "Learn to build confident readers",
       "emphasis": "Phonics training: learn the sounds, how to blend them and how to help when a child gets stuck. Spend the most time here.",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
@@ -96,7 +96,7 @@
     {
       "id": "module-1",
       "title": "Getting Started with kidsREAD",
-      "description": "Click through the training slides, then build on them with short lessons, practice and a quiz.",
+      "description": "Get to know the kidsREAD programme and everything you need to know as a volunteer. Click through the training slides, then try short lessons, practice and a quiz.",
       "minutes": 20,
       "track": "getting-started",
       "required": true,
