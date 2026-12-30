@@ -1,23 +1,24 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BarChart3, BookOpen, CalendarDays, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2 } from 'lucide-react';
-import { getAssessments } from '@/services';
-import CourseProgress from '@/components/hub/CourseProgress';
+import { ArrowRight, BarChart3, CalendarDays, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PartyPopper, PlaySquare, Shapes, Volume2 } from 'lucide-react';
+import { getAssessments, getResumePoint, isCourseComplete } from '@/services';
+import { Button } from '@/components/ui/button';
+import LearningPath from '@/components/hub/LearningPath';
 import { useHub } from '@/components/hub/HubProvider';
-import { ComponentIcon } from '@/components/hub/ComponentHeading';
 import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
-  { to: '/learning', icon: BookOpen, title: 'My Learning', text: 'Get started, then explore Read and Power Up.', tone: 'bg-teal-100 text-teal-900' },
   { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-blue-100 text-blue-900' },
   { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-emerald-100 text-emerald-900' },
   { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
 ];
 
 export default function Home() {
-  const { course, components, modules } = useHub();
-  // Read, Play and Power Up have a focus. The section before them does not.
+  const { course, components, modules, progress } = useHub();
+  const resume = getResumePoint(modules, progress);
+  const started = progress.activeModuleId !== null;
+  const step = components.findIndex((c) => c.id === resume?.module.component.id) + 1;
   const assessments = getAssessments().length;
   const tools = [
     { to: '/pilot', icon: CalendarDays, title: '2027 Pilot Clubs', text: 'The book schedule, session plans and Power Up games for clubs in the 2027 pilot.' },
@@ -35,58 +36,44 @@ export default function Home() {
 
   return (
     <div className={PAGE}>
-      <section className="grid lg:grid-cols-[1.5fr_1fr] gap-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-6 md:p-10">
-        <div>
-          <h1 className="text-3xl md:text-4xl font-bold text-balance">{course.welcome}</h1>
-          {course.introduction.map((text) => (
-            <p key={text} className="mt-4">{text}</p>
-          ))}
+      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-5 md:p-8">
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-balance">{course.welcome}</h1>
+        <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-24 sm:w-36 md:w-44 h-auto md:row-span-2" />
+        <div className="col-span-2 md:col-span-1 mt-4">
+          <p>{course.introduction[0]}</p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+            {resume && (
+              <>
+                <Button asChild className="h-12 px-6 text-base">
+                  <Link to={`/learning/${resume.module.id}/${resume.screen.id}`}>
+                    {started ? 'Continue learning' : 'Start learning'} <ArrowRight aria-hidden="true" />
+                  </Link>
+                </Button>
+                <p>
+                  <span className="block text-sm text-muted-foreground">
+                    {started ? 'Your next stop' : 'Your first stop'}: Step {step} of {components.length}
+                  </span>
+                  <span className="font-semibold">{resume.module.heading}</span>
+                </p>
+              </>
+            )}
+            {isCourseComplete(modules, progress) && (
+              <Button asChild variant="outline" className="h-12 px-6">
+                <Link to="/learning/complete">
+                  <PartyPopper aria-hidden="true" /> View your completion page
+                </Link>
+              </Button>
+            )}
+          </div>
         </div>
-        <img
-          src={kidsreadLogo}
-          alt="kidsREAD, an NLB initiative"
-          width={672}
-          height={852}
-          className="order-first lg:order-none w-40 lg:w-72 h-auto mx-auto"
-        />
       </section>
 
-      <div className="mt-6">
-        <CourseProgress />
-      </div>
-
-      <h2 className="text-xl mt-10 mb-4">Start here</h2>
-      <ul>
-        {components.filter((c) => !c.focus).map((c) => (
-          <li key={c.id}>
-            <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex gap-4 hover:border-primary`}>
-              <ComponentIcon component={c} />
-              <span>
-                <span className="block text-lg font-bold">{c.title}</span>
-                <span className="text-muted-foreground">{modules.find((m) => m.component.id === c.id).description}</span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-
-      <h2 className="text-xl mt-10 mb-4">Then learn by curriculum area</h2>
-      <ul className="grid md:grid-cols-3 gap-4">
-        {components.filter((c) => c.focus).map((c) => (
-          <li key={c.id}>
-            <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col items-start hover:border-primary`}>
-              <ComponentIcon component={c} />
-              <span className="mt-4 text-xl font-bold">{c.title}</span>
-              <span className="font-medium">{c.focus}</span>
-              <span className="mt-1 text-muted-foreground">{c.description}</span>
-              {c.placeholder && <span className="mt-3 text-sm font-medium">Content to be supplied</span>}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <h2 className="text-2xl font-bold mt-10">Your learning path</h2>
+      <p className="text-muted-foreground mt-1 mb-5">Follow the {components.length} steps in order. You can also open any module when you need it.</p>
+      <LearningPath />
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
-      <ul className="grid sm:grid-cols-2 gap-4">
+      <ul className="grid lg:grid-cols-3 gap-4">
         {SECTIONS.map(({ to, icon: Icon, title, text, tone }) => (
           <li key={to}>
             <Link to={to} className={`${CARD} h-full p-5 flex gap-4 hover:border-primary`}>
