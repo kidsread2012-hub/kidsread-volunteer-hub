@@ -344,8 +344,8 @@
       },
       "duration": "3:11",
       "thumbnail": "/videos/letter-sound-recall.jpg",
-      "captions": null,
-      "transcript": null,
+      "captions": false,
+      "transcript": false,
       "keyPoints": [
         "One card is shown at a time, so children have one letter to think about.",
         "At about 1:32, the cards for *s* and *t* are held up together. This gives children two to choose from.",

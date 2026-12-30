@@ -54,7 +54,7 @@ written once.
 - **Videos:** use `{ "type": "file", "url": "…" }` or
   `{ "type": "youtube", "id": "…" }` or `{ "type": "drive", "id": "…" }`. For a clip
   from a YouTube video, add `"start"` and `"end"` in seconds. A Google
-  Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file.
+  Drive video must be shared with anyone who has the link. `captions` is the address of a WebVTT file. Set `captions` or `transcript` to `false` if a video will not have one.
 - **Getting Started, Read, Play and Power Up** are listed in `components`.
   Only Read, Play and Power Up have a `focus`. Each track belongs to one,
   and each module belongs to a track. Play also shows the
