@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 
 // Sections left open on a page, so they are still open when someone comes back to it.
+// Without a name to `remember`, they are kept for that visit only.
 const remembered = new Map();
 
 /**
@@ -14,7 +15,7 @@ export default function useFolds({ remember, parents } = {}) {
   const { hash, key } = useLocation();
   const target = decodeURIComponent(hash.slice(1));
   const withTarget = (ids) => (target ? [...new Set([...ids, target, ...(parents?.(target) ?? [])])] : ids);
-  const [open, setOpen] = useState(() => withTarget(remembered.get(remember) ?? []));
+  const [open, setOpen] = useState(() => withTarget(remembered.get(remember ?? key) ?? []));
 
   const pending = useRef('');
 
@@ -33,8 +34,8 @@ export default function useFolds({ remember, parents } = {}) {
   }, [open]);
 
   useEffect(() => {
-    if (remember) remembered.set(remember, open);
-  }, [remember, open]);
+    remembered.set(remember ?? key, open);
+  }, [remember, key, open]);
 
   return {
     isOpen: (id) => open.includes(id),

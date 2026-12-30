@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Target } from 'l
 import { Button } from '@/components/ui/button';
 import { getLastScreen, getModuleState, isCourseComplete, markModule } from '@/services';
 import { stopAll } from '@/lib/letterAudioManager';
+import { SectionLink } from '@/components/WayBack';
 import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
 import Question, { isAnswerable } from '@/components/hub/activities/Question';
@@ -16,6 +17,7 @@ import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
 import Rich from '@/components/hub/Rich';
+import { plainText } from '@/lib/rich';
 
 function KnowledgeCheck({ module, screen }) {
   const { audio, questions, progress, passCheck, finish, solve, retry } = useHub();
@@ -194,7 +196,6 @@ function Screen({ module, screen }) {
               <li key={e.id}>
                 <Link
                   to={`/sounds/${e.id}`}
-                  state={{ from: { path: `/learning/${module.id}/${screen.id}`, label: 'your lesson' } }}
                   aria-label={`View in Sound Library: ${e.title}`}
                   className="inline-flex items-center justify-center min-w-11 min-h-11 px-3 rounded-lg border border-input bg-card font-literacy text-lg hover:border-primary"
                 >
@@ -245,6 +246,9 @@ export default function ModulePlayer() {
   return <Player key={`${module.id}/${screen.id}`} module={module} screen={screen} />;
 }
 
+// Every module has an Introduction and a Knowledge check, so those need the module's name too.
+const backTitle = (module, { title }) => (title.startsWith('Lesson ') ? plainText(title) : `${plainText(title)} (${module.label})`);
+
 function Player({ module, screen }) {
   const { progress, visit, finish } = useHub();
   const navigate = useNavigate();
@@ -269,9 +273,7 @@ function Player({ module, screen }) {
 
   return (
     <div className="max-w-6xl mx-auto px-4 md:px-8 py-6 md:py-8 pb-28 md:pb-12">
-      <Link to="/learning" className="inline-flex items-center gap-2 min-h-11 text-sm text-primary font-medium">
-        <ArrowLeft className="w-4 h-4" aria-hidden="true" /> All modules
-      </Link>
+      <SectionLink to="/learning">All modules</SectionLink>
       <div className="mt-2 mb-6">
         {module.title !== module.component.title && <ComponentBadge component={module.component} />}
         <h1 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
@@ -283,23 +285,23 @@ function Player({ module, screen }) {
         </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
-        <nav aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>
+        <nav data-steps aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>
           <Outline module={module} screen={screen} done={done} />
         </nav>
         <details className={`${CARD} lg:hidden p-3`}>
           <summary className="cursor-pointer font-medium px-1 py-1.5">
             Screen {index + 1} of {module.screens.length}
           </summary>
-          <nav aria-label="Screens in this module" className="mt-2">
+          <nav data-steps aria-label="Screens in this module" className="mt-2">
             <Outline module={module} screen={screen} done={done} />
           </nav>
         </details>
         <article className={`${CARD} p-4 sm:p-5 md:p-8`}>
-          <h2 ref={heading} tabIndex={-1} className="text-2xl mb-4 focus-visible:outline-none">
+          <h2 ref={heading} tabIndex={-1} data-back-title={backTitle(module, screen)} className="text-2xl mb-4 focus-visible:outline-none">
             <Rich>{screen.title}</Rich>
           </h2>
           <Screen module={module} screen={screen} />
-          <div className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">
+          <div data-steps className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">
             {previous ? (
               <Button asChild variant="outline" className="h-11 px-5">
                 <Link to={`/learning/${module.id}/${previous.id}`}>

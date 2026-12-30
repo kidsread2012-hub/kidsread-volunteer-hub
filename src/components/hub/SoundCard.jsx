@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Bookmark, BookmarkCheck } from 'lucide-react';
 import { useHub } from './HubProvider';
 import { RecordingButton } from './useRecording';
@@ -27,12 +27,8 @@ export function SaveButton({ entry, withText = false }) {
   );
 }
 
-/**
- * The card for one Sound Library entry, used in the library and as a flashcard
- * in lessons. `from` tells the full view where to send the learner back to.
- */
-export default function SoundCard({ entry, linkLabel = 'More examples and guidance', from }) {
-  const { pathname, search } = useLocation();
+/** The card for one Sound Library entry, used in the library and as a flashcard in lessons. */
+export default function SoundCard({ entry, linkLabel = 'More examples and guidance' }) {
   const { title, parts, example } = entry;
   return (
     <article className={`${CARD} overflow-hidden flex flex-col`}>
@@ -56,7 +52,6 @@ export default function SoundCard({ entry, linkLabel = 'More examples and guidan
         </p>
         <Link
           to={`/sounds/${entry.id}`}
-          state={{ from: from ?? { path: pathname + search, label: 'Sound Library' } }}
           aria-label={`${linkLabel}: ${title}`}
           className="mt-2 min-h-11 inline-flex items-center gap-1.5 text-sm text-primary font-medium underline underline-offset-4"
         >

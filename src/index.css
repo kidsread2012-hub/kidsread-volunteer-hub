@@ -6,6 +6,11 @@
 @tailwind utilities;
 
 @layer base {
+  /* Links that jump to part of a page stop below the "Back to" bar. */
+  html {
+    scroll-padding-top: var(--back-bar, 0px);
+  }
+
   /* Blue, orange and red come from the NLB kidsREAD logo: #1848b8, #e86820 and #e00838. */
   :root {
     --background: 36 60% 98%;
