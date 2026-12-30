@@ -41,18 +41,15 @@ export default function Home() {
         <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-24 sm:w-36 md:w-44 h-auto md:row-span-2" />
         <div className="col-span-2 md:col-span-1 mt-4">
           <p>{course.introduction[0]}</p>
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-            {resume && (
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 empty:hidden">
+            {started && resume && (
               <>
-                <Button asChild className="h-12 px-6 text-base">
+                <Button asChild variant="outline" className="h-11 px-5">
                   <Link to={`/learning/${resume.module.id}/${resume.screen.id}`}>
-                    {started ? 'Continue learning' : 'Start learning'} <ArrowRight aria-hidden="true" />
+                    {resuming ? 'Pick up where you left off' : 'Continue learning'} <ArrowRight aria-hidden="true" />
                   </Link>
                 </Button>
                 <p>
-                  <span className="block text-sm text-muted-foreground">
-{!started ? 'A good place to start' : resuming ? 'Pick up where you left off' : 'You could try this next'}
-                  </span>
                   <span className="font-semibold">
                     {resume.module.component.focus && `${resume.module.component.title}: `}
                     {resume.module.title}
@@ -71,8 +68,6 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="text-2xl font-bold mt-10">Explore in any order</h2>
-      <p className="text-muted-foreground mt-1 mb-5">Choose what you would like to learn. You can start with any module and come back whenever you like.</p>
       <ModuleSections />
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>

@@ -9,18 +9,21 @@
       "id": "read",
       "title": "Read",
       "focus": "Storytelling",
+      "help": "Reading a story aloud",
       "description": "Discover the joy of stories through storytelling and story play."
     },
     {
       "id": "play",
       "title": "Play",
       "focus": "Hands-on activities",
+      "help": "Leading a Tuning In",
       "description": "Explore story themes through engaging, hands-on activities."
     },
     {
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
+      "help": "Helping a child with sounds and blending",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
     }
