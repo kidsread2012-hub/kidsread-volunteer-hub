@@ -84,47 +84,47 @@
       "cards": [
         {
           "title": "Phoneme",
-          "text": "An individual sound in a spoken word.",
+          "text": "One sound in a spoken word. It is something you **hear**.",
           "example": "*Cat* has three phonemes: /k/ /a/ /t/. *Ship* also has three: /sh/ /i/ /p/."
         },
         {
           "title": "Grapheme",
-          "text": "A letter or group of letters representing a sound.",
+          "text": "The letter or letters we **write** for one sound. A phoneme is the sound you hear, and a grapheme is how it looks on the page.",
           "example": "The sound /k/ can be written with the grapheme *c* in *cat*, *k* in *kit* or *ck* in *duck*."
         },
         {
           "title": "Blending",
-          "text": "Combining individual sounds to read a word.",
+          "text": "Joining the sounds together to **read** a word.",
           "example": "The child sees *sat*, says /s/ /a/ /t/, then joins the sounds: “ssssaaaat… *sat*!”"
         },
         {
           "title": "Segmenting",
-          "text": "Breaking a spoken word into individual sounds.",
+          "text": "Splitting a word you hear into its separate sounds, so that you can **spell** it. It is the opposite of blending.",
           "example": "The child hears “dog” and breaks it into /d/ /o/ /g/. This helps them to spell the word."
         },
         {
           "title": "Decoding",
-          "text": "Applying knowledge of sounds and spelling patterns to read words.",
+          "text": "Working out a written word by saying the sound for each letter or group of letters, then blending them.",
           "example": "A child who has never seen the word *chip* knows that *ch* makes one sound. They say /ch/ /i/ /p/ and read *chip*."
         },
         {
           "title": "Consonant",
-          "text": "A consonant letter or sound, depending on context.",
-          "example": "In *map*, the letters *m* and *p* are consonants. Consonant letters are all the letters except *a*, *e*, *i*, *o* and *u*. The letter *y* can be either: it is a consonant in *yes*."
+          "text": "Any letter that is not *a*, *e*, *i*, *o* or *u*. When you say a consonant sound, your lips, tongue or teeth block some of the air.",
+          "example": "In *map*, the letters *m* and *p* are consonants. The letter *y* can be either: it is a consonant in *yes*."
         },
         {
           "title": "Vowel",
-          "text": "A vowel letter or sound, depending on context.",
-          "example": "In *map*, the letter *a* is a vowel. The vowel letters are *a*, *e*, *i*, *o* and *u*. The letter *y* can also make a vowel sound, as in *my*."
+          "text": "The letters *a*, *e*, *i*, *o* and *u*. When you say a vowel sound, your mouth stays open and the air flows freely.",
+          "example": "In *map*, the letter *a* is a vowel. The letter *y* can also make a vowel sound, as in *my*."
         },
         {
           "title": "Digraph",
-          "text": "Two letters representing one sound.",
+          "text": "**Two** letters that work together to make one sound.",
           "example": "*sh* in *ship*, *ch* in *chin* and *ai* in *rain*. *Ship* has four letters but only three sounds."
         },
         {
           "title": "Trigraph",
-          "text": "Three letters representing one sound.",
+          "text": "**Three** letters that work together to make one sound.",
           "example": "*igh* in *night* and *tch* in *catch*. *Night* has five letters but only three sounds: /n/ /igh/ /t/."
         }
       ]
@@ -136,31 +136,31 @@
       "pairs": [
         {
           "left": "Phoneme",
-          "right": "An individual sound in a spoken word."
+          "right": "One sound that you hear in a word."
         },
         {
           "left": "Grapheme",
-          "right": "A letter or group of letters representing a sound."
+          "right": "The letter or letters we write for one sound."
         },
         {
           "left": "Blending",
-          "right": "Combining individual sounds to read a word."
+          "right": "Joining sounds together to read a word."
         },
         {
           "left": "Segmenting",
-          "right": "Breaking a spoken word into individual sounds."
+          "right": "Splitting a word you hear into its sounds, to spell it."
         },
         {
           "left": "Decoding",
-          "right": "Applying knowledge of sounds and spelling patterns to read words."
+          "right": "Working out a written word from its letters and sounds."
         },
         {
           "left": "Digraph",
-          "right": "Two letters representing one sound."
+          "right": "Two letters that make one sound."
         },
         {
           "left": "Trigraph",
-          "right": "Three letters representing one sound."
+          "right": "Three letters that make one sound."
         }
       ]
     },
