@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
+import HelpBox from './HelpBox';
 
 const link = 'text-primary font-medium underline underline-offset-4';
 
@@ -25,7 +26,21 @@ const components = {
   blockquote: ({ children }) => <blockquote className="rounded-xl bg-accent text-accent-foreground px-4 pt-4 pb-0.5 mb-4">{children}</blockquote>,
 };
 
+// A help box in the text starts with a line “::: Title” and ends with a line “:::”.
+const HELP_BOX = /^::: (.+)\n([\s\S]*?)\n:::$/m;
+
 /** Lesson text, written in Markdown in the content files. */
 export default function Markdown({ children }) {
-  return <ReactMarkdown components={components}>{children || ''}</ReactMarkdown>;
+  // Splitting gives text, title, body, text, title, body… and ends with text.
+  const parts = (children || '').split(HELP_BOX);
+  return parts.map((part, i) => {
+    if (i % 3 === 1) {
+      return (
+        <HelpBox key={i} title={part}>
+          <ReactMarkdown components={components}>{parts[i + 1]}</ReactMarkdown>
+        </HelpBox>
+      );
+    }
+    return i % 3 === 0 && part.trim() && <ReactMarkdown key={i} components={components}>{part}</ReactMarkdown>;
+  });
 }

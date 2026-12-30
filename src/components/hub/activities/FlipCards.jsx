@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { HELP } from '@/components/hub/HelpBox';
 import Rich from '@/components/hub/Rich';
 
 /** Cards that reveal their explanation when selected. */
@@ -9,7 +10,7 @@ export default function FlipCards({ activity }) {
   return (
     <ul className={`grid sm:grid-cols-2 gap-3 items-start ${activity.cards.length === 4 ? '' : 'lg:grid-cols-3'}`}>
       {activity.cards.map((card, i) => (
-        <li key={card.title} className="rounded-xl border-2 border-border bg-card">
+        <li key={card.title} className={`rounded-xl border-2 ${card.help ? HELP.box : 'border-border bg-card'}`}>
           <button
             type="button"
             aria-expanded={open.includes(i)}

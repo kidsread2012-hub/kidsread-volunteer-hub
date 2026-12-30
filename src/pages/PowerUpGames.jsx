@@ -5,6 +5,7 @@ import { SectionLink } from '@/components/WayBack';
 import { useHub } from '@/components/hub/HubProvider';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
+import HelpBox from '@/components/hub/HelpBox';
 import Rich from '@/components/hub/Rich';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import useFolds from '@/components/hub/useFolds';
@@ -172,7 +173,7 @@ function Game({ game, variations, bank, open, onToggle }) {
   );
 }
 
-function HowTo({ steps, tips, easier, harder, wordList }) {
+function HowTo({ steps, tips, help, easier, harder, wordList }) {
   return (
     <div className="grid lg:grid-cols-[3fr_2fr] gap-x-8 gap-y-5">
       <div className="min-w-0">
@@ -199,6 +200,11 @@ function HowTo({ steps, tips, easier, harder, wordList }) {
             <li key={t}><Rich>{t}</Rich></li>
           ))}
         </ul>
+        {help && (
+          <HelpBox title={help.title}>
+            <p className="mb-4"><Rich>{help.text}</Rich></p>
+          </HelpBox>
+        )}
       </div>
       {easier && (
         <dl className="lg:col-span-2 grid lg:grid-cols-2 gap-4">

@@ -373,6 +373,7 @@
     },
     "m3-difficulties": {
       "type": "flip-cards",
+      "help": true,
       "title": "When a child…",
       "cards": [
         {
@@ -583,6 +584,7 @@
     },
     "m4-difficulties": {
       "type": "flip-cards",
+      "help": true,
       "title": "When a child…",
       "cards": [
         {
@@ -1253,6 +1255,7 @@
     },
     "m6-difficulties": {
       "type": "flip-cards",
+      "help": true,
       "title": "When a child…",
       "cards": [
         {
@@ -2322,6 +2325,7 @@
     },
     "m9-strategies": {
       "type": "flip-cards",
+      "help": true,
       "title": "When a child…",
       "cards": [
         {
@@ -2780,7 +2784,8 @@
         },
         {
           "title": "When the child still cannot hear the word",
-          "text": "Join the first two sounds into one chunk, then add the last sound: “ca”, “ca-t”, *cat*."
+          "text": "Join the first two sounds into one chunk, then add the last sound: “ca”, “ca-t”, *cat*.",
+          "help": true
         },
         {
           "title": "What to avoid",
