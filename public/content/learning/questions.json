@@ -406,6 +406,37 @@
       },
       "recordingId": "sound-v"
     },
+    "m3-a5": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "w",
+          "correct": true,
+          "feedback": "This is the sound for *w*, as in *web*. Your lips are round when you say it."
+        },
+        {
+          "text": "v",
+          "correct": false,
+          "feedback": "*v* makes the sound in *van*. For /v/, your top teeth touch your bottom lip. Play the recording again and listen for the difference. You can also hear *v* in the Sound Library."
+        },
+        {
+          "text": "y",
+          "correct": false,
+          "feedback": "*y* makes the sound in *yes*. Play the recording again and listen for the difference. You can also hear *y* in the Sound Library."
+        },
+        {
+          "text": "r",
+          "correct": false,
+          "feedback": "*r* makes the sound in *rat*. Play the recording again and listen for the difference. You can also hear *r* in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "recordingId": "sound-w"
+    },
     "m3-x": {
       "type": "multiple-choice",
       "question": "Which sounds does *x* commonly represent?",
