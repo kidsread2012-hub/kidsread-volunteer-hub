@@ -108,7 +108,7 @@
         {
           "text": "Recording 1",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added. You can hold it for as long as you like: /m/.",
+          "feedback": "You hear only the sound, with no “uh” at the end. You can hold it for as long as you like: /m/.",
           "recordingId": "m-pure"
         },
         {
@@ -130,7 +130,7 @@
         {
           "text": "Recording 1",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added. It is short and crisp: /t/.",
+          "feedback": "You hear only the sound, with no “uh” at the end. It is short and crisp: /t/.",
           "recordingId": "t-pure"
         },
         {
@@ -262,7 +262,7 @@
       "question": "How would you respond?",
       "options": [
         {
-          "text": "Model the pure sounds /m/ /a/ /t/, then invite the child to try again with you",
+          "text": "Say /m/ /a/ /t/ without the “uh”, then invite the child to try again with you",
           "correct": true,
           "feedback": "Hearing the sounds without the added “uh” makes the word easier to blend."
         },
@@ -1670,7 +1670,7 @@
         {
           "text": "/m/, held cleanly",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added. A pure sound is easier to blend."
+          "feedback": "This is only the sound, with nothing added. That makes it easier to blend."
         },
         {
           "text": "“muh”",

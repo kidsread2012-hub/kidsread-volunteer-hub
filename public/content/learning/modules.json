@@ -1180,7 +1180,7 @@
           "id": "lesson-2-4",
           "type": "lesson",
           "title": "Lesson 1.4: Pronouncing sounds accurately",
-          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light. [Module 3 shows you how to blend words that begin with them](/learning/module-4/sounds-that-cannot-be-stretched).",
+          "body": "Say only the letter sound, with nothing added.\n\nIt is easy to add an “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light. [Module 3 shows you how to blend words that begin with them](/learning/module-4/sounds-that-cannot-be-stretched).",
           "videoIds": [
             "pronounce-accurately"
           ]
@@ -1245,7 +1245,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "Phonics connects written letters with spoken sounds, so that children can work words out for themselves.\n\nUse letter **sounds**, not names, when blending. Say pure sounds, without an added “uh”.\n\nNotice where each child is on the reading journey, and support the next small step."
+          "body": "Phonics connects written letters with spoken sounds, so that children can work words out for themselves.\n\nUse letter **sounds**, not names, when blending. Say each sound clearly, without adding “uh”.\n\nNotice where each child is on the reading journey, and support the next small step."
         }
       ]
     },
@@ -1326,23 +1326,23 @@
             "steps": [
               {
                 "title": "Show the letter",
-                "text": "Hold up the card or point to the letter."
+                "text": "Hold up the card."
               },
               {
                 "title": "Model its sound",
-                "text": "Say the pure sound clearly."
+                "text": "Say the sound. Do not add “uh”: /s/, not “suh”."
               },
               {
                 "title": "Invite the child to repeat",
-                "text": "“Your turn. Can you say it with me?”"
+                "text": "“Say it with me.”"
               },
               {
-                "title": "Connect it to a familiar word",
-                "text": "“/s/ is at the start of *sun*.”"
+                "title": "Link it to words",
+                "text": "“/s/ is for *sun*, *sock* and *sand*.”"
               },
               {
                 "title": "Revisit the sound",
-                "text": "Come back to it through games and activities."
+                "text": "Play a quick game with it next time."
               }
             ]
           },

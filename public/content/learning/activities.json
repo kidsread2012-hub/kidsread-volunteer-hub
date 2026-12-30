@@ -233,7 +233,7 @@
     },
     "m2-listen": {
       "type": "questions",
-      "title": "Which recording is the pure sound?",
+      "title": "Which recording has no added “uh”?",
       "questionIds": [
         "m2-pure-m",
         "m2-pure-t"
@@ -389,7 +389,7 @@
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Model the pure sound again, without the extra “uh”, and invite the child to copy you."
+          "text": "Say the sound again without the “uh”, and invite the child to copy you."
         }
       ]
     },
@@ -570,7 +570,7 @@
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Model pure sounds, without an added “uh”. If the first sound cannot be stretched, say it once and go straight into the vowel: “caaaat”, “caat”, *cat*."
+          "text": "Say each sound clearly, without adding “uh”. If the first sound cannot be stretched, say it once and go straight into the vowel: “caaaat”, “caat”, *cat*."
         },
         {
           "title": "Guesses instead of decoding",
