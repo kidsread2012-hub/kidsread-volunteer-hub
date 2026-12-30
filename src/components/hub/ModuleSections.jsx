@@ -9,58 +9,72 @@ import { CARD, ProgressBar, StatusLabel } from './common';
 
 /** Getting Started on its own, then Read, Play and Power Up side by side as equal choices. */
 export default function ModuleSections() {
-  const { components, modules, progress } = useHub();
-  const inPart = (c) => modules.filter((m) => m.component.id === c.id);
-  const isDone = (m) => getModuleState(m, progress).status === 'completed';
-
+  const { components } = useHub();
   return (
     <>
-      {components.filter((c) => !c.focus).map((c) => {
-        const [module] = inPart(c);
-        const { status } = getModuleState(module, progress);
-        return (
-          <section key={c.id} className={`${CARD} mt-6 p-5 md:p-6 flex flex-wrap items-center gap-4`}>
-            <ComponentIcon component={c} />
-            <div className="flex-1 basis-64">
-              <h2 className="text-xl font-bold">{status === 'completed' ? c.title : `New here? ${c.title}`}</h2>
-              <p className="text-muted-foreground">{module.description}</p>
-              {status !== 'not_started' && <StatusLabel status={status} />}
-            </div>
-            <Button asChild variant={status === 'completed' ? 'outline' : 'default'} className="h-11 px-5">
-              <Link to={`/learning/${module.id}`} aria-label={`${ACTION[status]} ${c.title}`}>
-                {ACTION[status]} <ArrowRight aria-hidden="true" />
-              </Link>
-            </Button>
-          </section>
-        );
-      })}
-
-      <h2 className="text-2xl font-bold mt-10">What would you like help with?</h2>
-      <p className="text-muted-foreground mt-1 mb-5">Pick any, in any order.</p>
+      <GettingStarted />
+      <ChoiceHeading />
       <ul className="grid lg:grid-cols-3 gap-4">
-        {components.filter((c) => c.focus).map((c) => {
-          const list = inPart(c);
-          return (
-            <li key={c.id}>
-              <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col hover:border-primary`}>
-                <div className="flex items-center gap-3">
-                  <ComponentIcon component={c} />
-                  <span className="text-2xl font-bold">{c.title}</span>
-                </div>
-                <h3 className="mt-4 text-lg font-semibold">{c.help}</h3>
-                <p className="mt-1 mb-5 text-muted-foreground">{c.description}</p>
-                <div className="mt-auto">
-                  <ProgressBar value={list.filter(isDone).length} max={list.length} label="Modules done" />
-                </div>
-                <span className="mt-4 inline-flex items-center gap-2 font-medium text-primary">
-                  See {list.length === 1 ? 'the module' : `all ${list.length} modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </span>
-              </Link>
-            </li>
-          );
-        })}
+        {components.filter((c) => c.focus).map((c) => (
+          <PartCard key={c.id} component={c} />
+        ))}
       </ul>
     </>
+  );
+}
+
+export function ChoiceHeading() {
+  return (
+    <>
+      <h2 className="text-2xl font-bold mt-10">What would you like help with?</h2>
+      <p className="text-muted-foreground mt-1 mb-5">Pick any, in any order.</p>
+    </>
+  );
+}
+
+export function GettingStarted() {
+  const { components, modules, progress } = useHub();
+  const c = components.find((x) => !x.focus);
+  const module = modules.find((m) => m.component.id === c.id);
+  const { status } = getModuleState(module, progress);
+  return (
+    <section className={`${CARD} mt-6 p-5 md:p-6 flex flex-wrap items-center gap-4`}>
+      <ComponentIcon component={c} />
+      <div className="flex-1 basis-64">
+        <h2 className="text-xl font-bold">{status === 'completed' ? c.title : `New here? ${c.title}`}</h2>
+        <p className="text-muted-foreground">{module.description}</p>
+        {status !== 'not_started' && <StatusLabel status={status} />}
+      </div>
+      <Button asChild variant={status === 'completed' ? 'outline' : 'default'} className="h-11 px-5">
+        <Link to={`/learning/${module.id}`} aria-label={`${ACTION[status]} ${c.title}`}>
+          {ACTION[status]} <ArrowRight aria-hidden="true" />
+        </Link>
+      </Button>
+    </section>
+  );
+}
+
+export function PartCard({ component: c }) {
+  const { modules, progress } = useHub();
+  const list = modules.filter((m) => m.component.id === c.id);
+  const done = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
+  return (
+    <li>
+      <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col hover:border-primary`}>
+        <div className="flex items-center gap-3">
+          <ComponentIcon component={c} />
+          <span className="text-2xl font-bold">{c.title}</span>
+        </div>
+        <h3 className="mt-4 text-lg font-semibold">{c.help}</h3>
+        <p className="mt-1 mb-5 text-muted-foreground">{c.description}</p>
+        <div className="mt-auto">
+          <ProgressBar value={done} max={list.length} label="Modules done" />
+        </div>
+        <span className="mt-4 inline-flex items-center gap-2 font-medium text-primary">
+          See {list.length === 1 ? 'the module' : `all ${list.length} modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+        </span>
+      </Link>
+    </li>
   );
 }
 

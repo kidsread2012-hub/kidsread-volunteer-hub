@@ -14,7 +14,7 @@ const SECTIONS = [
   { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
 ];
 
-export default function Home() {
+export default function Home({ Sections = ModuleSections }) {
   const { course, modules, progress } = useHub();
   const resume = getResumePoint(modules, progress);
   const started = progress.activeModuleId !== null;
@@ -68,7 +68,7 @@ export default function Home() {
         </div>
       </section>
 
-      <ModuleSections />
+      <Sections />
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
       <ul className="grid lg:grid-cols-3 gap-4">
