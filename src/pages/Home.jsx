@@ -36,9 +36,9 @@ export default function Home() {
 
   return (
     <div className={PAGE}>
-      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-blue-100 dark:bg-blue-950/40 border border-border p-5 md:p-8">
+      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center">
         <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-balance">{course.welcome}</h1>
-        <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-24 sm:w-36 md:w-44 h-auto md:row-span-2" />
+        <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-28 sm:w-40 md:w-52 h-auto mix-blend-multiply dark:mix-blend-normal md:row-span-2" />
         <div className="col-span-2 md:col-span-1 mt-4">
           <p>{course.introduction[0]}</p>
           <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 empty:hidden">
