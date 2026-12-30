@@ -6,7 +6,7 @@ import { shuffle } from './shuffle';
 import Rich from '@/components/hub/Rich';
 import { plainText } from '@/lib/rich';
 
-/** Match each item to its partner by choosing from a list. */
+/** Match each item to its partner by choosing from a list. A pair can say why it is right, and give a hint until then. */
 export default function Match({ activity: { instruction, pairs } }) {
   const [choices] = useState(() => shuffle(pairs.map((p) => p.right)));
   const [answers, setAnswers] = useState({});
@@ -21,8 +21,8 @@ export default function Match({ activity: { instruction, pairs } }) {
         {pairs.map((p) => {
           const ok = answers[p.left] === p.right;
           return (
-            <li key={p.left}>
-              <label className="grid sm:grid-cols-2 gap-2 sm:gap-4 sm:items-center rounded-xl border border-border p-3">
+            <li key={p.left} className="rounded-xl border border-border p-3">
+              <label className="grid sm:grid-cols-2 gap-2 sm:gap-4 sm:items-center">
                 <span className="font-medium"><Rich>{p.left}</Rich></span>
                 <span className="min-w-0">
                   <select
@@ -46,6 +46,9 @@ export default function Match({ activity: { instruction, pairs } }) {
                   )}
                 </span>
               </label>
+              {checked && (ok ? p.why : p.hint) && (
+                <p className="mt-3 rounded-lg bg-secondary px-3 py-2"><Rich>{ok ? p.why : p.hint}</Rich></p>
+              )}
             </li>
           );
         })}

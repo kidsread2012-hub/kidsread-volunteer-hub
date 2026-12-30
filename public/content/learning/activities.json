@@ -2804,15 +2804,21 @@
       "pairs": [
         {
           "left": "Mei holds the book, turns the pages and tells the story from the pictures.",
-          "right": "Pre-reading"
+          "right": "Pre-reading",
+          "why": "Mei knows how a book works and that pictures tell a story. She is not reading the words yet, so she is at the pre-reading stage.",
+          "hint": "Look at what Mei uses to tell the story. Is she reading any words?"
         },
         {
           "left": "Arun sounds out /p/ /i/ /n/, then says *pin*.",
-          "right": "Beginning to read"
+          "right": "Beginning to read",
+          "why": "Arun knows the letter sounds and can join them to read a short word. He still needs to sound it out first, so he is beginning to read.",
+          "hint": "Arun can read the word, but look at what he has to do first."
         },
         {
           "left": "Sara reads a short story smoothly and tells you why the bear was sad.",
-          "right": "Becoming fluent"
+          "right": "Becoming fluent",
+          "why": "Sara does not stop to sound out each word, so she can think about what the story means. She is becoming fluent.",
+          "hint": "Think about how smoothly Sara reads, and what she tells you about the bear."
         }
       ]
     },
