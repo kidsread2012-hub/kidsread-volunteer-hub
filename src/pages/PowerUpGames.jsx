@@ -6,6 +6,7 @@ import { useHub } from '@/components/hub/HubProvider';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
 import Rich from '@/components/hub/Rich';
+import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import useFolds from '@/components/hub/useFolds';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
@@ -104,6 +105,8 @@ function Filter({ label, all, options, value, onChange }) {
 }
 
 function Game({ game, variations, bank, open, onToggle }) {
+  const { videos } = useHub();
+  const video = videos.find((v) => v.id === game.videoId);
   const skillOf = (v) => bank.skills.find((s) => s.id === v.skill).title;
   return (
     <li id={game.id} className={`${CARD} scroll-mt-20`}>
@@ -133,6 +136,11 @@ function Game({ game, variations, bank, open, onToggle }) {
               <b>Good for:</b>{' '}
               {bank.tags.filter((t) => game.tags.includes(t.id)).map((t) => t.title.toLowerCase()).join(', ')}
             </p>
+          )}
+          {video && (
+            <div className="max-w-xl">
+              <VideoPlayerCard video={video} />
+            </div>
           )}
           {game.original && (
             <section>

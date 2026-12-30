@@ -1,6 +1,6 @@
 {
   "title": "Power Up Games Bank",
-  "introduction": "21 quick games that practise letter sounds, rhyming, blending or segmenting. There is nothing to print, cut out or set up, so you can start on the spot.",
+  "introduction": "22 quick games that practise letter sounds, rhyming, blending or segmenting. You can start on the spot. Only Speedy Letter Sounds uses letter cards.",
   "guidingQuestions": [
     {
       "stage": "Before the game",
@@ -943,6 +943,39 @@
           ],
           "easier": "Use only two words: “Do they end with the same sound?”",
           "harder": "Children make up three words for the group."
+        }
+      ]
+    },
+    {
+      "id": "speedy-letter-sounds",
+      "title": "Speedy Letter Sounds",
+      "summary": "Flip through letter cards, and let children say each sound as fast as they can.",
+      "tags": [
+        "one-or-two",
+        "small-space"
+      ],
+      "status": "draft",
+      "new": true,
+      "videoId": "speedy-letter-sounds",
+      "variations": [
+        {
+          "id": "speedy-letter-sounds",
+          "title": "Say It Fast",
+          "skill": "letters",
+          "objective": "Recall letter sounds quickly.",
+          "steps": [
+            "Hold up a stack of letter cards.",
+            "Show the front card. Children say its sound.",
+            "Flip to the next card straight away.",
+            "Go faster as children get surer.",
+            "If a card is tricky, stop, say the sound together, then speed up again."
+          ],
+          "tips": [
+            "Use sounds that children have already learnt.",
+            "No letter cards? Write the letters on pieces of paper."
+          ],
+          "easier": "Use only three or four cards, and go through them again.",
+          "harder": "Shuffle the cards and play again. Can children go even faster?"
         }
       ]
     },
