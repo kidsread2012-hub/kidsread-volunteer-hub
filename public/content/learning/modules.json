@@ -1163,10 +1163,11 @@
           "id": "lesson-2-2",
           "type": "lesson",
           "title": "Lesson 1.2: Key phonics terminology",
-          "body": "You will meet these terms throughout the course. Select each card to read its meaning.",
+          "body": "You will meet these terms throughout the course. Select each card to see what it means, with an example.",
           "activityIds": [
             "terms"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-2-3",

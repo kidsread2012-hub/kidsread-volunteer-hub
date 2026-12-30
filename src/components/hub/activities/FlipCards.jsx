@@ -22,7 +22,16 @@ export default function FlipCards({ activity }) {
               aria-hidden="true"
             />
           </button>
-          {open.includes(i) && <p className="px-4 pb-4"><Rich>{card.text}</Rich></p>}
+          {open.includes(i) && (
+            <div className="px-4 pb-4 space-y-2">
+              <p><Rich>{card.text}</Rich></p>
+              {card.example && (
+                <p className="rounded-lg bg-secondary px-3 py-2">
+                  <b>Example:</b> <Rich>{card.example}</Rich>
+                </p>
+              )}
+            </div>
+          )}
         </li>
       ))}
     </ul>

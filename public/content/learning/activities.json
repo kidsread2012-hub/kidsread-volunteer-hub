@@ -84,39 +84,48 @@
       "cards": [
         {
           "title": "Phoneme",
-          "text": "An individual sound in a spoken word."
+          "text": "An individual sound in a spoken word.",
+          "example": "*Cat* has three phonemes: /k/ /a/ /t/. *Ship* also has three: /sh/ /i/ /p/."
         },
         {
           "title": "Grapheme",
-          "text": "A letter or group of letters representing a sound."
+          "text": "A letter or group of letters representing a sound.",
+          "example": "The sound /k/ can be written with the grapheme *c* in *cat*, *k* in *kit* or *ck* in *duck*."
         },
         {
           "title": "Blending",
-          "text": "Combining individual sounds to read a word."
+          "text": "Combining individual sounds to read a word.",
+          "example": "The child sees *sat*, says /s/ /a/ /t/, then joins the sounds: “ssssaaaat… *sat*!”"
         },
         {
           "title": "Segmenting",
-          "text": "Breaking a spoken word into individual sounds."
+          "text": "Breaking a spoken word into individual sounds.",
+          "example": "The child hears “dog” and breaks it into /d/ /o/ /g/. This helps them to spell the word."
         },
         {
           "title": "Decoding",
-          "text": "Applying knowledge of sounds and spelling patterns to read words."
+          "text": "Applying knowledge of sounds and spelling patterns to read words.",
+          "example": "A child who has never seen the word *chip* knows that *ch* makes one sound. They say /ch/ /i/ /p/ and read *chip*."
         },
         {
           "title": "Consonant",
-          "text": "A consonant letter or sound, depending on context."
+          "text": "A consonant letter or sound, depending on context.",
+          "example": "In *map*, the letters *m* and *p* are consonants. Consonant letters are all the letters except *a*, *e*, *i*, *o* and *u*. The letter *y* can be either: it is a consonant in *yes*."
         },
         {
           "title": "Vowel",
-          "text": "A vowel letter or sound, depending on context."
+          "text": "A vowel letter or sound, depending on context.",
+          "example": "In *map*, the letter *a* is a vowel. The vowel letters are *a*, *e*, *i*, *o* and *u*. The letter *y* can also make a vowel sound, as in *my*."
         },
         {
           "title": "Digraph",
-          "text": "Two letters representing one sound."
+          "text": "Two letters representing one sound.",
+          "example": "*sh* in *ship*, *ch* in *chin* and *ai* in *rain*. *Ship* has four letters but only three sounds."
         },
         {
           "title": "Trigraph",
-          "text": "Three letters representing one sound."
+          "text": "Three letters representing one sound.",
+          "example": "*igh* in *night* and *tch* in *catch*. *Night* has five letters but only three sounds: /n/ /igh/ /t/."
         }
       ]
     },
