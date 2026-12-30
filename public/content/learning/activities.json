@@ -377,7 +377,12 @@
       "cards": [
         {
           "title": "Confuses letter names and sounds",
-          "text": "Say, “That is its name. Its sound is /m/.” Then hold up *m* and *s* and ask, “Which one says /m/?” Show *m* again and let the child say the sound alone. Do this each time the letter name comes up."
+          "text": "Start with a choice. Then let the child do it alone.",
+          "steps": [
+            "Say, “That is its name. Its sound is /m/.”",
+            "Hold up *m* and *s*. Ask, “Which one says /m/?”",
+            "Show only *m*. Let the child say the sound alone."
+          ]
         },
         {
           "title": "Confuses visually similar letters",
@@ -385,11 +390,23 @@
         },
         {
           "title": "Forgets previously introduced sounds",
-          "text": "Start with three sounds the child knows. Then show the forgotten letter, say its sound and let the child repeat it. Show it again a few minutes later."
+          "text": "Mix the forgotten card in with cards the child knows. Say the forgotten letter is *h*.",
+          "steps": [
+            "Show *h*. Say /h/ and let the child repeat it.",
+            "Show one card the child knows, then *h* again.",
+            "Show two cards the child knows, then *h*. Next time, show three.",
+            "If the child is stuck, say /h/ together and go back to one card."
+          ],
+          "after": "The child has to remember /h/ for a little longer each time. Do it again at the next session."
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Say it without the “uh”: /m/, not “muh”. Let the child copy you. If the child still adds “uh” after two or three tries, move on. Try again another day."
+          "text": "Help the child to say the sound without “uh”.",
+          "steps": [
+            "Say /m/, not “muh”.",
+            "Let the child copy you.",
+            "If the “uh” is still there after two or three tries, move on. Try again another day."
+          ]
         }
       ]
     },
