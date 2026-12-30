@@ -2787,6 +2787,62 @@
         "I know how I will connect the activity to the story.",
         "I have two or three questions to ask while children work."
       ]
+    },
+    "m2-stages": {
+      "type": "match",
+      "title": "Where is this child?",
+      "instruction": "Choose the stage that fits each child.",
+      "pairs": [
+        {
+          "left": "Mei holds the book, turns the pages and tells the story from the pictures.",
+          "right": "Pre-reading"
+        },
+        {
+          "left": "Arun sounds out /p/ /i/ /n/, then says *pin*.",
+          "right": "Beginning to read"
+        },
+        {
+          "left": "Sara reads a short story smoothly and tells you why the bear was sad.",
+          "right": "Becoming fluent"
+        }
+      ]
+    },
+    "m3-recall": {
+      "type": "questions",
+      "title": "Quick check",
+      "questionIds": [
+        "m3-recall-slow"
+      ]
+    },
+    "m4-active-match": {
+      "type": "match",
+      "title": "Which one would you try?",
+      "instruction": "Match each child to a way of blending.",
+      "pairs": [
+        {
+          "left": "A child is new to blending and knows only a few letters.",
+          "right": "Blend by listening"
+        },
+        {
+          "left": "A child likes to move, and stops between the sounds.",
+          "right": "Arm blending"
+        },
+        {
+          "left": "A child brings a toy car to every session.",
+          "right": "Drive-through blending"
+        },
+        {
+          "left": "A confident child may be remembering words, not reading them.",
+          "right": "Silly words"
+        }
+      ]
+    },
+    "m9-tricky": {
+      "type": "questions",
+      "title": "Quick check",
+      "questionIds": [
+        "m9-tricky-said"
+      ]
     }
   }
 }

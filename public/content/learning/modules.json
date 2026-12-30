@@ -27,7 +27,7 @@
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
-      "help": "Learn to help a child read words",
+      "help": "Learn to build confident readers",
       "emphasis": "Phonics training: learn the sounds, how to blend them and how to help when a child gets stuck. Spend the most time here.",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
@@ -96,7 +96,7 @@
     {
       "id": "module-1",
       "title": "Getting Started with kidsREAD",
-      "description": "Click through the training slides, then build on them with short lessons, practice and a quiz.",
+      "description": "Get to know the kidsREAD programme and everything you need to know as a volunteer. Click through the training slides, then try short lessons, practice and a quiz.",
       "minutes": 20,
       "track": "getting-started",
       "required": true,
@@ -1124,7 +1124,7 @@
       "number": 1,
       "title": "Understanding Phonics",
       "description": "Explore the foundational concepts that underpin the Power Up curriculum.",
-      "minutes": 8,
+      "minutes": 12,
       "track": "foundational",
       "required": true,
       "screens": [
@@ -1142,7 +1142,8 @@
             "Understand the relationship between letters and sounds.",
             "Differentiate between letter names and letter sounds.",
             "Understand key phonics terminology.",
-            "Recognise the importance of accurate sound pronunciation."
+            "Recognise the importance of accurate sound pronunciation.",
+            "Recognise where a child is on the reading journey."
           ]
         },
         {
@@ -1171,7 +1172,8 @@
           "id": "lesson-2-3",
           "type": "lesson",
           "title": "Lesson 1.3: Letter names versus letter sounds",
-          "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter *s* is “ess”. Its sound is /s/, as at the start of *sun*.\n- The name of the letter *m* is “em”. Its sound is /m/, as at the start of *mat*.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make *sat*. The letter names “ess”, “ay”, “tee” do not."
+          "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter *s* is “ess”. Its sound is /s/, as at the start of *sun*.\n- The name of the letter *m* is “em”. Its sound is /m/, as at the start of *mat*.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make *sat*. The letter names “ess”, “ay”, “tee” do not.\n\nMany children already know their letter names, and that is fine. They do not need to unlearn them. When you read together, ask for the sound: “That letter makes the /s/ sound.”",
+          "status": "draft"
         },
         {
           "id": "lesson-2-4",
@@ -1180,6 +1182,39 @@
           "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like *mat*, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light. [Module 3 shows you how to blend words that begin with them](/learning/module-4/sounds-that-cannot-be-stretched).",
           "videoIds": [
             "pronounce-accurately"
+          ]
+        },
+        {
+          "id": "reading-journey",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 1.5: Where a child is on the reading journey",
+          "body": "Children move from **learning to read** to **reading to learn**. Knowing where a child is now helps you to choose the right kind of support.\n\nThese are the three stages you are most likely to see. Children move through them at their own pace.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Pre-reading",
+                "text": "The child pretends to read, names some letters and retells a story from the pictures. **You can help by** reading aloud and enjoying books together."
+              },
+              {
+                "title": "Beginning to read",
+                "text": "The child sounds out simple words and reads short books. Mistakes are common. **You can help by** practising sounds and blending, and still reading aloud to the child."
+              },
+              {
+                "title": "Becoming fluent",
+                "text": "The child reads simple stories faster and with fewer mistakes, and thinks more about the meaning. **You can help by** exploring new spelling patterns and talking about the story."
+              }
+            ],
+            "caption": "Adapted from Jeanne S. Chall, *Stages of Reading Development* (1983)."
+          },
+          "videoIds": [
+            "stage-pre-reading",
+            "stage-beginning",
+            "stage-fluent"
+          ],
+          "activityIds": [
+            "m2-stages"
           ]
         },
         {
@@ -1209,7 +1244,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "Phonics connects written letters with spoken sounds, so that children can work words out for themselves.\n\nUse letter **sounds**, not names, when blending. Say pure sounds, without an added “uh”."
+          "body": "Phonics connects written letters with spoken sounds, so that children can work words out for themselves.\n\nUse letter **sounds**, not names, when blending. Say pure sounds, without an added “uh”.\n\nNotice where each child is on the reading journey, and support the next small step."
         }
       ]
     },
@@ -1218,7 +1253,7 @@
       "number": 2,
       "title": "Single-Letter Sounds",
       "description": "Learn the single-letter sounds in the kidsREAD curriculum and how to help children remember them.",
-      "minutes": 15,
+      "minutes": 20,
       "track": "foundational",
       "required": true,
       "screens": [
@@ -1236,7 +1271,8 @@
             "Recognise all single-letter sounds covered in the kidsREAD curriculum.",
             "Model letter sounds accurately.",
             "Guide children in developing letter-sound recognition and recall.",
-            "Reinforce previously introduced sounds through revision."
+            "Reinforce previously introduced sounds through revision.",
+            "Help children to form letters as they learn the sounds."
           ]
         },
         {
@@ -1295,7 +1331,7 @@
           "id": "lesson-3-5",
           "type": "lesson",
           "title": "Lesson 2.5: Helping children recognise and recall sounds",
-          "body": "Use the same five steps each time you introduce or revise a sound.",
+          "body": "Use the same five steps each time you introduce or revise a sound. A small action can help a sound to stick. For *s*, weave your hand like a snake as you say “ssssss”.",
           "visual": {
             "type": "steps",
             "steps": [
@@ -1322,8 +1358,10 @@
             ]
           },
           "videoIds": [
-            "letter-recall"
-          ]
+            "letter-recall",
+            "jolly-phonics-sounds"
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-3-6",
@@ -1332,6 +1370,28 @@
           "body": "Children often need extra help with letter sounds. Select each card for a way to respond.",
           "activityIds": [
             "m3-difficulties"
+          ]
+        },
+        {
+          "id": "quick-recall",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 2.7: Why quick recall matters",
+          "body": "Think back to learning to ride a bicycle. At first, you had to think about every movement. With practice, you stopped thinking and simply rode.\n\n**Letter sounds work in the same way.** A new reader can only hold a few things in mind at once. If a child has to stop and think about each letter, the first sound may be forgotten by the time they reach the last one. Then there is nothing left to blend.\n\nWhen the sounds come quickly, the child can blend the word and enjoy the story.\n\n### Help it to become automatic\n\n- **Revise often, for a short time.** A minute at the start of an activity is enough.\n- **Mix old sounds with new ones.**\n- **Turn it into a game.** Hide letter cards around the room, or pull objects out of a bag and name their first sound.\n- **Be patient.** Slow, careful reading is a normal stage.",
+          "activityIds": [
+            "m3-recall"
+          ]
+        },
+        {
+          "id": "forming-letters",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 2.8: Helping children write letters",
+          "body": "Writing a letter soon after learning its sound helps children to remember both.\n\n### Check the pencil grip first\n\nIn the **tripod grip**, the pencil rests between the thumb and the first two fingers. The hand rests comfortably on the table.\n\n### Tell a short story for each letter\n\n- For *c*: “A caterpillar curls up.”\n- For *d*: “Here comes a donut beside the door.” Start with the round part, then go up and down.\n\nSay the sound as you write.\n\n### Keep it playful\n\nChildren can write a letter in the air, in sand or with playdough. They can even trace it with a foot.\n\n### If a child forms a letter the wrong way\n\nCorrect it gently and early, because habits are harder to change later. Show the letter again and try it together: “Watch mine. Round first, then up and down.”\n\nNow try the scenario: [Letter Formation](/scenarios#letter-formation).",
+          "videoIds": [
+            "holding-a-pencil",
+            "pencil-grip-song",
+            "pencil-grip-tricks"
           ]
         },
         {
@@ -1361,7 +1421,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "You have met all four Letter-Sound Groups:\n\n- **Group 1:** *s*, *a*, *t*, *i*, *p*, *n*\n- **Group 2:** *c*/*k*, *e*, *h*, *r*, *m*, *d*\n- **Group 3:** *g*, *o*, *u*, *l*, *f*, *b*\n- **Group 4:** *j*, *z*, *w*, *v*, *y*, *x*\n\nShow the letter, model its sound, invite the child to repeat it, connect it to a word and revisit it often."
+          "body": "You have met all four Letter-Sound Groups:\n\n- **Group 1:** *s*, *a*, *t*, *i*, *p*, *n*\n- **Group 2:** *c*/*k*, *e*, *h*, *r*, *m*, *d*\n- **Group 3:** *g*, *o*, *u*, *l*, *f*, *b*\n- **Group 4:** *j*, *z*, *w*, *v*, *y*, *x*\n\nShow the letter, model its sound, invite the child to repeat it, connect it to a word and revisit it often.\n\nShort, regular revision makes recall quick, and quick recall makes blending easier. Let children write each letter soon after they learn its sound."
         }
       ]
     },
@@ -1370,7 +1430,7 @@
       "number": 3,
       "title": "Blending and Segmenting",
       "description": "Guide children in blending sounds and breaking words into their individual sounds.",
-      "minutes": 12,
+      "minutes": 20,
       "track": "foundational",
       "required": true,
       "screens": [
@@ -1405,7 +1465,10 @@
               "word-sat"
             ]
           },
-          "status": "draft"
+          "status": "draft",
+          "videoIds": [
+            "young-child-blending"
+          ]
         },
         {
           "id": "lesson-4-2",
@@ -1524,10 +1587,25 @@
           ]
         },
         {
+          "id": "active-blending",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 3.8: Hear it, feel it, drive it",
+          "body": "Some children need to hear or feel sounds joining before they can do it on paper. Try one of these.\n\n### Hear it: blend by listening\n\nNo letters are needed. Say the sounds and let the children find the word: “Where is the /k/ /a/ /t/?” Children point to the *cat*. Start here with a child who is new to blending.\n\n### Feel it: arm blending\n\nTouch the shoulder, elbow and wrist, one for each sound. Then slide your hand from shoulder to wrist without stopping, and say the whole word.\n\n### Drive it: drive-through blending\n\nPlace the letters in a row. Drive a toy car across them, saying the sounds as it moves, then drive a little faster each time. No car? Use an eraser or your finger.\n\n### Ready for more? Try silly words\n\nMade-up words such as “zem”, “bix” or “nuf” cannot be remembered or guessed, so they show you whether a child is really blending. Use them once the child is confident, and say that they are silly words.",
+          "videoIds": [
+            "auditory-blending",
+            "arm-blending",
+            "drive-through-blending"
+          ],
+          "activityIds": [
+            "m4-active-match"
+          ]
+        },
+        {
           "id": "lesson-4-5",
           "type": "lesson",
-          "title": "Lesson 3.8: Understanding segmenting",
-          "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n*cat* → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
+          "title": "Lesson 3.9: Understanding segmenting",
+          "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n*cat* → /k/ /a/ /t/\n\nHelping children to segment also helps them to spell, because they learn to listen for every sound.\n\nTry these ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.\n- **Ball toss:** toss a soft ball once for each sound.\n- **Playdough:** pinch off one piece for each sound.\n\n**Count sounds, not letters.** *Ship* has four letters but three sounds: /sh/ /i/ /p/. That is three tosses.",
           "visual": {
             "type": "words",
             "caption": "Three sound boxes for *cat*.",
@@ -1536,16 +1614,18 @@
             ]
           },
           "videoIds": [
-            "segmenting"
+            "segmenting",
+            "segmenting-playdough"
           ],
           "activityIds": [
             "m4-boxes"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-4-6",
           "type": "lesson",
-          "title": "Lesson 3.9: Addressing common blending difficulties",
+          "title": "Lesson 3.10: Addressing common blending difficulties",
           "body": "Select each card for a way to help.",
           "videoIds": [
             "struggles-to-blend"
@@ -1580,7 +1660,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "**Blending** combines sounds to read a word. **Segmenting** breaks a spoken word into its sounds.\n\nBegin with VC words, then move to CVC words. Point from left to right, and reduce your support as the child becomes more confident.\n\n- **Stretch the first sound if you can,** slide into the next, then go faster and faster: “ssssaaaat”, “ssaat”, *sat*.\n- **If you cannot stretch it,** say it once, short and crisp, and stretch the vowel instead: “caaaat”, “caat”, *cat*.\n- **If one way does not work, try another.** Join the first two sounds first, or start with the ending.\n- **Use rhyme.** Keep the ending and change the first sound: *cat*, *sat*, *mat*.",
+          "body": "**Blending** combines sounds to read a word. **Segmenting** breaks a spoken word into its sounds.\n\nBegin with VC words, then move to CVC words. Point from left to right, and reduce your support as the child becomes more confident.\n\n- **Stretch the first sound if you can,** slide into the next, then go faster and faster: “ssssaaaat”, “ssaat”, *sat*.\n- **If you cannot stretch it,** say it once, short and crisp, and stretch the vowel instead: “caaaat”, “caat”, *cat*.\n- **If one way does not work, try another.** Join the first two sounds first, or start with the ending.\n- **Use rhyme.** Keep the ending and change the first sound: *cat*, *sat*, *mat*.\n- **Let children hear it and feel it.** Blend by listening, along the arm or with a toy car.",
           "status": "draft"
         }
       ]
@@ -1682,7 +1762,7 @@
           "id": "lesson-5-7",
           "type": "lesson",
           "title": "Lesson 4.7: Supporting children in blending consonant blends",
-          "body": "Start from a word the child can already read, then add one consonant.\n\n- *lip* → *slip*\n- *top* → *stop*\n- *fog* → *frog*\n- *pan* → *pant*\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.\n\n### Stretch what you can\n\nThe same method works here. Hold the sounds that can be stretched, keep the others crisp, then go faster and faster.",
+          "body": "Start from a word the child can already read, then add one consonant.\n\n- *lip* → *slip*\n- *top* → *stop*\n- *fog* → *frog*\n- *pan* → *pant*\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.\n\n### If four letters are too many\n\nCover the last two letters of *flag* and blend the first two: /f/ /l/. Then uncover the rest and read the whole word.\n\n### Stretch what you can\n\nThe same method works here. Hold the sounds that can be stretched, keep the others crisp, then go faster and faster.",
           "videoIds": [
             "longer-words"
           ],
@@ -1813,7 +1893,7 @@
           "id": "lesson-6-5",
           "type": "lesson",
           "title": "Lesson 5.5: Blending words containing digraphs",
-          "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- *sh* – *i* – *p* → *ship*\n- *r* – *ai* – *n* → *rain*\n- *ch* – *i* – *p* → *chip*\n- *b* – *oa* – *t* → *boat*",
+          "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- *sh* – *i* – *p* → *ship*\n- *r* – *ai* – *n* → *rain*\n- *ch* – *i* – *p* → *chip*\n- *b* – *oa* – *t* → *boat*\n\n### Listen and move\n\nThese two games need no materials. Choose one digraph, such as *sh*.\n\n- **Digraph freeze:** say a list of words. Children move about, and freeze when they hear /sh/.\n- **Heads and toes:** children touch their heads if /sh/ is at the beginning, as in *ship*, and their toes if it is at the end, as in *fish*.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1825,7 +1905,8 @@
           },
           "videoIds": [
             "blending-digraphs"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-6-6",
@@ -1968,7 +2049,7 @@
           "id": "lesson-7-4",
           "type": "lesson",
           "title": "Lesson 6.4: The *ck* spelling rule",
-          "body": "*ck* commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in *duck*, *back*, *pick*, *sock* and *neck*.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”",
+          "body": "*ck* commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in *duck*, *back*, *pick*, *sock* and *neck*.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”\n\nThis also helps a child who writes “blick” for *blink*. The sound just before the /k/ is /n/, not a short vowel, so the word ends in *k*.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1981,13 +2062,14 @@
           "activityIds": [
             "build-ck",
             "spell-ck"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-7-5",
           "type": "lesson",
           "title": "Lesson 6.5: The FLOSS rule",
-          "body": "The final consonants *f*, *l*, *s* and *z* are often doubled after a short vowel in one-syllable words.\n\n- ***ff*:** *puff*, *cliff*\n- ***ll*:** *bell*, *hill*\n- ***ss*:** *miss*, *dress*\n- ***zz*:** *buzz*, *fizz*\n\nIn these words, the doubled letters represent **one** consonant sound.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as *bus* and *yes* do not follow it.",
+          "body": "The final consonants *f*, *l*, *s* and *z* are often doubled after a short vowel in one-syllable words.\n\n- ***ff*:** *puff*, *cliff*\n- ***ll*:** *bell*, *hill*\n- ***ss*:** *miss*, *dress*\n- ***zz*:** *buzz*, *fizz*\n\nIn these words, the doubled letters represent **one** consonant sound.\n\n### Let the child work it out\n\nIf a child writes “puf”, ask three questions instead of giving the answer:\n\n1. Is it a one-syllable word?\n2. Is the last sound /f/, /l/, /s/ or /z/?\n3. Is there a short vowel just before it?\n\nThree times yes? Double the last letter: *puff*.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as *bus* and *yes* do not follow it.",
           "visual": {
             "type": "words",
             "wordIds": [
@@ -1999,19 +2081,21 @@
           ],
           "activityIds": [
             "sort-floss"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-7-6",
           "type": "lesson",
           "title": "Lesson 6.6: Magic *e*",
-          "body": "A final silent *e* often changes the vowel sound before it. The short vowel in *cap* becomes a long vowel in *cape*.\n\nAdd and remove the final *e* to see and hear the difference.",
+          "body": "A final silent *e* often changes the vowel sound before it. The short vowel in *cap* becomes a long vowel in *cape*.\n\nAdd and remove the final *e* to see and hear the difference.\n\n### Tell it as a story\n\n> “Magic *e* is very shy, so it never makes a sound. But it is powerful! It jumps over one letter and tells the vowel to say its own name.”\n\nThen let a child be the magician. Write *hop* and give them a card with *e* on it. They tap it onto the end, and everyone reads *hope*.",
           "videoIds": [
             "magic-e"
           ],
           "activityIds": [
             "magic-e"
-          ]
+          ],
+          "status": "draft"
         },
         {
           "id": "lesson-7-7",
@@ -2256,7 +2340,7 @@
       "number": 8,
       "title": "Putting It into Practice",
       "description": "Bring your learning together with practical strategies for Power Up activities.",
-      "minutes": 12,
+      "minutes": 15,
       "track": "practice",
       "required": true,
       "screens": [
@@ -2341,9 +2425,19 @@
           ]
         },
         {
+          "id": "tricky-words",
+          "type": "lesson",
+          "status": "draft",
+          "title": "Lesson 8.6: Tricky words in stories",
+          "body": "Most words can be sounded out. A few common ones cannot, such as *the*, *said* and *was*. These are called **tricky words**, and children learn to know them on sight.\n\nThey turn up on nearly every page, so knowing them makes reading much smoother.\n\n### How to teach them\n\n- **Introduce a few at a time.** One or two from the story you are reading is plenty.\n- **Show the tricky part.** In *said*, the letters *ai* do not make their usual sound.\n- **Play with them.** Hunt for *the* on a page, or turn over word cards in a quick game.\n- **Meet them often.** Seeing a word in different books helps it to stick.\n\n### When a child asks why\n\n> “You tried hard to sound that out! *The* is a tricky word, so we learn to spot it. Even grown-ups had to learn these.”\n\nFor more practice, try the scenario: [Tricky Words](/scenarios#tricky-words).",
+          "activityIds": [
+            "m9-tricky"
+          ]
+        },
+        {
           "id": "lesson-9-6",
           "type": "lesson",
-          "title": "Lesson 8.6: Power Up in action",
+          "title": "Lesson 8.7: Power Up in action",
           "body": "The two videos show a complete Power Up activity, one for Junior and one for Senior. Look for each of these parts.",
           "visual": {
             "type": "steps",
@@ -2386,7 +2480,7 @@
         {
           "id": "lesson-9-7",
           "type": "lesson",
-          "title": "Lesson 8.7: Scenario-based practice",
+          "title": "Lesson 8.8: Scenario-based practice",
           "body": "Read each situation, then choose the most appropriate response.",
           "activityIds": [
             "m9-junior",
@@ -2396,7 +2490,7 @@
         {
           "id": "lesson-9-8",
           "type": "lesson",
-          "title": "Lesson 8.8: Preparing for the in-person workshop",
+          "title": "Lesson 8.9: Preparing for the in-person workshop",
           "body": "Before the workshop, revisit any sounds or concepts that still feel unfamiliar. The Sound Library is a quick way to do this.\n\nThe workshop will give you opportunities for hands-on practice, micro-teaching and applying the strategies covered in these modules."
         },
         {
@@ -2453,7 +2547,7 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "You are ready to put your learning into practice.\n\n- Prepare the objectives, sounds, words and materials.\n- Use **I Do, We Do, You Do**.\n- Give feedback that acknowledges effort and shows the next step.\n- Adjust your support to each child.\n- Keep storybooks joyful.\n\nYour next step is the in-person workshop."
+          "body": "You are ready to put your learning into practice.\n\n- Prepare the objectives, sounds, words and materials.\n- Use **I Do, We Do, You Do**.\n- Give feedback that acknowledges effort and shows the next step.\n- Adjust your support to each child.\n- Teach tricky words a few at a time.\n- Keep storybooks joyful.\n\nYour next step is the in-person workshop."
         }
       ]
     }

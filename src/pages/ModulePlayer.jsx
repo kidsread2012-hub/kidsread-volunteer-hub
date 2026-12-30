@@ -171,14 +171,14 @@ function Screen({ module, screen }) {
       )}
       {screen.visual && <Visual visual={screen.visual} />}
       {screen.slides && <SlideDeck slides={screen.slides} />}
-      {screen.videoIds?.map((id) => {
-        const video = videos.find((v) => v.id === id);
-        return video && (
-          <div key={id} className="my-6">
-            <VideoPlayerCard video={video} />
-          </div>
-        );
-      })}
+      {screen.videoIds?.length > 0 && (
+        <div className={`my-6 grid gap-5 items-start ${screen.videoIds.length > 1 ? 'sm:grid-cols-2' : ''}`}>
+          {screen.videoIds.map((id) => {
+            const video = videos.find((v) => v.id === id);
+            return video && <VideoPlayerCard key={id} video={video} />;
+          })}
+        </div>
+      )}
       {screen.activityIds?.map((id) => (
         <div key={id} className="mt-8 pt-8 border-t border-border first:mt-0 first:pt-0 first:border-0">
           <Activity id={id} />
