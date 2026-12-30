@@ -5,7 +5,7 @@ import Rich from '@/components/hub/Rich';
 /** A worked example: words in sound boxes, numbered steps, or a picture. */
 export default function Visual({ visual }) {
   return (
-    <figure className="my-6 rounded-2xl bg-teal-50 dark:bg-teal-950/40 p-4 sm:p-6">
+    <figure className="my-6 rounded-2xl bg-blue-50 dark:bg-blue-950/40 p-4 sm:p-6">
       {visual.type === 'words' && (
         <div className={`grid gap-6 ${visual.words.length > 1 ? 'sm:grid-cols-2' : ''}`}>
           {visual.words.map(({ word, graphemes }) => (

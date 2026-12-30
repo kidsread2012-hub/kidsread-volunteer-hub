@@ -9,18 +9,22 @@
       "id": "read",
       "title": "Read",
       "focus": "Storytelling",
+      "help": "Reading a story aloud",
       "description": "Discover the joy of stories through storytelling and story play."
     },
     {
       "id": "play",
       "title": "Play",
       "focus": "Hands-on activities",
+      "help": "Leading a Tuning In",
       "description": "Explore story themes through engaging, hands-on activities."
     },
     {
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
+      "help": "Helping a child with sounds and blending",
+      "emphasis": "Spend the most time here. This is where you learn to help a child read words.",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
     }
@@ -541,7 +545,7 @@
           "id": "what-you-will-learn",
           "type": "lesson",
           "title": "What you will learn",
-          "body": "The Read modules cover five key skills, in order:\n\n1. **The C.A.P Technique & the 3Ps** — characterisation, animation, pronunciation, pause and projection\n2. **Reading aloud techniques** — preparing and delivering a read-aloud session\n3. **Engaging children through questions** — before, during and after reading\n4. **Communication & behaviour management** — keeping sessions positive and focused\n5. **Preparing for your first session** — putting it all together"
+          "body": "The Read modules cover five key skills:\n\n1. **The C.A.P Technique & the 3Ps** — characterisation, animation, pronunciation, pause and projection\n2. **Reading aloud techniques** — preparing and delivering a read-aloud session\n3. **Engaging children through questions** — before, during and after reading\n4. **Communication & behaviour management** — keeping sessions positive and focused\n5. **Preparing for your first session** — putting it all together"
         },
         {
           "id": "rehearse",

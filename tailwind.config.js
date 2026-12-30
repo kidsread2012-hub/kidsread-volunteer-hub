@@ -10,6 +10,8 @@ module.exports = {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+        // From the NLB kidsREAD logo
+        nlb: { blue: '#1848b8', orange: '#e86820', red: '#e00838' },
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

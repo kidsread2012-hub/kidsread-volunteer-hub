@@ -1,24 +1,24 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BarChart3, CalendarDays, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PartyPopper, PlaySquare, Shapes, Volume2 } from 'lucide-react';
-import { getAssessments, getResumePoint, isCourseComplete } from '@/services';
+import { getAssessments, getModuleState, getResumePoint, isCourseComplete } from '@/services';
 import { Button } from '@/components/ui/button';
-import LearningPath from '@/components/hub/LearningPath';
+import ModuleSections from '@/components/hub/ModuleSections';
 import { useHub } from '@/components/hub/HubProvider';
 import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
-  { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-blue-100 text-blue-900' },
-  { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-emerald-100 text-emerald-900' },
-  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-amber-100 text-amber-900' },
+  { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-nlb-blue text-white' },
+  { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-nlb-orange text-white' },
+  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-nlb-red text-white' },
 ];
 
 export default function Home() {
-  const { course, components, modules, progress } = useHub();
+  const { course, modules, progress } = useHub();
   const resume = getResumePoint(modules, progress);
   const started = progress.activeModuleId !== null;
-  const step = components.findIndex((c) => c.id === resume?.module.component.id) + 1;
+  const resuming = resume && getModuleState(resume.module, progress).status === 'in_progress';
   const assessments = getAssessments().length;
   const tools = [
     { to: '/pilot', icon: CalendarDays, title: '2027 Pilot Clubs', text: 'The book schedule, session plans and Power Up games for clubs in the 2027 pilot.' },
@@ -36,24 +36,24 @@ export default function Home() {
 
   return (
     <div className={PAGE}>
-      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-5 md:p-8">
+      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-blue-100 dark:bg-blue-950/40 border border-border p-5 md:p-8">
         <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-balance">{course.welcome}</h1>
         <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-24 sm:w-36 md:w-44 h-auto md:row-span-2" />
         <div className="col-span-2 md:col-span-1 mt-4">
           <p>{course.introduction[0]}</p>
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-            {resume && (
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 empty:hidden">
+            {started && resume && (
               <>
-                <Button asChild className="h-12 px-6 text-base">
+                <Button asChild variant="outline" className="h-11 px-5 bg-card">
                   <Link to={`/learning/${resume.module.id}/${resume.screen.id}`}>
-                    {started ? 'Continue learning' : 'Start learning'} <ArrowRight aria-hidden="true" />
+                    {resuming ? 'Pick up where you left off' : 'Continue learning'} <ArrowRight aria-hidden="true" />
                   </Link>
                 </Button>
                 <p>
-                  <span className="block text-sm text-muted-foreground">
-                    {started ? 'Your next stop' : 'Your first stop'}: Step {step} of {components.length}
+                  <span className="font-semibold">
+                    {resume.module.component.focus && `${resume.module.component.title}: `}
+                    {resume.module.title}
                   </span>
-                  <span className="font-semibold">{resume.module.heading}</span>
                 </p>
               </>
             )}
@@ -68,9 +68,7 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="text-2xl font-bold mt-10">Your learning path</h2>
-      <p className="text-muted-foreground mt-1 mb-5">Follow the {components.length} steps in order. You can also open any module when you need it.</p>
-      <LearningPath />
+      <ModuleSections />
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
       <ul className="grid lg:grid-cols-3 gap-4">

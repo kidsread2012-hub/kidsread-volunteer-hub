@@ -40,7 +40,7 @@ export function StatusLabel({ status }) {
   );
 }
 
-export function ProgressBar({ value, max, label }) {
+export function ProgressBar({ value, max, label, bar = 'bg-primary' }) {
   return (
     <div>
       <p className="flex justify-between gap-4 text-sm font-medium mb-2">
@@ -58,7 +58,7 @@ export function ProgressBar({ value, max, label }) {
         className="h-2.5 rounded-full bg-muted overflow-hidden"
       >
         <div
-          className="h-full rounded-full bg-primary transition-[width] duration-500 motion-reduce:transition-none"
+          className={`h-full rounded-full transition-[width] duration-500 motion-reduce:transition-none ${bar}`}
           style={{ width: `${max ? (value / max) * 100 : 0}%` }}
         />
       </div>

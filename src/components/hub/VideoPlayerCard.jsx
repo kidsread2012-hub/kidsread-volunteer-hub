@@ -142,7 +142,7 @@ export default function VideoPlayerCard({ video }) {
 
   return (
     <article className={`${CARD} overflow-hidden`}>
-      <div className="relative aspect-video bg-gradient-to-br from-teal-100 to-sky-100 dark:from-teal-950 dark:to-sky-950">
+      <div className="relative aspect-video bg-gradient-to-br from-blue-100 to-sky-100 dark:from-blue-950 dark:to-sky-950">
         <Player video={video} />
       </div>
       <div className="p-5">
