@@ -14,12 +14,12 @@ export default function MyLearning() {
   return (
     <div className={PAGE}>
       <PageHeader title="My Learning">
-        Follow the {components.length} steps in order: get started, then learn about Read, Play and Power Up. You can also open any module when you need it.
+        Explore Read, Play and Power Up in any order. If you are new to kidsREAD, Getting Started is a good place to begin.
       </PageHeader>
       <CourseProgress />
-      {components.map((component, i) => (
+      {components.map((component) => (
         <section key={component.id} id={component.id} className="mt-12 scroll-mt-20">
-          <ComponentHeading component={component} step={i + 1} />
+          <ComponentHeading component={component} />
           {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
           {component.note && (
             <p className="mb-6 rounded-2xl bg-accent text-accent-foreground px-5 py-4">

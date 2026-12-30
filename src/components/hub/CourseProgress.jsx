@@ -27,7 +27,7 @@ export default function CourseProgress() {
         {resume && (
           <>
             <p>
-              <span className="block text-sm text-muted-foreground">{started ? 'Pick up where you left off' : 'Your first step'}</span>
+              <span className="block text-sm text-muted-foreground">{started ? 'Pick up where you left off' : 'A good place to start'}</span>
               <span className="font-semibold">
                 {resume.module.label}: <Rich>{resume.screen.title}</Rich>
               </span>

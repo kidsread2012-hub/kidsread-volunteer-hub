@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BarChart3, CalendarDays, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PartyPopper, PlaySquare, Shapes, Volume2 } from 'lucide-react';
-import { getAssessments, getResumePoint, isCourseComplete } from '@/services';
+import { getAssessments, getModuleState, getResumePoint, isCourseComplete } from '@/services';
 import { Button } from '@/components/ui/button';
-import LearningPath from '@/components/hub/LearningPath';
+import ModuleSections from '@/components/hub/ModuleSections';
 import { useHub } from '@/components/hub/HubProvider';
 import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
@@ -15,10 +15,10 @@ const SECTIONS = [
 ];
 
 export default function Home() {
-  const { course, components, modules, progress } = useHub();
+  const { course, modules, progress } = useHub();
   const resume = getResumePoint(modules, progress);
   const started = progress.activeModuleId !== null;
-  const step = components.findIndex((c) => c.id === resume?.module.component.id) + 1;
+  const resuming = resume && getModuleState(resume.module, progress).status === 'in_progress';
   const assessments = getAssessments().length;
   const tools = [
     { to: '/pilot', icon: CalendarDays, title: '2027 Pilot Clubs', text: 'The book schedule, session plans and Power Up games for clubs in the 2027 pilot.' },
@@ -51,9 +51,12 @@ export default function Home() {
                 </Button>
                 <p>
                   <span className="block text-sm text-muted-foreground">
-                    {started ? 'Your next stop' : 'Your first stop'}: Step {step} of {components.length}
+{!started ? 'A good place to start' : resuming ? 'Pick up where you left off' : 'You could try this next'}
                   </span>
-                  <span className="font-semibold">{resume.module.heading}</span>
+                  <span className="font-semibold">
+                    {resume.module.component.focus && `${resume.module.component.title}: `}
+                    {resume.module.title}
+                  </span>
                 </p>
               </>
             )}
@@ -68,9 +71,9 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="text-2xl font-bold mt-10">Your learning path</h2>
-      <p className="text-muted-foreground mt-1 mb-5">Follow the {components.length} steps in order. You can also open any module when you need it.</p>
-      <LearningPath />
+      <h2 className="text-2xl font-bold mt-10">Explore in any order</h2>
+      <p className="text-muted-foreground mt-1 mb-5">Choose what you would like to learn. You can start with any module and come back whenever you like.</p>
+      <ModuleSections />
 
       <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
       <ul className="grid lg:grid-cols-3 gap-4">

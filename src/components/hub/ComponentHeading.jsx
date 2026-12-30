@@ -32,12 +32,11 @@ export function ComponentIcon({ component }) {
   );
 }
 
-export default function ComponentHeading({ component, step }) {
+export default function ComponentHeading({ component }) {
   return (
     <div className="flex items-center gap-4 mb-5">
       <ComponentIcon component={component} />
       <div>
-        {step && <p className="text-sm font-semibold text-muted-foreground">Step {step}</p>}
         <h2 className="text-2xl font-bold">
           {[component.title, component.focus].filter(Boolean).join(': ')}
         </h2>
