@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SoundBoxes, { countSounds, plural } from './activities/SoundBoxes';
 import Rich from '@/components/hub/Rich';
 
@@ -28,6 +29,11 @@ export default function Visual({ visual }) {
               </span>
               <p className="font-semibold mt-2"><Rich>{step.title}</Rich></p>
               <p><Rich>{step.text}</Rich></p>
+              {step.link && (
+                <Link to={step.link.to} className="inline-flex items-center min-h-11 font-medium text-primary underline underline-offset-4">
+                  {step.link.label}
+                </Link>
+              )}
             </li>
           ))}
         </ol>

@@ -82,6 +82,7 @@ for (const m of modules) {
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);
     for (const id of s.visual?.wordIds ?? []) link('word', id, at);
     for (const id of s.entryIds ?? []) link('entry', id, at);
+    for (const { link: to } of s.visual?.steps ?? []) if (to) check(to.label && to.to?.startsWith('/'), `${at}: a step has an incomplete link`);
   }
 }
 
@@ -110,6 +111,7 @@ for (const c of categories) link('level', c.level, `category ${c.id}`);
 for (const g of groups) link('category', g.category, `group ${g.id}`);
 for (const v of videos) {
   if (v.moduleId) link('module', v.moduleId, `video ${v.id}`);
+  for (const url of [v.thumbnail, v.source?.url]) if (url?.startsWith('/')) check(existsSync(`public${url}`), `video ${v.id}: file not found: ${url}`);
   if (v.source) check(['file', 'youtube', 'drive'].includes(v.source.type), `video ${v.id}: unknown source "${v.source.type}"`);
 }
 

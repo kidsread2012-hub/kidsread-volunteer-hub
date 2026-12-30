@@ -131,6 +131,7 @@ function Detail({ icon: Icon, title, children }) {
   );
 }
 
+/** Captions and transcript: null means still to come, false means the video will not have them. */
 export default function VideoPlayerCard({ video }) {
   const { source, title, description, duration, captions, transcript, keyPoints } = video;
   const openLabel = source?.end ? 'Open the full video in a new tab' : 'Open in a new tab';
@@ -175,19 +176,23 @@ export default function VideoPlayerCard({ video }) {
               'To be supplied.'
             )}
           </Detail>
-          <Detail icon={Captions} title="Captions">
-            {captionText}
-          </Detail>
-          <Detail icon={FileText} title="Transcript">
-            {transcript ? (
-              <details>
-                <summary className="cursor-pointer text-primary font-medium">Read the transcript</summary>
-                <p className="mt-2 whitespace-pre-line">{transcript}</p>
-              </details>
-            ) : (
-              'To be supplied.'
-            )}
-          </Detail>
+          {captions !== false && (
+            <Detail icon={Captions} title="Captions">
+              {captionText}
+            </Detail>
+          )}
+          {transcript !== false && (
+            <Detail icon={FileText} title="Transcript">
+              {transcript ? (
+                <details>
+                  <summary className="cursor-pointer text-primary font-medium">Read the transcript</summary>
+                  <p className="mt-2 whitespace-pre-line">{transcript}</p>
+                </details>
+              ) : (
+                'To be supplied.'
+              )}
+            </Detail>
+          )}
         </dl>
       </div>
     </article>

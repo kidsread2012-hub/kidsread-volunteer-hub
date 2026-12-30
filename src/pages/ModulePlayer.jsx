@@ -139,7 +139,7 @@ function Summary({ module, screen }) {
   );
 }
 
-// Every screen can hold text, a worked example, videos and activities, in that order.
+// Every screen can hold text, a worked example, more text, videos and activities, in that order.
 function Screen({ module, screen }) {
   const { videos, library, activities, practice } = useHub();
   const rehearsal = practice.scenarios.find((s) => s.id === screen.rehearsalId)?.rehearsal;
@@ -170,6 +170,7 @@ function Screen({ module, screen }) {
         </>
       )}
       {screen.visual && <Visual visual={screen.visual} />}
+      {screen.bodyAfter && <Markdown>{screen.bodyAfter}</Markdown>}
       {screen.slides && <SlideDeck slides={screen.slides} />}
       {screen.videoIds?.length > 0 && (
         <div className={`my-6 grid gap-5 items-start ${screen.videoIds.length > 1 ? 'sm:grid-cols-2' : ''}`}>
