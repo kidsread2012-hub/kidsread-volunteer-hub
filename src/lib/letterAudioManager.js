@@ -52,4 +52,5 @@ export function playAudio(url, letter, onError) {
   };
   audio.onerror = fail;
   audio.play().catch(fail);
+  return audio;
 }
