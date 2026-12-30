@@ -1,4 +1,4 @@
-# kidsREAD Volunteer Learning Hub
+# kidsREAD Volunteer Hub
 
 A self-paced training site for NLB kidsREAD reading volunteers: learning
 modules for Read (storytelling), Play (Tuning In) and Power Up (phonics), a Sound Library, a Video Library, scenario practice, a Coach with

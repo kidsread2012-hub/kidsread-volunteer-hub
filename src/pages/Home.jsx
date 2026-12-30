@@ -8,10 +8,15 @@ import { useHub } from '@/components/hub/HubProvider';
 import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
 
-const SECTIONS = [
+const PRACTICE = [
+  { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
+  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.' },
+];
+
+const REFERENCE = [
   { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-owl-teal text-white' },
   { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-owl-green text-white' },
-  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-owl-brown text-white' },
+  { to: '/play', icon: Shapes, title: 'Tuning In Activities', text: 'Find a song, game or activity to use before the story.', tone: 'bg-owl-brown text-white' },
 ];
 
 export default function Home() {
@@ -22,8 +27,6 @@ export default function Home() {
   const assessments = getAssessments().length;
   const tools = [
     { to: '/pilot', icon: CalendarDays, title: '2027 Pilot Clubs', text: 'The book schedule, session plans and Power Up games for clubs in the 2027 pilot.' },
-    { to: '/play', icon: Shapes, title: 'Tuning In Activities', text: 'Play your way into the story! Sing, act, play games and get the children talking before you start reading.' },
-    { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
     { to: '/resources', icon: Library, title: 'Resources', text: 'Guides, links and activity materials.' },
     { to: '/coach', icon: MessageCircle, title: 'Coach', text: 'Ask questions about reading and kidsREAD sessions.' },
     {
@@ -70,9 +73,13 @@ export default function Home() {
 
       <ModuleSections />
 
-      <h2 className="text-xl mt-10 mb-4">Explore the hub</h2>
+      <h2 className="text-xl mt-10 mb-4">Practise and check your progress</h2>
+      <LinkList items={PRACTICE} />
+
+      <h2 className="text-2xl font-bold mt-12">Reference and tools</h2>
+      <p className="text-muted-foreground mt-1 mb-5">Look something up or find an activity for your next session, whenever you need it.</p>
       <ul className="grid lg:grid-cols-3 gap-4">
-        {SECTIONS.map(({ to, icon: Icon, title, text, tone }) => (
+        {REFERENCE.map(({ to, icon: Icon, title, text, tone }) => (
           <li key={to}>
             <Link to={to} className={`${CARD} h-full p-5 flex gap-4 hover:border-primary`}>
               <span className={`w-11 h-11 rounded-xl shrink-0 flex items-center justify-center ${tone}`}>
@@ -87,21 +94,28 @@ export default function Home() {
         ))}
       </ul>
 
-      <h2 className="text-xl mt-10 mb-4">More volunteer tools</h2>
-      <ul className={`${CARD} divide-y divide-border overflow-hidden`}>
-        {tools.map(({ to, icon: Icon, title, text }) => (
-          <li key={to}>
-            <Link to={to} className="flex items-center gap-4 px-5 py-4 hover:bg-secondary focus-visible:-outline-offset-2">
-              <Icon className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
-              <span className="flex-1">
-                <span className="block font-medium">{title}</span>
-                <span className="text-sm text-muted-foreground">{text}</span>
-              </span>
-              <ChevronRight className="w-4 h-4 text-muted-foreground" aria-hidden="true" />
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div className="mt-4">
+        <LinkList items={tools} />
+      </div>
     </div>
+  );
+}
+
+function LinkList({ items }) {
+  return (
+    <ul className={`${CARD} divide-y divide-border overflow-hidden`}>
+      {items.map(({ to, icon: Icon, title, text }) => (
+        <li key={to}>
+          <Link to={to} className="flex items-center gap-4 px-5 py-4 hover:bg-secondary focus-visible:-outline-offset-2">
+            <Icon className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
+            <span className="flex-1">
+              <span className="block font-medium">{title}</span>
+              <span className="text-sm text-muted-foreground">{text}</span>
+            </span>
+            <ChevronRight className="w-4 h-4 text-muted-foreground" aria-hidden="true" />
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }

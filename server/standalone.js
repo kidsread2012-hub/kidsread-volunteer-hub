@@ -75,5 +75,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(port, () => {
-  console.log(`kidsREAD Volunteer Learning Hub running on http://localhost:${port}`);
+  console.log(`kidsREAD Volunteer Hub running on http://localhost:${port}`);
 });

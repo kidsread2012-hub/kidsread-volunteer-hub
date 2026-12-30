@@ -10,7 +10,8 @@
       "title": "Read",
       "focus": "Storytelling and reading aloud",
       "help": "Learn to tell a story children love",
-      "summary": "Storytelling and reading aloud training: use your voice, act out characters and keep children listening.",
+      "training": "Storytelling and reading aloud training",
+      "summary": "use your voice, act out characters and keep children listening.",
       "description": "Training to help you use your voice, bring characters to life, ask good questions and keep children listening."
     },
     {
@@ -18,7 +19,8 @@
       "title": "Play",
       "focus": "Hands-on activities",
       "help": "Learn to get children excited for the story",
-      "summary": "Tuning In training: use songs, games and hands-on activities before you start reading.",
+      "training": "Tuning In training",
+      "summary": "use songs, games and hands-on activities before you start reading.",
       "description": "Training to help you use songs, games and hands-on activities to bring children into a story."
     },
     {
@@ -33,7 +35,7 @@
   ],
   "course": {
     "title": "Supporting Children to Become Confident Readers",
-    "welcome": "Welcome to the kidsREAD Volunteer Learning Hub!",
+    "welcome": "Welcome to the kidsREAD Volunteer Hub!",
     "introduction": [
       "As a kidsREAD volunteer, you play an important role in nurturing children's love for reading and helping them develop the skills and confidence to become independent readers.",
       "Through these eight self-paced Power Up modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",

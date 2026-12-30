@@ -13,7 +13,7 @@ export default function MyLearning() {
   const { components } = useHub();
   return (
     <div className={PAGE}>
-      <PageHeader title="My Learning">
+      <PageHeader title="Training Modules">
         Explore Read, Play and Power Up in any order. If you are new to kidsREAD, Getting Started is a good place to begin.
       </PageHeader>
       <CourseProgress />
@@ -115,7 +115,7 @@ function Tracks({ component }) {
           )}
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {list.map((m) => (
-              <ModuleTile key={m.id} module={m} />
+              <ModuleTile key={m.id} module={m} heading={track.title ? 'h4' : 'h3'} />
             ))}
           </ul>
         </div>

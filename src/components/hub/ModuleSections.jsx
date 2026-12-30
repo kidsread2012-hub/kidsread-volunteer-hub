@@ -29,13 +29,13 @@ function PowerUpCard({ component: c }) {
   const list = modules.filter((m) => m.component.id === c.id).map((m) => ({ ...m, state: getModuleState(m, progress) }));
   const done = list.filter((m) => m.state.status === 'completed').length;
   return (
-    <li className="lg:col-span-2 rounded-3xl relative overflow-hidden border border-border bg-card p-5 pt-8 md:p-8 md:pt-10">
-      <span className="absolute inset-x-0 top-0 h-2 bg-nlb-red" aria-hidden="true" />
+    <li className="lg:col-span-2 rounded-3xl relative overflow-hidden border-2 border-nlb-red md:border md:border-border bg-card p-5 pt-8 md:p-8 md:pt-10">
+      <span className="absolute inset-x-0 top-0 h-3 md:h-2 bg-nlb-red" aria-hidden="true" />
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <span className="w-14 h-14 rounded-2xl shrink-0 flex items-center justify-center bg-nlb-red text-white">
           <Zap className="w-8 h-8" aria-hidden="true" />
         </span>
-        <h3 className="flex-1 text-3xl md:text-4xl font-bold">{c.title}</h3>
+        <h3 className="flex-1 text-4xl font-bold">{c.title}</h3>
         <p className="font-medium">
           {done} of {list.length} modules done
         </p>
@@ -116,18 +116,26 @@ function PartCard({ component: c }) {
   const done = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
   return (
     <li>
-      <Link to={`/learning#${c.id}`} className={`${CARD} relative overflow-hidden h-full p-5 pt-7 flex flex-col hover:border-primary`}>
+      <Link to={`/learning#${c.id}`} className={`${CARD} relative overflow-hidden h-full p-4 pt-5 md:p-5 md:pt-7 flex flex-col hover:border-primary`}>
         <span className={`absolute inset-x-0 top-0 h-2 ${componentBar(c.id)}`} aria-hidden="true" />
+        {/* On phones Read and Play are short, so that Power Up below stands out as the largest part. */}
         <div className="flex items-center gap-3">
           <ComponentIcon component={c} />
-          <span className="text-2xl font-bold">{c.title}</span>
+          <span className="flex-1 text-xl md:text-2xl font-bold">{c.title}</span>
+          <span className="md:hidden text-sm text-muted-foreground">
+            {done} of {list.length} done
+          </span>
+          <ArrowRight className="md:hidden w-5 h-5 shrink-0 text-primary" aria-hidden="true" />
         </div>
-        <h3 className="mt-4 text-lg font-semibold">{c.help}</h3>
-        <p className="mt-1 mb-5 text-muted-foreground">{c.summary}</p>
-        <div className="mt-auto">
+        <h3 className="mt-3 md:mt-4 md:text-lg font-semibold">{c.help}</h3>
+        <p className="md:hidden text-sm text-muted-foreground">{c.training}</p>
+        <p className="hidden md:block mt-1 mb-5 text-muted-foreground">
+          {c.training}: {c.summary}
+        </p>
+        <div className="hidden md:block mt-auto">
           <ProgressBar value={done} max={list.length} label="Modules done" bar={componentBar(c.id)} />
         </div>
-        <span className="mt-4 inline-flex items-center gap-2 font-medium text-primary">
+        <span className="hidden md:inline-flex mt-4 items-center gap-2 font-medium text-primary">
           See {list.length === 1 ? 'the training module' : `all ${list.length} training modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </span>
       </Link>
