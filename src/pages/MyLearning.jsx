@@ -4,43 +4,62 @@ import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import GuideLinks from '@/components/hub/GuideLinks';
 import CourseProgress from '@/components/hub/CourseProgress';
-import ComponentHeading from '@/components/hub/ComponentHeading';
+import { ComponentIcon } from '@/components/hub/ComponentHeading';
+import Fold from '@/components/hub/Fold';
 import ModuleTile from '@/components/hub/ModuleTile';
 import { useHub } from '@/components/hub/HubProvider';
+import useFolds from '@/components/hub/useFolds';
+import { getModuleState } from '@/services';
 import { CARD, PAGE, PageHeader, PlaceholderNote } from '@/components/hub/common';
 
 export default function MyLearning() {
-  const { components } = useHub();
+  const { components, modules, progress } = useHub();
+  const { isOpen, toggle } = useFolds({ remember: 'learning' });
   return (
     <div className={PAGE}>
       <PageHeader title="Training Modules">
-        Explore Read, Play and Power Up in any order. If you are new to kidsREAD, Getting Started is a good place to begin.
+        Select a section to see its modules. Explore Read, Play and Power Up in any order. If you are new to kidsREAD, Getting Started is a good place to begin.
       </PageHeader>
       <CourseProgress />
-      {components.map((component) => (
-        <section key={component.id} id={component.id} className="mt-12 scroll-mt-20">
-          <ComponentHeading component={component} />
-          {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
-          {component.note && (
-            <p className="mb-6 rounded-2xl bg-accent text-accent-foreground px-5 py-4">
-              {component.note}{' '}
-              <Link to="/pilot" className="font-medium underline underline-offset-4">
-                See 2027 Pilot Clubs
-              </Link>
-            </p>
-          )}
-          {component.id === 'power-up' && <CourseOutcomes />}
-          <Tracks component={component} />
-          {component.id === 'play' && <PlayCollection />}
-          {component.id === 'read' && (
-            <div className="mt-8">
-              <GuideLinks>Each storybook has a synopsis, with steps for before, during and after the story.</GuideLinks>
-            </div>
-          )}
-        </section>
-      ))}
+      <div className="mt-8 space-y-4">
+        {components.map((component) => (
+          <Fold
+            key={component.id}
+            id={component.id}
+            icon={<ComponentIcon component={component} />}
+            title={[component.title, component.focus].filter(Boolean).join(': ')}
+            note={sectionNote(modules.filter((m) => m.component.id === component.id), progress)}
+            open={isOpen(component.id)}
+            onToggle={() => toggle(component.id)}
+          >
+            {component.description && <p className="mb-6">{component.description}</p>}
+            {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
+            {component.note && (
+              <p className="mb-6 rounded-2xl bg-accent text-accent-foreground px-5 py-4">
+                {component.note}{' '}
+                <Link to="/pilot" className="font-medium underline underline-offset-4">
+                  See 2027 Pilot Clubs
+                </Link>
+              </p>
+            )}
+            {component.id === 'power-up' && <CourseOutcomes />}
+            <Tracks component={component} />
+            {component.id === 'play' && <PlayCollection />}
+            {component.id === 'read' && (
+              <div className="mt-8">
+                <GuideLinks>Each storybook has a synopsis, with steps for before, during and after the story.</GuideLinks>
+              </div>
+            )}
+          </Fold>
+        ))}
+      </div>
     </div>
   );
+}
+
+function sectionNote(list, progress) {
+  const done = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
+  return `${list.length} ${list.length === 1 ? 'module' : 'modules'}${done ? ` · ${done} completed` : ''}`;
 }
 
 function PlayCollection() {
@@ -65,7 +84,7 @@ function PlayCollection() {
             </li>
           ))}
         </ul>
-        <Button asChild className="h-11 px-5 mt-4">
+        <Button asChild className="h-auto min-h-11 max-w-full whitespace-normal px-5 mt-4">
           <Link to="/play">
             See all Tuning In Activities <ArrowRight aria-hidden="true" />
           </Link>

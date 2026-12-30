@@ -9,7 +9,7 @@
     {
       "id": "play",
       "title": "Play",
-      "description": "Playing into the story, then exploring it through hands-on activities.",
+      "description": "Tuning children in to a story, then exploring it through hands-on activities.",
       "component": "play"
     },
     {
@@ -251,22 +251,84 @@
       "questions": [
         {
           "questionId": "read-6-check"
+        },
+        {
+          "type": "scenario",
+          "situation": "You are practising at home. The Wolf meets Little Red Riding Hood and says, “Hello, little girl. Where are you going?” She answers, “To see my grandmother.”",
+          "question": "How would you read these lines?",
+          "explanation": "A slow, low voice makes the Wolf sound as if he is planning something, and the pauses let children notice it. A light, quick voice for Little Red Riding Hood tells them at once that someone else is speaking. Roaring gives away the surprise, because the Wolf is pretending to be nice here, and it may frighten younger children. One voice for both makes the conversation hard to follow.\n\n**Try it:** Say both lines aloud three times. Narrow your eyes for the Wolf, and open them wide for Little Red Riding Hood. If you forget which voice is which, your face will remind you.",
+          "options": [
+            {
+              "text": "Wolf, low and slow, with narrow eyes: “Hello… little girl. Where… are you going?” Then light and quick, with a smile: “To see my grandmother!”",
+              "correct": true
+            },
+            {
+              "text": "Roar the Wolf’s words as loudly as you can, so that the children jump.",
+              "correct": false
+            },
+            {
+              "text": "Read both lines in your normal voice, and add “said the Wolf” so that children know who is speaking.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You have half an hour to prepare on the evening before the session. You have read the story once to yourself.",
+          "question": "What is the best use of the time?",
+          "explanation": "Reading aloud is different from reading in your head. You find out which sentences are long, where you run out of breath and whether you can turn the page while showing the pictures. Learning every word takes far longer, and you do not need it because the book is in your hand. A costume can be fun, but it will not help if the reading is not ready.\n\n**Try it:** Hold the book beside your shoulder with the pictures facing out, as you will on the day. Mark two pages: one for a pause, such as just before the Wolf jumps out of bed, and one for a question. If you can, record a page on your phone and listen for words that are too fast or too soft.",
+          "options": [
+            {
+              "text": "Read it aloud with the pictures facing out, practise the two voices, and mark one page to pause on and one page to ask a question.",
+              "correct": true
+            },
+            {
+              "text": "Learn the whole story by heart, so that you do not need to look at the book.",
+              "correct": false
+            },
+            {
+              "text": "Make a wolf costume, and trust that the reading will be fine on the day.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "It is the day of the session. You ask, “What do you think will happen when she opens the door?” One child shouts, “He eats her!” and five others start talking at once.",
+          "question": "What would you do?",
+          "explanation": "The noise means that your question worked. Repeating one idea shows that you are listening, and a quick action lets all the children answer at the same time. Then the story gives them the answer. If you tell them off, they will be careful about answering next time. If you hear from every child in turn, the others lose the story.\n\n**Try it:** Choose the action before the session, such as thumbs up, hands on heads or a whisper to the person beside them. Then lower your voice for the next line, so that the children have to be quiet to hear it.",
+          "options": [
+            {
+              "text": "“You think he will eat her! Thumbs up if you think so too. Let’s find out…” Then turn the page slowly.",
+              "correct": true
+            },
+            {
+              "text": "“Shh! No shouting, please. I’ll ask questions when the story is over.”",
+              "correct": false
+            },
+            {
+              "text": "Stop the story and ask all eight children, one by one, to tell you what they think.",
+              "correct": false
+            }
+          ]
         }
       ],
       "rehearsal": {
         "goal": "Bring all your storytelling skills together for your first full read-aloud.",
-        "setting": "It's your first kidsREAD session. A group of eight 5- and 6-year-olds is on the mat, and you are reading \"Little Red Riding Hood\".",
+        "setting": "It is your first kidsREAD session. Eight children aged 5 and 6 are on the mat, and you are reading *Little Red Riding Hood*.",
         "steps": [
           {
-            "task": "Open the session: introduce the book and ask a 'before reading' question.",
+            "task": "Hold up the book and ask one question about the cover that gets the children guessing. What do you say?",
             "example": "“Hello, everyone! I'm so happy to read with you today. What is the girl on the cover wearing? Where do you think she is going?”",
             "children": "The children are excited and a little nervous. They call out guesses about the basket and the woods.",
             "lookFor": [
-              "A before-reading question that builds curiosity"
+              "A warm hello",
+              "A question with more than one good answer, such as “Where do you think she is going?”",
+              "Time for children to answer before you open the book"
             ]
           },
           {
-            "task": "Read the moment the Wolf first speaks to Little Red Riding Hood and describe your voices, expressions and pauses.",
+            "task": "The Wolf speaks to Little Red Riding Hood for the first time: “Hello, little girl. Where are you going?” Read it aloud. What do you do with your voice and your face?",
             "example": "“‘Hello, little girl,’ said the Wolf. ‘And where… are you going?’” I use a slow, sly, deep voice and narrow my eyes. For Little Red Riding Hood, I switch to a bright, cheerful voice.",
             "children": "The children gasp at the pause, and one hides behind their hands. If the Wolf's voice is not distinct, a child asks who is talking.",
             "lookFor": [
@@ -276,12 +338,23 @@
             ]
           },
           {
-            "task": "At the end, ask an 'after reading' question and close the session warmly.",
+            "task": "Little Red Riding Hood has reached Grandmother’s house and is about to knock. Stop here and ask a question that makes the children think ahead.",
+            "example": "I close the book a little and whisper, “She is going to knock. We know who is inside, but does she? What would you tell her to do?”",
+            "children": "“Don’t go in!” shout two children. Another says, “She should look through the window first.” One child says nothing, but nods.",
+            "lookFor": [
+              "Stopping just before something happens, not after",
+              "A question that cannot be answered with one word",
+              "Welcoming the ideas quickly, then going back to the story"
+            ]
+          },
+          {
+            "task": "The story is over. Ask one question about what a character chose to do, then finish with a warm goodbye. What do you say?",
             "example": "“Why do you think the Wolf dressed up as Grandmother? What would you have told Little Red Riding Hood? … Thank you for listening so well. I can't wait to read with you again.”",
             "children": "The children have strong opinions about whether she should have talked to the Wolf. They leave smiling and still talking about the story.",
             "lookFor": [
-              "An after-reading question about the characters' choices",
-              "A warm, encouraging close"
+              "A question about a choice, such as “What would you have told Little Red Riding Hood?”",
+              "A reply that shows you listened to the answer",
+              "A warm goodbye that makes children look forward to next time"
             ]
           }
         ]
@@ -297,7 +370,7 @@
           "type": "scenario",
           "situation": "A child in your group writes the letter *d* by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
           "question": "What would you do?",
-          "explanation": "Formation habits set early tend to stick, and incorrect ones can affect writing speed and neatness later. Correct it in an encouraging way by modelling the right formation, so the child doesn't feel they've failed.",
+          "explanation": "Children who start *d* with the stick often mix it up with *b*, and the habit becomes harder to change the longer they practise it. A letter that looks right can still be slow and awkward to write. Writing it ten times when they are upset only repeats the problem and makes writing feel like a punishment.\n\n**Try it:** “You’ve made a clear *d*! Watch how I do it: round first, like a *c*, then up and down.” Draw it large in the air together, then let the child try once or twice on paper. Praise the movement, not only the finished letter.",
           "options": [
             {
               "text": "Gently correct the child and model the right way: start with the circle, then add the stick.",
@@ -357,7 +430,7 @@
           "type": "scenario",
           "situation": "You are helping a child to read *sit*. The child says each sound correctly, /s/, /i/, /t/, but cannot hear the word. What do you say next?",
           "question": "What would you say?",
-          "explanation": "Stretching /s/ into the vowel closes the gaps, and speeding up turns the sounds into a word. Longer gaps make the word harder to hear, and giving the answer takes away the practice.",
+          "explanation": "The child knows the sounds, but the gaps between them hide the word. Stretching /s/ into the vowel closes the first gap, and each faster version brings the sounds closer until *sit* can be heard. Longer gaps make the word harder to hear. If you give the answer, the child has nothing left to work out.\n\n**Try it:** Slide your finger under the word as you stretch it, and move your finger faster each time. Then let the child be the one to say the whole word.",
           "options": [
             {
               "text": "“Listen: ‘ssssiiiit’. A bit faster: ‘ssiit’. Faster again: *sit*! Now let’s do it together.”",
@@ -377,7 +450,7 @@
           "type": "order",
           "situation": "You are modelling how to blend *man*.",
           "question": "Put what you say in order.",
-          "explanation": "Say the sounds, stretch them so that they join, then get faster until the word pops out.",
+          "explanation": "The separate sounds come first, so that the child sees what each letter says. Stretching joins them together, and speeding up turns them into a word that the child already knows. If you jump from the separate sounds straight to *man*, the child hears you give the answer but does not see how you got there.\n\n**Try it:** Do it once on your own, once together, then ask the child to do it while you point.",
           "items": [
             "“/m/ /a/ /n/.”",
             "“mmmmaaaan.”",
@@ -389,7 +462,7 @@
           "type": "scenario",
           "situation": "You model “ssssuuuun”. The child copies you well, but still cannot say what the word is.",
           "question": "What would you do?",
-          "explanation": "Stretching joins the sounds. **Speeding up** is what lets the child hear the word, so do not stop at the slow version.",
+          "explanation": "Stretching joins the sounds. **Speeding up** is what lets the child hear the word, so do not stop at the slow version. A guess from the picture may be right, but it does not help with the next word. Stretching more and more slowly moves the child further away from the word.\n\n**Try it:** “Let’s make it faster. ‘Ssuun.’ Faster!” If the child still cannot hear it, put it in a sentence and stop before the end: “It is hot in the…” Then go back and check it against the letters.",
           "options": [
             {
               "text": "Stay with the same word. Say it together a little faster, “ssuun”, then faster still, and listen for the child to say *sun*.",
@@ -409,7 +482,7 @@
           "type": "scenario",
           "situation": "You want to teach blending to a child for the first time. You have word cards for *mat*, *cat*, *top* and *big*.",
           "question": "Which word makes blending easiest to hear?",
-          "explanation": "With *mat* the child can hear the first sound flow into the next. Move on to *cat*, *top* and *big* once the child knows what blending feels like.",
+          "explanation": "You can hold /m/ for as long as you like, so the child hears it flow into the vowel: “mmmmaaat”. The sounds /k/, /t/ and /b/ stop as soon as you say them, so there is nothing to stretch at the start of *cat*, *top* or *big*. Those words need a slightly different way of blending, which is harder for a first try.\n\n**Try it:** Begin with *mat*, *sat*, *man* or *fan*. When the child can blend these, move on to *cat*, *top* and *big*, and stretch the vowel instead.",
           "options": [
             {
               "text": "*mat*",
@@ -496,7 +569,7 @@
           "type": "scenario",
           "situation": "A child is stuck on *tap*. You want to model it, but /t/ cannot be stretched. What do you say?",
           "question": "What would you say?",
-          "explanation": "Say /t/ once and go straight into the vowel. Repeating /t/ or adding “uh” puts sounds in the word that are not there.",
+          "explanation": "Say /t/ once and go straight into the vowel, because the vowel is the part you can stretch. Repeating /t/ puts extra sounds at the front, and adding “uh” turns *tap* into something like “tuh-a-puh”. The child then blends what they hear and gets a word that does not exist.\n\n**Try it:** Get your mouth ready for the vowel before you say /t/. “taaaap… taap… *tap*!” Tap the table once on /t/ to remind yourself to keep it short.",
           "options": [
             {
               "text": "“taaaap… taap… *tap*!”",
@@ -516,7 +589,7 @@
           "type": "order",
           "situation": "You are modelling how to blend *big*.",
           "question": "Put the steps in order.",
-          "explanation": "The vowel does the stretching. There is no gap between /b/ and the vowel.",
+          "explanation": "There is no gap between /b/ and the vowel, so the child never hears a lonely “buh”. The vowel does the stretching, and each faster version sounds more like *big*. The last step matters too: children need to hear the word at normal speed to recognise it.\n\n**Try it:** Keep your finger moving under the word from *b* to *g*. A finger that stops at each letter usually makes the voice stop as well.",
           "items": [
             "Point to *b* and say /b/ once, short and crisp.",
             "Go straight into the vowel and stretch it: “biiiig”.",
@@ -528,7 +601,7 @@
           "type": "scenario",
           "situation": "A child sounds out *dig* as “duh-i-guh” and says, “Duhiguh?”",
           "question": "What would you do?",
-          "explanation": "The extra “uh” sounds are hiding the word, and going faster will not remove them. Fix the /d/ and /g/ first, then blend.",
+          "explanation": "The extra “uh” sounds are hiding the word, and going faster will only give “duhiguh” more quickly. *Dig* follows the usual sounds, so it is not a word to learn by heart. Make the /d/ and /g/ clean first, then blend.\n\n**Try it:** “Let’s make it tiny: /d/.” Whisper it, because it is hard to add “uh” to a whispered sound. When /d/ is short, go straight on: “diiiig… *dig*”.",
           "options": [
             {
               "text": "Model a crisp /d/ with no “uh”, then go straight into the vowel: “diiiig… diig… *dig*”. Invite the child to copy you.",
@@ -548,7 +621,7 @@
           "type": "scenario",
           "situation": "You have tried “caaaat… caat” twice. The child still cannot hear the word.",
           "question": "What would you do?",
-          "explanation": "Two pieces, “ca” and /t/, are easier to hold in mind than three. The child still does the joining. Starting with the ending, “at”, then adding /k/ is another good way.",
+          "explanation": "Two pieces, “ca” and /t/, are easier to hold in mind than three, and the child still does the joining. Saying “c-c-c-cat” adds sounds that are not in the word. Words that begin with /k/ are not too hard, they only need another way in.\n\n**Try it:** Cover the *t* with your finger. Read “ca” together, then slide your finger away: “ca… *t*… *cat*!” If that does not work, start from the ending: read *at*, then put /k/ in front.",
           "options": [
             {
               "text": "Make a chunk: say “ca” together, then add the last sound: “ca… ca-t… *cat*!”",
@@ -627,7 +700,7 @@
           "type": "order",
           "situation": "A child finds three sounds too many at once, but can read *at*. Teach *cat* from the ending.",
           "question": "Put the steps in order.",
-          "explanation": "Start with what the child can read, then add one sound. Reading from left to right at the end helps to build the habit they need for reading.",
+          "explanation": "Start with what the child can already read, then add one new sound. *At* stays the same, so the child has only two pieces to join instead of three. Finish by reading the whole word from left to right, because that is what they will do with every new word in a book.\n\n**Try it:** Use letter cards. Keep *at* on the table and slide *c* up to it as you say the word. Then swap *c* for *s* or *m* and let the child do the sliding.",
           "items": [
             "Show *at* and read it together: “aaaat… *at*”.",
             "Put *c* in front and say its sound once: /k/.",
@@ -639,7 +712,7 @@
           "type": "scenario",
           "situation": "You have made *cat*, *sat* and *mat*. You change the first letter to *h*. The child calls out “bat!” without looking at the card.",
           "question": "What would you say?",
-          "explanation": "The child hears the rhyme but is guessing. Pointing to the first letter turns the guess into reading.",
+          "explanation": "The child can hear the rhyme, which is good, but is guessing the first letter. Pointing to *h* turns the guess into reading. If you only praise the rhyme, the guessing carries on. “Look properly” tells the child they are wrong without showing them where to look.\n\n**Try it:** Cover *at* with your finger so that only *h* shows. “What does this one say? Now here comes ‘at’. What word is it?”",
           "options": [
             {
               "text": "“*Bat* rhymes too! Look at this letter. What sound does it make? Now put it in front of ‘at’.”",
@@ -659,7 +732,7 @@
           "type": "scenario",
           "situation": "A child reads *cat*, *sat*, *mat* and *hat* with no help.",
           "question": "What would you do?",
-          "explanation": "Hearing that the words rhyme helps the child to notice the shared ending. A new ending checks that they are reading and not remembering.",
+          "explanation": "Asking what is the same helps the child to notice the shared ending, which they can use in many other words. A new ending such as *in* shows whether they are reading the letters or remembering the list. Reading the same four words again and again only tests their memory, and long words are too big a jump.\n\n**Try it:** “*Cat*, *sat*, *mat*, *hat*. What can you see in all of them? Now look at this one: *in*. What happens if I put *p* in front?”",
           "options": [
             {
               "text": "Ask what the words have in common, then try a new ending, such as *in*: *in*, *pin*, *fin*.",
@@ -679,7 +752,7 @@
           "type": "scenario",
           "situation": "You ask, “Which word rhymes with *dog*: *log* or *dig*?” The child says *dig*.",
           "question": "What would you do?",
-          "explanation": "*Dog* and *dig* begin with the same sound, which is an easy mix-up. Making the endings clear helps the child to listen in the right place.",
+          "explanation": "*Dog* and *dig* begin with the same sound, so it is an easy mix-up. The child is listening to the start of the word and needs help to listen to the end. A rhyme is about the ending, so telling the child that it is the beginning would confuse them. Skipping rhyme takes away a useful way to read new words.\n\n**Try it:** Say the beginning quietly and the ending clearly: “d-**OG**, l-**OG**. d-**OG**, d-**IG**.” Clap when the endings match. Then ask the child for a silly rhyme of their own.",
           "options": [
             {
               "text": "Say each pair slowly and make the endings clear: “*dog*, *log*. *dog*, *dig*. Which two sound the same at the end?”",
@@ -757,7 +830,7 @@
           "type": "scenario",
           "situation": "The word is *cup*. The child says /k/ /u/ /p/, then reads “up”.",
           "question": "What would you say?",
-          "explanation": "The child has lost the first sound by the time they reach the last. A chunk, “cu”, keeps the first sound joined to the vowel.",
+          "explanation": "By the time the child reaches /p/, the first sound has slipped from memory. Joining /k/ and /u/ into “cu” leaves only two pieces to remember. If you accept “up”, the child does not learn to check the first letter. “Start again” repeats the same steps that did not work.\n\n**Try it:** Cover the *p* and read “cu” together two or three times. Uncover the *p*: “cu-p… *cup*!” Then let the child do it alone.",
           "options": [
             {
               "text": "“You heard the end! Let’s start with ‘cu’. Now add /p/: ‘cu-p’… *cup*.”",
@@ -777,7 +850,7 @@
           "type": "scenario",
           "situation": "The word is *fin*. The child says /f/, looks at the picture and guesses “shark!”",
           "question": "What would you say?",
-          "explanation": "Welcome the idea, then bring the child back to the letters. Stretching the word gives them another way to work it out.",
+          "explanation": "The guess makes sense, because the picture may show a shark’s fin. Welcome the idea so that the child keeps trying, then go back to the letters, because pictures will not always help. “Good guess” leaves the word unread, and “stop guessing” makes the child less willing to try.\n\n**Try it:** “Sharks do have these! Let’s see what the word says.” Point under each letter as you stretch it, and ask, “Does it say *shark*? What does it say?”",
           "options": [
             {
               "text": "“I can see why you said that! Let’s check the letters. ffffiiiin… can you make it faster?”",
@@ -797,7 +870,7 @@
           "type": "scenario",
           "situation": "The word is *mat*. The child says “muh… a… tuh” and cannot hear a word.",
           "question": "What would you do?",
-          "explanation": "Take away the “uh” first. /m/ can be held, so a hum shows the child what a clean sound feels like.",
+          "explanation": "The child has the right letters but has added “uh” to two of them. Going over “muh-a-tuh” again, even louder, keeps the extra sounds in. Letter names, “em, ay, tee”, make the word harder still. /m/ is a good place to fix this because it can be held as a hum.\n\n**Try it:** Ask the child to put a finger on their lips and hum: “mmmm”. The lips stay closed, so there is no room for “uh”. Then open into the vowel: “mmmmaaat… *mat*”.",
           "options": [
             {
               "text": "Model /m/ as one long hum with nothing on the end, “mmmm”, then slide on: “mmmmaaaat… mmaat… *mat*”.",
@@ -817,7 +890,7 @@
           "type": "scenario",
           "situation": "You have stretched and sped up *fan* three times. The child is getting tired and says, “I can’t.”",
           "question": "What would you do?",
-          "explanation": "A two-sound word has only one join, so the child can feel blending work. You can return to *fan* another day.",
+          "explanation": "A tired child learns very little from a fourth try at the same word, and remembers the feeling of failing. A two-sound word has only one join, so they can feel blending work and stop on a success. If you read everything yourself, the child leaves thinking that they cannot do it.\n\n**Try it:** “That one is tricky today. Let’s do *at*. ‘Aaaat… *at*.’ You did that all by yourself!” Make a note of *fan* and return to it another day.",
           "options": [
             {
               "text": "“You’re working hard. Let’s try a shorter one: ‘aaaat… at’.” Go back to a two-sound word and finish with something the child can do.",
@@ -837,7 +910,7 @@
           "type": "scenario",
           "situation": "The word is *stop*. The child reads “sop”.",
           "question": "What would you do?",
-          "explanation": "Hold /s/, then say /t/ short and crisp. The child can then hear both consonants.",
+          "explanation": "The child has read three of the four sounds and missed the *t*, which is easily lost when two consonants stand together. Point to what is missing so they can fix it themselves. Telling them the word does not show where it went wrong, and accepting “sop” lets the habit grow.\n\n**Try it:** Put a finger under each letter: /s/ /t/ /o/ /p/. “Four sounds! Which one did we skip?” Then hold /s/ and add a short, crisp /t/: “sssstop… *stop*”.",
           "options": [
             {
               "text": "Point to the *t*. “Let’s keep this one in: ‘sssstop… sstop… *stop*’.”",
@@ -910,7 +983,7 @@
           "type": "scenario",
           "situation": "You ask a child to segment the word *jump*. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
           "question": "What would you do?",
-          "explanation": "The final blend /mp/ is made of two separate sounds, so *jump* has four sounds. Finger-tapping is a perfectly good technique for segmenting, so praise him and keep going.",
+          "explanation": "Each finger stands for one sound, and *jump* has four: /j/ /u/ /m/ /p/. The letters *mp* sit together, but you can still hear two sounds, so it is a blend and counts as two. Fingers help the child to keep track, and there is no need to take them away.\n\n**Try it:** “Four sounds, you heard them all! Now can you write one letter for each finger?” Then try a word where the letters and sounds do not match, such as *ship*, which has four letters but three sounds.",
           "options": [
             {
               "text": "Yes, he's correct. *Jump* has four sounds, /j/ /u/ /m/ /p/, so praise him and move on to the next word.",
@@ -971,7 +1044,7 @@
           "type": "scenario",
           "situation": "A child asks why the word *the* cannot be sounded out the way she has learnt. How should the volunteer explain this?",
           "question": "What would you do?",
-          "explanation": "Naming 'tricky words' helps her understand why sounding out doesn't work here. Reassuring her that even strong readers know these by heart builds confidence; repetition without explanation misses the chance to build understanding.",
+          "explanation": "Saying that this word is unusual shows the child that they have not done anything wrong. Most words can still be sounded out, so remind them that their sounds are useful. Writing *the* ten times does not answer the question, and sounding it out again and again will not give the right word.\n\n**Try it:** “You’re right, this one doesn’t follow the pattern! It’s a tricky word. We learn it by looking.” Point to the letters that are unusual, say the word together, then hunt for *the* on the next page of a book.",
           "options": [
             {
               "text": "Explain that some words don't follow the usual sound rules, so we remember them by sight, and reassure her that this is completely normal.",
@@ -1032,7 +1105,7 @@
           "type": "scenario",
           "situation": "A child in your group can blend CVC words confidently but freezes when she sees the word *frog*. She says “f… r… o… g” but cannot blend it into a word. What is the most likely reason, and what should you do?",
           "question": "What would you do?",
-          "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /f/ slide into /r/ a few times, faster each time, shows her how the two sounds run together, so she can then blend the whole word herself.",
+          "explanation": "The child can already blend three sounds. What is new is having two consonants together at the start. Going back to single letters practises something they can do, and telling them the word hides the part they need to learn. Sliding /f/ into /r/ shows how the two sounds run together.\n\n**Try it:** Cover *og* and practise only the start: “ffffrrrr… fr”. Uncover the rest: “fr… og… *frog*!” Then try another word with the same start, such as *from*, while it is fresh.",
           "options": [
             {
               "text": "The /fr/ blend is new to her. Stretch /f/ into /r/ and on into the vowel, “ffffrrrrog… ffrrog… *frog*”, then invite her to try.",
@@ -1052,7 +1125,7 @@
           "type": "scenario",
           "situation": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in *ship* rather than every sound — four tosses instead of three. How do you address this?",
           "question": "What would you do?",
-          "explanation": "Mixing up letters and sounds is a common misconception, and it's best addressed straight away. Using *ship* as the example makes the difference clear; correct it gently and keep the child in the game.",
+          "explanation": "The child is counting letters, which is a very common mix-up. In *ship*, the letters *s* and *h* work together to make one sound, so there are three tosses. If you let it go, they will make the same mistake when they spell. Sitting out takes away the practice they need.\n\n**Try it:** Hold the ball and say the word slowly together: “/sh/… /i/… /p/”. “How many sounds did you hear?” Show the word and draw one line under *sh*: “Two letters, one sound, one toss.” Then play again with *fish*.",
           "options": [
             {
               "text": "Pause the game and gently show that *ship* has three sounds, /sh/ /i/ /p/, even though it has four letters.",
@@ -1112,7 +1185,7 @@
           "type": "scenario",
           "situation": "You are teaching the Floss rule. You ask a child to spell *puff* and she writes “puf”, saying, “It ends in /f/ so I just need one *f*.” How do you respond?",
           "question": "What would you do?",
-          "explanation": "Walking her through the Floss rule's questions lets her reach *puff* through her own reasoning. That builds real understanding she can use on new words, rather than simply being corrected.",
+          "explanation": "The child is right that *puff* ends in /f/, so begin with that. Short questions let them discover why there is a second *f*, and they can use the same questions for *hill* or *miss*. Copying the word fixes this one spelling only. Accepting “puf” leaves them without the pattern.\n\n**Try it:** “You heard the /f/ at the end. Is it a short word with one beat? Is the vowel short, /u/? Then the last letter wants a friend.” Let the child add the second *f*, then test the idea with *hill*.",
           "options": [
             {
               "text": "Ask guiding questions: one syllable? What's the last sound? Is there a short vowel before it? Help her work out *puff* herself.",
@@ -1132,7 +1205,7 @@
           "type": "scenario",
           "situation": "A child reads the word *cape* as “cap”. What is the most likely reason for this error?",
           "question": "What would you do?",
-          "explanation": "Without the Magic E rule, *cape* looks like a simple short-vowel word. Use it as a teaching moment: show how the silent *e* changes the vowel from short to long, then invite her to read it again.",
+          "explanation": "The child has read the sounds they know: /k/ /a/ /p/. That is careful reading, not a lapse in attention, and it gives you no reason to worry about their hearing. They have not yet learnt that the *e* at the end changes the vowel.\n\n**Try it:** Write *cap* and read it together. Add *e*: “This *e* stays quiet, but it makes the *a* say its name. *Cape*.” Cover and uncover the *e* so the child hears the change, then try *tap* and *tape*.",
           "options": [
             {
               "text": "She hasn't learnt the Magic E rule yet and is reading it as a simple word with a short vowel.",
@@ -1192,7 +1265,7 @@
           "type": "scenario",
           "situation": "You show the letter *m*, and the child says “em”.",
           "question": "What would you do?",
-          "explanation": "This recognises what the child knows and moves them on to the sound, which is what they need for blending.",
+          "explanation": "The child has told you something true: the letter is called “em”. They only need to know that you are asking for its sound. Saying “wrong” is confusing, because they gave the right name. Accepting it causes trouble later: “em-ay-tee” does not blend into *mat*.\n\n**Try it:** “Yes, that’s its name! What does it say?” Hum it together, “mmmm”, and think of things that start with it, such as *mat*, *milk* and *mango*. If the child gives the name again, model the sound once more and move on calmly.",
           "options": [
             {
               "text": "Say: “That is its name. Its sound is /m/, like the start of *mat*. Can you say it with me?”",
@@ -1212,7 +1285,7 @@
           "type": "scenario",
           "situation": "A child mixes up *b* and *d*, and becomes upset when it happens again.",
           "question": "What would you do?",
-          "explanation": "Looking at the two letters side by side makes the difference clear. A calm response keeps the child willing to try.",
+          "explanation": "The two letters are the same shape turned around, so mixing them up is common in young readers. Looking at them together shows the difference, which is the side that the circle is on. Hiding the letters only delays the problem, and writing them ten times while upset makes the child dislike them.\n\n**Try it:** “Lots of readers mix these two up. Let’s look closely.” Trace *b* and *d* with a finger and say each sound. Then practise only one of them for the rest of the day, and come back to the pair next time.",
           "options": [
             {
               "text": "Place *b* and *d* side by side, compare their shapes, say each sound and reassure the child that many readers mix them up.",
@@ -1277,7 +1350,7 @@
           "type": "scenario",
           "situation": "A child reads the word *cow* as if it rhymes with *snow*, then stops because it does not sound right.",
           "question": "What would you do?",
-          "explanation": "Praising the child for checking and prompting the other sound builds flexible decoding.",
+          "explanation": "The child noticed that something did not sound right, which is exactly what good readers do. Praise that first. Then offer the other sound and let them finish the job. If you give the word, they lose the chance to solve it, and “you should know this” makes them less likely to check next time.\n\n**Try it:** “*ow* can say two things: the sound in *snow* and the sound in *now*. Try the other one. Does that make a word you know?” Then read the whole sentence again to check that it makes sense.",
           "options": [
             {
               "text": "Say: “Well noticed. *ow* can make another sound. Let's try it and blend the word again.”",
@@ -1297,7 +1370,7 @@
           "type": "scenario",
           "situation": "A child spells the word *day* as “dai”.",
           "question": "What would you do?",
-          "explanation": "The child heard the sound correctly and chose a real spelling for it. They now need to know where *ay* is often used.",
+          "explanation": "The child heard the sound correctly and chose a spelling that is right in other words, such as *rain*. What they need is a clue about where each one goes: *ai* is often in the middle and *ay* is often at the end. Rubbing it out hides how close they were. Leaving it suggests that either will do.\n\n**Try it:** Write *rain* and *day* side by side. “Where is the long *a* in this one? And in this one?” Let the child tell you the pattern, then ask how they would spell *play*.",
           "options": [
             {
               "text": "Say: “You heard the long *a* sound. At the end of a word, it is often spelt *ay*.”",
@@ -1361,7 +1434,7 @@
           "type": "scenario",
           "situation": "One child in your pair reads every word quickly. The other is still learning single sounds.",
           "question": "What would you do?",
-          "explanation": "Each child practises at the right level, and both stay involved.",
+          "explanation": "Each child needs practice that is not too easy and not too hard. A word hunt keeps the confident reader thinking, and gives you a few quiet minutes with the other child. If the confident reader answers everything, the other child stops trying. Harder words for both may look fair, but one child will not be able to begin.\n\n**Try it:** “Can you find five words with *sh* in this book? Show me when you’re ready.” Swap after a few minutes. Finish with something they can do together, such as one child finding a word and the other saying its first sound.",
           "options": [
             {
               "text": "Give the confident reader words to find in a storybook while you practise sounds with the other child, then swap your attention.",
@@ -1381,7 +1454,7 @@
           "type": "scenario",
           "situation": "A child whispers that they do not want to read aloud.",
           "question": "What would you do?",
-          "explanation": "Reading together takes the pressure off, and the child can choose when to try alone.",
+          "explanation": "Reading together lets the child practise without being heard alone, and they can join in when they feel ready. Making everyone take a turn can turn worry into refusal. Skipping the child for the whole session tells them that you do not expect them to read.\n\n**Try it:** Read a sentence together, then lower your voice on one easy word so that the child’s voice is the one you hear. Praise it quietly. Next time, offer a small choice: “Shall I read first, or shall we read it together?”",
           "options": [
             {
               "text": "Say: “Let's read it together first. You can join in when you're ready.”",
@@ -1445,7 +1518,7 @@
           "type": "scenario",
           "situation": "You open the book and three children shout, “We know this one!”",
           "question": "What would you do?",
-          "explanation": "Children who know a story can recall it, join in with repeated phrases and make fresh discoveries.",
+          "explanation": "Children enjoy hearing a story again, and those who know it can become your helpers. Asking them to join in uses their excitement and keeps the story fresh for the others. A new book means you would read something that you have not prepared. Asking them to stay silent turns their excitement into a problem.\n\n**Try it:** “You know it? I need your help! When the wolf knocks, you do the knocking.” Give them one secret to keep: “Don’t tell your friends the ending. Show me with your face when it’s coming.” Look for a small detail in the pictures that they may have missed.",
           "options": [
             {
               "text": "Ask them to help you to tell it, and look for something new in the pictures together.",
@@ -1465,7 +1538,7 @@
           "type": "scenario",
           "situation": "You ask why the bear is sad. A child says, “Because he wants to be an astronaut.”",
           "question": "What would you do?",
-          "explanation": "Asking about the child's thinking keeps them talking, and often shows a link that you had not noticed.",
+          "explanation": "The answer may sound unrelated, but the child is thinking about the bear’s feelings. Asking “what made you think that?” often brings out a real reason, such as a picture of the moon on the page. “That’s wrong” teaches children that it is safer not to speak. Reading on without a reply does the same.\n\n**Try it:** Listen, then bring it back to the page: “Maybe he is sad because he can’t go to space! Let’s look at his face and see what has just happened.” You accept the idea and still help the group to follow the story.",
           "options": [
             {
               "text": "Say: “That's interesting. What made you think that?”",
@@ -1485,7 +1558,7 @@
           "type": "scenario",
           "situation": "There are several difficult words on the page, and you can feel the story slowing down.",
           "question": "What would you do?",
-          "explanation": "Short explanations of important words help children to follow the story without losing its flow.",
+          "explanation": "Ask yourself which words children need in order to understand what happens next. Explain those in a few seconds and let the rest go, because children can often work out a word from the picture and the story. If you stop for every word, they forget what was happening. If you skip the page, they may miss something important.\n\n**Try it:** The line is “The enormous giant crept closer.” Stretch your arms wide for *enormous* and tiptoe your fingers for *crept*. There is no need for a definition. Choose these words when you prepare at home, and pick two or three at most. Come back to a favourite word after the story: “Who can show me *crept*?”",
           "options": [
             {
               "text": "Explain only the words that children need, with a gesture or picture, and keep going.",
@@ -1503,20 +1576,60 @@
         },
         {
           "type": "scenario",
-          "situation": "During independent reading, a child turns the pages and looks only at the pictures.",
-          "question": "What would you do?",
-          "explanation": "Exploring the pictures builds interest, ideas and language, and lets the child enjoy the book.",
+          "situation": "During independent reading, a child turns the pages quickly and looks only at the pictures.",
+          "question": "What would you do first?",
+          "explanation": "Children turn pages without reading for many reasons. The words may be too hard. They may not know enough letter sounds yet, or feel worried about making a mistake in front of others. They may be tired, or simply love the pictures. Talking about the pictures helps you to find out which it is, and shows the child that you are not there to test them. Then invite them to read something small. If you leave out the reading, the child misses the practice. If you demand every page, a worried child may stop looking at the book at all.\n\n**Try it:** Look at the picture together and choose one word that you know the child can manage. “He looks very wet! This word says what he is wearing. It starts with /h/. Shall we sound it out?”",
           "options": [
             {
-              "text": "Sit with the child and talk about what they see and what may come next.",
+              "text": "Sit with the child and talk about a picture. Then invite them to read one small thing: “What is he doing? Can you help me to read this word?”",
               "correct": true
             },
             {
-              "text": "Take the book away and choose one with more words.",
+              "text": "Let the child carry on looking at the pictures. They will read when they are ready.",
               "correct": false
             },
             {
               "text": "Ask the child to read each page aloud before turning it.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "The child works out *hat* with you. Then they look at the full page and say, “It’s too many words. I can’t.”",
+          "question": "What would you do next?",
+          "explanation": "The child can read some of the words, but a full page looks like too much. Sharing the reading makes it smaller and keeps the child part of it. Going back to the pictures now would drop the reading just after a success. Insisting on the whole page confirms what they fear.\n\n**Try it:** Start with one word, then build up: one word on this page, a repeated line on the next, a short sentence after that. If the child gets stuck on most of the words, the book is too hard for now. Offer two easier ones and let them choose.",
+          "options": [
+            {
+              "text": "Share the page: “I’ll read, and you read *hat* every time I point to it.” Offer an easier book if this one is too hard.",
+              "correct": true
+            },
+            {
+              "text": "Say, “Never mind, let’s just look at the pictures,” and stop asking them to read.",
+              "correct": false
+            },
+            {
+              "text": "Tell them that they must finish the page before they can choose another book.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You have talked about the pictures, shared the reading and offered an easier book. The child shakes their head and only wants to look.",
+          "question": "What would you do now?",
+          "explanation": "You have made a real effort in three different ways, so it is fine to stop asking for today. More pressure would make the next session harder. The time is still useful: talking about pictures builds words, ideas and an understanding of how stories work. Do not leave it there, though. Tell someone what you tried, so that the next volunteer does not start from nothing, and invite the child to read again next time.\n\n**Try it:** “Let’s tell the story from the pictures. You start, and I’ll say what happens next.” After the session, tell your club coordinator what worked, such as reading *hat*, and what did not. Next time, begin with that word.",
+          "options": [
+            {
+              "text": "Enjoy telling the story from the pictures together today. Afterwards, tell your club coordinator what you tried, and invite the child to read again next session.",
+              "correct": true
+            },
+            {
+              "text": "Keep asking until the child reads at least one page.",
+              "correct": false
+            },
+            {
+              "text": "Decide that this child is not interested in reading, and only offer picture books from now on.",
               "correct": false
             }
           ]
@@ -1527,7 +1640,7 @@
     {
       "id": "playing-into-the-story",
       "segment": "play",
-      "title": "Playing Into the Story",
+      "title": "Tuning In Through Play",
       "questions": [
         {
           "questionId": "play-situation-watching"
@@ -1636,7 +1749,7 @@
           "type": "scenario",
           "situation": "A child folds their arms and says, “I don't want to do this.”",
           "question": "What would you do?",
-          "explanation": "A choice or a smaller first step makes it easier to join in, without turning it into a battle.",
+          "explanation": "“I don’t want to” can mean many things: the child may be tired, shy, unsure what to do or worried about getting it wrong. A choice or a smaller first step gives them some control and makes joining in easier. Forcing them to finish turns it into a battle, and leaving them alone means nobody finds out what is wrong.\n\n**Try it:** “You can watch first, or you can choose the colours for me. Which would you like?” Check again after a few minutes. If the child still says no, let them sit with you and talk about the story instead.",
           "options": [
             {
               "text": "Offer two choices, or let the child watch first and join in later.",
@@ -1656,7 +1769,7 @@
           "type": "scenario",
           "situation": "A child struggles with the scissors and asks you to do the whole craft.",
           "question": "What would you do?",
-          "explanation": "Guiding the child keeps the work theirs. Adapt the materials when a step is too difficult.",
+          "explanation": "The scissors are the problem, not the whole craft. When you help with only the hard part, the child can still say, “I made it.” If you finish it for them, it is neat, but it is yours. “Try harder” and comparing them with others does not show them what to do.\n\n**Try it:** Hold and turn the paper while the child cuts, or draw a thicker line for them to follow. If it is still too hard, let them tear the paper instead. Ask, “What part would you like to do next?”",
           "options": [
             {
               "text": "Help with the hardest part, such as holding the paper, and let the child do the rest.",
@@ -1676,7 +1789,7 @@
           "type": "scenario",
           "situation": "Two children are pulling at the same box of crayons.",
           "question": "What would you do?",
-          "explanation": "Clear, fair turns solve the problem and teach a skill that children can use again.",
+          "explanation": "Young children find waiting hard because they cannot tell when it will end. Saying who goes first and when the turn changes makes it feel fair. Taking the crayons away punishes both children and stops the activity. If you leave them to it, the stronger child usually wins.\n\n**Try it:** “You both want the red. Aisha uses it until she finishes the hat, then it’s Ben’s turn. Ben, would you like to draw the cat while you wait?” Check that the swap happens when you said it would. At the next session, put out two smaller boxes.",
           "options": [
             {
               "text": "Agree who goes first and when the next turn comes, and offer something to do while waiting.",
@@ -1696,7 +1809,7 @@
           "type": "scenario",
           "situation": "One child finishes in two minutes while the others are still working.",
           "question": "What would you do?",
-          "explanation": "A related extension keeps the child involved and deepens their understanding.",
+          "explanation": "A child who finishes early still has ideas, and one good question gives those ideas somewhere to go. Sitting quietly with nothing to do often leads to restlessness. An unrelated activity keeps the child busy, but the link with the story is lost.\n\n**Try it:** “What is this character thinking? Add a speech bubble.” Or: “What happened just before this part? Draw it on the back.” The child could also explain the next step to a friend who needs help.",
           "options": [
             {
               "text": "Ask the child to add to the work, or tell you how it links to the story.",
@@ -1716,7 +1829,7 @@
           "type": "scenario",
           "situation": "There are five minutes left, and the activity has three steps to go.",
           "question": "What would you do?",
-          "explanation": "Taking part and understanding matter more than completing every step.",
+          "explanation": "The craft does not need to be complete to be worthwhile. Children gain more from one unhurried step and a chat about the story than from three rushed ones. If you finish it while they watch, they have stopped taking part.\n\n**Try it:** “Let’s do our last step together: draw the face of your favourite character.” Then ask, “Why did you choose that one?” Leave time to tidy up, and let children take the unfinished work home if they would like to add to it.",
           "options": [
             {
               "text": "Leave out the less important steps and finish with the part that links to the story.",
@@ -1744,7 +1857,7 @@
           "type": "scenario",
           "situation": "A child reads *boat* as “bot”.",
           "question": "What would you do?",
-          "explanation": "The other sounds were right. The child needs to see that *o* and *a* work together here.",
+          "explanation": "The /b/ and /t/ are right, so the child needs help with one part only: *o* and *a* are working together as one sound. If you say the word for them, they do not learn that. Going back to single letters practises something that is not the problem.\n\n**Try it:** Draw a line under *oa*. “These two are a team. What do they say together?” Say the sound, then blend the whole word: “b-oa-t… *boat*”. Try *coat* next, to check that they can use it again.",
           "options": [
             {
               "text": "Point to *oa* and say its sound together, then blend the whole word again.",
@@ -1764,7 +1877,7 @@
           "type": "scenario",
           "situation": "A child reads *pin* as “pen”.",
           "question": "What would you do?",
-          "explanation": "Short vowels are easily confused. Comparing two at a time helps the child to hear the difference.",
+          "explanation": "The sounds /i/ and /e/ are close, and many children find them hard to tell apart. Comparing them side by side trains the ear. Learning *pin* by heart will not help with *bin* or *tin*. *Pin* and *pen* mean different things, so accepting either one leads to confusion later.\n\n**Try it:** Say the two words slowly and let the child watch your mouth: “*pin*, *pen*”. Draw or point to a pin and a pen, say one word and ask them to touch the right picture. Then return to the word on the page: “Which one is this? Look at the middle letter.”",
           "options": [
             {
               "text": "Compare the short sounds /i/ and /e/, then blend the word again.",
@@ -1784,7 +1897,7 @@
           "type": "scenario",
           "situation": "A child reads every word on the practice page at once, but cannot read a new word with the same pattern.",
           "question": "What would you do?",
-          "explanation": "The child may have memorised the page. New words show whether they are using the sounds.",
+          "explanation": "The child may have learnt the page by heart, which can look just like reading. Only new words show whether they are using the sounds. Repeating the page makes their memory stronger, not their reading, and a harder pattern adds a new problem before this one is solved.\n\n**Try it:** Cover the page and write three new words with the same pattern. If they know *cat* and *mat*, try *pat*, *van* and *cap*. If a new word is hard, blend it together and then change one letter at a time.",
           "options": [
             {
               "text": "Practise with new words that use sounds the child has learnt.",
@@ -1804,7 +1917,7 @@
           "type": "scenario",
           "situation": "A child says, “*duck*: *d*, *u*, *k*,” and writes “duk”.",
           "question": "What would you do?",
-          "explanation": "This recognises the correct sounds, then teaches the spelling convention.",
+          "explanation": "The child has heard all three sounds, so begin there. What is missing is a spelling habit: after a short vowel, /k/ at the end of a short word is usually written *ck*. Copying from the board gives the right answer without the reason. Leaving it means they will also write “bak” and “sok”.\n\n**Try it:** “/d/ /u/ /k/. You heard every sound! At the end, after a short vowel, two letters share the /k/: *c* and *k*.” Let the child fix the word, then try *back* and *sock*.",
           "options": [
             {
               "text": "Say: “You heard each sound. After a short vowel, we often write *ck* at the end.”",
@@ -1822,9 +1935,9 @@
         },
         {
           "type": "scenario",
-          "situation": "A child reads have to rhyme with cave.",
+          "situation": "A child reads *have* to rhyme with *cave*.",
           "question": "What would you do?",
-          "explanation": "The child used a pattern they had learnt. Some words are exceptions, and that is worth saying.",
+          "explanation": "Magic *e* does work in *cave*, *gave* and *save*, so the child made a sensible try. *Have* is one of the words that does not follow the pattern. Saying that Magic *e* is not useful would throw away something that helps with many other words. Calling it guessing is unfair, because they used what they had learnt.\n\n**Try it:** “Good thinking, you spotted the *e*! This word is a rebel. We say *have*.” Read it in the sentence so that the child hears it: “I have a red hat.” Add it to the words that you practise by looking.",
           "options": [
             {
               "text": "Praise the child for trying Magic *e*, explain that *have* is an exception and model the word.",
@@ -1852,7 +1965,7 @@
           "type": "scenario",
           "situation": "A child spills too much glue on their craft and bangs the table again and again.",
           "question": "What would you do?",
-          "explanation": "Pause, connect with the feeling, redirect with a simple choice, then follow through calmly.",
+          "explanation": "The banging is how the child is showing that something has gone wrong. Naming the feeling helps them to feel understood. “Gentle hands” says what you need, and the choice gives them a way forward. If you finish the craft, the child learns that banging gets the job done. If you ignore it, they are left alone with a feeling they cannot manage.\n\n**Try it:** Get down to the child’s level and use a quiet voice. Say one short sentence at a time and give them a moment to answer. When they are calm, wipe off the extra glue together. If they start to hurt themselves or others, move them to a quieter spot in view of the group and ask another volunteer to help.",
           "options": [
             {
               "text": "Say: “I can see you're upset. Gentle hands, please. Do you want my help, or do you want to try again?”",
@@ -1872,7 +1985,7 @@
           "type": "scenario",
           "situation": "A child pushes the word card away and says, “I can't read. I'm stupid.”",
           "question": "What would you do?",
-          "explanation": "Feeling understood and having a small success make it easier to try again.",
+          "explanation": "The child has told you how it feels, and needs to know that you heard. Then a small success shows them that they can do it. “This one is easy” makes things worse if they get it wrong. Putting the cards away seems kind, but it agrees with what they said about themselves.\n\n**Try it:** “That word felt really hard. Everyone finds some words hard, even grown-ups. Let’s look at this one together.” Choose a word that you know they can read. Be exact with your praise: “You looked at every letter and joined them up.”",
           "options": [
             {
               "text": "Acknowledge the feeling, then offer a word you know the child can manage.",
@@ -1892,7 +2005,7 @@
           "type": "scenario",
           "situation": "Children groan when you say that it is time to stop Play and start Power Up.",
           "question": "What would you do?",
-          "explanation": "Children find change easier when they know that it is coming.",
+          "explanation": "Children were in the middle of something they enjoyed, so an abrupt stop feels unfair. A warning gives them time to finish, and the same signal each week tells them what comes next. Threats make Power Up feel like the punishment after Play. Without an ending, the reading time disappears.\n\n**Try it:** “Two more minutes, then we clap three times and sit down.” Make the change playful: “Can you creep to your place like a cat?” Begin Power Up with a quick game, so that the fun carries on.",
           "options": [
             {
               "text": "Next time, give a two-minute warning and use the same signal each week.",
@@ -1912,7 +2025,7 @@
           "type": "scenario",
           "situation": "A child who usually joins in refuses everything today.",
           "question": "What would you do?",
-          "explanation": "Behaviour can be a sign of a stressor, an unmet need or a skill gap. Avoid labels and guesses.",
+          "explanation": "A sudden change usually has a cause. The child may be hungry, tired, unwell or upset about something that happened earlier. Offering quiet support keeps the door open. Talking about them in front of the group is embarrassing, and one difficult day is not enough to say that a child has a behaviour problem.\n\n**Try it:** Sit beside them and speak so that only they can hear: “You seem quiet today. Would you like to sit with me for a bit?” Do not press for an answer. If they tell you something that worries you, or it happens again, let your club coordinator know.",
           "options": [
             {
               "text": "Think about what may be behind it, such as tiredness or worry, and offer quiet support.",
@@ -1932,7 +2045,7 @@
           "type": "scenario",
           "situation": "A child asks you, “Am I the worst reader here?”",
           "question": "What would you do?",
-          "explanation": "Focus on the child's own progress. Do not rank children, even to reassure one of them.",
+          "explanation": "The child is really asking, “Am I all right?” Show them something real that they can do now and could not do before. Saying that others are behind you tells them that children are being ranked, and they may repeat it to someone. “If you don’t practise” turns the worry into a warning.\n\n**Try it:** Be specific and truthful: “Last month you didn’t know this sound. Today you read *ship* on your own.” Then move on to something together, so that they are not left thinking about the question: “Shall we find another *sh* word?”",
           "options": [
             {
               "text": "Say: “Look at what you can do now. Last week this word was tricky, and today you read it.”",
@@ -1960,7 +2073,7 @@
           "type": "scenario",
           "situation": "Another volunteer suggests that you read alone with a child in an empty room, because it is quieter.",
           "question": "What would you do?",
-          "explanation": "Avoid being alone with a child in an enclosed or secluded space.",
+          "explanation": "Staying where others can see you protects the child and protects you. The other volunteer has a fair point about noise, so solve that problem in the open. A good reason does not make a closed room acceptable, and a child should not have to decide what is safe.\n\n**Try it:** “Good idea to find somewhere quieter. Let’s use that corner table, where everyone can still see us.” If the space is too noisy to work in, ask your club coordinator what else you can use.",
           "options": [
             {
               "text": "Suggest a quieter corner of the shared space, where others can see you.",
@@ -1980,7 +2093,7 @@
           "type": "scenario",
           "situation": "A child reads a whole page for the first time. You take a photo and want to share it.",
           "question": "What would you do?",
-          "explanation": "Photos taken while volunteering must not be shared without NLB's approval, even without a name.",
+          "explanation": "The photo shows a child, and you do not have permission to share it. Leaving out the name does not help, because people can recognise a face, a uniform or a place. A message to a few friends can be passed on, and you cannot take it back.\n\n**Try it:** Celebrate in the room: “You read a whole page! Shall we show your volunteer friends?” Let the child read it again to someone. If you think it would make a good story for kidsREAD, tell your club coordinator, who can explain what NLB allows. Speak to them about the photo that is already on your phone too.",
           "options": [
             {
               "text": "Do not share it without NLB's approval. Celebrate with the child instead.",
@@ -2000,7 +2113,7 @@
           "type": "scenario",
           "situation": "A child runs up and wants to sit on your lap for the story.",
           "question": "What would you do?",
-          "explanation": "You can be warm and still avoid unnecessary physical contact.",
+          "explanation": "You can be warm and still keep a clear boundary. Offering the space beside you says yes to being close and to sharing the book. Agreeing because you do not want to seem unkind makes it harder to say no next time. “Go away” hurts a child who only wanted to be near you.\n\n**Try it:** Pat the mat: “Come and sit here next to me, so that you can see the pictures.” Do the same for every child, so that nobody feels singled out. If a child needs comfort, kind words and staying nearby, in view of others, can help.",
           "options": [
             {
               "text": "Smile and offer the space beside you.",
@@ -2020,7 +2133,7 @@
           "type": "scenario",
           "situation": "You would like help in planning for a child. You are about to paste the child's name and results into an AI tool.",
           "question": "What would you do?",
-          "explanation": "Information about children is confidential. Do not enter it into tools that are not approved.",
+          "explanation": "A child’s results are private, and once you paste them into a tool you cannot control where they go. A good purpose does not change that. A first name and a school are often enough for someone to work out who the child is.\n\n**Try it:** Ask your club coordinator, who knows the child and the club: “She can read three-letter words but gets stuck on *sh*. What should we try?” You can also look in the Coach or Scenario Practice on this site, which do not need any details about a child.",
           "options": [
             {
               "text": "Leave out anything that identifies the child, and ask your club coordinator for advice.",
@@ -2040,7 +2153,7 @@
           "type": "scenario",
           "situation": "The session has ended and nobody has come for one of the children.",
           "question": "What would you do?",
-          "explanation": "Your club coordinator can reach the family. Never transport a child on your own.",
+          "explanation": "Your club coordinator has the contact details and knows what the family has agreed. Tell them early, while there is still time to call. Driving the child home puts you alone together in a car. An older child should not be made responsible for another child’s safety.\n\n**Try it:** Stay with the child where other adults can see you, and keep things calm: “They’re on their way. Shall we read another book while we wait?” Do not let the child leave with someone you do not know. Check with your coordinator first.",
           "options": [
             {
               "text": "Tell your club coordinator straight away and follow the club's collection procedure.",
@@ -2068,7 +2181,7 @@
           "type": "scenario",
           "situation": "In the pre-test, a child looks at you for help with a letter.",
           "question": "What would you do?",
-          "explanation": "Extra hints change the result. Encourage the child without helping them with the answer.",
+          "explanation": "The pre-test should show what the child can do alone, so that you know where to begin. Giving the first sound or the answer makes the score look higher, and the child may then be given work that is too hard. Encouragement is fine, as long as it does not contain a clue.\n\n**Try it:** Use the same friendly words each time: “Give it a try. It’s all right if you’re not sure.” Wait for a few seconds, write down what happened and move on with a smile. Do not show by your face whether the answer was right.",
           "options": [
             {
               "text": "Say, “Give it a try,” wait a moment, then record the answer and move on.",
@@ -2088,7 +2201,7 @@
           "type": "scenario",
           "situation": "A parent asks you how their child scored.",
           "question": "What would you do?",
-          "explanation": "Your club coordinator can explain how results are shared. Children should not be compared.",
+          "explanation": "The parent’s question is a natural one, so answer kindly. A score on its own is easy to misread, and the coordinator can explain what it means and how results are shared. The recording form is not yours to show. Comparing children can hurt, and it gives away information about others.\n\n**Try it:** “Our club coordinator can go through that with you. I can tell you that he loved today’s story, and worked out *ship* all by himself.” Then let the coordinator know that the parent has asked.",
           "options": [
             {
               "text": "Refer them to the club coordinator, and share something positive that you noticed.",
@@ -2108,7 +2221,7 @@
           "type": "scenario",
           "situation": "A child's total score is the same as last time.",
           "question": "What would you do?",
-          "explanation": "One score does not tell the whole story. A child may have gained some skills that the total does not show.",
+          "explanation": "Two totals can match while the skills underneath have changed. A child might know more sounds now but have missed some words on the day. Being tired or shy can also affect a score. Deciding that nothing is working overlooks that. Repeating the test only teaches the child the test.\n\n**Try it:** Put the two forms side by side and compare one skill at a time. Add what you have seen: “She used to say the letter names. Now she says the sounds.” Share this with your club coordinator and agree on one thing to practise next.",
           "options": [
             {
               "text": "Look at each skill to see what has changed, and share what you noticed in the sessions.",
@@ -2136,7 +2249,7 @@
           "type": "scenario",
           "situation": "Another volunteer keeps telling children the answer before they have time to think.",
           "question": "What would you do?",
-          "explanation": "A private, friendly suggestion protects everyone's dignity and gives children time to think.",
+          "explanation": "The other volunteer probably wants to help and may not notice how quickly they step in. A private word lets them change without feeling embarrassed. Correcting them in front of the children damages trust. Moving away means that those children still do not get time to think.\n\n**Try it:** Begin with something good, then offer an idea rather than a complaint: “The children really like you. I’ve been trying to count to five in my head before I help, and it’s surprising how often they get it. Want to try it with me next week?”",
           "options": [
             {
               "text": "After the session, suggest giving children a few more seconds before you help.",
@@ -2156,7 +2269,7 @@
           "type": "scenario",
           "situation": "You and another volunteer pronounce a letter sound differently.",
           "question": "What would you do?",
-          "explanation": "Children learn best when they hear the same sound each time.",
+          "explanation": "If children hear two versions of a sound, they do not know which one to use when they blend. Checking together settles it without anyone being “right”. Children cannot be the judges, because they are still learning the sounds.\n\n**Try it:** Before the session, open the Sound Library and read the pronunciation tips for that sound. Say it to each other a few times and listen for an extra “uh”, such as “muh” for /m/. If a recording has not been added yet, ask your club coordinator which one to use.",
           "options": [
             {
               "text": "Listen to the recording in the Sound Library together and use that.",
@@ -2176,7 +2289,7 @@
           "type": "scenario",
           "situation": "You are asked to lead Power Up, but you do not feel ready.",
           "question": "What would you do?",
-          "explanation": "Asking early gives your team time to plan, and gives you a chance to practise.",
+          "explanation": "Saying so early is responsible, not a weakness. Your team can move things around, and you learn by doing a small part with support. If you agree and hope for the best, you will feel worse on the day and the children may miss out. Staying at home leaves everyone short of help.\n\n**Try it:** “I’m not ready to lead all of Power Up yet. Could I do the letter sounds and watch you do the blending?” Before the session, go through the blending scenarios here and say the steps aloud. Next time, take on one more part.",
           "options": [
             {
               "text": "Say so before the session, and ask to support someone or lead one small part first.",

@@ -1,10 +1,11 @@
-import React, { useEffect, useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import React from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ChevronDown, Dices, Target, Users } from 'lucide-react';
 import { useHub } from '@/components/hub/HubProvider';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
 import Rich from '@/components/hub/Rich';
+import useFolds from '@/components/hub/useFolds';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
 const field = 'w-full min-h-11 rounded-lg border border-input bg-card px-3';
@@ -14,10 +15,9 @@ const textLink = 'inline-flex items-center gap-2 min-h-11 text-primary font-medi
 /** The Power Up Games Bank for the 2027 pilot clubs. */
 export default function PowerUpGames() {
   const { components, games: bank, pilot } = useHub();
-  const { hash } = useLocation();
   // Kept in the address, so a filtered list can be shared.
   const [params, setParams] = useSearchParams();
-  const [open, setOpen] = useState(hash.slice(1));
+  const { isOpen, toggle } = useFolds();
   const skill = params.get('skill') ?? '';
   const suits = params.get('suits') ?? '';
   const set = (key, value) =>
@@ -29,12 +29,6 @@ export default function PowerUpGames() {
       },
       { replace: true }
     );
-
-  useEffect(() => {
-    if (!hash) return;
-    setOpen(hash.slice(1));
-    document.getElementById(hash.slice(1))?.scrollIntoView();
-  }, [hash]);
 
   const shown = (game) => game.variations.filter((v) => !skill || v.skill === skill);
   const found = bank.games.filter((g) => shown(g).length > 0 && (!suits || g.tags.includes(suits)));
@@ -89,8 +83,8 @@ export default function PowerUpGames() {
             game={g}
             variations={shown(g)}
             bank={bank}
-            open={open === g.id}
-            onToggle={() => setOpen(open === g.id ? '' : g.id)}
+            open={isOpen(g.id)}
+            onToggle={() => toggle(g.id)}
           />
         ))}
       </ul>

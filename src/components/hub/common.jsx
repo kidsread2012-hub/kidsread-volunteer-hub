@@ -66,6 +66,13 @@ export function ProgressBar({ value, max, label, bar = 'bg-primary' }) {
   );
 }
 
+/** An explanation from the content files. A blank line starts a new paragraph. */
+export function Explanation({ children }) {
+  return children.split('\n\n').map((text) => (
+    <p key={text} className="mt-2 first:mt-0"><Rich>{text}</Rich></p>
+  ));
+}
+
 /** Feedback always carries an icon and words, never colour alone. */
 export function Feedback({ correct, title, children }) {
   const Icon = correct ? CheckCircle2 : Lightbulb;

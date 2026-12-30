@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import React from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ChevronDown, Compass, Dices, ExternalLink, MessagesSquare, Music, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
@@ -7,6 +7,7 @@ import DraftNote from '@/components/hub/DraftNote';
 import GuideLinks from '@/components/hub/GuideLinks';
 import { useHub } from '@/components/hub/HubProvider';
 import Markdown from '@/components/hub/Markdown';
+import useFolds from '@/components/hub/useFolds';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
 const field = 'w-full min-h-11 rounded-lg border border-input bg-card px-3';
@@ -16,10 +17,9 @@ const plain = (text) => text.toLowerCase().replace(/[‘’]/g, "'");
 
 export default function PlayActivities() {
   const { components, play } = useHub();
-  const { hash } = useLocation();
   // Kept in the address, so a filtered list can be shared.
   const [params, setParams] = useSearchParams();
-  const [open, setOpen] = useState(hash.slice(1));
+  const { isOpen, toggle } = useFolds();
   const query = params.get('q') ?? '';
   const level = params.get('level') ?? '';
   const type = params.get('type') ?? '';
@@ -32,12 +32,6 @@ export default function PlayActivities() {
       },
       { replace: true }
     );
-
-  useEffect(() => {
-    if (!hash) return;
-    setOpen(hash.slice(1));
-    document.getElementById(hash.slice(1))?.scrollIntoView();
-  }, [hash]);
 
   // Titles in the book list belong to one year. The activities do not.
   const { bookList } = play;
@@ -56,8 +50,8 @@ export default function PlayActivities() {
       guide={play.guides.find((g) => g.id === a.guide)}
       type={play.types.find((t) => t.id === a.type)}
       bookList={bookList}
-      open={open === a.id}
-      onToggle={() => setOpen(open === a.id ? '' : a.id)}
+      open={isOpen(a.id)}
+      onToggle={() => toggle(a.id)}
     />
   );
 

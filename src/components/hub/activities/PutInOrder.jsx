@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Rich from '@/components/hub/Rich';
-import { Feedback } from '../common';
+import { Explanation, Feedback } from '../common';
 import { shuffle } from './shuffle';
 
 const mixed = (items) => {
@@ -60,9 +60,9 @@ export default function PutInOrder({ question: { situation, question, items, exp
       <div aria-live="polite" className="mt-4">
         {full && (
           <Feedback correct={correct} title={correct ? 'That’s right' : 'Not quite yet'}>
-            <p>
-              <Rich>{correct ? explanation : 'Say the steps aloud in your order. What needs to come first? Then try again.'}</Rich>
-            </p>
+            <Explanation>
+              {correct ? explanation : 'Say the steps aloud in your order. What needs to come first? Then try again.'}
+            </Explanation>
           </Feedback>
         )}
       </div>

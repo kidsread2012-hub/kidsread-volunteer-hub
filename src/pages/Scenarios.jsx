@@ -1,5 +1,4 @@
-import React, { useEffect, useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import React from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useHub } from '@/components/hub/HubProvider';
 import ComponentHeading from '@/components/hub/ComponentHeading';
@@ -8,18 +7,12 @@ import Markdown from '@/components/hub/Markdown';
 import Rehearsal from '@/components/hub/Rehearsal';
 import Activity from '@/components/hub/activities';
 import Question from '@/components/hub/activities/Question';
+import useFolds from '@/components/hub/useFolds';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
 export default function Scenarios() {
   const { components, practice } = useHub();
-  const { hash } = useLocation();
-  const [open, setOpen] = useState(hash.slice(1));
-
-  useEffect(() => {
-    if (!hash) return;
-    setOpen(hash.slice(1));
-    document.getElementById(hash.slice(1))?.scrollIntoView();
-  }, [hash]);
+  const { isOpen, toggle } = useFolds();
 
   return (
     <div className={PAGE}>
@@ -48,18 +41,18 @@ export default function Scenarios() {
                 <h3>
                   <button
                     type="button"
-                    aria-expanded={open === s.id}
-                    onClick={() => setOpen(open === s.id ? '' : s.id)}
+                    aria-expanded={isOpen(s.id)}
+                    onClick={() => toggle(s.id)}
                     className="w-full min-h-14 flex items-center justify-between gap-3 px-5 py-4 rounded-2xl text-left font-semibold hover:bg-secondary"
                   >
                     {s.title}
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-primary transition-transform motion-reduce:transition-none ${open === s.id ? 'rotate-180' : ''}`}
+                      className={`w-5 h-5 shrink-0 text-primary transition-transform motion-reduce:transition-none ${isOpen(s.id) ? 'rotate-180' : ''}`}
                       aria-hidden="true"
                     />
                   </button>
                 </h3>
-                {open === s.id && <Scenario scenario={s} />}
+                {isOpen(s.id) && <Scenario scenario={s} />}
               </li>
             ))}
           </ul>
