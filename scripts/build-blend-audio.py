@@ -132,6 +132,24 @@ def shaped(x, rise, fall):
     return x * ramp
 
 
+def light_end(c, n):
+    """/b/, /d/ or /g/ at the end of a word: the voice hums on behind the closed mouth, then a small release.
+    With its full recording the sound carries a vowel and is heard as another syllable."""
+    hum = load('G')[int(0.255 * RATE):int(0.310 * RATE)]
+    hum = shaped(hum, 0.012, 0.02)
+    hum *= 0.035 / np.sqrt(np.mean(hum ** 2))
+    name, start = BURST[c][:2]
+    burst = load(name)[int(start * RATE):int((start + 0.03) * RATE)]
+    spectrum = np.fft.rfft(burst, 4096)
+    spectrum *= np.clip((np.fft.rfftfreq(4096, 1 / RATE) - 500) / 400, 0, 1)  # leaves out the voice of the vowel
+    burst = shaped(np.fft.irfft(spectrum)[:len(burst)], 0.002, 0.022)
+    out = np.zeros(n)
+    out[:len(hum)] += hum
+    at = int(0.058 * RATE)
+    out[at:at + len(burst)] += burst * 0.11 / np.abs(burst).max()
+    return out
+
+
 def join_long(sounds, times):
     """A word with a first consonant: each sound goes on a timeline, then the voiced ones are laid in runs."""
     vowel_at = next(i for i, c in enumerate(sounds) if c in VOWELS)
@@ -142,9 +160,12 @@ def join_long(sounds, times):
         if c in BURST:
             _, _, short, full, _ = BURST[c]
             after_s = i == 1 and sounds[0] == 's'
-            if i:
+            light = i == n - 1 and c in 'bdg'
+            if light:
+                t -= 0.005
+            elif i:
                 t += 0.055 if after_s or sounds[i - 1] not in VOWELS else 0.07
-            length = full if i == n - 1 else 0.022 if after_s else short
+            length = 0.09 if light else full if i == n - 1 else 0.022 if after_s else short
         elif i < vowel_at:
             length = times['first' if i == 0 else 'second']
         elif i == vowel_at:
@@ -171,6 +192,11 @@ def join_long(sounds, times):
             x = shaped(x, 0.03 if pre or i == 0 else 0.012, 0.09 if i == n - 1 else 0.02)
             out_at, x = a - pre, x * level / np.sqrt(np.mean(x ** 2))
         elif c in BURST:
+            if i == n - 1 and c in 'bdg':
+                x = light_end(c, int((b - a) * RATE))
+                s = int(a * RATE)
+                out[s:s + len(x)] += x
+                continue
             name, start, _, _, peak = BURST[c]
             x = load(name)[int(start * RATE):int((start + b - a + (0 if i == n - 1 else 0.012)) * RATE)]
             x = shaped(x, 0.002, 0.055 if i == n - 1 else 0.014)
