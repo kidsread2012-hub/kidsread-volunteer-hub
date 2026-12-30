@@ -79,7 +79,7 @@ for (const m of modules) {
     if (s.type === 'check') check(s.questionIds?.length, `${at}: no questions listed`);
     for (const id of s.videoIds ?? []) link('video', id, at);
     for (const p of s.panels ?? []) check(['orange', 'red'].includes(p.colour) && p.title && p.body, `${at}: a panel is incomplete`);
-    if (s.firstVideoId) link('video', s.firstVideoId, at);
+    for (const id of [s.firstVideoId, s.visualVideoId]) if (id) link('video', id, at);
     for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);
     for (const id of s.visual?.wordIds ?? []) link('word', id, at);
@@ -209,6 +209,7 @@ unique(bank.games, 'games');
 for (const g of bank.games) {
   const at = `game ${g.id}`;
   check(g.title && g.summary && g.variations.length, `${at}: the title, summary or ways to play are missing`);
+  if (g.videoId) link('video', g.videoId, at);
   for (const t of g.tags) check(byId(bank.tags).has(t), `${at}: unknown tag "${t}"`);
   for (const v of g.variations) {
     check(byId(bank.skills).has(v.skill), `${at}: unknown skill "${v.skill}"`);

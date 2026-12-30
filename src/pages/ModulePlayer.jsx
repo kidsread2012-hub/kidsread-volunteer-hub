@@ -151,6 +151,7 @@ const PANEL = {
 function Screen({ module, screen }) {
   const { videos, library, activities, practice } = useHub();
   const firstVideo = videos.find((v) => v.id === screen.firstVideoId);
+  const visualVideo = videos.find((v) => v.id === screen.visualVideoId);
   const rehearsal = practice.scenarios.find((s) => s.id === screen.rehearsalId)?.rehearsal;
   // Sounds introduced here. Flashcards already carry their own link.
   const onCards = (screen.activityIds ?? []).flatMap((id) => activities[id]?.entryIds ?? []);
@@ -184,6 +185,12 @@ function Screen({ module, screen }) {
         </>
       )}
       {screen.visual && <Visual visual={screen.visual} />}
+      {visualVideo && (
+        <div className="my-6 space-y-5">
+          <VideoPlayerCard video={visualVideo} />
+          {screen.visualVideoText && <Markdown>{screen.visualVideoText}</Markdown>}
+        </div>
+      )}
       {screen.panels?.map(({ colour, title, body }) => (
         <section key={title} className={`mb-5 rounded-2xl border-l-8 px-5 pt-5 pb-1 ${PANEL[colour].box}`}>
           <h3 className={`text-xl mb-3 ${PANEL[colour].title}`}><Rich>{title}</Rich></h3>

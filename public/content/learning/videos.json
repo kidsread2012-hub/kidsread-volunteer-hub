@@ -352,6 +352,24 @@
       ]
     },
     {
+      "id": "speedy-letter-sounds",
+      "moduleId": "module-3",
+      "title": "Speedy letter sounds",
+      "description": "A volunteer flips through letter cards quickly, one after another, to revise the sounds with the children. The speed makes it fun. Goes with Lesson 2.5.",
+      "source": {
+        "type": "file",
+        "url": "/videos/speedy-letter-sounds.mp4"
+      },
+      "duration": "0:40",
+      "thumbnail": "/videos/speedy-letter-sounds.jpg",
+      "captions": false,
+      "transcript": false,
+      "keyPoints": [
+        "The next card comes straight away, so the game keeps moving.",
+        "The volunteer’s face and actions keep it lively."
+      ]
+    },
+    {
       "id": "jolly-phonics-sounds",
       "moduleId": "module-3",
       "title": "Optional: letter sounds in Jolly Phonics",
