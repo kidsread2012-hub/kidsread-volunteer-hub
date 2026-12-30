@@ -27,9 +27,10 @@ function PowerUpCard({ component: c }) {
   const list = modules.filter((m) => m.component.id === c.id).map((m) => ({ ...m, state: getModuleState(m, progress) }));
   const done = list.filter((m) => m.state.status === 'completed').length;
   return (
-    <li className="lg:col-span-2 rounded-3xl border-2 border-primary/30 bg-teal-50 dark:bg-teal-950/40 p-5 md:p-8">
+    <li className="lg:col-span-2 rounded-3xl relative overflow-hidden border border-border bg-card p-5 pt-8 md:p-8 md:pt-10">
+      <span className="absolute inset-x-0 top-0 h-2 bg-[#e00838]" aria-hidden="true" />
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <span className="w-14 h-14 rounded-2xl shrink-0 flex items-center justify-center bg-teal-700 text-white">
+        <span className="w-14 h-14 rounded-2xl shrink-0 flex items-center justify-center bg-[#e00838] text-white">
           <Zap className="w-8 h-8" aria-hidden="true" />
         </span>
         <h3 className="flex-1 text-3xl md:text-4xl font-bold">{c.title}</h3>

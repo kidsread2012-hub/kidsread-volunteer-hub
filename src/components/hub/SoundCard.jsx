@@ -36,7 +36,7 @@ export default function SoundCard({ entry, linkLabel = 'More examples and guidan
   const { title, parts, example } = entry;
   return (
     <article className={`${CARD} overflow-hidden flex flex-col`}>
-      <div className="relative bg-teal-50 dark:bg-teal-950/40 px-4 pt-6 pb-5 flex flex-col items-center gap-4 text-center">
+      <div className="relative bg-blue-50 dark:bg-blue-950/40 px-4 pt-6 pb-5 flex flex-col items-center gap-4 text-center">
         <span className="absolute top-2 right-2">
           <SaveButton entry={entry} />
         </span>

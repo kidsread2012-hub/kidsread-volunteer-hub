@@ -11,7 +11,7 @@ export default function Checklist({ activity }) {
       <div className="space-y-2">
         {activity.items.map((item) => (
           <label key={item} className="flex items-start gap-3 rounded-xl border border-border p-4 cursor-pointer hover:bg-secondary">
-            <input type="checkbox" className="w-5 h-5 mt-1 shrink-0 accent-teal-700" checked={ticked.includes(item)} onChange={() => toggle(item)} />
+            <input type="checkbox" className="w-5 h-5 mt-1 shrink-0 accent-blue-700" checked={ticked.includes(item)} onChange={() => toggle(item)} />
             <Rich>{item}</Rich>
           </label>
         ))}
