@@ -14,13 +14,12 @@ export default function MyLearning() {
   return (
     <div className={PAGE}>
       <PageHeader title="My Learning">
-        Start with the training slides and short lessons, then follow the kidsREAD curriculum: Read, Play, Power Up. Every module is open to every volunteer, in any
-        order.
+        Follow the {components.length} steps in order: get started, then learn about Read, Play and Power Up. You can also open any module when you need it.
       </PageHeader>
       <CourseProgress />
-      {components.map((component) => (
+      {components.map((component, i) => (
         <section key={component.id} id={component.id} className="mt-12 scroll-mt-20">
-          <ComponentHeading component={component} />
+          <ComponentHeading component={component} step={i + 1} />
           {component.placeholder && <PlaceholderNote>{component.placeholder}</PlaceholderNote>}
           {component.note && (
             <p className="mb-6 rounded-2xl bg-accent text-accent-foreground px-5 py-4">
@@ -82,6 +81,9 @@ function CourseOutcomes() {
   return (
     <div className={`${CARD} p-5 md:p-6 mb-8`}>
       <h3 className="text-lg font-semibold">{course.title}</h3>
+      {course.introduction.slice(1).map((text) => (
+        <p key={text} className="mt-1 mb-3">{text}</p>
+      ))}
       <p className="mt-1">By the end of this course, you will be able to:</p>
       <ul className="list-disc pl-5 mt-3 space-y-1.5">
         {course.outcomes.map((outcome) => (
