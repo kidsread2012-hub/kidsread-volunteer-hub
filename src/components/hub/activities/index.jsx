@@ -15,6 +15,7 @@ import SoundCount from './SoundCount';
 import SpeedUp from './SpeedUp';
 import WordFamily from './WordFamily';
 import WordSort from './WordSort';
+import { HELP } from '@/components/hub/HelpBox';
 import Rich from '@/components/hub/Rich';
 
 function Questions({ activity }) {
@@ -50,9 +51,10 @@ export default function Activity({ id }) {
   const activity = activities[id];
   const Component = TYPES[activity?.type];
   if (!Component) return <PlaceholderNote>This activity has not been added yet</PlaceholderNote>;
+  // Cards about what to do when a child gets stuck look like the help boxes in the lessons.
   return (
-    <section>
-      <h3 className="text-lg mb-4"><Rich>{activity.title}</Rich></h3>
+    <section className={activity.help ? `rounded-2xl border-l-8 p-5 ${HELP.box}` : undefined}>
+      <h3 className={`text-lg mb-4 ${activity.help ? HELP.title : ''}`}><Rich>{activity.title}</Rich></h3>
       <Component activity={activity} />
     </section>
   );

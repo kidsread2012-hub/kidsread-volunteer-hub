@@ -78,7 +78,7 @@ for (const m of modules) {
     if (s.type === 'practice') check(s.activityIds?.length || s.rehearsalId, `${at}: no activities listed`);
     if (s.type === 'check') check(s.questionIds?.length, `${at}: no questions listed`);
     for (const id of s.videoIds ?? []) link('video', id, at);
-    for (const p of s.panels ?? []) check(['orange', 'red'].includes(p.colour) && p.title && p.body, `${at}: a panel is incomplete`);
+    for (const p of s.panels ?? []) check(p.title && p.body, `${at}: a panel is incomplete`);
     for (const id of [s.firstVideoId, s.visualVideoId]) if (id) link('video', id, at);
     for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);
@@ -213,6 +213,7 @@ for (const g of bank.games) {
   for (const t of g.tags) check(byId(bank.tags).has(t), `${at}: unknown tag "${t}"`);
   for (const v of g.variations) {
     check(byId(bank.skills).has(v.skill), `${at}: unknown skill "${v.skill}"`);
+    if (v.help) check(v.help.title && v.help.text, `${at}: the help box in "${v.title}" is incomplete`);
     check(v.title && v.objective && v.steps.length && v.tips.length && v.easier && v.harder, `${at}: the variation "${v.title}" is incomplete`);
   }
 }

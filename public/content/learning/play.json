@@ -43,7 +43,7 @@
       "id": "guess-the-pet",
       "type": "game",
       "title": "Guess the pet",
-      "text": "Act out these animals and ask the children to guess each one: dog, cat, fish, hamster.\n\nIf they are stuck, guide them towards the answer and affirm them for trying.\n\nThen share that all of these animals can be kept as pets in Singapore, and ask:\n\n- Do you have pets at home?\n- Do you know what must be done to take care of a pet?",
+      "text": "Act out these animals and ask the children to guess each one: dog, cat, fish, hamster.\n\n::: If a child is stuck\nGuide them towards the answer and affirm them for trying.\n:::\n\nThen share that all of these animals can be kept as pets in Singapore, and ask:\n\n- Do you have pets at home?\n- Do you know what must be done to take care of a pet?",
       "guide": "junior-1",
       "page": 6,
       "book": "A Fish Out of Water"
@@ -332,7 +332,7 @@
       "id": "what-does-it-mean-to-be-greedy",
       "type": "talk",
       "title": "What does it mean to be greedy?",
-      "text": "Ask the children what it means to be greedy. If they are unsure, share some scenarios:\n\n- A child refuses to share their pencils, even though they have more than enough.\n- A child takes more sweets than they need and hides the rest so that others cannot have them.\n- A child refuses to let others have a turn during a game.",
+      "text": "Ask the children what it means to be greedy.\n::: If children are unsure\nShare some scenarios:\n\n- A child refuses to share their pencils, even though they have more than enough.\n- A child takes more sweets than they need and hides the rest so that others cannot have them.\n- A child refuses to let others have a turn during a game.\n:::",
       "guide": "junior-1",
       "page": 161,
       "book": "Savitri: The Task for the Mighty Demon"

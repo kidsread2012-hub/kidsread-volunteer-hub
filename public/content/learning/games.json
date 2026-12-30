@@ -99,9 +99,12 @@
             "Continue with the original rules. Choose a new word family for each round."
           ],
           "tips": [
-            "Say the rhyming words together before you start.",
-            "Whisper a word to the Picker if they get stuck. Nobody has to do it alone."
+            "Say the rhyming words together before you start."
           ],
+          "help": {
+            "title": "If the Picker gets stuck",
+            "text": "Whisper a word to them. Nobody has to do it alone."
+          },
           "objective": "Recognise and produce rhyming words.",
           "easier": "You say the words while the Picker does the tapping.",
           "harder": "The Picker thinks of the rhyming words without help."
@@ -166,9 +169,12 @@
           ],
           "tips": [
             "A Reading Buddy can be Mr Wolf first, so that the sounds are clear.",
-            "If children are unsure, repeat the sound and give words that begin with it: “/s/ as in *sun*, *soap* and *sit*.”",
             "Write the letter in the air slowly for children to copy. Stand facing the same way as they do, so that it is not back to front."
           ],
+          "help": {
+            "title": "If children are unsure",
+            "text": "Repeat the sound and give words that begin with it: “/s/ as in *sun*, *soap* and *sit*.”"
+          },
           "objective": "Recognise and identify letter sounds. Practise letter formation.",
           "easier": "Use only two or three sounds, and write each letter together.",
           "harder": "Mr Wolf says a word, and children write the letter for its beginning sound."
@@ -235,9 +241,12 @@
           ],
           "tips": [
             "Whisper the first sound yourself, so that it starts clearly.",
-            "If the last player is unsure of the letter, give words that begin with the sound: “/s/ as in *sun*, *soap* and *sit*.”",
             "At the end of each round, everyone writes the letter in the air."
           ],
+          "help": {
+            "title": "If the last player is unsure of the letter",
+            "text": "Give words that begin with the sound: “/s/ as in *sun*, *soap* and *sit*.”"
+          },
           "objective": "Listen carefully to a letter sound, say it clearly and identify its letter.",
           "easier": "Tell the group the two sounds you might use, such as /s/ or /m/.",
           "harder": "The last player says a word that begins with the sound."
@@ -304,9 +313,12 @@
           ],
           "tips": [
             "Ask only three or four children each time, so that nobody has to stay still for long.",
-            "If a child is stuck, give two choices: “Which begins with /c/, *cup* or *ball*?”",
             "Say the sound and the word together to finish each round."
           ],
+          "help": {
+            "title": "If a child is stuck",
+            "text": "Give two choices: “Which begins with /c/, *cup* or *ball*?”"
+          },
           "objective": "Recognise letter sounds and identify words that begin with the same sound.",
           "easier": "Friends can answer together.",
           "harder": "Children may not repeat a word that someone has already said."
@@ -323,9 +335,12 @@
             "Start again with a new ending sound."
           ],
           "tips": [
-            "Remind children to listen for the last sound in the word.",
-            "If children find it difficult, say the word slowly and make the last sound clear: “/c/ /a/ /t/”."
+            "Remind children to listen for the last sound in the word."
           ],
+          "help": {
+            "title": "If children find it difficult",
+            "text": "Say the word slowly and make the last sound clear: “/c/ /a/ /t/”."
+          },
           "objective": "Identify sounds at the end of simple words.",
           "easier": "Say two words, and children tell you which one ends with /t/.",
           "harder": "Frozen children say their own word that ends with the sound."
@@ -374,9 +389,12 @@
           ],
           "tips": [
             "Say each sound clearly, with a short pause between the sounds.",
-            "If children cannot hear the word, stretch the sounds together and go faster each time: “caaaat”, “caat”, *cat*!",
             "Finish each turn by saying the word together."
           ],
+          "help": {
+            "title": "If children cannot hear the word",
+            "text": "Stretch the sounds together and go faster each time: “caaaat”, “caat”, *cat*!"
+          },
           "objective": "Blend individual sounds to say simple words.",
           "easier": "Give the sounds without an action.",
           "harder": "Let a child be Simon, and whisper a word for them to use."
@@ -523,9 +541,12 @@
             "Continue in a random order, and gradually speed up."
           ],
           "tips": [
-            "Invite children to make up actions. For example, scratch the air like a *cat* for /c/.",
-            "If children forget, show the action again and carry on."
+            "Invite children to make up actions. For example, scratch the air like a *cat* for /c/."
           ],
+          "help": {
+            "title": "If children forget the action",
+            "text": "Show it again and carry on."
+          },
           "objective": "Recognise and distinguish between different letter sounds.",
           "easier": "Use two sounds, and do the actions with the children.",
           "harder": "Let a child be the Leader."
@@ -549,9 +570,12 @@
             "Continue with different words in a random order, and gradually speed up."
           ],
           "tips": [
-            "Say the word slowly and make the first sound clear if children are unsure.",
             "Children can suggest words for the group."
           ],
+          "help": {
+            "title": "If children are unsure",
+            "text": "Say the word slowly and make the first sound clear."
+          },
           "objective": "Identify the beginning sounds of words and match them to the correct actions.",
           "easier": "Use two sounds that are very different, such as /s/ and /m/.",
           "harder": "Add a word that begins with none of the sounds. Children stay still."
@@ -595,9 +619,12 @@
             "Continue with different words."
           ],
           "tips": [
-            "Let the child ask a friend for help.",
-            "If children cannot hear the word, stretch the sounds together and go faster each time: “piiiig”, “piig”, *pig*!"
+            "Let the child ask a friend for help."
           ],
+          "help": {
+            "title": "If children cannot hear the word",
+            "text": "Stretch the sounds together and go faster each time: “piiiig”, “piig”, *pig*!"
+          },
           "objective": "Blend individual letter sounds to form simple words.",
           "easier": "Everyone blends the word together.",
           "harder": "The child says another word that rhymes with it."
@@ -683,9 +710,12 @@
             "The player left without a place becomes the new Leader. Choose a new sound for each round."
           ],
           "tips": [
-            "Whisper the sound to the Leader if they need help.",
             "Let children help one another, so that everyone can take part."
           ],
+          "help": {
+            "title": "If the Leader gets stuck",
+            "text": "Whisper the sound to them."
+          },
           "objective": "Identify words that begin with the same letter sound.",
           "easier": "Children move if their own name begins with the sound.",
           "harder": "Children say two words that begin with the sound."
@@ -740,9 +770,12 @@
           ],
           "tips": [
             "Leave a short pause between the sounds.",
-            "If you cannot see enough short words, use parts of the body: *leg*, *chin*, *lip*, *neck*.",
-            "If children cannot hear the word, stretch the sounds together and go faster each time: “baaaag”, “baag”, *bag*!"
+            "If you cannot see enough short words, use parts of the body: *leg*, *chin*, *lip*, *neck*."
           ],
+          "help": {
+            "title": "If children cannot hear the word",
+            "text": "Stretch the sounds together and go faster each time: “baaaag”, “baag”, *bag*!"
+          },
           "easier": "Point towards two things and ask which one it is.",
           "harder": "Let a child say the sounds for the others."
         }
@@ -821,9 +854,12 @@
           ],
           "tips": [
             "Keep each sound short and clear. Say /s/, not “suh”.",
-            "Use words that children can act out.",
-            "If children cannot hear the word, make the robot speed up: “ssssuuuun”, “ssuun”, *sun*!"
+            "Use words that children can act out."
           ],
+          "help": {
+            "title": "If children cannot hear the word",
+            "text": "Speed the robot up: “ssssuuuun”, “ssuun”, *sun*!"
+          },
           "easier": "Let children choose from two words: “Did the robot say *sun* or *cup*?”",
           "harder": "Say a whole sentence with one robot word: “I can see a /f/ /r/ /o/ /g/.”"
         },
@@ -967,13 +1003,16 @@
             "Hold up a stack of letter cards.",
             "Show the front card. Children say its sound.",
             "Flip to the next card straight away.",
-            "Go faster as children get surer.",
-            "If a card is tricky, stop, say the sound together, then speed up again."
+            "Go faster as children get surer."
           ],
           "tips": [
             "Use sounds that children have already learnt.",
             "No letter cards? Write the letters on pieces of paper."
           ],
+          "help": {
+            "title": "If a card is tricky",
+            "text": "Stop, say the sound together, then speed up again."
+          },
           "easier": "Use only three or four cards, and go through them again.",
           "harder": "Shuffle the cards and play again. Can children go even faster?"
         }
@@ -1023,9 +1062,12 @@
           ],
           "tips": [
             "Pause after each letter.",
-            "Say the sounds again from the start if children lose track.",
-            "If children cannot hear the word, stretch the sounds together and go faster each time: “ssssuuuun”, “ssuun”, *sun*!"
+            "Say the sounds again from the start if children lose track."
           ],
+          "help": {
+            "title": "If children cannot hear the word",
+            "text": "Stretch the sounds together and go faster each time: “ssssuuuun”, “ssuun”, *sun*!"
+          },
           "easier": "Say each sound yourself, and let children blend them.",
           "harder": "Write a word with a digraph, such as *ship*."
         }
