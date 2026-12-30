@@ -78,6 +78,7 @@ for (const m of modules) {
     if (s.type === 'practice') check(s.activityIds?.length || s.rehearsalId, `${at}: no activities listed`);
     if (s.type === 'check') check(s.questionIds?.length, `${at}: no questions listed`);
     for (const id of s.videoIds ?? []) link('video', id, at);
+    for (const p of s.panels ?? []) check(['orange', 'red'].includes(p.colour) && p.title && p.body, `${at}: a panel is incomplete`);
     if (s.firstVideoId) link('video', s.firstVideoId, at);
     for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);

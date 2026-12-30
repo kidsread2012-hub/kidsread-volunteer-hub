@@ -1352,7 +1352,18 @@
               }
             ]
           },
-          "bodyAfter": "### If the child does not know the sound\n\nGive two choices, “this or that”. Pick two sounds that are very different.\n\n- **One card, two sounds.** Hold up *s*. “Is it /s/ or /t/?”\n- **Two cards, one sound.** Hold up *s* and *t*. “Which one says /s/?”\n\nIf the answer is wrong, say the right sound together. Try that card again later.\n\n### If the child says the letter name\n\n- **Ask for the sound.** “Yes, that’s its name. What is its sound?”\n- **Still stuck? Say it first.** “/s/. Your turn.”\n- **Add an action.** Weave your hand like a snake as you say “ssssss”.\n- **Say only the sound yourself.** Point to *s* and say /s/, not “ess”.\n- **Try the card again later.** Praise the sound: “You said /s/!”",
+          "panels": [
+            {
+              "colour": "orange",
+              "title": "If the child does not know the sound",
+              "body": "Give two choices, “this or that”. Pick two sounds that are very different.\n\n- **One card, two sounds.** Hold up *s*. “Is it /s/ or /t/?”\n- **Two cards, one sound.** Hold up *s* and *t*. “Which one says /s/?”\n\nIf the answer is wrong, say the right sound together. Try that card again later."
+            },
+            {
+              "colour": "red",
+              "title": "If the child says the letter name",
+              "body": "- **Ask for the sound.** “Yes, that’s its name. What is its sound?”\n- **Still stuck? Say it first.** “/s/. Your turn.”\n- **Add an action.** Weave your hand like a snake as you say “ssssss”.\n- **Say only the sound yourself.** Point to *s* and say /s/, not “ess”.\n- **Try the card again later.** Praise the sound: “You said /s/!”"
+            }
+          ],
           "videoIds": [
             "jolly-phonics-sounds"
           ],
