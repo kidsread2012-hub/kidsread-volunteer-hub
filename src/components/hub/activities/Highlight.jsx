@@ -9,13 +9,13 @@ export default function Highlight({ activity }) {
   return (
     <div>
       <p className="text-center"><Rich>{activity.instruction}</Rich></p>
-      <HighlightWord key={item.word} item={item} />
+      <HighlightWord key={item.word} item={item} hint={activity.hint} />
       <Stepper index={index} count={activity.words.length} onChange={setIndex} />
     </div>
   );
 }
 
-function HighlightWord({ item: { word, pattern, note } }) {
+function HighlightWord({ item: { word, pattern, note }, hint }) {
   const [marked, setMarked] = useState([]);
   const [checked, setChecked] = useState(false);
   const start = word.search(new RegExp(pattern.replace('_', '.')));
@@ -51,7 +51,7 @@ function HighlightWord({ item: { word, pattern, note } }) {
         {checked && (
           <Feedback correct={correct} title={correct ? `Yes, *${pattern}* in *${word}*` : 'Not quite yet'}>
             <p>
-              <Rich>{correct ? note : 'Look for the letters that work together, then check again.'}</Rich>
+              <Rich>{correct ? note : hint}</Rich>
             </p>
           </Feedback>
         )}

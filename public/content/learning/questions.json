@@ -32,17 +32,17 @@
         {
           "text": "Power Up",
           "correct": true,
-          "feedback": "Power Up is where children practise their reading skills."
+          "feedback": "In Power Up, children practise letter sounds and reading words in short activities, so confidence grows a little at a time."
         },
         {
           "text": "Read",
           "correct": false,
-          "feedback": "Read helps children discover the joy of stories."
+          "feedback": "In Read, children enjoy a story together and discover the joy of books."
         },
         {
           "text": "Play",
           "correct": false,
-          "feedback": "Play explores story themes through hands-on activities."
+          "feedback": "In Play, children explore the story’s themes through hands-on activities."
         }
       ],
       "review": {
@@ -108,13 +108,13 @@
         {
           "text": "Recording 1",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added.",
+          "feedback": "This is a pure sound, with nothing added. You can hold it for as long as you like: /m/.",
           "recordingId": "m-pure"
         },
         {
           "text": "Recording 2",
           "correct": false,
-          "feedback": "Listen for the extra “uh” at the end.",
+          "feedback": "Listen for the extra “uh” at the end. It gets in the way when a child tries to blend the sounds.",
           "recordingId": "m-added-uh"
         }
       ],
@@ -130,13 +130,13 @@
         {
           "text": "Recording 1",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added.",
+          "feedback": "This is a pure sound, with nothing added. It is short and crisp: /t/.",
           "recordingId": "t-pure"
         },
         {
           "text": "Recording 2",
           "correct": false,
-          "feedback": "Listen for the extra “uh” at the end.",
+          "feedback": "Listen for the extra “uh” at the end. It gets in the way when a child tries to blend the sounds.",
           "recordingId": "t-added-uh"
         }
       ],
@@ -152,17 +152,17 @@
         {
           "text": "An individual sound in a spoken word",
           "correct": true,
-          "feedback": "A phoneme is something you hear."
+          "feedback": "A phoneme is something you hear. *ship* has three phonemes: /sh/ /i/ /p/."
         },
         {
           "text": "A letter or group of letters representing a sound",
           "correct": false,
-          "feedback": "That is a grapheme, which is something you see."
+          "feedback": "That is a grapheme, which is something you see on the page."
         },
         {
           "text": "A word that children learn by heart",
           "correct": false,
-          "feedback": "A phoneme is a single sound within a word."
+          "feedback": "A phoneme is smaller than a word. It is one sound within a word."
         }
       ],
       "review": {
@@ -177,17 +177,17 @@
         {
           "text": "A digraph",
           "correct": true,
-          "feedback": "For example, *sh* in *ship*."
+          "feedback": "For example, *sh* in *ship*. There are two letters, but you hear one sound."
         },
         {
           "text": "A trigraph",
           "correct": false,
-          "feedback": "A trigraph has three letters."
+          "feedback": "A trigraph has three letters, such as *igh* in *night*."
         },
         {
           "text": "A phoneme",
           "correct": false,
-          "feedback": "A phoneme is the sound itself."
+          "feedback": "A phoneme is the sound itself. The question asks about the letters that spell it."
         }
       ],
       "review": {
@@ -227,22 +227,22 @@
         {
           "text": "m",
           "correct": true,
-          "feedback": "That is the sound for *m*."
+          "feedback": "This is the sound for *m*, as in *mat*."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
+          "feedback": "*n* makes the sound in *net*. Play the recording again and listen for the difference. You can also hear *n* in the Sound Library."
         },
         {
           "text": "s",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *s* in the Sound Library."
+          "feedback": "*s* makes the sound in *sun*. Play the recording again and listen for the difference. You can also hear *s* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
+          "feedback": "*t* makes the sound in *tap*. Play the recording again and listen for the difference. You can also hear *t* in the Sound Library."
         }
       ],
       "review": {
@@ -289,22 +289,22 @@
         {
           "text": "p",
           "correct": true,
-          "feedback": "That is the sound for *p*."
+          "feedback": "This is the sound for *p*, as in *pan*."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
+          "feedback": "*t* makes the sound in *tap*. Play the recording again and listen for the difference. You can also hear *t* in the Sound Library."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
+          "feedback": "*n* makes the sound in *net*. Play the recording again and listen for the difference. You can also hear *n* in the Sound Library."
         },
         {
           "text": "i",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *i* in the Sound Library."
+          "feedback": "*i* makes the sound in *ink*. Play the recording again and listen for the difference. You can also hear *i* in the Sound Library."
         }
       ],
       "review": {
@@ -320,22 +320,22 @@
         {
           "text": "h",
           "correct": true,
-          "feedback": "That is the sound for *h*."
+          "feedback": "This is the sound for *h*, as in *hat*."
         },
         {
           "text": "r",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *r* in the Sound Library."
+          "feedback": "*r* makes the sound in *rat*. Play the recording again and listen for the difference. You can also hear *r* in the Sound Library."
         },
         {
           "text": "m",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *m* in the Sound Library."
+          "feedback": "*m* makes the sound in *mat*. Play the recording again and listen for the difference. You can also hear *m* in the Sound Library."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
+          "feedback": "*d* makes the sound in *dog*. Play the recording again and listen for the difference. You can also hear *d* in the Sound Library."
         }
       ],
       "review": {
@@ -351,22 +351,22 @@
         {
           "text": "f",
           "correct": true,
-          "feedback": "That is the sound for *f*."
+          "feedback": "This is the sound for *f*, as in *fan*."
         },
         {
           "text": "l",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *l* in the Sound Library."
+          "feedback": "*l* makes the sound in *leg*. Play the recording again and listen for the difference. You can also hear *l* in the Sound Library."
         },
         {
           "text": "b",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *b* in the Sound Library."
+          "feedback": "*b* makes the sound in *bat*. Play the recording again and listen for the difference. You can also hear *b* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
+          "feedback": "*g* makes the sound in *goat*. Play the recording again and listen for the difference. You can also hear *g* in the Sound Library."
         }
       ],
       "review": {
@@ -382,22 +382,22 @@
         {
           "text": "v",
           "correct": true,
-          "feedback": "That is the sound for *v*."
+          "feedback": "This is the sound for *v*, as in *van*."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
+          "feedback": "*w* makes the sound in *web*. Play the recording again and listen for the difference. You can also hear *w* in the Sound Library."
         },
         {
           "text": "z",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *z* in the Sound Library."
+          "feedback": "*z* makes the sound in *zip*. Play the recording again and listen for the difference. You can also hear *z* in the Sound Library."
         },
         {
           "text": "j",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *j* in the Sound Library."
+          "feedback": "*j* makes the sound in *jam*. Play the recording again and listen for the difference. You can also hear *j* in the Sound Library."
         }
       ],
       "review": {
@@ -413,7 +413,7 @@
         {
           "text": "/k/ and /s/",
           "correct": true,
-          "feedback": "Listen to the end of *box*: two sounds, one letter."
+          "feedback": "Say *box* slowly. At the end you can hear two sounds, /k/ and /s/, but there is only one letter."
         },
         {
           "text": "/z/",
@@ -438,7 +438,7 @@
         {
           "text": "*c* and *k*",
           "correct": true,
-          "feedback": "Listen to the start of *cat* and *kit*."
+          "feedback": "*cat* and *kit* start with the same sound, even though the letters are different."
         },
         {
           "text": "*m* and *d*",
@@ -541,12 +541,12 @@
         {
           "text": "Combining individual sounds to read a word",
           "correct": true,
-          "feedback": "/s/ /a/ /t/ blends into *sat*."
+          "feedback": "You say each sound, then join them to read the word: /s/ /a/ /t/ makes *sat*."
         },
         {
           "text": "Breaking a spoken word into sounds",
           "correct": false,
-          "feedback": "That is segmenting."
+          "feedback": "That is segmenting. It is the opposite of blending, and it helps with spelling."
         },
         {
           "text": "Saying the names of the letters",
@@ -566,17 +566,17 @@
         {
           "text": "*up*",
           "correct": true,
-          "feedback": "*up* is a vowel followed by a consonant."
+          "feedback": "*up* has two sounds: a vowel, /u/, then a consonant, /p/. VC stands for vowel, consonant."
         },
         {
           "text": "*cup*",
           "correct": false,
-          "feedback": "*cup* is a consonant, a vowel and a consonant: a CVC word."
+          "feedback": "*cup* has three sounds: a consonant, a vowel and a consonant. That makes it a CVC word."
         },
         {
           "text": "*dog*",
           "correct": false,
-          "feedback": "*dog* is a CVC word."
+          "feedback": "*dog* has three sounds: a consonant, a vowel and a consonant. That makes it a CVC word."
         }
       ],
       "review": {
@@ -591,7 +591,7 @@
         {
           "text": "/k/ /a/ /t/",
           "correct": true,
-          "feedback": "Three individual sounds."
+          "feedback": "You can hear three sounds in *cat*, so you split it into three: /k/, /a/ and /t/."
         },
         {
           "text": "/ka/ /t/",
@@ -616,22 +616,22 @@
         {
           "text": "e",
           "correct": true,
-          "feedback": "That is the sound for *e*."
+          "feedback": "This is the sound for *e*, as in *egg*."
         },
         {
           "text": "a",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for a in the Sound Library."
+          "feedback": "*a* makes the sound in *ant*. Play the recording again and listen for the difference. You can also hear *a* in the Sound Library."
         },
         {
           "text": "o",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *o* in the Sound Library."
+          "feedback": "*o* makes the sound in *octopus*. Play the recording again and listen for the difference. You can also hear *o* in the Sound Library."
         },
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
+          "feedback": "*u* makes the sound in *umbrella*. Play the recording again and listen for the difference. You can also hear *u* in the Sound Library."
         }
       ],
       "review": {
@@ -673,7 +673,7 @@
         {
           "text": "/r/",
           "correct": true,
-          "feedback": "The child missed the second consonant."
+          "feedback": "“fog” has /f/, /o/ and /g/. The missing sound is /r/, the second consonant in the blend *fr*. It is easy to miss, because it is squeezed between two sounds."
         },
         {
           "text": "/f/",
@@ -698,7 +698,7 @@
         {
           "text": "the last /t/",
           "correct": true,
-          "feedback": "The child missed the final consonant of the end-blend."
+          "feedback": "“ten” has /t/, /e/ and /n/. The missing sound is the /t/ at the end of the blend *nt*."
         },
         {
           "text": "/n/",
@@ -723,7 +723,7 @@
         {
           "text": "/w/",
           "correct": true,
-          "feedback": "The child missed the second consonant."
+          "feedback": "“sim” has /s/, /i/ and /m/. The missing sound is /w/, the second consonant in the blend *sw*."
         },
         {
           "text": "/s/",
@@ -803,7 +803,7 @@
         {
           "text": "4",
           "correct": true,
-          "feedback": "/f/ /r/ /o/ /g/"
+          "feedback": "You can hear /f/ /r/ /o/ /g/. *f* and *r* are a blend, so each one keeps its own sound."
         },
         {
           "text": "3",
@@ -828,22 +828,22 @@
         {
           "text": "l",
           "correct": true,
-          "feedback": "That is the sound for *l*."
+          "feedback": "This is the sound for *l*, as in *leg*."
         },
         {
           "text": "r",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *r* in the Sound Library."
+          "feedback": "*r* makes the sound in *rat*. Play the recording again and listen for the difference. You can also hear *r* in the Sound Library."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
+          "feedback": "*w* makes the sound in *web*. Play the recording again and listen for the difference. You can also hear *w* in the Sound Library."
         },
         {
           "text": "n",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *n* in the Sound Library."
+          "feedback": "*n* makes the sound in *net*. Play the recording again and listen for the difference. You can also hear *n* in the Sound Library."
         }
       ],
       "review": {
@@ -915,7 +915,7 @@
         {
           "text": "*coat*",
           "correct": true,
-          "feedback": "*oa* is in Group 1."
+          "feedback": "*oa* is a Group 1 digraph. In *coat*, the two letters make one sound."
         },
         {
           "text": "*shop*",
@@ -940,7 +940,7 @@
         {
           "text": "*book*",
           "correct": true,
-          "feedback": "The *oo* in *book* is short."
+          "feedback": "Say *book*: the *oo* is quick and short. Compare it with the longer sound in *moon*."
         },
         {
           "text": "*moon*",
@@ -990,7 +990,7 @@
         {
           "text": "3",
           "correct": true,
-          "feedback": "/sh/ /i/ /p/"
+          "feedback": "You can hear /sh/ /i/ /p/. *s* and *h* work together to make one sound."
         },
         {
           "text": "4",
@@ -1015,22 +1015,22 @@
         {
           "text": "d",
           "correct": true,
-          "feedback": "That is the sound for *d*."
+          "feedback": "This is the sound for *d*, as in *dog*."
         },
         {
           "text": "b",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *b* in the Sound Library."
+          "feedback": "*b* makes the sound in *bat*. Play the recording again and listen for the difference. You can also hear *b* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
+          "feedback": "*g* makes the sound in *goat*. Play the recording again and listen for the difference. You can also hear *g* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
+          "feedback": "*t* makes the sound in *tap*. Play the recording again and listen for the difference. You can also hear *t* in the Sound Library."
         }
       ],
       "review": {
@@ -1112,7 +1112,7 @@
         {
           "text": "*hill*",
           "correct": true,
-          "feedback": "*l* is doubled after the short vowel."
+          "feedback": "There is a short vowel before the /l/ at the end, so the *l* is doubled."
         },
         {
           "text": "*hil*",
@@ -1177,7 +1177,7 @@
         {
           "text": "/f/",
           "correct": true,
-          "feedback": "*ph* represents the /f/ sound."
+          "feedback": "*p* and *h* work together to make the same sound as *f* in *fan*."
         },
         {
           "text": "/p/ and /h/",
@@ -1187,7 +1187,7 @@
         {
           "text": "/p/",
           "correct": false,
-          "feedback": "Listen to the start of *photo*."
+          "feedback": "Say *photo* slowly and listen to the first sound. You cannot hear a /p/."
         }
       ],
       "review": {
@@ -1307,22 +1307,22 @@
         {
           "text": "f",
           "correct": true,
-          "feedback": "That is the sound for *f*."
+          "feedback": "This is the sound for *f*, as in *fan*."
         },
         {
           "text": "s",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *s* in the Sound Library."
+          "feedback": "*s* makes the sound in *sun*. Play the recording again and listen for the difference. You can also hear *s* in the Sound Library."
         },
         {
           "text": "v",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *v* in the Sound Library."
+          "feedback": "*v* makes the sound in *van*. Play the recording again and listen for the difference. You can also hear *v* in the Sound Library."
         },
         {
           "text": "t",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *t* in the Sound Library."
+          "feedback": "*t* makes the sound in *tap*. Play the recording again and listen for the difference. You can also hear *t* in the Sound Library."
         }
       ],
       "review": {
@@ -1416,17 +1416,17 @@
         {
           "text": "At the end",
           "correct": true,
-          "feedback": "For example, *day*, *play* and *stay*."
+          "feedback": "You can see this in *day*, *play* and *stay*. English words rarely end in *ai*, so *ay* is used there."
         },
         {
           "text": "In the middle",
           "correct": false,
-          "feedback": "*ai* is often found within words."
+          "feedback": "That is where *ai* is often found, as in *rain*."
         },
         {
           "text": "Only at the start",
           "correct": false,
-          "feedback": "Look at *day*, *play* and *stay*."
+          "feedback": "Look at *day*, *play* and *stay*. Where is *ay* in each one?"
         }
       ],
       "review": {
@@ -1441,7 +1441,7 @@
         {
           "text": "*toy*",
           "correct": true,
-          "feedback": "*oi* and *oy* are alternative spellings of the same sound."
+          "feedback": "*coin* and *toy* have the same vowel sound. *oi* is often in the middle of a word and *oy* is often at the end."
         },
         {
           "text": "*cow*",
@@ -1496,7 +1496,7 @@
         {
           "text": "*few*",
           "correct": true,
-          "feedback": "*few* and *pew* have the /yoo/ sound."
+          "feedback": "Say *few* slowly. You can hear a small “y” sound before the vowel, as in *you*. *pew* has it too."
         },
         {
           "text": "*grew*",
@@ -1526,7 +1526,7 @@
         {
           "text": "Short *i* sound",
           "correct": true,
-          "feedback": "*gym* and *myth* have this sound."
+          "feedback": "Say *gym* slowly. The *y* makes the same sound as *i* in *pin*. *myth* has this sound too."
         },
         {
           "text": "Long *i* sound",
@@ -1551,22 +1551,22 @@
         {
           "text": "y",
           "correct": true,
-          "feedback": "That is the sound for *y*."
+          "feedback": "This is the sound for *y*, as in *yes*."
         },
         {
           "text": "w",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *w* in the Sound Library."
+          "feedback": "*w* makes the sound in *web*. Play the recording again and listen for the difference. You can also hear *w* in the Sound Library."
         },
         {
           "text": "j",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *j* in the Sound Library."
+          "feedback": "*j* makes the sound in *jam*. Play the recording again and listen for the difference. You can also hear *j* in the Sound Library."
         },
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
+          "feedback": "*u* makes the sound in *umbrella*. Play the recording again and listen for the difference. You can also hear *u* in the Sound Library."
         }
       ],
       "review": {
@@ -1608,22 +1608,22 @@
         {
           "text": "b",
           "correct": true,
-          "feedback": "That is the sound for *b*."
+          "feedback": "This is the sound for *b*, as in *bat*."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
+          "feedback": "*d* makes the sound in *dog*. Play the recording again and listen for the difference. You can also hear *d* in the Sound Library."
         },
         {
           "text": "p",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *p* in the Sound Library."
+          "feedback": "*p* makes the sound in *pan*. Play the recording again and listen for the difference. You can also hear *p* in the Sound Library."
         },
         {
           "text": "g",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *g* in the Sound Library."
+          "feedback": "*g* makes the sound in *goat*. Play the recording again and listen for the difference. You can also hear *g* in the Sound Library."
         }
       ],
       "review": {
@@ -1639,22 +1639,22 @@
         {
           "text": "i",
           "correct": true,
-          "feedback": "That is the sound for *i*."
+          "feedback": "This is the sound for *i*, as in *ink*."
         },
         {
           "text": "e",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *e* in the Sound Library."
+          "feedback": "*e* makes the sound in *egg*. Play the recording again and listen for the difference. You can also hear *e* in the Sound Library."
         },
         {
           "text": "a",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for a in the Sound Library."
+          "feedback": "*a* makes the sound in *ant*. Play the recording again and listen for the difference. You can also hear *a* in the Sound Library."
         },
         {
           "text": "u",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *u* in the Sound Library."
+          "feedback": "*u* makes the sound in *umbrella*. Play the recording again and listen for the difference. You can also hear *u* in the Sound Library."
         }
       ],
       "review": {
@@ -1670,17 +1670,17 @@
         {
           "text": "/m/, held cleanly",
           "correct": true,
-          "feedback": "This is a pure sound, with nothing added."
+          "feedback": "This is a pure sound, with nothing added. A pure sound is easier to blend."
         },
         {
           "text": "“muh”",
           "correct": false,
-          "feedback": "The extra “uh” can make blending difficult."
+          "feedback": "The extra “uh” gets in the way of blending. “muh-a-tuh” does not sound like *mat*."
         },
         {
           "text": "“em”",
           "correct": false,
-          "feedback": "That is the name of the letter."
+          "feedback": "That is the name of the letter. Children need the sound to read words."
         }
       ],
       "review": {
@@ -1695,7 +1695,7 @@
         {
           "text": "*box*",
           "correct": true,
-          "feedback": "*x* commonly represents /k/ and /s/."
+          "feedback": "Say *box* slowly. The *x* at the end makes two sounds, /k/ and /s/."
         },
         {
           "text": "*zip*",
@@ -1720,7 +1720,7 @@
         {
           "text": "Bring the sounds together to say the word",
           "correct": true,
-          "feedback": "This is blending."
+          "feedback": "The child has said each sound. Blending joins them to make the word *hen*."
         },
         {
           "text": "Say the letter names",
@@ -1730,7 +1730,7 @@
         {
           "text": "Look for a rhyming word",
           "correct": false,
-          "feedback": "The next step is to join the sounds."
+          "feedback": "A rhyming word such as *pen* does not help the child to read this one. The next step is to join the sounds."
         }
       ],
       "review": {
@@ -1795,7 +1795,7 @@
         {
           "text": "*trip*",
           "correct": true,
-          "feedback": "*tr* is an R-blend."
+          "feedback": "You can hear both /t/ and /r/ at the start of *trip*. The second letter is *r*, so *tr* is an R-blend."
         },
         {
           "text": "*flag*",
@@ -1815,12 +1815,12 @@
     },
     "f9": {
       "type": "multiple-choice",
-      "question": "How many sounds are in help?",
+      "question": "How many sounds are in *help*?",
       "options": [
         {
           "text": "4",
           "correct": true,
-          "feedback": "/h/ /e/ /l/ /p/"
+          "feedback": "You can hear /h/ /e/ /l/ /p/. *l* and *p* are a blend at the end, so each one keeps its own sound."
         },
         {
           "text": "3",
@@ -1845,7 +1845,7 @@
         {
           "text": "3",
           "correct": true,
-          "feedback": "/b/, the sound for *oa*, and /t/."
+          "feedback": "You can hear /b/, then one sound for *oa*, then /t/. *o* and *a* work together."
         },
         {
           "text": "4",
@@ -1870,17 +1870,17 @@
         {
           "text": "*this*",
           "correct": true,
-          "feedback": "You can feel a buzz in your throat."
+          "feedback": "Put your hand on your throat and say *this*. You can feel a buzz, so the sound is voiced."
         },
         {
           "text": "*thin*",
           "correct": false,
-          "feedback": "The *th* in *thin* is unvoiced."
+          "feedback": "Put your hand on your throat and say the start of *thin*. There is no buzz, only air, so the sound is unvoiced."
         },
         {
           "text": "*bath*",
           "correct": false,
-          "feedback": "The *th* in *bath* is unvoiced."
+          "feedback": "Put your hand on your throat and say the end of *bath*. There is no buzz, only air, so the sound is unvoiced."
         }
       ],
       "review": {
@@ -1895,7 +1895,7 @@
         {
           "text": "*shop*",
           "correct": true,
-          "feedback": "*sh* represents one sound."
+          "feedback": "*s* and *h* work together to make one sound at the start of *shop*."
         },
         {
           "text": "*stop*",
@@ -1920,7 +1920,7 @@
         {
           "text": "A trigraph",
           "correct": true,
-          "feedback": "Three letters represent one sound."
+          "feedback": "“Tri” means three. In *light*, the three letters *igh* make one sound."
         },
         {
           "text": "A digraph",
@@ -1930,7 +1930,7 @@
         {
           "text": "A consonant blend",
           "correct": false,
-          "feedback": "The letters represent one vowel sound."
+          "feedback": "In a blend, you can hear every letter. Here, three letters make only one vowel sound."
         }
       ],
       "review": {
@@ -1945,7 +1945,7 @@
         {
           "text": "*dress*",
           "correct": true,
-          "feedback": "*s* is doubled after a short vowel."
+          "feedback": "*dress* has one beat and a short vowel before /s/, so the *s* is doubled."
         },
         {
           "text": "*desk*",
@@ -1970,7 +1970,7 @@
         {
           "text": "It is silent and changes the vowel sound",
           "correct": true,
-          "feedback": "Compare *kit* and *kite*."
+          "feedback": "You cannot hear the *e*, but it changes the *i*. Compare *kit*, with a short vowel, and *kite*, with a long one."
         },
         {
           "text": "It adds a sound at the end",
@@ -2226,7 +2226,7 @@
         {
           "text": "“Let's say the sounds and blend them together.”",
           "correct": true,
-          "feedback": "In We Do, you practise together."
+          "feedback": "“Let’s” is the clue. In We Do, you and the child practise together."
         },
         {
           "text": "“Watch and listen to how I read this word.”",
@@ -2251,17 +2251,17 @@
         {
           "text": "Revisit the target sounds and practise the example words",
           "correct": true,
-          "feedback": "This helps you to model accurately and confidently."
+          "feedback": "If you have practised the sounds and words, you can model them clearly and give the children your full attention."
         },
         {
           "text": "Memorise the storybook",
           "correct": false,
-          "feedback": "Preparation focuses on the objectives, sounds, words and materials."
+          "feedback": "Power Up does not depend on knowing a story by heart. Prepare the sounds, the words and your materials."
         },
         {
           "text": "Prepare a test for the children",
           "correct": false,
-          "feedback": "Power Up builds confidence through practice."
+          "feedback": "Children build confidence through practice and encouragement. A test can make them afraid of mistakes."
         }
       ],
       "review": {
@@ -2281,22 +2281,22 @@
         {
           "text": "t",
           "correct": true,
-          "feedback": "That is the sound for *t*."
+          "feedback": "This is the sound for *t*, as in *tap*."
         },
         {
           "text": "d",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *d* in the Sound Library."
+          "feedback": "*d* makes the sound in *dog*. Play the recording again and listen for the difference. You can also hear *d* in the Sound Library."
         },
         {
           "text": "p",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *p* in the Sound Library."
+          "feedback": "*p* makes the sound in *pan*. Play the recording again and listen for the difference. You can also hear *p* in the Sound Library."
         },
         {
           "text": "k",
           "correct": false,
-          "feedback": "Play the recording again and compare it with the sound for *k* in the Sound Library."
+          "feedback": "*k* makes the sound in *kit*. Play the recording again and listen for the difference. You can also hear *k* in the Sound Library."
         }
       ],
       "review": {
@@ -2415,15 +2415,16 @@
       "type": "scenario",
       "situation": "Frequent interruptions",
       "question": "Which response is positive and constructive?",
-      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
       "options": [
         {
           "text": "“I love your excitement, but let's take turns talking so everyone can share.”",
-          "correct": true
+          "correct": true,
+          "feedback": "This notices the child’s excitement first, then says what to do: take turns. The child knows that you are not cross."
         },
         {
           "text": "“Please stop interrupting, it's disruptive.”",
-          "correct": false
+          "correct": false,
+          "feedback": "This says what is wrong, but not what to do instead. A child who was only excited may feel told off and stop joining in."
         }
       ]
     },
@@ -2431,15 +2432,16 @@
       "type": "scenario",
       "situation": "Disengaged child",
       "question": "Which response is positive and constructive?",
-      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
       "options": [
         {
           "text": "“Can you help me guess what might happen next in our story?”",
-          "correct": true
+          "correct": true,
+          "feedback": "This gives the child a small job and shows that you want their ideas. A guess has no wrong answer, so it is easy to join in."
         },
         {
           "text": "“Can you pay attention, please?”",
-          "correct": false
+          "correct": false,
+          "feedback": "This tells the child off without giving them a reason to listen. They may look at you, but still not be interested in the story."
         }
       ]
     },
@@ -2447,15 +2449,16 @@
       "type": "scenario",
       "situation": "Disruptive behaviour",
       "question": "Which response is positive and constructive?",
-      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
       "options": [
         {
           "text": "“Let's use our quiet voices so that everyone can enjoy the story.”",
-          "correct": true
+          "correct": true,
+          "feedback": "This says what you want, a quiet voice, and gives a kind reason. “Our” and “everyone” include the child in the group."
         },
         {
           "text": "“Stop making noise and sit still.”",
-          "correct": false
+          "correct": false,
+          "feedback": "This tells the children what not to do. Young children find it easier to follow when you say what to do instead."
         }
       ]
     },
@@ -2463,15 +2466,16 @@
       "type": "scenario",
       "situation": "Engaging a quiet group",
       "question": "Which response is positive and constructive?",
-      "explanation": "A constructive response acknowledges the child's feeling or energy and redirects positively. It keeps the mood warm while guiding the behaviour you want.",
       "options": [
         {
           "text": "“Let's try a fun activity. Raise your hand if you have a guess about what happens next!”",
-          "correct": true
+          "correct": true,
+          "feedback": "Raising a hand is an easy first step, so shy children can join in without speaking. It also gets everyone thinking about the story."
         },
         {
           "text": "“Everyone seems very quiet. I hope you're paying attention.”",
-          "correct": false
+          "correct": false,
+          "feedback": "Quiet children may be listening closely, or feeling shy. This sounds like blame, and may make them even quieter."
         }
       ]
     },
@@ -2578,19 +2582,21 @@
     "play-1-check-1": {
       "type": "multiple-choice",
       "question": "What is the main reason for Tuning In?",
-      "explanation": "Tuning In catches children’s attention and gets them thinking about the topic of the book before the story starts.",
       "options": [
         {
           "text": "To get children’s attention and get them thinking about the topic of the story",
-          "correct": true
+          "correct": true,
+          "feedback": "Tuning In catches children’s attention and gets them thinking about the topic. When the story starts, they already have something to look out for."
         },
         {
           "text": "To fill the time until everyone has arrived",
-          "correct": false
+          "correct": false,
+          "feedback": "It may look like that, but Tuning In has a purpose of its own. It prepares children for the story, so leave time for it even when everyone is there."
         },
         {
           "text": "To tire children out, so that they sit quietly",
-          "correct": false
+          "correct": false,
+          "feedback": "Tired children do not listen better. Tuning In should leave them curious about the story, not worn out."
         }
       ]
     },
@@ -2598,19 +2604,21 @@
       "type": "scenario",
       "situation": "You have just finished a fun moustache guessing game. The story is The Boy Who Wanted to Grow a Moustache.",
       "question": "What would you do?",
-      "explanation": "The question links the game to the story and gives children something to find out as they listen.",
       "options": [
         {
           "text": "Show the cover and ask, “We saw so many moustaches! Why do you think this boy wants one?”",
-          "correct": true
+          "correct": true,
+          "feedback": "The question links the game to the story and gives children something to find out as they listen."
         },
         {
           "text": "Say, “Game over. Now sit down and listen.”",
-          "correct": false
+          "correct": false,
+          "feedback": "This ends the fun and tells children that the story is the dull part. Use the game to make them curious about the book instead."
         },
         {
           "text": "Play the game twice more, because the children enjoyed it.",
-          "correct": false
+          "correct": false,
+          "feedback": "The children are ready for the story now. If the game goes on too long, they may lose interest, and there is less time to read."
         }
       ]
     },
@@ -2618,19 +2626,21 @@
       "type": "scenario",
       "situation": "You have a small room and a group that is already very excited.",
       "question": "What would you choose?",
-      "explanation": "Suit the activity to the children and the space. A song that ends softly lets everyone join in, then settles them for the story.",
       "options": [
         {
           "text": "A song with small actions that ends softly, on a topic from the story",
-          "correct": true
+          "correct": true,
+          "feedback": "Everyone can join in without needing much space. The soft ending settles the children for the story."
         },
         {
           "text": "A running game, because children like to move",
-          "correct": false
+          "correct": false,
+          "feedback": "Running in a small room is not safe, and it makes an excited group even livelier. Save it for a larger space."
         },
         {
           "text": "No Tuning In, because the children are already awake",
-          "correct": false
+          "correct": false,
+          "feedback": "Being awake is not the same as being ready to listen. The children still need help to settle and to start thinking about the story."
         }
       ]
     },
@@ -2677,38 +2687,42 @@
     "play-2-check-1": {
       "type": "multiple-choice",
       "question": "Why do children do activities after the story?",
-      "explanation": "The activities are related to the book. They help children to remember it, explore its ideas and become more interested in it.",
       "options": [
         {
           "text": "To explore the story further and deepen their interest in it",
-          "correct": true
+          "correct": true,
+          "feedback": "The activities are related to the book. They help children to remember it, explore its ideas and become more interested in it."
         },
         {
           "text": "To keep them busy until it is time to go home",
-          "correct": false
+          "correct": false,
+          "feedback": "Children may enjoy being busy, but the activity should bring them back to the story. Keep linking the two as they work."
         },
         {
           "text": "To test whether they were listening",
-          "correct": false
+          "correct": false,
+          "feedback": "The activity is not a test. You will hear what children remember when they talk about what they are making."
         }
       ]
     },
     "play-2-check-2": {
       "type": "multiple-choice",
       "question": "A storybook has three activities. What should you do?",
-      "explanation": "You can choose one activity to conduct. Trying it first helps you to explain it and spot the tricky steps.",
       "options": [
         {
           "text": "Choose one that suits the children, and try it before the session",
-          "correct": true
+          "correct": true,
+          "feedback": "One activity done well gives children time to talk and to try their own ideas. Trying it first helps you to explain it and spot the tricky steps."
         },
         {
           "text": "Rush through all three, so that nothing is left out",
-          "correct": false
+          "correct": false,
+          "feedback": "When you rush, children have no time to talk about the story or finish what they are making. One activity is enough."
         },
         {
           "text": "Pick one when you arrive, so that it feels fresh",
-          "correct": false
+          "correct": false,
+          "feedback": "If you have not tried it, you may find a tricky step or a missing material when the children are already waiting."
         }
       ]
     },
@@ -2716,19 +2730,21 @@
       "type": "scenario",
       "situation": "You have just read A Fish Out of Water. The activity is to make a fish bowl.",
       "question": "How would you start?",
-      "explanation": "Connect the activity to the story first, then show children what to do.",
       "options": [
         {
           "text": "“Otto grew too big for his bowl! Let’s make him a new home. Watch me first.”",
-          "correct": true
+          "correct": true,
+          "feedback": "This connects the activity to Otto’s story first, then shows the children what to do."
         },
         {
           "text": "“Here are your plates and glue. You have ten minutes.”",
-          "correct": false
+          "correct": false,
+          "feedback": "The children know what they have, but not what to make or how it links to the story. A time limit can also make them rush."
         },
         {
           "text": "“Copy my fish bowl exactly, please.”",
-          "correct": false
+          "correct": false,
+          "feedback": "This does not mention the story and leaves no room for the children’s own ideas. Show your sample as one example only."
         }
       ]
     },
@@ -2736,19 +2752,21 @@
       "type": "scenario",
       "situation": "A child sounds out *map* very slowly. By the time they reach /p/, they have forgotten the first sound.",
       "question": "What would help most over the next few sessions?",
-      "explanation": "Quick recall leaves room in the child's mind to blend. Short, regular practice builds it.",
       "options": [
         {
           "text": "Short, playful revision of the letter sounds each time you meet",
-          "correct": true
+          "correct": true,
+          "feedback": "When a child knows the sounds quickly, they can use their attention to join them. A few minutes each time works better than one long practice."
         },
         {
           "text": "Longer words, so that the child has more practice",
-          "correct": false
+          "correct": false,
+          "feedback": "Longer words have more sounds to remember, which makes the problem harder. Practise the sounds first."
         },
         {
           "text": "Asking the child to learn *map* by heart",
-          "correct": false
+          "correct": false,
+          "feedback": "The child would know one word, but would have the same problem with the next one. Quick recall of the sounds helps with every word."
         }
       ]
     },
@@ -2756,19 +2774,21 @@
       "type": "scenario",
       "situation": "A child reads *said* as /s/ /ai/ /d/, then looks puzzled.",
       "question": "What would you say?",
-      "explanation": "The child used the sounds correctly. Naming the tricky part explains why it did not work, and keeps the child confident.",
       "options": [
         {
           "text": "“Good sounding out! This is a tricky word. The middle doesn't make its usual sound. It says *said*.”",
-          "correct": true
+          "correct": true,
+          "feedback": "The child used the sounds correctly. Naming the tricky part explains why it did not work, and keeps the child confident."
         },
         {
           "text": "“Try again. Every word can be sounded out if you work hard enough.”",
-          "correct": false
+          "correct": false,
+          "feedback": "This is not true, and the child has already tried hard. *said* is spelt in an unusual way, so the sounds alone do not give the word."
         },
         {
           "text": "“Write it ten times so that you remember.”",
-          "correct": false
+          "correct": false,
+          "feedback": "Copying does not explain what went wrong, and it can feel like a punishment. Show the child which part is tricky instead."
         }
       ]
     }

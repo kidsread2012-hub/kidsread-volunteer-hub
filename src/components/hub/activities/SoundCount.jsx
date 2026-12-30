@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { RecordingButton } from '../useRecording';
 import { Feedback, Stepper } from '../common';
-import SoundBoxes, { countSounds, plural } from './SoundBoxes';
+import Rich from '@/components/hub/Rich';
+import SoundBoxes, { countSounds, explainSounds, plural } from './SoundBoxes';
 
 export default function SoundCount({ activity }) {
   const [index, setIndex] = useState(0);
@@ -18,6 +19,12 @@ function CountWord({ item: { word, graphemes, recordingId } }) {
   const [answer, setAnswer] = useState(null);
   const total = countSounds(graphemes);
   const correct = answer === total;
+  const hint =
+    answer < total
+      ? 'There are more sounds than that. Say the word slowly and put up one finger for each sound you hear.'
+      : answer === word.length
+        ? `*${word}* has ${plural(word.length, 'letter')}, but count what you hear. Do any of the letters work together to make one sound?`
+        : 'That is too many. Say the word slowly and count each sound you hear, not each letter you see.';
 
   return (
     <div className="text-center">
@@ -46,14 +53,15 @@ function CountWord({ item: { word, graphemes, recordingId } }) {
       <div aria-live="polite" className="mt-5 text-left">
         {answer !== null && !correct && (
           <Feedback title="Not quite yet">
-            <p>Say the word slowly and count each sound you hear, not each letter you see. Then try another number.</p>
+            <p><Rich>{hint}</Rich></p>
           </Feedback>
         )}
         {correct && (
           <Feedback correct title={`Yes, ${plural(total, 'sound')}`}>
             <p>
-              <em>{word}</em> has {plural(word.length, 'letter')} and {plural(total, 'sound')}. Each dot below is one sound.
+              <em>{word}</em> has {plural(word.length, 'letter')} and {plural(total, 'sound')}. <Rich>{explainSounds(graphemes)}</Rich>
             </p>
+            <p className="mt-2">Each dot below is one sound.</p>
           </Feedback>
         )}
       </div>

@@ -5,7 +5,7 @@ import { useHub } from '../HubProvider';
 import { RecordingButton } from '../useRecording';
 import { Explanation, Feedback, PlaceholderNote } from '../common';
 import PutInOrder from './PutInOrder';
-import WordSort from './WordSort';
+import WordSort, { SortReasons } from './WordSort';
 import { shuffle } from './shuffle';
 import Rich from '@/components/hub/Rich';
 
@@ -52,7 +52,9 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
       <div>
         <p className="font-semibold mb-3"><Rich>{question.question}</Rich></p>
         {resumed ? (
-          <Feedback correct title="You have already sorted these words" />
+          <Feedback correct title="You have already sorted these">
+            <SortReasons activity={activities[question.activityId]} />
+          </Feedback>
         ) : (
           <WordSort activity={{ ...activities[question.activityId], instruction: null }} onSolved={onSolved} />
         )}
