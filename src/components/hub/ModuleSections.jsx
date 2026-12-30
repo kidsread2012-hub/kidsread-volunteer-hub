@@ -91,15 +91,17 @@ function GettingStarted() {
   const c = components.find((x) => !x.focus);
   const module = modules.find((m) => m.component.id === c.id);
   const { status } = getModuleState(module, progress);
+  const finished = status === 'completed';
   return (
-    <section className={`${CARD} mt-6 p-5 md:p-6 flex flex-wrap items-center gap-4`}>
+    <section className={`${CARD} mt-6 p-5 md:p-6 flex flex-wrap items-center gap-4 ${finished ? '' : 'border-2 border-primary'}`}>
       <ComponentIcon component={c} />
       <div className="flex-1 basis-64">
-        <h2 className="text-xl font-bold">{status === 'completed' ? c.title : `New here? ${c.title}`}</h2>
+        <h2 className={finished ? 'text-xl font-bold' : 'text-2xl font-bold'}>{finished ? c.title : 'New to kidsREAD? Start here'}</h2>
+        {!finished && <p className="font-semibold">{c.title}</p>}
         <p className="text-muted-foreground">{module.description}</p>
         {status !== 'not_started' && <StatusLabel status={status} />}
       </div>
-      <Button asChild variant={status === 'completed' ? 'outline' : 'default'} className="h-11 px-5">
+      <Button asChild variant={finished ? 'outline' : 'default'} className="h-12 px-6 text-base">
         <Link to={`/learning/${module.id}`} aria-label={`${ACTION[status]} ${c.title}`}>
           {ACTION[status]} <ArrowRight aria-hidden="true" />
         </Link>
