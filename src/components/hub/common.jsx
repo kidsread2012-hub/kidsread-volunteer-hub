@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle2, Circle, CircleDot, Info, Lightbulb } from 'lucide-react';
+import { CheckCircle2, Circle, CircleDot, Clock, Info, Lightbulb } from 'lucide-react';
 import Rich from '@/components/hub/Rich';
 
 export const PAGE = 'max-w-5xl mx-auto px-4 md:px-8 py-8 md:py-10 pb-28 md:pb-12';
@@ -30,12 +30,28 @@ const STATUS = {
   not_started: { label: 'Not started', icon: Circle, cls: 'text-muted-foreground' },
 };
 
-export function StatusLabel({ status }) {
+/** "58 minutes", or "2 hours" to the nearest half hour once it is long. */
+export function totalTime(list) {
+  const minutes = list.reduce((sum, m) => sum + (m.minutes ?? 0), 0);
+  return minutes < 90 ? `${minutes} minutes` : `${Math.round(minutes / 30) / 2} hours`;
+}
+
+/** The time a module or part takes, always with a clock so it is easy to spot. */
+export function TimeLabel({ children, className = '' }) {
+  return (
+    <span className={`inline-flex items-center gap-1.5 text-sm font-semibold ${className}`}>
+      <Clock className="w-4 h-4 text-primary" aria-hidden="true" /> {children}
+    </span>
+  );
+}
+
+/** A module that has been started shows the minutes left instead of "In progress". */
+export function StatusLabel({ status, minutesLeft }) {
   const { label, icon: Icon, cls } = STATUS[status];
   return (
     <span className={`inline-flex items-center gap-1.5 text-sm font-medium ${cls}`}>
       <Icon className="w-4 h-4" aria-hidden="true" />
-      {label}
+      {status === 'in_progress' && minutesLeft ? `${minutesLeft} min left` : label}
     </span>
   );
 }

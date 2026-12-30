@@ -1,13 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, CircleDot, MessagesSquare, Volume2, Zap } from 'lucide-react';
+import { ArrowRight, MessagesSquare, Volume2, Zap } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { Button } from '@/components/ui/button';
 import { useHub } from './HubProvider';
 import { ComponentIcon, componentBar, componentStyle } from './ComponentHeading';
-import { CARD, ProgressBar, StatusLabel } from './common';
-
-const ICON = { completed: CheckCircle2, in_progress: CircleDot };
+import { CARD, ProgressBar, StatusLabel, TimeLabel, totalTime } from './common';
 
 /** Read and Play as smaller cards, then Power Up as the largest part, with its modules on show. */
 export default function ModuleSections() {
@@ -35,9 +33,12 @@ function PowerUpCard({ component: c }) {
           <Zap className="w-8 h-8" aria-hidden="true" />
         </span>
         <h3 className="flex-1 text-4xl font-bold">{c.title}</h3>
-        <p className="font-medium">
-          {done} of {list.length} modules done
-        </p>
+        <div className="flex flex-col items-start sm:items-end">
+          <TimeLabel>About {totalTime(list)}</TimeLabel>
+          <p className="font-medium">
+            {done} of {list.length} modules done
+          </p>
+        </div>
       </div>
       <p className="mt-4 text-xl font-semibold">{c.help}</p>
       <p className="mt-1">{c.emphasis}</p>
@@ -64,7 +65,6 @@ function PowerUpCard({ component: c }) {
 
 function PowerUpModule({ module: m }) {
   const { status, minutesLeft } = m.state;
-  const Icon = ICON[status];
   return (
     <li>
       <Link
@@ -76,9 +76,9 @@ function PowerUpModule({ module: m }) {
           {m.number}
         </span>
         <span className="flex-1 font-medium">{m.title}</span>
-        <span className="shrink-0 inline-flex items-center gap-1.5 text-sm text-muted-foreground">
-          {Icon && <Icon className="w-4 h-4 text-primary" aria-hidden="true" />}
-          {status === 'completed' ? 'Completed' : status === 'in_progress' ? `${minutesLeft} min left` : `${m.minutes} min`}
+        <span className="shrink-0 flex flex-col items-end">
+          <TimeLabel>{m.minutes} min</TimeLabel>
+          {status !== 'not_started' && <StatusLabel status={status} minutesLeft={minutesLeft} />}
         </span>
       </Link>
     </li>
@@ -106,7 +106,7 @@ function GettingStarted() {
   const { components, modules, progress } = useHub();
   const c = components.find((x) => !x.focus);
   const module = modules.find((m) => m.component.id === c.id);
-  const { status } = getModuleState(module, progress);
+  const { status, minutesLeft } = getModuleState(module, progress);
   const finished = status === 'completed';
   return (
     <section className={`${CARD} mt-6 p-5 md:p-6 flex flex-wrap items-center gap-4 ${finished ? '' : 'border-2 border-primary'}`}>
@@ -115,7 +115,10 @@ function GettingStarted() {
         <h2 className={finished ? 'text-xl font-bold' : 'text-2xl font-bold'}>{finished ? c.title : 'New to kidsREAD? Let’s get you started.'}</h2>
         {!finished && <p className="font-semibold">{c.title}</p>}
         <p className="text-muted-foreground">{module.description}</p>
-        {status !== 'not_started' && <StatusLabel status={status} />}
+        <p className="mt-1 flex flex-wrap gap-x-4">
+          <TimeLabel>About {module.minutes} minutes</TimeLabel>
+          {status !== 'not_started' && <StatusLabel status={status} minutesLeft={minutesLeft} />}
+        </p>
       </div>
       <Button asChild variant={finished ? 'outline' : 'default'} className="h-12 px-6 text-base">
         <Link to={`/learning/${module.id}`} aria-label={`${ACTION[status]} ${c.title}`}>
@@ -138,6 +141,7 @@ function PartCard({ component: c }) {
         <div className="flex items-center gap-3">
           <ComponentIcon component={c} />
           <span className="flex-1 text-xl md:text-2xl font-bold">{c.title}</span>
+          <TimeLabel className="hidden md:inline-flex">About {totalTime(list)}</TimeLabel>
           <span className="md:hidden text-sm text-muted-foreground">
             {done} of {list.length} done
           </span>
@@ -145,6 +149,7 @@ function PartCard({ component: c }) {
         </div>
         <h3 className="mt-3 md:mt-4 md:text-lg font-semibold">{c.help}</h3>
         <p className="md:hidden text-sm text-muted-foreground">{c.training}</p>
+        <TimeLabel className="mt-1 md:hidden">About {totalTime(list)}</TimeLabel>
         <p className="hidden md:block mt-1 mb-5 text-muted-foreground">
           {c.training}: {c.summary}
         </p>
