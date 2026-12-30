@@ -12,6 +12,8 @@ module.exports = {
   		colors: {
         // From the NLB kidsREAD logo
         nlb: { blue: '#1848b8', orange: '#e86820', red: '#e00838' },
+        // From the owl. The brown is a little lighter than in the logo.
+        owl: { teal: '#00868e', green: '#408028', brown: '#75452e' },
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
