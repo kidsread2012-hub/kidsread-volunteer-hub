@@ -8,22 +8,22 @@
     {
       "id": "read",
       "title": "Read",
-      "focus": "Storytelling",
-      "help": "Reading a story aloud",
-      "description": "Discover the joy of stories through storytelling and story play."
+      "focus": "Storytelling and reading aloud",
+      "help": "Learn storytelling and reading aloud",
+      "description": "Training to help you use your voice, bring characters to life, ask good questions and keep children listening."
     },
     {
       "id": "play",
       "title": "Play",
       "focus": "Hands-on activities",
-      "help": "Leading a Tuning In",
-      "description": "Explore story themes through engaging, hands-on activities."
+      "help": "Learn to lead a Tuning In",
+      "description": "Training to help you use songs, games and hands-on activities to bring children into a story."
     },
     {
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
-      "help": "Helping a child with sounds and blending",
+      "help": "Learn to help a child with sounds and blending",
       "emphasis": "Spend the most time here. This is where you learn to help a child read words.",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
@@ -61,9 +61,7 @@
     },
     {
       "id": "read",
-      "component": "read",
-      "title": "Storytelling and reading aloud",
-      "description": "How to prepare, tell a story and keep children involved."
+      "component": "read"
     },
     {
       "id": "play",

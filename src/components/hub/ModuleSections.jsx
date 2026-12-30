@@ -80,8 +80,8 @@ function QuickLink({ to, icon: Icon, children }) {
 function ChoiceHeading() {
   return (
     <>
-      <h2 className="text-2xl font-bold mt-10">What would you like help with?</h2>
-      <p className="text-muted-foreground mt-1 mb-5">Pick any, in any order.</p>
+      <h2 className="text-2xl font-bold mt-10">What would you like to learn?</h2>
+      <p className="text-muted-foreground mt-1 mb-5">Choose your volunteer training. You can do it in any order.</p>
     </>
   );
 }
@@ -128,7 +128,7 @@ function PartCard({ component: c }) {
           <ProgressBar value={done} max={list.length} label="Modules done" bar={componentBar(c.id)} />
         </div>
         <span className="mt-4 inline-flex items-center gap-2 font-medium text-primary">
-          See {list.length === 1 ? 'the module' : `all ${list.length} modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          See {list.length === 1 ? 'the training module' : `all ${list.length} training modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </span>
       </Link>
     </li>
