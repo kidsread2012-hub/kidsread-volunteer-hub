@@ -123,7 +123,7 @@ function PartCard({ component: c }) {
           <span className="text-2xl font-bold">{c.title}</span>
         </div>
         <h3 className="mt-4 text-lg font-semibold">{c.help}</h3>
-        <p className="mt-1 mb-5 text-muted-foreground">{c.description}</p>
+        <p className="mt-1 mb-5 text-muted-foreground">{c.summary}</p>
         <div className="mt-auto">
           <ProgressBar value={done} max={list.length} label="Modules done" bar={componentBar(c.id)} />
         </div>

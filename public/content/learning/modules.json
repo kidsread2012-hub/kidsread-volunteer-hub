@@ -9,22 +9,24 @@
       "id": "read",
       "title": "Read",
       "focus": "Storytelling and reading aloud",
-      "help": "Learn storytelling and reading aloud",
+      "help": "Learn to tell a story children love",
+      "summary": "Storytelling and reading aloud training: use your voice, act out characters and keep children listening.",
       "description": "Training to help you use your voice, bring characters to life, ask good questions and keep children listening."
     },
     {
       "id": "play",
       "title": "Play",
       "focus": "Hands-on activities",
-      "help": "Learn to lead a Tuning In",
+      "help": "Learn to get children excited for the story",
+      "summary": "Tuning In training: use songs, games and hands-on activities before you start reading.",
       "description": "Training to help you use songs, games and hands-on activities to bring children into a story."
     },
     {
       "id": "power-up",
       "title": "Power Up",
       "focus": "Phonics",
-      "help": "Learn to help a child with sounds and blending",
-      "emphasis": "Spend the most time here. This is where you learn to help a child read words.",
+      "help": "Learn to help a child read words",
+      "emphasis": "Phonics training: learn the sounds, how to blend them and how to help when a child gets stuck. Spend the most time here.",
       "description": "Build reading confidence through bite-sized reading activities.",
       "note": "Power Up is the new component for pilot clubs in 2027. Every volunteer is welcome to learn from it."
     }
