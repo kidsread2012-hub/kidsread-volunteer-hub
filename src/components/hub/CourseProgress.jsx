@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, PartyPopper } from 'lucide-react';
 import { getModuleState, getResumePoint, isCourseComplete } from '@/services';
 import { Button } from '@/components/ui/button';
+import { componentBar } from './ComponentHeading';
 import { useHub } from './HubProvider';
 import { CARD, ProgressBar } from './common';
 import Rich from '@/components/hub/Rich';
@@ -20,7 +21,7 @@ export default function CourseProgress() {
         {components.map((c) => {
           const list = modules.filter((m) => m.component.id === c.id);
           const completed = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
-          return list.length > 0 && <ProgressBar key={c.id} value={completed} max={list.length} label={c.title} />;
+          return list.length > 0 && <ProgressBar key={c.id} value={completed} max={list.length} label={c.title} bar={componentBar(c.id)} />;
         })}
       </div>
       <div className="flex flex-wrap items-center justify-between gap-4 mt-5">

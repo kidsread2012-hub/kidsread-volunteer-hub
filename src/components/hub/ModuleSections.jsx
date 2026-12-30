@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { Button } from '@/components/ui/button';
 import { useHub } from './HubProvider';
-import { ComponentIcon } from './ComponentHeading';
+import { ComponentIcon, componentBar } from './ComponentHeading';
 import { CARD, ProgressBar, StatusLabel } from './common';
 
 /** Getting Started on its own, then Read, Play and Power Up side by side as equal choices. */
@@ -60,7 +60,8 @@ export function PartCard({ component: c }) {
   const done = list.filter((m) => getModuleState(m, progress).status === 'completed').length;
   return (
     <li>
-      <Link to={`/learning#${c.id}`} className={`${CARD} h-full p-5 flex flex-col hover:border-primary`}>
+      <Link to={`/learning#${c.id}`} className={`${CARD} relative overflow-hidden h-full p-5 pt-7 flex flex-col hover:border-primary`}>
+        <span className={`absolute inset-x-0 top-0 h-2 ${componentBar(c.id)}`} aria-hidden="true" />
         <div className="flex items-center gap-3">
           <ComponentIcon component={c} />
           <span className="text-2xl font-bold">{c.title}</span>
@@ -68,7 +69,7 @@ export function PartCard({ component: c }) {
         <h3 className="mt-4 text-lg font-semibold">{c.help}</h3>
         <p className="mt-1 mb-5 text-muted-foreground">{c.description}</p>
         <div className="mt-auto">
-          <ProgressBar value={done} max={list.length} label="Modules done" />
+          <ProgressBar value={done} max={list.length} label="Modules done" bar={componentBar(c.id)} />
         </div>
         <span className="mt-4 inline-flex items-center gap-2 font-medium text-primary">
           See {list.length === 1 ? 'the module' : `all ${list.length} modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />

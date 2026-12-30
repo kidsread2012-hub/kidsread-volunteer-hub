@@ -9,9 +9,9 @@ import kidsreadLogo from '@/assets/kidsread-logo.webp';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
-  { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-blue-100 text-blue-900' },
-  { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-orange-100 text-orange-900' },
-  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-red-100 text-red-900' },
+  { to: '/sounds', icon: Volume2, title: 'Sound Library', text: 'Find a sound, its example words and teaching tips.', tone: 'bg-nlb-blue text-white' },
+  { to: '/videos', icon: PlaySquare, title: 'Video Library', text: 'Watch demonstrations as often as you like.', tone: 'bg-nlb-orange text-white' },
+  { to: '/progress', icon: BarChart3, title: 'My Progress', text: 'See the modules and knowledge checks you have completed.', tone: 'bg-nlb-red text-white' },
 ];
 
 export default function HomeLighter() {
@@ -36,7 +36,7 @@ export default function HomeLighter() {
 
   return (
     <div className={PAGE}>
-      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-blue-50 dark:bg-blue-950/40 border border-border p-5 md:p-8">
+      <section className="grid grid-cols-[1fr_auto] gap-x-4 md:gap-x-8 items-center rounded-3xl bg-blue-100 dark:bg-blue-950/40 border border-border p-5 md:p-8">
         <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-balance">{course.welcome}</h1>
         <img src={kidsreadLogo} alt="kidsREAD, an NLB initiative" width={672} height={852} className="w-24 sm:w-36 md:w-44 h-auto md:row-span-2" />
         <div className="col-span-2 md:col-span-1 mt-4">
