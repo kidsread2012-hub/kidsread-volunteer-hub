@@ -1536,7 +1536,8 @@
           "activityIds": [
             "blend-faster-stretch"
           ],
-          "status": "draft"
+          "status": "draft",
+          "visualVideoId": "drive-through-blending"
         },
         {
           "id": "sounds-that-cannot-be-stretched",
