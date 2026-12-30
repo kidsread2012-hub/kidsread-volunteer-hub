@@ -2633,6 +2633,104 @@
           "correct": false
         }
       ]
+    },
+    "play-activity-no-link": {
+      "type": "scenario",
+      "situation": "The children are colouring quietly. They are happy, but nobody has mentioned the story since you closed the book.",
+      "question": "What would you do?",
+      "explanation": "A question about the story turns colouring into a conversation, and children can keep working as they talk.",
+      "options": [
+        {
+          "text": "Sit with them and ask, “Which part of the story are you colouring? What happened next?”",
+          "correct": true
+        },
+        {
+          "text": "Leave them to it, because a quiet group means the activity is working.",
+          "correct": false
+        },
+        {
+          "text": "Stop the activity and read the whole story again.",
+          "correct": false
+        }
+      ]
+    },
+    "play-activity-not-like-sample": {
+      "type": "scenario",
+      "situation": "Everyone is making a fish bowl. One child has drawn a spaceship around the fish instead.",
+      "question": "What would you do?",
+      "explanation": "The child is using their own ideas. A question shows interest and brings the idea back to the story.",
+      "options": [
+        {
+          "text": "Say, “Your fish is in space! How did it get there from the pool?”",
+          "correct": true
+        },
+        {
+          "text": "Ask the child to start again, so that it looks like the sample.",
+          "correct": false
+        },
+        {
+          "text": "Say nothing, and move on to the next child.",
+          "correct": false
+        }
+      ]
+    },
+    "play-2-check-1": {
+      "type": "multiple-choice",
+      "question": "Why do children do activities after the story?",
+      "explanation": "The activities are related to the book. They help children to remember it, explore its ideas and become more interested in it.",
+      "options": [
+        {
+          "text": "To explore the story further and deepen their interest in it",
+          "correct": true
+        },
+        {
+          "text": "To keep them busy until it is time to go home",
+          "correct": false
+        },
+        {
+          "text": "To test whether they were listening",
+          "correct": false
+        }
+      ]
+    },
+    "play-2-check-2": {
+      "type": "multiple-choice",
+      "question": "A storybook has three activities. What should you do?",
+      "explanation": "You can choose one activity to conduct. Trying it first helps you to explain it and spot the tricky steps.",
+      "options": [
+        {
+          "text": "Choose one that suits the children, and try it before the session",
+          "correct": true
+        },
+        {
+          "text": "Rush through all three, so that nothing is left out",
+          "correct": false
+        },
+        {
+          "text": "Pick one when you arrive, so that it feels fresh",
+          "correct": false
+        }
+      ]
+    },
+    "play-2-check-3": {
+      "type": "scenario",
+      "situation": "You have just read A Fish Out of Water. The activity is to make a fish bowl.",
+      "question": "How would you start?",
+      "explanation": "Connect the activity to the story first, then show children what to do.",
+      "options": [
+        {
+          "text": "“Otto grew too big for his bowl! Let’s make him a new home. Watch me first.”",
+          "correct": true
+        },
+        {
+          "text": "“Here are your plates and glue. You have ten minutes.”",
+          "correct": false
+        },
+        {
+          "text": "“Copy my fish bowl exactly, please.”",
+          "correct": false
+        }
+      ]
     }
   }
 }

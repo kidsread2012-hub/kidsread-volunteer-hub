@@ -9,7 +9,7 @@
     {
       "id": "play",
       "title": "Play",
-      "description": "Playing into the story and guiding children through hands-on activities.",
+      "description": "Playing into the story, then exploring it through hands-on activities.",
       "component": "play"
     },
     {
@@ -1571,6 +1571,56 @@
               "Bringing the energy down with your voice and body",
               "Saying what the game and the story have in common",
               "A question that the story will answer"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "exploring-the-story",
+      "segment": "play",
+      "title": "Exploring the Story Through Activities",
+      "questions": [
+        {
+          "questionId": "play-activity-no-link"
+        },
+        {
+          "questionId": "play-activity-not-like-sample"
+        }
+      ],
+      "rehearsal": {
+        "goal": "Lead an activity that keeps children thinking about the story.",
+        "setting": "You have just finished reading “A Fish Out of Water” to eight children aged 4 to 6. The activity is to make a paper fish bowl, and your sample is ready.",
+        "steps": [
+          {
+            "task": "Close the book and introduce the activity. What do you say and do?",
+            "example": "“Poor Otto! He grew too big for every home he had. Let’s make him a new one.” I hold up my sample. “Here is mine. Watch how I start.”",
+            "children": "Children point at your sample. One asks if Otto can have a friend in his bowl.",
+            "lookFor": [
+              "A clear link between the story and the activity",
+              "A sample or a step that children can see",
+              "Short instructions, one step at a time"
+            ]
+          },
+          {
+            "task": "The children are busy making their fish bowls. How do you keep the story going while they work?",
+            "example": "I move around the group and sit beside each child. “You gave Otto lots of food! What happened in the story when he ate too much?”",
+            "children": "A child laughs and says, “He got SO big!” Another adds more pebbles and starts to explain why.",
+            "lookFor": [
+              "Questions about the story and the child’s own ideas",
+              "Time for children to answer",
+              "Help with a difficult step, without doing the work for them"
+            ]
+          },
+          {
+            "task": "It is almost time to stop, and two children have not finished. Bring the activity to a close.",
+            "example": "“Two more minutes, then we’ll share. It’s fine if yours isn’t finished.” Then: “Who would like to show us Otto’s new home? How will you look after him?”",
+            "children": "Three children show their bowls. One says that Otto should only get a little food each day.",
+            "lookFor": [
+              "A gentle warning before you stop",
+              "Children sharing what they made",
+              "A last question that comes back to the story"
             ]
           }
         ]

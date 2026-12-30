@@ -17,11 +17,11 @@
     {
       "id": "play",
       "title": "Play",
-      "focus": "Hands-on activities",
-      "help": "Learn to get children excited for the story",
-      "training": "Tuning In training",
-      "summary": "use songs, games and hands-on activities before you start reading.",
-      "description": "Training to help you use songs, games and hands-on activities to bring children into a story."
+      "focus": "Tuning In and activities",
+      "help": "Learn to make a story fun, before and after reading",
+      "training": "Tuning In and activities training",
+      "summary": "get children excited for the story, then explore it together with hands-on activities.",
+      "description": "Training to help you tune children in to a story, then deepen their interest with activities related to the book."
     },
     {
       "id": "power-up",
@@ -70,8 +70,8 @@
     {
       "id": "play",
       "component": "play",
-      "title": "Playing into the story",
-      "description": "Why Tuning In matters, and how to lead it well."
+      "title": "Before and after the story",
+      "description": "Tune children in before you read, then explore the story together afterwards."
     },
     {
       "id": "foundational",
@@ -903,7 +903,7 @@
       "id": "play-1",
       "number": 1,
       "title": "Playing Into the Story",
-      "description": "Learn why Tuning In matters, how to prepare and lead it, and how to turn a game or song into the start of a story.",
+      "description": "Before the story: learn why Tuning In matters, how to prepare and lead it, and how to turn a game or song into the start of a story.",
       "minutes": 15,
       "track": "play",
       "required": false,
@@ -1017,7 +1017,105 @@
           "id": "summary",
           "type": "summary",
           "title": "Module summary",
-          "body": "- **Tuning In has a purpose.** It welcomes children, catches their attention and gets them thinking about the story.\n- **Prepare early.** Read the whole book before the day of the session.\n- **Join in.** Children are more likely to take part when you do.\n- **Always link back.** One or two sentences turn a game into the start of a story.\n- **Take your time.** Enjoy the book and the children.\n\nNext, choose from the [Tuning In Activities](/play)."
+          "body": "- **Tuning In has a purpose.** It welcomes children, catches their attention and gets them thinking about the story.\n- **Prepare early.** Read the whole book before the day of the session.\n- **Join in.** Children are more likely to take part when you do.\n- **Always link back.** One or two sentences turn a game into the start of a story.\n- **Take your time.** Enjoy the book and the children.\n\nNext, choose from the [Tuning In Activities](/play), or go on to [Play Module 2](/learning/play-2) for the activities that come after the story."
+        }
+      ]
+    },
+    {
+      "id": "play-2",
+      "number": 2,
+      "title": "Exploring the Story Through Activities",
+      "description": "After the story: learn how to choose, prepare and lead a kidsREAD activity that deepens children’s interest in the book.",
+      "minutes": 12,
+      "track": "play",
+      "required": false,
+      "status": "draft",
+      "screens": [
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "What you will learn",
+          "body": "Play carries on after the last page. The kidsREAD activities let children make, move, talk and find out more about the story they have just heard.",
+          "items": [
+            "Explain how activities deepen children’s interest in a book.",
+            "Choose and prepare an activity before the day of the session.",
+            "Lead an activity in five steps.",
+            "Keep linking the activity back to the story."
+          ]
+        },
+        {
+          "id": "why-activities-matter",
+          "type": "lesson",
+          "title": "Why activities matter",
+          "body": "Tuning In opens the story. **The activities afterwards help children to stay with it for longer.** Open each card to see what they do.",
+          "activityIds": [
+            "play-activities-why"
+          ]
+        },
+        {
+          "id": "more-than-a-craft",
+          "type": "lesson",
+          "title": "More than a craft",
+          "body": "You have just read *A Fish Out of Water*, about a boy whose pet fish grows and grows. The activity is to make a paper fish bowl.\n\n### Only a craft\n\n> “Colour the fish, then stick it on the plate. Hurry, we have ten minutes.”\n\nThe children make a fish bowl. Nobody mentions the story again.\n\n### Exploring the story\n\n> “Otto grew too big for his bowl! Let’s make him a new home. What will he need in it?”\n\nAs they work, you ask more questions.\n\n> “Why did Otto grow so big? How would you look after him?”\n\nThe children make the same fish bowl. This time they are also **remembering the story, sharing ideas and thinking about how to care for a pet**.\n\nThe materials are the same. What you say makes the difference."
+        },
+        {
+          "id": "choose-and-prepare",
+          "type": "lesson",
+          "title": "Choose and prepare an activity",
+          "body": "Each storybook has two or three activities, and you can choose one to conduct. Get ready before the day of the session.\n\n1. **Read the whole storybook.** Know what happens and what the story is about.\n2. **Look through the activities.** Most are in the children’s Activity Book. The Volunteer Resource Guidebook has the instructions and tips, and some materials are in its annex.\n3. **Choose the one that suits your children.** Think about their ages, the time you have and what they enjoy.\n4. **Try it yourself.** You will find the tricky steps, and you will have a sample to show.\n5. **Prepare the materials.** Check that there is enough for every child, and cut anything that takes time.\n\n### How much time is there?\n\n- **Regular kidsREAD clubs:** 25 minutes\n- **kidsREAD@Home:** 15 minutes\n- **2027 pilot clubs only:** 20 minutes in Session 2, using the Play Activity Book"
+        },
+        {
+          "id": "lead-an-activity",
+          "type": "lesson",
+          "title": "Lead an activity in five steps",
+          "body": "1. **Prepare.** Know the activity and its theme, and have the materials ready.\n2. **Explain.** Connect the activity to the story, then show the children what to do. Explain any new words.\n\n   > “Otto needs a new home. Watch how I make mine first.”\n\n3. **Engage.** Ask questions, give examples and invite children to share their ideas.\n\n   > “What did you put in your bowl? Why?”\n\n4. **Check.** Move around the group while children work. Help with a difficult step, but let the child do the rest.\n5. **Reinforce.** Bring everyone back together. Invite children to show what they made, and recap what they found out.\n\n   > “Tell us about your fish bowl. Which part of the story does it remind you of?”\n\nEnjoyment matters more than a perfect result or finishing every step.",
+          "videoIds": [
+            "play-leading-an-activity"
+          ],
+          "activityIds": [
+            "play-activity-steps"
+          ]
+        },
+        {
+          "id": "situations",
+          "type": "practice",
+          "title": "What would you do?",
+          "body": "Decide what you would do in each situation. For more practice, try [Helping Children During Play](/scenarios#helping-children-during-play).",
+          "activityIds": [
+            "play-activity-situations"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "type": "practice",
+          "title": "Rehearse an activity",
+          "body": "Go from the last page of the story to the end of an activity. Decide what you would say and do, then compare your approach.",
+          "rehearsalId": "exploring-the-story"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "play-2-check-1",
+            "play-2-check-2",
+            "play-2-check-3"
+          ]
+        },
+        {
+          "id": "get-ready",
+          "type": "practice",
+          "title": "Get ready for your next activity",
+          "body": "Choose an activity for your next storybook from the Volunteer Resource Guidebook. You can find the guidebooks in [Training Modules, under Play](/learning#play). Then use this list to get ready.",
+          "activityIds": [
+            "play-activity-checklist"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "- **Play comes before and after the story.** Tuning In opens the book, and the activities deepen children’s interest in it.\n- **Choose one activity and prepare it early.** Try it yourself before the day of the session.\n- **Follow five steps.** Prepare, explain, engage, check and reinforce.\n- **Keep coming back to the story.** Your questions turn a craft into a way to explore the book.\n- **Let children do the work.** Enjoying it matters more than finishing it."
         }
       ]
     },

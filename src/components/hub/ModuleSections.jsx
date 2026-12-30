@@ -136,7 +136,7 @@ function PartCard({ component: c }) {
           <ProgressBar value={done} max={list.length} label="Modules done" bar={componentBar(c.id)} />
         </div>
         <span className="hidden md:inline-flex mt-4 items-center gap-2 font-medium text-primary">
-          See {list.length === 1 ? 'the training module' : `all ${list.length} training modules`} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          See {list.length === 2 ? 'both' : `all ${list.length}`} training modules <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </span>
       </Link>
     </li>

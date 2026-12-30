@@ -1776,6 +1776,10 @@
       "answer": "Each storybook has two or three activities, and you can choose one.\n\n- **Prepare:** know the activity and get the materials ready.\n- **Explain:** connect it to the story and show what to do.\n- **Engage:** ask questions and invite ideas.\n- **Check:** help children as they work.\n- **Reinforce:** recap what they learnt.\n\nThe Volunteer Resource Guidebook has instructions and tips for every storybook.",
       "links": [
         {
+          "to": "/learning/play-2",
+          "label": "Play Module 2: Exploring the Story Through Activities"
+        },
+        {
           "to": "/play",
           "label": "Tuning In activities for any story"
         }
@@ -2281,11 +2285,15 @@
         "make play meaningful connect to the story",
         "more than craft"
       ],
-      "answer": "Play lets children explore the theme of a story through hands-on activities.\n\nTo keep it meaningful, connect the activity to the characters, events or ideas in the book, and talk about them while the children work.\n\n**You can say:**“Why do you think the bear needed a new house? What will yours have?”",
+      "answer": "Play helps children to enjoy a story more, before and after you read it.\n\n- **Before the story:** Tuning In gets children’s attention and gets them thinking about the topic of the book.\n- **After the story:** kidsREAD activities let children explore the book and deepen their interest in it.\n\nTo keep an activity meaningful, connect it to the characters, events or ideas in the book, and talk about them while the children work.\n\n**You can say:**“Why do you think the bear needed a new house? What will yours have?”",
       "links": [
         {
           "to": "/learning/play-1",
           "label": "Play Module 1: Playing Into the Story"
+        },
+        {
+          "to": "/learning/play-2",
+          "label": "Play Module 2: Exploring the Story Through Activities"
         },
         {
           "to": "/play",
@@ -2521,7 +2529,12 @@
         "prepare an activity"
       ],
       "answer": "- Read the instructions and know how the activity connects to the story.\n- Try it yourself first, especially if it is new to you.\n- Prepare the materials and any pieces that take time to cut.\n- Think about the questions children may ask.\n- Ask the lead volunteer or your club coordinator if an instruction is unclear.",
-      "links": [],
+      "links": [
+        {
+          "to": "/learning/play-2",
+          "label": "Play Module 2: Exploring the Story Through Activities"
+        }
+      ],
       "source": "kidsREAD Master Knowledge Base",
       "refs": [
         "ACT001",
