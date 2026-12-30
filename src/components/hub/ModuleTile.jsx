@@ -29,7 +29,7 @@ export default function ModuleTile({ module, heading: Heading }) {
       <p className={`text-muted-foreground flex-1 ${onlyModule ? 'mt-4' : 'mt-1'}`}>{module.description}</p>
       <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-4">
         <Clock className="w-4 h-4" aria-hidden="true" />
-        {module.minutes ? `About ${module.minutes} minutes` : 'Time to be confirmed'}
+        {!module.minutes ? 'Time to be confirmed' : state.status === 'in_progress' ? `About ${state.minutesLeft} min left` : `About ${module.minutes} minutes`}
       </p>
       {state.status === 'in_progress' && (
         <p className="text-sm text-muted-foreground mt-1">

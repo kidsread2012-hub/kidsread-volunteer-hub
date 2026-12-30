@@ -69,7 +69,7 @@ export default function Question({ question, solvedBefore = false, onSolved }) {
         <legend className="font-semibold mb-3"><Rich>{question.question}</Rich></legend>
         {type === 'audio-match' && (
           <div className="mb-4">
-            <RecordingButton id={question.recordingId} label="the sound" />
+            <RecordingButton id={question.recordingId} label="the sound" soundOnly />
           </div>
         )}
         {!isAnswerable(question, audio) && (

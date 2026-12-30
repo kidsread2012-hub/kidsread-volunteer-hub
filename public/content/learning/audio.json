@@ -3,122 +3,146 @@
     {
       "id": "sound-s",
       "label": "Sound for s and ss",
-      "url": "/audio/S.mp3"
+      "url": "/audio/S.mp3",
+      "soundOnlyUrl": "/audio/sound-only/S.mp3"
     },
     {
       "id": "sound-a",
       "label": "Sound for a",
-      "url": "/audio/A.mp3"
+      "url": "/audio/A.mp3",
+      "soundOnlyUrl": "/audio/sound-only/A.mp3"
     },
     {
       "id": "sound-t",
       "label": "Sound for t",
-      "url": "/audio/T.mp3"
+      "url": "/audio/T.mp3",
+      "soundOnlyUrl": "/audio/sound-only/T.mp3"
     },
     {
       "id": "sound-i",
       "label": "Short i sound (i, y as in gym)",
-      "url": "/audio/I.mp3"
+      "url": "/audio/I.mp3",
+      "soundOnlyUrl": "/audio/sound-only/I.mp3"
     },
     {
       "id": "sound-p",
       "label": "Sound for p",
-      "url": "/audio/P.mp3"
+      "url": "/audio/P.mp3",
+      "soundOnlyUrl": "/audio/sound-only/P.mp3"
     },
     {
       "id": "sound-n",
       "label": "Sound for n",
-      "url": "/audio/N.mp3"
+      "url": "/audio/N.mp3",
+      "soundOnlyUrl": "/audio/sound-only/N.mp3"
     },
     {
       "id": "sound-k",
       "label": "Sound for c, k and ck",
-      "url": "/audio/ck.mp3"
+      "url": "/audio/ck.mp3",
+      "soundOnlyUrl": "/audio/sound-only/ck.mp3"
     },
     {
       "id": "sound-e",
       "label": "Sound for e",
-      "url": "/audio/E.mp3"
+      "url": "/audio/E.mp3",
+      "soundOnlyUrl": "/audio/sound-only/E.mp3"
     },
     {
       "id": "sound-h",
       "label": "Sound for h",
-      "url": "/audio/H.mp3"
+      "url": "/audio/H.mp3",
+      "soundOnlyUrl": "/audio/sound-only/H.mp3"
     },
     {
       "id": "sound-r",
       "label": "Sound for r",
-      "url": "/audio/R.mp3"
+      "url": "/audio/R.mp3",
+      "soundOnlyUrl": "/audio/sound-only/R.mp3"
     },
     {
       "id": "sound-m",
       "label": "Sound for m",
-      "url": "/audio/M.mp3"
+      "url": "/audio/M.mp3",
+      "soundOnlyUrl": "/audio/sound-only/M.mp3"
     },
     {
       "id": "sound-d",
       "label": "Sound for d",
-      "url": "/audio/D.mp3"
+      "url": "/audio/D.mp3",
+      "soundOnlyUrl": "/audio/sound-only/D.mp3"
     },
     {
       "id": "sound-g",
       "label": "Sound for g",
-      "url": "/audio/G.mp3"
+      "url": "/audio/G.mp3",
+      "soundOnlyUrl": "/audio/sound-only/G.mp3"
     },
     {
       "id": "sound-o",
       "label": "Sound for o",
-      "url": "/audio/O.mp3"
+      "url": "/audio/O.mp3",
+      "soundOnlyUrl": "/audio/sound-only/O.mp3"
     },
     {
       "id": "sound-u",
       "label": "Sound for u",
-      "url": "/audio/U.mp3"
+      "url": "/audio/U.mp3",
+      "soundOnlyUrl": "/audio/sound-only/U.mp3"
     },
     {
       "id": "sound-l",
       "label": "Sound for l and ll",
-      "url": "/audio/L.mp3"
+      "url": "/audio/L.mp3",
+      "soundOnlyUrl": "/audio/sound-only/L.mp3"
     },
     {
       "id": "sound-f",
       "label": "Sound for f, ff and ph",
-      "url": "/audio/F.mp3"
+      "url": "/audio/F.mp3",
+      "soundOnlyUrl": "/audio/sound-only/F.mp3"
     },
     {
       "id": "sound-b",
       "label": "Sound for b",
-      "url": "/audio/B.mp3"
+      "url": "/audio/B.mp3",
+      "soundOnlyUrl": "/audio/sound-only/B.mp3"
     },
     {
       "id": "sound-j",
       "label": "Sound for j",
-      "url": "/audio/J.mp3"
+      "url": "/audio/J.mp3",
+      "soundOnlyUrl": "/audio/sound-only/J.mp3"
     },
     {
       "id": "sound-z",
       "label": "Sound for z and zz",
-      "url": "/audio/Z.mp3"
+      "url": "/audio/Z.mp3",
+      "soundOnlyUrl": "/audio/sound-only/Z.mp3"
     },
     {
       "id": "sound-w",
       "label": "Sound for w",
-      "url": "/audio/W.mp3"
+      "url": "/audio/W.mp3",
+      "soundOnlyUrl": "/audio/sound-only/W.mp3"
     },
     {
       "id": "sound-v",
       "label": "Sound for v",
-      "url": "/audio/V.mp3"
+      "url": "/audio/V.mp3",
+      "soundOnlyUrl": "/audio/sound-only/V.mp3"
     },
     {
       "id": "sound-y",
       "label": "Sound for y",
-      "url": "/audio/Y.mp3"
+      "url": "/audio/Y.mp3",
+      "soundOnlyUrl": "/audio/sound-only/Y.mp3"
     },
     {
       "id": "sound-x",
       "label": "Sound for x",
-      "url": "/audio/X.mp3"
+      "url": "/audio/X.mp3",
+      "soundOnlyUrl": "/audio/sound-only/X.mp3"
     },
     {
       "id": "sound-bl",
@@ -373,7 +397,48 @@
     {
       "id": "sound-P",
       "label": "Sound for P",
-      "url": "/audio/P.mp3"
+      "url": "/audio/P.mp3",
+      "soundOnlyUrl": "/audio/sound-only/P.mp3"
+    },
+    {
+      "id": "first-word-s",
+      "label": "An example word that starts with the sound for s",
+      "url": "/audio/first-word/S.mp3"
+    },
+    {
+      "id": "first-word-p",
+      "label": "An example word that starts with the sound for p",
+      "url": "/audio/first-word/P.mp3"
+    },
+    {
+      "id": "first-word-h",
+      "label": "An example word that starts with the sound for h",
+      "url": "/audio/first-word/H.mp3"
+    },
+    {
+      "id": "first-word-m",
+      "label": "An example word that starts with the sound for m",
+      "url": "/audio/first-word/M.mp3"
+    },
+    {
+      "id": "first-word-g",
+      "label": "An example word that starts with the sound for g",
+      "url": "/audio/first-word/G.mp3"
+    },
+    {
+      "id": "first-word-u",
+      "label": "An example word that starts with the sound for u",
+      "url": "/audio/first-word/U.mp3"
+    },
+    {
+      "id": "first-word-j",
+      "label": "An example word that starts with the sound for j",
+      "url": "/audio/first-word/J.mp3"
+    },
+    {
+      "id": "first-word-w",
+      "label": "An example word that starts with the sound for w",
+      "url": "/audio/first-word/W.mp3"
     },
     {
       "id": "m-pure",

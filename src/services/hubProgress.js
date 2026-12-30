@@ -70,6 +70,8 @@ export function getModuleState(module, progress) {
     completedDate: saved?.completedDate ?? null,
     done: module.screens.filter((s) => saved?.done.includes(s.id)).length,
     total: module.screens.length,
+    // An estimate: the module's time, shared equally between its screens.
+    minutesLeft: Math.max(1, Math.ceil((module.minutes * module.screens.filter((s) => !saved?.done.includes(s.id)).length) / module.screens.length)),
     checksDone: checks.filter((s) => saved?.checks.includes(s.id)).length,
     checksTotal: checks.length,
   };

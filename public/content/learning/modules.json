@@ -1320,9 +1320,11 @@
           "id": "lesson-3-5",
           "type": "lesson",
           "title": "Lesson 2.5: Helping children recognise and recall sounds",
-          "body": "Use the same five steps each time you introduce or revise a sound. A small action can help a sound to stick. For *s*, weave your hand like a snake as you say “ssssss”.",
+          "body": "Watch a volunteer turn letter sounds into a game.",
+          "firstVideoId": "letter-recall",
           "visual": {
             "type": "steps",
+            "title": "Five steps for every sound",
             "steps": [
               {
                 "title": "Show the letter",
@@ -1350,9 +1352,8 @@
               }
             ]
           },
-          "bodyAfter": "### When a child does not know the sound\n\nGive two choices, “this or that”. Choosing is easier than remembering, and the child still does the thinking.\n\n- **Show one card and offer two sounds.** Hold up *s* and ask, “Is it /s/ or /t/?”\n- **Show two cards and say one sound.** Hold up *s* and *t* and ask, “Which one says /s/?”\n\nChoose two sounds that are very different. If the child picks the wrong one, say the right sound together and come back to that card a little later.\n\n### When a child keeps saying the letter name\n\nThe child knows the letter, so start from there.\n\n- **Accept the name, then ask for the sound.** “Yes, that’s its name. What is its sound?”\n- **If the child is stuck, say it first.** “/s/. Your turn.”\n- **Use the picture or an action.** Point to the sun on the card and say, “/s/, *sun*.”\n- **Offer two sounds.** “Is it /s/ or /t/?”\n- **Say only the sound yourself.** Each time you point to *s*, say /s/, not “ess”.\n- **Come back to the card a few minutes later.** When the child says the sound, praise it: “You said the sound!”",
+          "bodyAfter": "### If the child does not know the sound\n\nGive two choices, “this or that”. Pick two sounds that are very different.\n\n- **One card, two sounds.** Hold up *s*. “Is it /s/ or /t/?”\n- **Two cards, one sound.** Hold up *s* and *t*. “Which one says /s/?”\n\nIf the answer is wrong, say the right sound together. Try that card again later.\n\n### If the child says the letter name\n\n- **Ask for the sound.** “Yes, that’s its name. What is its sound?”\n- **Still stuck? Say it first.** “/s/. Your turn.”\n- **Add an action.** Weave your hand like a snake as you say “ssssss”.\n- **Say only the sound yourself.** Point to *s* and say /s/, not “ess”.\n- **Try the card again later.** Praise the sound: “You said /s/!”",
           "videoIds": [
-            "letter-recall",
             "jolly-phonics-sounds"
           ],
           "status": "draft"

@@ -99,6 +99,8 @@ async function loadContent() {
     entries: byId(entries),
     sounds: byId(entries.flatMap((e) => e.parts)),
     audio: Object.fromEntries(files.audio.recordings.map((r) => [r.id, r.url])),
+    // The same recordings without the example word at the end, for activities where the word would give the answer away.
+    soundOnly: Object.fromEntries(files.audio.recordings.map((r) => [r.id, r.soundOnlyUrl])),
     guidance: byId(files.guidance.guidance),
     videos: files.videos.videos,
     activities: Object.fromEntries(

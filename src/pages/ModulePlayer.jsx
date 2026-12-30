@@ -144,6 +144,7 @@ function Summary({ module, screen }) {
 // Every screen can hold text, a worked example, more text, videos and activities, in that order.
 function Screen({ module, screen }) {
   const { videos, library, activities, practice } = useHub();
+  const firstVideo = videos.find((v) => v.id === screen.firstVideoId);
   const rehearsal = practice.scenarios.find((s) => s.id === screen.rehearsalId)?.rehearsal;
   // Sounds introduced here. Flashcards already carry their own link.
   const onCards = (screen.activityIds ?? []).flatMap((id) => activities[id]?.entryIds ?? []);
@@ -158,6 +159,11 @@ function Screen({ module, screen }) {
         </div>
       )}
       {screen.type !== 'summary' && screen.body && <Markdown>{screen.body}</Markdown>}
+      {firstVideo && (
+        <div className="mb-6">
+          <VideoPlayerCard video={firstVideo} />
+        </div>
+      )}
       {screen.type === 'objectives' && (
         <>
           <p className="mb-4">By the end of this module, you will be able to:</p>
