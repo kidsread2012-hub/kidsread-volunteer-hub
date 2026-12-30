@@ -27,9 +27,9 @@ function PowerUpCard({ component: c }) {
   const list = modules.filter((m) => m.component.id === c.id).map((m) => ({ ...m, state: getModuleState(m, progress) }));
   const done = list.filter((m) => m.state.status === 'completed').length;
   return (
-    <li className="lg:col-span-2 rounded-3xl bg-teal-800 text-white p-5 md:p-8">
+    <li className="lg:col-span-2 rounded-3xl border-2 border-primary/30 bg-teal-50 dark:bg-teal-950/40 p-5 md:p-8">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <span className="w-14 h-14 rounded-2xl shrink-0 flex items-center justify-center bg-white text-teal-800">
+        <span className="w-14 h-14 rounded-2xl shrink-0 flex items-center justify-center bg-teal-700 text-white">
           <Zap className="w-8 h-8" aria-hidden="true" />
         </span>
         <h3 className="flex-1 text-3xl md:text-4xl font-bold">{c.title}</h3>
@@ -46,7 +46,7 @@ function PowerUpCard({ component: c }) {
             <li key={m.id}>
               <Link
                 to={`/learning/${m.id}`}
-                className="h-full min-h-14 flex items-center gap-3 rounded-xl bg-card text-card-foreground px-4 py-2.5 hover:bg-secondary focus-visible:outline-white"
+                className="h-full min-h-14 flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-2.5 hover:border-primary"
               >
                 <Icon className="w-5 h-5 shrink-0 text-primary" aria-hidden="true" />
                 <span className="flex-1 font-medium">{m.title}</span>
@@ -68,7 +68,7 @@ function PowerUpCard({ component: c }) {
 
 function QuickLink({ to, icon: Icon, children }) {
   return (
-    <Link to={to} className="inline-flex items-center gap-2 min-h-11 rounded-lg border border-white px-4 font-medium hover:bg-teal-900 focus-visible:outline-white">
+    <Link to={to} className="inline-flex items-center gap-2 min-h-11 rounded-lg border border-primary bg-card text-primary px-4 font-medium hover:bg-secondary">
       <Icon className="w-4 h-4" aria-hidden="true" /> {children}
     </Link>
   );
