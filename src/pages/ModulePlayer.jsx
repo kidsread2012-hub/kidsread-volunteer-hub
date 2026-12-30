@@ -275,6 +275,7 @@ function Player({ module, screen }) {
   const previous = module.screens[index - 1];
   const next = module.screens[index + 1];
   const done = progress.modules[module.id]?.done ?? [];
+  const { status, minutesLeft } = getModuleState(module, progress);
 
   useEffect(() => {
     visit(module.id, screen.id);
@@ -299,6 +300,7 @@ function Player({ module, screen }) {
         </h1>
         <p className="flex items-center gap-1.5 text-muted-foreground mt-1 mb-4">
           <Clock className="w-4 h-4" aria-hidden="true" /> About {module.minutes} minutes
+          {done.length > 0 && status === 'in_progress' && <span className="font-semibold text-foreground">· {minutesLeft} min left</span>}
         </p>
         <ProgressBar value={module.screens.filter((s) => done.includes(s.id)).length} max={module.screens.length} label="Screens completed" />
         <div className="mt-4 empty:hidden">

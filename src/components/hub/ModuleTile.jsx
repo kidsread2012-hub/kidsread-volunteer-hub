@@ -1,10 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Clock } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { useHub } from './HubProvider';
 import { ComponentIcon, componentStyle } from './ComponentHeading';
-import { CARD, StatusLabel } from './common';
+import { CARD, StatusLabel, TimeLabel } from './common';
 
 export default function ModuleTile({ module, heading: Heading }) {
   const { progress } = useHub();
@@ -21,18 +21,17 @@ export default function ModuleTile({ module, heading: Heading }) {
         ) : (
           <ComponentIcon component={module.component} />
         )}
-        <StatusLabel status={state.status} />
+        <span className="flex flex-col items-end gap-0.5">
+          <TimeLabel>{module.minutes ? `${module.minutes} minutes` : 'Time to be confirmed'}</TimeLabel>
+          <StatusLabel status={state.status} minutesLeft={state.minutesLeft} />
+        </span>
       </div>
       {module.number && <p className="text-sm text-muted-foreground mt-4">{module.label}</p>}
       {/* Getting Started is a section with one module, so its title is already in the heading above. */}
       {!onlyModule && <Heading className={`text-lg font-semibold ${module.number ? '' : 'mt-4'}`}>{module.title}</Heading>}
       <p className={`text-muted-foreground flex-1 ${onlyModule ? 'mt-4' : 'mt-1'}`}>{module.description}</p>
-      <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-4">
-        <Clock className="w-4 h-4" aria-hidden="true" />
-        {!module.minutes ? 'Time to be confirmed' : state.status === 'in_progress' ? `About ${state.minutesLeft} min left` : `About ${module.minutes} minutes`}
-      </p>
       {state.status === 'in_progress' && (
-        <p className="text-sm text-muted-foreground mt-1">
+        <p className="text-sm text-muted-foreground mt-4">
           {state.done} of {state.total} screens completed
         </p>
       )}

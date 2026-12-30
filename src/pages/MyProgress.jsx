@@ -4,7 +4,7 @@ import { getModuleState } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
 import { useHub } from '@/components/hub/HubProvider';
 import ComponentHeading from '@/components/hub/ComponentHeading';
-import { CARD, PAGE, PageHeader, PlaceholderNote, StatusLabel } from '@/components/hub/common';
+import { CARD, PAGE, PageHeader, PlaceholderNote, StatusLabel, TimeLabel } from '@/components/hub/common';
 
 const formatDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -43,8 +43,9 @@ function ComponentModules({ component, modules, progress }) {
                   {s.done} of {s.total} screens · {s.checksDone} of {s.checksTotal} knowledge checks
                 </p>
               </div>
-              <div className="sm:text-right">
-                <StatusLabel status={s.status} />
+              <div className="flex flex-wrap gap-x-4 sm:flex-col sm:items-end">
+                <TimeLabel>{m.minutes} minutes</TimeLabel>
+                <StatusLabel status={s.status} minutesLeft={s.minutesLeft} />
                 {s.completedDate && <p className="text-sm text-muted-foreground">{formatDate(s.completedDate)}</p>}
               </div>
             </li>

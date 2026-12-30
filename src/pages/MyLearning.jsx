@@ -10,7 +10,7 @@ import ModuleTile from '@/components/hub/ModuleTile';
 import { useHub } from '@/components/hub/HubProvider';
 import useFolds from '@/components/hub/useFolds';
 import { getModuleState } from '@/services';
-import { CARD, PAGE, PageHeader, PlaceholderNote } from '@/components/hub/common';
+import { CARD, PAGE, PageHeader, PlaceholderNote, totalTime } from '@/components/hub/common';
 
 export default function MyLearning() {
   const { components, modules, progress } = useHub();
@@ -55,12 +55,6 @@ export default function MyLearning() {
       </div>
     </div>
   );
-}
-
-/** "58 minutes", or "2 hours" to the nearest half hour once it is long. */
-function totalTime(list) {
-  const minutes = list.reduce((sum, m) => sum + (m.minutes ?? 0), 0);
-  return minutes < 90 ? `${minutes} minutes` : `${Math.round(minutes / 30) / 2} hours`;
 }
 
 function sectionNote(list, progress) {
