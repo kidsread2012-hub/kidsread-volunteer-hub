@@ -1342,7 +1342,11 @@
               },
               {
                 "title": "Revisit the sound",
-                "text": "Play a quick game with it next time."
+                "text": "Play a quick game with it next time.",
+                "link": {
+                  "to": "/pilot/games?skill=letters",
+                  "label": "Find a game in the Games Bank"
+                }
               }
             ]
           },

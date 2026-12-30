@@ -82,6 +82,7 @@ for (const m of modules) {
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);
     for (const id of s.visual?.wordIds ?? []) link('word', id, at);
     for (const id of s.entryIds ?? []) link('entry', id, at);
+    for (const { link: to } of s.visual?.steps ?? []) if (to) check(to.label && to.to?.startsWith('/'), `${at}: a step has an incomplete link`);
   }
 }
 
