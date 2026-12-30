@@ -371,6 +371,25 @@
       ]
     },
     {
+      "id": "letter-writing",
+      "moduleId": "module-3",
+      "title": "Showing a child how to write a letter",
+      "description": "A volunteer shows how to write a letter on a cube, then passes the pen to a child to try. Goes with Lesson 2.8.",
+      "source": {
+        "type": "file",
+        "url": "/videos/letter-writing.mp4"
+      },
+      "duration": "0:31",
+      "thumbnail": "/videos/letter-writing.jpg",
+      "captions": false,
+      "transcript": false,
+      "keyPoints": [
+        "The volunteer shows how to write the letter first, while the children watch.",
+        "During the child’s turn, the volunteer stays close and watches.",
+        "The volunteer claps for the child afterwards."
+      ]
+    },
+    {
       "id": "holding-a-pencil",
       "moduleId": "module-3",
       "title": "How to hold a pencil",
