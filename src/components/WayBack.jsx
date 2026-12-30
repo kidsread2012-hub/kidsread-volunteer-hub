@@ -23,9 +23,17 @@ function save(trail) {
   }
 }
 
+// The section each inner page belongs to. The menu already goes Home, so a page
+// opened from there goes back to its section instead.
+const SECTIONS = [
+  { path: '/learning', label: 'Training Modules' },
+  { path: '/sounds', label: 'Sound Library' },
+  { path: '/pilot', label: '2027 Pilot Clubs' },
+];
+const sectionOf = ({ pathname }) => SECTIONS.find((s) => pathname.startsWith(`${s.path}/`));
+
 /** The name of the page on screen. A page can set its own with data-back-title. */
 function pageName() {
-  if (window.location.pathname === '/') return 'Home';
   const named = document.querySelector('#main [data-back-title]');
   return named?.dataset.backTitle || document.querySelector('#main h1')?.textContent.trim() || 'the last page';
 }
@@ -49,7 +57,7 @@ function returnTo({ top, open }) {
 /**
  * Wraps the pages. When a link on one page opens another, a bar offers the way back to the
  * first page by name, at the same spot. Moving between the screens of a module
- * (inside data-steps) keeps the link. Choosing a page from the menu clears it.
+ * (inside data-steps) keeps the link. From Home, it goes to the page's section. Choosing a page from the menu clears it.
  */
 export default function WayBack({ children }) {
   const location = useLocation();
@@ -83,7 +91,9 @@ export default function WayBack({ children }) {
         type === 'REPLACE' || samePage || kind === 'step'
           ? trail.current[from.key]
           : kind === 'page'
-            ? { ...spot, path: createPath(from) }
+            ? from.pathname === '/'
+              ? sectionOf(location)
+              : { ...spot, path: createPath(from) }
             : undefined;
       if (entry) {
         trail.current[location.key] = entry;
