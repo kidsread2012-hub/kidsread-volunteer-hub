@@ -97,8 +97,9 @@ function Player({ video }) {
   }
   return (
     <>
+      {/* With a picture, the button sits at the bottom so that it does not cover the face. */}
       {thumbnail && <img src={thumbnail} alt="" className={`${frame} object-cover`} />}
-      <div className={`${frame} flex flex-col items-center justify-center gap-3 p-4 text-center`}>
+      <div className={`${frame} flex flex-col items-center ${thumbnail ? 'justify-end' : 'justify-center'} gap-3 p-4 text-center`}>
         {source ? (
           <button
             type="button"
