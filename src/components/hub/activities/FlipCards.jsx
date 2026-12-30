@@ -7,7 +7,7 @@ export default function FlipCards({ activity }) {
   const [open, setOpen] = useState([]);
   const toggle = (i) => setOpen(open.includes(i) ? open.filter((n) => n !== i) : [...open, i]);
   return (
-    <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 items-start">
+    <ul className={`grid sm:grid-cols-2 gap-3 items-start ${activity.cards.length === 4 ? '' : 'lg:grid-cols-3'}`}>
       {activity.cards.map((card, i) => (
         <li key={card.title} className="rounded-xl border-2 border-border bg-card">
           <button
@@ -25,6 +25,14 @@ export default function FlipCards({ activity }) {
           {open.includes(i) && (
             <div className="px-4 pb-4 space-y-2">
               <p><Rich>{card.text}</Rich></p>
+              {card.steps && (
+                <ol className="list-decimal pl-5 space-y-1.5 marker:font-semibold marker:text-primary">
+                  {card.steps.map((step) => (
+                    <li key={step}><Rich>{step}</Rich></li>
+                  ))}
+                </ol>
+              )}
+              {card.after && <p><Rich>{card.after}</Rich></p>}
               {card.example && (
                 <p className="rounded-lg bg-secondary px-3 py-2">
                   <b>Example:</b> <Rich>{card.example}</Rich>

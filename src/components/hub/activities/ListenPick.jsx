@@ -37,7 +37,7 @@ export default function ListenPick({ activity }) {
         </p>
       )}
       <p className="mb-3">Play the sound, then choose its spelling.</p>
-      <RecordingButton key={round.target.id} id={round.target.recordingId} label="the sound" />
+      <RecordingButton key={round.target.id} id={round.target.recordingId} label="the sound" soundOnly />
       <div className="flex flex-wrap justify-center gap-3 my-5">
         {round.options.map((s) => (
           <button

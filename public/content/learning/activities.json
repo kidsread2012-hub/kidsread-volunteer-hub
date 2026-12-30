@@ -377,74 +377,99 @@
       "cards": [
         {
           "title": "Confuses letter names and sounds",
-          "text": "Acknowledge the name, then model the sound: “That is its name. Its sound is /m/.”"
+          "text": "Start with a choice. Then let the child do it alone.",
+          "steps": [
+            "Say, “That is its name. Its sound is /m/.”",
+            "Hold up *m* and *s*. Ask, “Which one says /m/?”",
+            "Show only *m*. Let the child say the sound alone."
+          ]
         },
         {
           "title": "Confuses visually similar letters",
-          "text": "Place the two letters side by side, such as *b* and *d*. Compare their shapes and say each sound."
+          "text": "Put the two letters side by side, such as *b* and *d*. Trace each one with a finger and say its sound."
         },
         {
           "title": "Forgets previously introduced sounds",
-          "text": "Return to a few familiar sounds at the start of the activity, and revisit them often through games."
+          "text": "Mix the forgotten card in with cards the child knows. Say the forgotten letter is *h*.",
+          "steps": [
+            "Show *h*. Say /h/ and let the child repeat it.",
+            "Show one card the child knows, then *h* again.",
+            "Show two cards the child knows, then *h*. Next time, show three.",
+            "If the child is stuck, say /h/ together and go back to one card."
+          ],
+          "after": "The child has to remember /h/ for a little longer each time. Do it again at the next session."
         },
         {
           "title": "Adds unnecessary sounds",
-          "text": "Say the sound again without the “uh”, and invite the child to copy you."
+          "text": "Help the child to say the sound without “uh”.",
+          "steps": [
+            "Say /p/, not “puh”. Say /f/, not “fuh”.",
+            "Let the child copy you.",
+            "If the “uh” is still there after two or three tries, move on. Try again another day."
+          ]
         }
       ]
     },
     "m3-words": {
       "type": "match",
-      "title": "Match letters to example words",
-      "instruction": "Choose the word that begins with each sound.",
+      "title": "Listen for the first sound",
+      "instruction": "Play each word. Which letter makes the first sound?",
       "pairs": [
         {
-          "left": "s",
-          "right": "sun",
-          "why": "Say it slowly: *sun* starts with /s/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 1",
+          "recordingId": "first-word-m",
+          "right": "*m*",
+          "why": "This word starts with the sound for *m*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "p",
-          "right": "pan",
-          "why": "Say it slowly: *pan* starts with /p/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 2",
+          "recordingId": "first-word-p",
+          "right": "*p*",
+          "why": "This word starts with the sound for *p*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "h",
-          "right": "hat",
-          "why": "Say it slowly: *hat* starts with /h/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 3",
+          "recordingId": "first-word-g",
+          "right": "*g*",
+          "why": "This word starts with the sound for *g*. It is the sound at the start of *goat*, not *giraffe*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "m",
-          "right": "mat",
-          "why": "Say it slowly: *mat* starts with /m/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 4",
+          "recordingId": "first-word-s",
+          "right": "*s*",
+          "why": "This word starts with the sound for *s*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "g",
-          "right": "goat",
-          "why": "Say it slowly: *goat* starts with /g/. It is the sound in *goat*, not the one at the start of *giraffe*.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 5",
+          "recordingId": "first-word-h",
+          "right": "*h*",
+          "why": "This word starts with the sound for *h*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "u",
-          "right": "umbrella",
-          "why": "Say it slowly: *umbrella* starts with /u/. It is the short sound, as in *up*, not the letter name.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 6",
+          "recordingId": "first-word-w",
+          "right": "*w*",
+          "why": "This word starts with the sound for *w*.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "j",
-          "right": "jam",
-          "why": "Say it slowly: *jam* starts with /j/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 7",
+          "recordingId": "first-word-u",
+          "right": "*u*",
+          "why": "This word starts with the sound for *u*. It is the short sound at the start of *up*, not the letter name.",
+          "hint": "Play the word again and say it aloud. Which sound do you say first?"
         },
         {
-          "left": "w",
-          "right": "web",
-          "why": "Say it slowly: *web* starts with /w/.",
-          "hint": "Say the sound first, then say each word on the list slowly. Which one starts the same way?"
+          "left": "Word 8",
+          "recordingId": "first-word-j",
+          "right": "*j*",
+          "why": "This word starts with the sound for *j*. If you thought of *gem*, you heard the right sound. But children learn the hard sound for *g* first, as in *goat*. So here, /g/ is always the hard sound, and the sound at the start of *gem* matches *j*.",
+          "hint": "Play the word again. Go by the sound you hear, not how the word might be spelt. The sound for *g* is the hard sound in *goat*. Is that what you hear?"
         }
       ]
     },

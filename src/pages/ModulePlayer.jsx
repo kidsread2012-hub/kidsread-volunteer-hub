@@ -141,9 +141,16 @@ function Summary({ module, screen }) {
   );
 }
 
+// Tinted boxes that set tips apart from the rest of a lesson.
+const PANEL = {
+  orange: { box: 'border-orange-400 bg-orange-50 dark:bg-orange-950/40', title: 'text-orange-800 dark:text-orange-200' },
+  red: { box: 'border-rose-500 bg-rose-50 dark:bg-rose-950/40', title: 'text-rose-800 dark:text-rose-200' },
+};
+
 // Every screen can hold text, a worked example, more text, videos and activities, in that order.
 function Screen({ module, screen }) {
   const { videos, library, activities, practice } = useHub();
+  const firstVideo = videos.find((v) => v.id === screen.firstVideoId);
   const rehearsal = practice.scenarios.find((s) => s.id === screen.rehearsalId)?.rehearsal;
   // Sounds introduced here. Flashcards already carry their own link.
   const onCards = (screen.activityIds ?? []).flatMap((id) => activities[id]?.entryIds ?? []);
@@ -158,6 +165,11 @@ function Screen({ module, screen }) {
         </div>
       )}
       {screen.type !== 'summary' && screen.body && <Markdown>{screen.body}</Markdown>}
+      {firstVideo && (
+        <div className="mb-6">
+          <VideoPlayerCard video={firstVideo} />
+        </div>
+      )}
       {screen.type === 'objectives' && (
         <>
           <p className="mb-4">By the end of this module, you will be able to:</p>
@@ -172,7 +184,12 @@ function Screen({ module, screen }) {
         </>
       )}
       {screen.visual && <Visual visual={screen.visual} />}
-      {screen.bodyAfter && <Markdown>{screen.bodyAfter}</Markdown>}
+      {screen.panels?.map(({ colour, title, body }) => (
+        <section key={title} className={`mb-5 rounded-2xl border-l-8 px-5 pt-5 pb-1 ${PANEL[colour].box}`}>
+          <h3 className={`text-xl mb-3 ${PANEL[colour].title}`}><Rich>{title}</Rich></h3>
+          <Markdown>{body}</Markdown>
+        </section>
+      ))}
       {screen.slides && <SlideDeck slides={screen.slides} />}
       {screen.videoIds?.length > 0 && (
         <div className={`my-6 grid gap-5 items-start ${screen.videoIds.length > 1 ? 'sm:grid-cols-2' : ''}`}>

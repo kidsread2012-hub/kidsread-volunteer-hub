@@ -7,11 +7,11 @@ import Rich from '@/components/hub/Rich';
 /**
  * Plays an approved recording from audio.json.
  * Without a recording `available` is false and nothing plays: pronunciation is
- * never generated.
+ * never generated. With `soundOnly`, the example word at the end is left out.
  */
-export function useRecording(id) {
-  const { audio } = useHub();
-  const url = audio[id];
+export function useRecording(id, { soundOnly = false } = {}) {
+  const hub = useHub();
+  const url = (soundOnly && hub.soundOnly[id]) || hub.audio[id];
   const [playing, setPlaying] = useState(false);
   const [played, setPlayed] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -33,8 +33,8 @@ export function useRecording(id) {
   return { available: Boolean(url), playing, played, failed, toggle };
 }
 
-export function RecordingButton({ id, label }) {
-  const rec = useRecording(id);
+export function RecordingButton({ id, label, soundOnly }) {
+  const rec = useRecording(id, { soundOnly });
   if (!rec.available) {
     return (
       <span className="inline-flex items-center gap-1.5 text-sm text-muted-foreground">

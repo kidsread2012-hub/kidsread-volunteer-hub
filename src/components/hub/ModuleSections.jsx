@@ -1,14 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, Circle, CircleDot, MessagesSquare, Volume2, Zap } from 'lucide-react';
+import { ArrowRight, CheckCircle2, CircleDot, MessagesSquare, Volume2, Zap } from 'lucide-react';
 import { getModuleState } from '@/services';
 import { Button } from '@/components/ui/button';
 import { useHub } from './HubProvider';
-import { ComponentIcon, componentBar } from './ComponentHeading';
+import { ComponentIcon, componentBar, componentStyle } from './ComponentHeading';
 import { CARD, ProgressBar, StatusLabel } from './common';
 
-const ICON = { completed: CheckCircle2, in_progress: CircleDot, not_started: Circle };
-const STATUS = { completed: 'Completed', in_progress: 'In progress' };
+const ICON = { completed: CheckCircle2, in_progress: CircleDot };
 
 /** Read and Play as smaller cards, then Power Up as the largest part, with its modules on show. */
 export default function ModuleSections() {
@@ -25,7 +24,7 @@ export default function ModuleSections() {
 }
 
 function PowerUpCard({ component: c }) {
-  const { modules, progress } = useHub();
+  const { modules, progress, tracks } = useHub();
   const list = modules.filter((m) => m.component.id === c.id).map((m) => ({ ...m, state: getModuleState(m, progress) }));
   const done = list.filter((m) => m.state.status === 'completed').length;
   return (
@@ -42,29 +41,46 @@ function PowerUpCard({ component: c }) {
       </div>
       <p className="mt-4 text-xl font-semibold">{c.help}</p>
       <p className="mt-1">{c.emphasis}</p>
-      <ul className="mt-5 grid lg:grid-cols-2 gap-2.5">
-        {list.map((m) => {
-          const Icon = ICON[m.state.status];
-          return (
-            <li key={m.id}>
-              <Link
-                to={`/learning/${m.id}`}
-                className="h-full min-h-14 flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-2.5 hover:border-primary"
-              >
-                <Icon className="w-5 h-5 shrink-0 text-primary" aria-hidden="true" />
-                <span className="flex-1 font-medium">{m.title}</span>
-                <span className="shrink-0 text-sm text-muted-foreground">{STATUS[m.state.status] ?? `${m.minutes} min`}</span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
+      {/* The same groups, numbers and order as on the Training Modules page. */}
+      {tracks.filter((t) => t.component === c.id).map((track) => (
+        <section key={track.id} className="mt-5">
+          <h4 className="font-semibold">{track.title}</h4>
+          <ul className="mt-2 grid lg:grid-cols-2 gap-2.5">
+            {list.filter((m) => m.track === track.id).map((m) => (
+              <PowerUpModule key={m.id} module={m} />
+            ))}
+          </ul>
+        </section>
+      ))}
       <div className="mt-5 flex flex-wrap gap-2.5">
         <QuickLink to="/scenarios#blending" icon={MessagesSquare}>Practise blending scenarios</QuickLink>
         <QuickLink to="/sounds" icon={Volume2}>Look up a sound</QuickLink>
         <QuickLink to="/learning#power-up" icon={ArrowRight}>More about Power Up</QuickLink>
       </div>
       <p className="mt-4 text-sm">{c.note}</p>
+    </li>
+  );
+}
+
+function PowerUpModule({ module: m }) {
+  const { status, minutesLeft } = m.state;
+  const Icon = ICON[status];
+  return (
+    <li>
+      <Link
+        to={`/learning/${m.id}`}
+        className="h-full min-h-14 flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-2.5 hover:border-primary"
+      >
+        <span className={`w-9 h-9 rounded-lg shrink-0 flex items-center justify-center font-bold ${componentStyle(m.component.id)}`}>
+          <span className="sr-only">Module </span>
+          {m.number}
+        </span>
+        <span className="flex-1 font-medium">{m.title}</span>
+        <span className="shrink-0 inline-flex items-center gap-1.5 text-sm text-muted-foreground">
+          {Icon && <Icon className="w-4 h-4 text-primary" aria-hidden="true" />}
+          {status === 'completed' ? 'Completed' : status === 'in_progress' ? `${minutesLeft} min left` : `${m.minutes} min`}
+        </span>
+      </Link>
     </li>
   );
 }

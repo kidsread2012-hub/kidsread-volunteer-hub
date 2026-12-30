@@ -10,7 +10,7 @@ const SPEEDS = [800, 500, 250];
 const SILENT = 'silent';
 
 function Tile({ grapheme, recordingId, active }) {
-  const rec = useRecording(recordingId);
+  const rec = useRecording(recordingId, { soundOnly: true });
   const silent = recordingId === SILENT;
   const note = silent ? 'Silent' : rec.failed ? 'Could not play' : rec.available ? 'Hear it' : 'To come';
   return (

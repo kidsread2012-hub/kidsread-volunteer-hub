@@ -78,6 +78,8 @@ for (const m of modules) {
     if (s.type === 'practice') check(s.activityIds?.length || s.rehearsalId, `${at}: no activities listed`);
     if (s.type === 'check') check(s.questionIds?.length, `${at}: no questions listed`);
     for (const id of s.videoIds ?? []) link('video', id, at);
+    for (const p of s.panels ?? []) check(['orange', 'red'].includes(p.colour) && p.title && p.body, `${at}: a panel is incomplete`);
+    if (s.firstVideoId) link('video', s.firstVideoId, at);
     for (const id of s.activityIds ?? []) check(activities[id], `${at}: unknown activity "${id}"`);
     for (const id of s.questionIds ?? []) check(questions[id], `${at}: unknown question "${id}"`);
     for (const id of s.visual?.wordIds ?? []) link('word', id, at);
@@ -128,7 +130,7 @@ for (const w of words) {
   }
 }
 for (const r of recordings) {
-  check(!r.url?.startsWith('/') || existsSync(`public${r.url}`), `audio.json: file not found: ${r.url}`);
+  for (const url of [r.url, r.soundOnlyUrl]) check(!url?.startsWith('/') || existsSync(`public${url}`), `audio.json: file not found: ${url}`);
 }
 
 const ACTIVITIES = ['flip-cards', 'match', 'word-sort', 'questions', 'flashcards', 'listen-pick', 'blending', 'build-word',
@@ -138,6 +140,7 @@ for (const [id, a] of Object.entries(activities)) {
   check(ACTIVITIES.includes(a.type), `${at}: unknown type "${a.type}"`);
   // Every answer that is marked right or wrong says why, and gives a hint until then.
   if (a.type === 'match') check(a.pairs?.every((p) => p.why && p.hint), `${at}: a pair has no "why" or "hint"`);
+  if (a.type === 'match') for (const p of a.pairs) if (p.recordingId) link('recording', p.recordingId, at);
   if (a.type === 'highlight') check(a.hint && a.words?.every((w) => w.note), `${at}: a word has no note, or the hint is missing`);
   if (a.type === 'word-sort') check(a.hint && (a.categories?.every((c) => c.why) || a.words?.every((w) => w.why && w.hint)), `${at}: a "why" or "hint" is missing`);
   if (a.type === 'speed-up') check(a.items?.every((x) => x.lines?.length > 1), `${at}: a word has no steps`);
