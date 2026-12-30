@@ -79,7 +79,7 @@ function BlendWord({ item }) {
       <p className="min-h-10 mt-4 text-xl" aria-live="polite">
         {blended && (
           <>
-            The sounds blend to make <b className="font-literacy italic">{word}</b>
+            Blended together, the sounds say <b className="font-literacy italic">{word}</b>
           </>
         )}
       </p>

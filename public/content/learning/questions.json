@@ -150,17 +150,17 @@
       "question": "What is a phoneme?",
       "options": [
         {
-          "text": "An individual sound in a spoken word",
+          "text": "One sound that you hear in a word",
           "correct": true,
           "feedback": "A phoneme is something you hear. *ship* has three phonemes: /sh/ /i/ /p/."
         },
         {
-          "text": "A letter or group of letters representing a sound",
+          "text": "The letter or letters we write for one sound",
           "correct": false,
           "feedback": "That is a grapheme, which is something you see on the page."
         },
         {
-          "text": "A word that children learn by heart",
+          "text": "A whole word that children learn by heart",
           "correct": false,
           "feedback": "A phoneme is smaller than a word. It is one sound within a word."
         }
@@ -200,19 +200,19 @@
       "question": "Why should you use letter sounds, not letter names, when guiding a child to blend?",
       "options": [
         {
-          "text": "Letter sounds join together to make the word",
+          "text": "Letter names cannot be joined together to sound out the word",
           "correct": true,
-          "feedback": "/s/ /a/ /t/ blends into *sat*, but “ess”, “ay”, “tee” does not."
+          "feedback": "Try it with *sat*. The names “ess”, “ay”, “tee” do not sound like *sat*, however fast you say them. The sounds /s/ /a/ /t/ do."
         },
         {
-          "text": "Letter names are harder to say",
+          "text": "Letter names take longer to say than letter sounds",
           "correct": false,
-          "feedback": "The difference is that only the sounds join to make the word."
+          "feedback": "Speed is not the problem. Say “ess”, “ay”, “tee” as fast as you can. Do you hear *sat*?"
         },
         {
-          "text": "Children should never learn letter names",
+          "text": "Letter names confuse children, so they should not be taught",
           "correct": false,
-          "feedback": "Letter names are useful to know, but sounds are what children blend."
+          "feedback": "Letter names are useful, and children can learn them too. They just do not help a child to sound out a word."
         }
       ],
       "review": {
@@ -225,36 +225,36 @@
       "question": "Which letter matches the sound you hear?",
       "options": [
         {
-          "text": "m",
-          "correct": true,
-          "feedback": "This is the sound for *m*, as in *mat*."
-        },
-        {
           "text": "n",
-          "correct": false,
-          "feedback": "*n* makes the sound in *net*. Play the recording again and listen for the difference. You can also hear *n* in the Sound Library."
+          "correct": true,
+          "feedback": "This is the sound for *n*, as in *net*."
         },
         {
-          "text": "s",
+          "text": "l",
           "correct": false,
-          "feedback": "*s* makes the sound in *sun*. Play the recording again and listen for the difference. You can also hear *s* in the Sound Library."
+          "feedback": "*l* makes the sound in *leg*. Play the recording again and listen for the difference. You can also hear *l* in the Sound Library."
         },
         {
-          "text": "t",
+          "text": "d",
           "correct": false,
-          "feedback": "*t* makes the sound in *tap*. Play the recording again and listen for the difference. You can also hear *t* in the Sound Library."
+          "feedback": "*d* makes the sound in *dog*. Play the recording again and listen for the difference. You can also hear *d* in the Sound Library."
+        },
+        {
+          "text": "r",
+          "correct": false,
+          "feedback": "*r* makes the sound in *rat*. Play the recording again and listen for the difference. You can also hear *r* in the Sound Library."
         }
       ],
       "review": {
         "moduleId": "module-2",
         "screenId": "lesson-2-4"
       },
-      "recordingId": "sound-m"
+      "recordingId": "sound-n"
     },
     "m2-sort": {
       "type": "word-sort",
       "question": "Sort each one: is it a letter name or a letter sound?",
-      "activityId": "m2-names"
+      "activityId": "m2-names-quiz"
     },
     "m2-uh": {
       "type": "scenario",
@@ -769,7 +769,7 @@
     "m5-sort-q": {
       "type": "word-sort",
       "question": "Sort the words into the four blend categories.",
-      "activityId": "m5-sort"
+      "activityId": "m5-sort-quiz"
     },
     "m5-end": {
       "type": "multiple-choice",
@@ -906,7 +906,7 @@
     "m6-sort-q": {
       "type": "word-sort",
       "question": "Sort the words by how they begin.",
-      "activityId": "m6-sort"
+      "activityId": "m6-sort-quiz"
     },
     "m6-g1": {
       "type": "multiple-choice",
@@ -1298,7 +1298,7 @@
     "m7-sort-q": {
       "type": "word-sort",
       "question": "Sort the words by their doubled letters.",
-      "activityId": "sort-floss"
+      "activityId": "sort-floss-quiz"
     },
     "m7-audio": {
       "type": "audio-match",
@@ -1462,7 +1462,7 @@
     "m8-er-q": {
       "type": "word-sort",
       "question": "Sort the words by their spelling of the same sound.",
-      "activityId": "sort-er-ir-ur"
+      "activityId": "sort-er-ir-ur-quiz"
     },
     "m8-aw": {
       "type": "multiple-choice",
@@ -1517,7 +1517,7 @@
     "m8-ow-q": {
       "type": "word-sort",
       "question": "Sort the words by the sound of *ow*.",
-      "activityId": "sort-ow"
+      "activityId": "sort-ow-quiz"
     },
     "m8-y": {
       "type": "multiple-choice",
@@ -1720,7 +1720,7 @@
         {
           "text": "Bring the sounds together to say the word",
           "correct": true,
-          "feedback": "The child has said each sound. Blending joins them to make the word *hen*."
+          "feedback": "The child has said each sound. Blending joins them to say the word *hen*."
         },
         {
           "text": "Say the letter names",
@@ -2272,7 +2272,7 @@
     "m9-sort-q": {
       "type": "word-sort",
       "question": "Which responses would help a child who has made a mistake?",
-      "activityId": "m9-effective"
+      "activityId": "m9-effective-quiz"
     },
     "m9-audio": {
       "type": "audio-match",

@@ -195,12 +195,12 @@
         {
           "id": "n",
           "label": "Letter name",
-          "why": "These are what we call the letters when we say the alphabet. They do not join to make a word: “em”, “ay”, “tee” does not sound like *mat*."
+          "why": "These are what we call the letters when we say the alphabet. They cannot be joined together to sound out a word: “em”, “ay”, “tee” does not sound like *mat*."
         },
         {
           "id": "s",
           "label": "Letter sound",
-          "why": "These are what the letters say in a word. They join together: /m/ /a/ /t/ makes *mat*. This is why we use letter sounds when we blend."
+          "why": "These are what the letters say in a word. They can be joined together to sound out the word: /m/ /a/ /t/, *mat*. This is why we use letter sounds when we blend."
         }
       ],
       "words": [
@@ -3033,6 +3033,351 @@
       "questionIds": [
         "m9-tricky-said"
       ]
+    },
+    "m2-names-quiz": {
+      "type": "word-sort",
+      "title": "Letter name or letter sound?",
+      "instruction": "Decide whether each one is the name of a letter or its sound.",
+      "categories": [
+        {
+          "id": "n",
+          "label": "Letter name",
+          "why": "These are what we call the letters when we say the alphabet. “eff”, “ell” and “dee” do not help a child to sound out a word."
+        },
+        {
+          "id": "s",
+          "label": "Letter sound",
+          "why": "These are what you hear when the letters are in a word: /f/ in *fan*, /l/ in *leg* and /d/ in *dog*."
+        }
+      ],
+      "words": [
+        {
+          "text": "“eff”",
+          "category": "n"
+        },
+        {
+          "text": "“ell”",
+          "category": "n"
+        },
+        {
+          "text": "“dee”",
+          "category": "n"
+        },
+        {
+          "text": "/f/",
+          "category": "s"
+        },
+        {
+          "text": "/l/",
+          "category": "s"
+        },
+        {
+          "text": "/d/",
+          "category": "s"
+        }
+      ],
+      "hint": "Say it aloud. Is it what you say in the alphabet song, or what you hear when you read a word?"
+    },
+    "m5-sort-quiz": {
+      "type": "word-sort",
+      "title": "Sort by blend category",
+      "instruction": "Look for the consonant blend in each word, then place the word.",
+      "categories": [
+        {
+          "id": "l",
+          "label": "L-blend",
+          "why": "The second letter of the blend is *l*: *cl* in *clap* and *gl* in *glad*."
+        },
+        {
+          "id": "r",
+          "label": "R-blend",
+          "why": "The second letter of the blend is *r*: *fr* in *frog* and *dr* in *drum*."
+        },
+        {
+          "id": "s",
+          "label": "S-blend",
+          "why": "The blend starts with *s*: *st* in *stop* and *sp* in *spin*."
+        },
+        {
+          "id": "e",
+          "label": "End-blend",
+          "why": "The blend comes at the end of the word: *nt* in *tent* and *nd* in *hand*."
+        }
+      ],
+      "words": [
+        {
+          "text": "clap",
+          "category": "l"
+        },
+        {
+          "text": "glad",
+          "category": "l"
+        },
+        {
+          "text": "frog",
+          "category": "r"
+        },
+        {
+          "text": "drum",
+          "category": "r"
+        },
+        {
+          "text": "stop",
+          "category": "s"
+        },
+        {
+          "text": "spin",
+          "category": "s"
+        },
+        {
+          "text": "tent",
+          "category": "e"
+        },
+        {
+          "text": "hand",
+          "category": "e"
+        }
+      ],
+      "hint": "Look for two consonants side by side. Are they at the start or the end? If they are at the start, which letter do you see: *l*, *r* or *s*?"
+    },
+    "m6-sort-quiz": {
+      "type": "word-sort",
+      "title": "Consonant blend or digraph?",
+      "instruction": "Look at the first two letters of each word. Do they make two sounds or one?",
+      "categories": [
+        {
+          "id": "b",
+          "label": "Consonant blend (two sounds)",
+          "why": "You can hear both sounds: /t/ /r/ in *trip*, /p/ /l/ in *plug* and /s/ /w/ in *swim*. Each letter keeps its own sound."
+        },
+        {
+          "id": "d",
+          "label": "Digraph (one sound)",
+          "why": "The two letters stand for one new sound: *sh* in *shop*, *ch* in *chip* and *th* in *that*. If you say the letters one by one, you do not get the word."
+        }
+      ],
+      "words": [
+        {
+          "text": "trip",
+          "category": "b"
+        },
+        {
+          "text": "plug",
+          "category": "b"
+        },
+        {
+          "text": "swim",
+          "category": "b"
+        },
+        {
+          "text": "shop",
+          "category": "d"
+        },
+        {
+          "text": "chip",
+          "category": "d"
+        },
+        {
+          "text": "that",
+          "category": "d"
+        }
+      ],
+      "hint": "Say the start of the word slowly. Can you hear two sounds, or only one?"
+    },
+    "sort-floss-quiz": {
+      "type": "word-sort",
+      "title": "Sort by doubled letters",
+      "instruction": "Place each word under its spelling.",
+      "categories": [
+        {
+          "id": "ff",
+          "label": "ff",
+          "why": "*cuff* and *sniff* have a short vowel before /f/, so the *f* is doubled."
+        },
+        {
+          "id": "ll",
+          "label": "ll",
+          "why": "*doll* and *spell* have a short vowel before /l/, so the *l* is doubled."
+        },
+        {
+          "id": "ss",
+          "label": "ss",
+          "why": "*kiss* and *mess* have a short vowel before /s/, so the *s* is doubled."
+        },
+        {
+          "id": "zz",
+          "label": "zz",
+          "why": "*jazz* and *fuzz* have a short vowel before /z/, so the *z* is doubled. In all four groups, the two letters stand for one sound."
+        }
+      ],
+      "words": [
+        {
+          "text": "cuff",
+          "category": "ff"
+        },
+        {
+          "text": "sniff",
+          "category": "ff"
+        },
+        {
+          "text": "doll",
+          "category": "ll"
+        },
+        {
+          "text": "spell",
+          "category": "ll"
+        },
+        {
+          "text": "kiss",
+          "category": "ss"
+        },
+        {
+          "text": "mess",
+          "category": "ss"
+        },
+        {
+          "text": "jazz",
+          "category": "zz"
+        },
+        {
+          "text": "fuzz",
+          "category": "zz"
+        }
+      ],
+      "hint": "Look at the last two letters of the word."
+    },
+    "sort-er-ir-ur-quiz": {
+      "type": "word-sort",
+      "title": "Sort *er*, *ir* and *ur*",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "er",
+          "label": "er",
+          "why": "*term* and *verb* spell the sound with *er*."
+        },
+        {
+          "id": "ir",
+          "label": "ir",
+          "why": "*shirt* and *first* spell the same sound with *ir*."
+        },
+        {
+          "id": "ur",
+          "label": "ur",
+          "why": "*hurt* and *curl* spell the same sound with *ur*. You cannot hear which spelling to use, so children learn these words by seeing them often."
+        }
+      ],
+      "words": [
+        {
+          "text": "term",
+          "category": "er"
+        },
+        {
+          "text": "verb",
+          "category": "er"
+        },
+        {
+          "text": "shirt",
+          "category": "ir"
+        },
+        {
+          "text": "first",
+          "category": "ir"
+        },
+        {
+          "text": "hurt",
+          "category": "ur"
+        },
+        {
+          "text": "curl",
+          "category": "ur"
+        }
+      ],
+      "hint": "All of these words have the same vowel sound, so look at the letters instead of listening."
+    },
+    "sort-ow-quiz": {
+      "type": "word-sort",
+      "title": "Sort the two sounds of *ow*",
+      "instruction": "Read each word aloud, then sort it by pronunciation.",
+      "categories": [
+        {
+          "id": "snow",
+          "label": "As in *snow*",
+          "why": "In *blow* and *slow*, *ow* has the long *o* sound, as in *snow*."
+        },
+        {
+          "id": "cow",
+          "label": "As in *cow*",
+          "why": "In *down* and *town*, *ow* has the sound in *cow*. The spelling does not tell you which sound to use, so children try both and choose the one that gives a real word."
+        }
+      ],
+      "words": [
+        {
+          "text": "blow",
+          "category": "snow"
+        },
+        {
+          "text": "slow",
+          "category": "snow"
+        },
+        {
+          "text": "down",
+          "category": "cow"
+        },
+        {
+          "text": "town",
+          "category": "cow"
+        }
+      ],
+      "hint": "Try both sounds. Which one makes a word you know?"
+    },
+    "m9-effective-quiz": {
+      "type": "word-sort",
+      "title": "Identify effective responses",
+      "instruction": "Would each response help a child who has made a mistake?",
+      "categories": [
+        {
+          "id": "y",
+          "label": "Helpful"
+        },
+        {
+          "id": "n",
+          "label": "Less helpful"
+        }
+      ],
+      "words": [
+        {
+          "text": "“Let’s try the first sound together.”",
+          "category": "y",
+          "why": "It gives the child a small first step and shows that you are there to help.",
+          "hint": "Does this give the child somewhere to start?"
+        },
+        {
+          "text": "“You should know this by now.”",
+          "category": "n",
+          "why": "Forgetting is normal. This makes the child feel that they have let you down, and gives no help.",
+          "hint": "Imagine you had forgotten something. How would this make you feel?"
+        },
+        {
+          "text": "“You read the start correctly. What comes next?”",
+          "category": "y",
+          "why": "It says what went well, then points to the part that needs another look.",
+          "hint": "Does this start with what the child can do or cannot do?"
+        },
+        {
+          "text": "“Never mind, I’ll read it for you.”",
+          "category": "n",
+          "why": "It sounds kind, but the child loses the chance to work out the word. Offer a little help first.",
+          "hint": "Who does the reading in this one?"
+        },
+        {
+          "text": "“Have another look. I’ll wait.”",
+          "category": "y",
+          "why": "It shows that you believe the child can do it, and there is no hurry.",
+          "hint": "Would this make the child feel hurried or calm?"
+        }
+      ],
+      "hint": "Imagine you are the child. Would this help you to try again?"
     }
   }
 }
