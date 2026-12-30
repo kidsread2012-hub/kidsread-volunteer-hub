@@ -5,6 +5,7 @@ import { ChevronDown, History, MessageCircle, Plus, Send, ShieldAlert } from 'lu
 import { Button } from '@/components/ui/button';
 import ConversationHistory from '@/components/coach/ConversationHistory';
 import DraftNote from '@/components/hub/DraftNote';
+import { MarkdownLink } from '@/components/hub/Markdown';
 import { useHub } from '@/components/hub/HubProvider';
 import { partName, spellingName } from '@/components/hub/SoundCard';
 import { findAnswer } from '@/lib/coach';
@@ -65,16 +66,24 @@ function assessmentOpening(ctx, coach) {
   ];
 }
 
+// The conversation on screen, kept in memory so it is still there when someone comes back from a link in an answer.
+let onScreen = null;
+
 export default function CoachChat() {
   const { coach, entries, guidance } = useHub();
-  const { state } = useLocation();
-  const [context, setContext] = useState(state?.assessmentContext ?? null);
-  const [messages, setMessages] = useState(() => (context ? assessmentOpening(context, coach) : []));
+  const { state, key } = useLocation();
+  const [kept] = useState(() => (onScreen?.key === key ? onScreen : null));
+  const [context, setContext] = useState(kept ? kept.context : state?.assessmentContext ?? null);
+  const [messages, setMessages] = useState(() => (kept ? kept.messages : context ? assessmentOpening(context, coach) : []));
   const [input, setInput] = useState('');
-  const [sessionId, setSessionId] = useState(null);
+  const [sessionId, setSessionId] = useState(kept?.sessionId ?? null);
   const [showHistory, setShowHistory] = useState(false);
   const log = useRef(null);
   const lastQuestion = useRef(null);
+
+  useEffect(() => {
+    onScreen = { key, messages, sessionId, context };
+  }, [key, messages, sessionId, context]);
 
   // Bring the latest question to the top, so its answer is read from the start.
   useEffect(() => {
@@ -126,7 +135,7 @@ export default function CoachChat() {
   const lastAsked = messages.findLastIndex((m) => m.role === 'user');
 
   return (
-    <div className="flex flex-col h-[calc(100dvh-3.5rem-5.5rem)] md:h-screen max-w-3xl mx-auto">
+    <div className="flex flex-col h-[calc(100dvh-3.5rem-5.5rem-var(--back-bar,0px))] md:h-[calc(100vh-var(--back-bar,0px))] max-w-3xl mx-auto">
       <header className="px-4 md:px-6 py-3 border-b border-border flex items-center gap-3">
         <MessageCircle className="w-6 h-6 text-primary shrink-0" aria-hidden="true" />
         <div className="min-w-0 flex-1">
@@ -266,7 +275,7 @@ function Answer({ message: { content, links, source, related, team }, coach, onA
       }`}
     >
       <div className="space-y-3 break-words [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5 [&_li]:mt-1 [&_strong]:font-semibold [&_a]:underline [&_a]:underline-offset-4 [&_a]:font-medium">
-        <ReactMarkdown>{content}</ReactMarkdown>
+        <ReactMarkdown components={{ a: MarkdownLink }}>{content}</ReactMarkdown>
       </div>
       {links?.length > 0 && (
         <ul className="mt-3">

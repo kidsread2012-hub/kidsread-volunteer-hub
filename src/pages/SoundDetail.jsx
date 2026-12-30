@@ -1,7 +1,8 @@
 import React, { useEffect, useRef } from 'react';
-import { Link, useLocation, useParams } from 'react-router-dom';
-import { ArrowLeft, BookOpen, TriangleAlert } from 'lucide-react';
+import { Link, useParams } from 'react-router-dom';
+import { BookOpen, TriangleAlert } from 'lucide-react';
 import { stopAll } from '@/lib/letterAudioManager';
+import { SectionLink } from '@/components/WayBack';
 import { useHub } from '@/components/hub/HubProvider';
 import { SaveButton, partName, spellingName } from '@/components/hub/SoundCard';
 import { RecordingButton } from '@/components/hub/useRecording';
@@ -37,7 +38,6 @@ function Section({ title, children }) {
 
 function Detail({ entry }) {
   const { library, guidance, videos, modules } = useHub();
-  const from = useLocation().state?.from ?? { path: '/sounds', label: 'Sound Library' };
   const heading = useRef(null);
   const find = (list, id) => library[list].find((item) => item.id === id);
   const category = find('categories', entry.category);
@@ -57,15 +57,13 @@ function Detail({ entry }) {
 
   return (
     <div className={PAGE}>
-      <Link to={from.path} className="inline-flex items-center gap-2 min-h-11 text-sm text-primary font-medium">
-        <ArrowLeft className="w-4 h-4" aria-hidden="true" /> Back to {from.label}
-      </Link>
+      <SectionLink to="/sounds">Sound Library</SectionLink>
       <header className="mt-2 mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-muted-foreground">
             {find('levels', category.level).title} · {category.title}
           </p>
-          <h1 ref={heading} tabIndex={-1} className="font-literacy text-5xl md:text-6xl font-bold focus-visible:outline-none">
+          <h1 ref={heading} tabIndex={-1} data-back-title={`${entry.title} (Sound Library)`} className="font-literacy text-5xl md:text-6xl font-bold focus-visible:outline-none">
             {entry.title}
           </h1>
         </div>

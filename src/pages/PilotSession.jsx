@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Clock, Target, Users } from 'lucide-react';
+import { ArrowRight, Clock, Target, Users } from 'lucide-react';
+import { SectionLink } from '@/components/WayBack';
 import { useHub } from '@/components/hub/HubProvider';
 import Markdown from '@/components/hub/Markdown';
 import PageNotFound from '@/lib/PageNotFound';
@@ -19,9 +20,7 @@ export default function PilotSession() {
 
   return (
     <div className={PAGE}>
-      <Link to="/pilot" className={`${textLink} mb-2`}>
-        <ArrowLeft className="w-4 h-4" aria-hidden="true" /> {pilot.title}
-      </Link>
+      <SectionLink to="/pilot">{pilot.title}</SectionLink>
       <PageHeader title={`${session.title}: ${session.name}`}>{session.summary}</PageHeader>
       <p className="-mt-3 mb-6 flex gap-2.5 font-medium">
         <Users className="w-5 h-5 mt-0.5 text-primary shrink-0" aria-hidden="true" />

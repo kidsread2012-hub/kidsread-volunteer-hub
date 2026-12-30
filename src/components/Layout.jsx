@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Outlet, NavLink } from 'react-router-dom';
 import { BarChart3, BookOpen, CalendarDays, ClipboardCheck, Home, Library, Menu, MessageCircle, MessagesSquare, PlaySquare, Shapes, Volume2, X } from 'lucide-react';
 import AccessibilityControl from '@/components/AccessibilityControl';
+import WayBack from '@/components/WayBack';
 
 const HOME = { to: '/', label: 'Home', icon: Home, end: true };
 const MODULES = { to: '/learning', label: 'Training Modules', icon: BookOpen };
@@ -119,9 +120,13 @@ export default function Layout() {
       )}
 
       {/* Main Content */}
-      <main id="main" tabIndex={-1} className="focus-visible:outline-none flex-1 md:ml-64 pt-14 md:pt-0 min-h-screen min-w-0 overflow-x-hidden">
-        <Outlet />
-      </main>
+      <div className="flex-1 flex flex-col md:ml-64 pt-14 md:pt-0 min-h-screen min-w-0">
+        <WayBack>
+          <main id="main" tabIndex={-1} className="focus-visible:outline-none flex-1 overflow-x-hidden">
+            <Outlet />
+          </main>
+        </WayBack>
+      </div>
 
       {/* Mobile Bottom Nav */}
       <nav aria-label="Main sections" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-card border-t border-border flex items-center justify-around px-2 py-2">

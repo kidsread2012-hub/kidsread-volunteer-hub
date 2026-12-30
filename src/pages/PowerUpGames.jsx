@@ -1,6 +1,7 @@
 import React from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ChevronDown, Dices, Target, Users } from 'lucide-react';
+import { useSearchParams } from 'react-router-dom';
+import { ChevronDown, Dices, Target, Users } from 'lucide-react';
+import { SectionLink } from '@/components/WayBack';
 import { useHub } from '@/components/hub/HubProvider';
 import { ComponentBadge } from '@/components/hub/ComponentHeading';
 import DraftNote from '@/components/hub/DraftNote';
@@ -9,8 +10,6 @@ import useFolds from '@/components/hub/useFolds';
 import { CARD, PAGE, PageHeader } from '@/components/hub/common';
 
 const field = 'w-full min-h-11 rounded-lg border border-input bg-card px-3';
-
-const textLink = 'inline-flex items-center gap-2 min-h-11 text-primary font-medium underline underline-offset-4';
 
 /** The Power Up Games Bank for the 2027 pilot clubs. */
 export default function PowerUpGames() {
@@ -35,9 +34,7 @@ export default function PowerUpGames() {
 
   return (
     <div className={PAGE}>
-      <Link to="/pilot" className={`${textLink} mb-2`}>
-        <ArrowLeft className="w-4 h-4" aria-hidden="true" /> {pilot.title}
-      </Link>
+      <SectionLink to="/pilot">{pilot.title}</SectionLink>
       <div className="mb-3">
         <ComponentBadge component={components.find((c) => c.id === 'power-up')} />
       </div>
